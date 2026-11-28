@@ -14,97 +14,349 @@
   window.STH = STH;
   STH.KeywordResearch = STH.KeywordResearch || {};
 
-  /* ---------- Pattern banks (English) ---------- */
-  const PREFIXES = [
-    "best", "top", "how to", "what is", "why", "guide to", "complete",
-    "ultimate", "easy", "simple", "advanced", "free", "cheap", "affordable",
-    "professional", "online", "local", "near me", "for beginners", "for experts"
-  ];
+  /* ---------- Language packs ---------- */
+  const LANG_PACKS = {
+    en: {
+      name: "English",
+      alphabet: "abcdefghijklmnopqrstuvwxyz".split(""),
+      prefixes: [
+        "best", "top", "how to", "what is", "why", "guide to", "complete",
+        "ultimate", "easy", "simple", "advanced", "free", "cheap", "affordable",
+        "professional", "online", "local", "near me", "for beginners", "for experts"
+      ],
+      suffixes: [
+        "guide", "tips", "examples", "tools", "software", "services", "agency",
+        "cost", "price", "pricing", "benefits", "advantages", "disadvantages",
+        "vs", "alternatives", "review", "reviews", "comparison", "checklist",
+        "template", "templates", "strategy", "strategies", "best practices",
+        "tutorial", "course", "training", "certification", "jobs", "salary",
+        "near me", "in 2025", "in 2026", "for small business", "for startups"
+      ],
+      questionStarters: [
+        "what is", "what are", "how to", "how do i", "how does", "why is",
+        "why do", "when should", "when to", "where to", "which", "who",
+        "can i", "should i", "do i need", "is it worth", "how much does",
+        "how long does", "what are the benefits of", "what is the difference between"
+      ],
+      intentModifiers: {
+        informational: [
+          "what is", "how to", "guide", "tutorial", "explained", "meaning",
+          "definition", "examples", "types of", "benefits of", "why"
+        ],
+        navigational: [
+          "login", "official", "website", "portal", "app", "download",
+          "account", "sign in", "customer service", "contact"
+        ],
+        commercial: [
+          "best", "top", "review", "reviews", "comparison", "vs", "alternative",
+          "alternatives", "compare", "which is better", "pros and cons"
+        ],
+        transactional: [
+          "buy", "price", "cost", "pricing", "cheap", "discount", "deal",
+          "coupon", "order", "subscribe", "hire", "get started", "free trial",
+          "pricing plans", "near me"
+        ]
+      },
+      blogTemplates: [
+        "The Complete Guide to {kw}",
+        "How to Master {kw} in 2026",
+        "{kw}: What It Is and Why It Matters",
+        "10 Practical Tips for Better {kw}",
+        "{kw} Best Practices for Marketers",
+        "A Beginner’s Guide to {kw}",
+        "Common {kw} Mistakes and How to Avoid Them",
+        "How We Improved Results with {kw}",
+        "{kw} vs Alternatives: Which Should You Choose?",
+        "Step-by-Step {kw} Checklist"
+      ],
+      faqTemplates: [
+        "What is {kw}?",
+        "How does {kw} work?",
+        "Why is {kw} important?",
+        "How much does {kw} cost?",
+        "What are the benefits of {kw}?",
+        "How do I get started with {kw}?",
+        "What are common {kw} mistakes?",
+        "Is {kw} worth it?",
+        "How long does {kw} take?",
+        "What tools do I need for {kw}?"
+      ],
+      topicTemplates: [
+        "{kw} strategy",
+        "{kw} for beginners",
+        "{kw} case studies",
+        "{kw} tools and software",
+        "{kw} metrics and KPIs",
+        "{kw} trends",
+        "{kw} implementation checklist",
+        "{kw} common challenges",
+        "Measuring ROI of {kw}",
+        "{kw} team structure and skills"
+      ],
+      longPatterns: function (s) {
+        return [
+          "how to improve " + s,
+          "best practices for " + s,
+          "step by step " + s + " guide",
+          s + " for small businesses",
+          "common " + s + " mistakes to avoid",
+          "how to measure " + s + " success",
+          s + " checklist for 2026",
+          "affordable " + s + " solutions",
+          s + " tools comparison",
+          "what makes a good " + s + " strategy"
+        ];
+      },
+      relatedMods: [
+        "strategy", "tactics", "framework", "process", "workflow",
+        "automation", "analytics", "reporting", "optimization", "audit",
+        "consultant", "freelancer", "agency", "platform", "software",
+        "roi", "kpi", "metrics", "dashboard", "playbook"
+      ],
+      extraVariations: function (s) {
+        return [
+          s + " for beginners",
+          s + " for business",
+          s + " strategy",
+          s + " tips",
+          s + " tools"
+        ];
+      },
+      disclaimer:
+        "These are generated keyword ideas based on linguistic patterns. " +
+        "They are NOT real search volume, CPC or difficulty data. " +
+        "Validate demand with your preferred keyword research platform before prioritising content or campaigns."
+    },
 
-  const SUFFIXES = [
-    "guide", "tips", "examples", "tools", "software", "services", "agency",
-    "cost", "price", "pricing", "benefits", "advantages", "disadvantages",
-    "vs", "alternatives", "review", "reviews", "comparison", "checklist",
-    "template", "templates", "strategy", "strategies", "best practices",
-    "tutorial", "course", "training", "certification", "jobs", "salary",
-    "near me", "in 2025", "in 2026", "for small business", "for startups"
-  ];
+    ja: {
+      name: "日本語",
+      alphabet: "あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをん".split(""),
+      prefixes: [
+        "おすすめ", "人気", "ベスト", "トップ", "始め方", "やり方", "方法", "とは", "意味",
+        "完全", "初心者向け", "上級者向け", "無料", "安い", "プロ向け", "オンライン",
+        "地元", "近く", "簡単", "効果的"
+      ],
+      suffixes: [
+        "ガイド", "方法", "コツ", "例", "ツール", "ソフト", "サービス", "会社", "代理店",
+        "費用", "料金", "価格", "メリット", "デメリット", "比較", "レビュー", "口コミ",
+        "チェックリスト", "テンプレート", "戦略", "事例", "チュートリアル", "講座",
+        "求人", "年収", "2025", "2026", "中小企業向け", "スタートアップ向け"
+      ],
+      questionStarters: [
+        "とは", "とは何", "やり方は", "どうやる", "なぜ", "いつ", "どこで", "どれ",
+        "誰が", "できるか", "すべきか", "必要か", "価値はあるか", "いくらかかる",
+        "どれくらいかかる", "メリットは", "違いは"
+      ],
+      intentModifiers: {
+        informational: [
+          "とは", "意味", "方法", "やり方", "ガイド", "解説", "例", "種類", "メリット", "なぜ"
+        ],
+        navigational: [
+          "ログイン", "公式", "サイト", "アプリ", "ダウンロード", "アカウント", "問い合わせ", "サポート"
+        ],
+        commercial: [
+          "おすすめ", "人気", "ベスト", "比較", "レビュー", "口コミ", "違い", "代替", "どっちがいい"
+        ],
+        transactional: [
+          "購入", "買う", "料金", "価格", "費用", "安い", "割引", "クーポン", "申し込み",
+          "無料トライアル", "見積もり", "近く"
+        ]
+      },
+      blogTemplates: [
+        "{kw}の完全ガイド",
+        "2026年に{kw}をマスターする方法",
+        "{kw}とは？意味と重要性を解説",
+        "{kw}を改善する10の実践的なコツ",
+        "マーケターのための{kw}ベストプラクティス",
+        "初心者向け{kw}入門",
+        "{kw}でよくある失敗と回避法",
+        "{kw}で成果を出した事例",
+        "{kw}と代替手段の比較：どちらを選ぶべきか",
+        "{kw}チェックリスト（ステップバイステップ）"
+      ],
+      faqTemplates: [
+        "{kw}とは何ですか？",
+        "{kw}はどのように機能しますか？",
+        "なぜ{kw}が重要なのですか？",
+        "{kw}の費用はいくらですか？",
+        "{kw}のメリットは何ですか？",
+        "{kw}を始めるにはどうすればよいですか？",
+        "{kw}でよくある失敗は？",
+        "{kw}は価値がありますか？",
+        "{kw}にはどれくらい時間がかかりますか？",
+        "{kw}に必要なツールは？"
+      ],
+      topicTemplates: [
+        "{kw}戦略",
+        "初心者向け{kw}",
+        "{kw}事例集",
+        "{kw}ツールとソフトウェア",
+        "{kw}の指標とKPI",
+        "{kw}のトレンド",
+        "{kw}導入チェックリスト",
+        "{kw}のよくある課題",
+        "{kw}のROI測定",
+        "{kw}チーム構成とスキル"
+      ],
+      longPatterns: function (s) {
+        return [
+          s + "を改善する方法",
+          s + "のベストプラクティス",
+          s + "のステップバイステップガイド",
+          "中小企業向け" + s,
+          s + "でよくある失敗を避ける方法",
+          s + "の成果を測る方法",
+          "2026年" + s + "チェックリスト",
+          "手頃な" + s + "ソリューション",
+          s + "ツール比較",
+          "良い" + s + "戦略とは"
+        ];
+      },
+      relatedMods: [
+        "戦略", "戦術", "フレームワーク", "プロセス", "ワークフロー",
+        "自動化", "分析", "レポーティング", "最適化", "監査",
+        "コンサルタント", "フリーランス", "代理店", "プラットフォーム", "ソフトウェア",
+        "ROI", "KPI", "指標", "ダッシュボード", "プレイブック"
+      ],
+      extraVariations: function (s) {
+        return [
+          "初心者向け" + s,
+          "ビジネス向け" + s,
+          s + "戦略",
+          s + "のコツ",
+          s + "ツール"
+        ];
+      },
+      disclaimer:
+        "これらは言語パターンに基づいて生成されたキーワードアイデアです。" +
+        "実際の検索ボリューム・CPC・難易度データではありません。" +
+        "コンテンツや広告に投資する前に、信頼できるキーワード調査ツールで需要を確認してください。"
+    },
 
-  const QUESTION_STARTERS = [
-    "what is", "what are", "how to", "how do i", "how does", "why is",
-    "why do", "when should", "when to", "where to", "which", "who",
-    "can i", "should i", "do i need", "is it worth", "how much does",
-    "how long does", "what are the benefits of", "what is the difference between"
-  ];
-
-  const INTENT_MODIFIERS = {
-    informational: [
-      "what is", "how to", "guide", "tutorial", "explained", "meaning",
-      "definition", "examples", "types of", "benefits of", "why"
-    ],
-    navigational: [
-      "login", "official", "website", "portal", "app", "download",
-      "account", "sign in", "customer service", "contact"
-    ],
-    commercial: [
-      "best", "top", "review", "reviews", "comparison", "vs", "alternative",
-      "alternatives", "compare", "which is better", "pros and cons"
-    ],
-    transactional: [
-      "buy", "price", "cost", "pricing", "cheap", "discount", "deal",
-      "coupon", "order", "subscribe", "hire", "get started", "free trial",
-      "pricing plans", "near me"
-    ]
+    ko: {
+      name: "한국어",
+      alphabet: "가나다라마바사아자차카타파하".split(""),
+      prefixes: [
+        "최고의", "인기", "베스트", "탑", "하는 방법", "이란", "의미", "완전",
+        "초보자용", "고급자용", "무료", "저렴한", "전문", "온라인", "근처",
+        "쉬운", "효과적인", "추천"
+      ],
+      suffixes: [
+        "가이드", "방법", "팁", "예시", "도구", "소프트웨어", "서비스", "대행사",
+        "비용", "가격", "요금", "장점", "단점", "비교", "리뷰", "후기",
+        "체크리스트", "템플릿", "전략", "사례", "튜토리얼", "강의",
+        "채용", "연봉", "2025", "2026", "중소기업용", "스타트업용"
+      ],
+      questionStarters: [
+        "이란", "무엇인가", "어떻게", "왜", "언제", "어디서", "어떤", "누가",
+        "할 수 있나", "해야 하나", "필요한가", "가치가 있나", "비용은",
+        "얼마나 걸리나", "장점은", "차이는"
+      ],
+      intentModifiers: {
+        informational: [
+          "이란", "의미", "방법", "가이드", "설명", "예시", "종류", "장점", "왜"
+        ],
+        navigational: [
+          "로그인", "공식", "사이트", "앱", "다운로드", "계정", "문의", "고객센터"
+        ],
+        commercial: [
+          "추천", "인기", "베스트", "비교", "리뷰", "후기", "차이", "대안", "어느 것이 나은"
+        ],
+        transactional: [
+          "구매", "사다", "가격", "비용", "요금", "저렴", "할인", "쿠폰", "신청",
+          "무료 체험", "견적", "근처"
+        ]
+      },
+      blogTemplates: [
+        "{kw} 완벽 가이드",
+        "2026년에 {kw} 마스터하는 방법",
+        "{kw}란? 의미와 중요성 해설",
+        "{kw}를 개선하는 10가지 실용 팁",
+        "마케터를 위한 {kw} 베스트 프랙티스",
+        "초보자를 위한 {kw} 입문",
+        "{kw}에서 자주 하는 실수와 피하는 법",
+        "{kw}로 성과를 낸 사례",
+        "{kw}와 대안 비교: 무엇을 선택해야 할까",
+        "{kw} 체크리스트 (단계별)"
+      ],
+      faqTemplates: [
+        "{kw}란 무엇인가요?",
+        "{kw}는 어떻게 작동하나요?",
+        "왜 {kw}가 중요한가요?",
+        "{kw} 비용은 얼마인가요?",
+        "{kw}의 장점은 무엇인가요?",
+        "{kw}를 시작하려면 어떻게 해야 하나요?",
+        "{kw}에서 흔한 실수는?",
+        "{kw}는 가치가 있나요?",
+        "{kw}에는 얼마나 시간이 걸리나요?",
+        "{kw}에 필요한 도구는?"
+      ],
+      topicTemplates: [
+        "{kw} 전략",
+        "초보자를 위한 {kw}",
+        "{kw} 사례 모음",
+        "{kw} 도구와 소프트웨어",
+        "{kw} 지표와 KPI",
+        "{kw} 트렌드",
+        "{kw} 도입 체크리스트",
+        "{kw}의 흔한 과제",
+        "{kw} ROI 측정",
+        "{kw} 팀 구성과 스킬"
+      ],
+      longPatterns: function (s) {
+        return [
+          s + "를 개선하는 방법",
+          s + " 베스트 프랙티스",
+          s + " 단계별 가이드",
+          "중소기업용 " + s,
+          s + "에서 흔한 실수를 피하는 방법",
+          s + " 성과를 측정하는 방법",
+          "2026년 " + s + " 체크리스트",
+          "저렴한 " + s + " 솔루션",
+          s + " 도구 비교",
+          "좋은 " + s + " 전략이란"
+        ];
+      },
+      relatedMods: [
+        "전략", "전술", "프레임워크", "프로세스", "워크플로",
+        "자동화", "분석", "리포팅", "최적화", "감사",
+        "컨설턴트", "프리랜서", "대행사", "플랫폼", "소프트웨어",
+        "ROI", "KPI", "지표", "대시보드", "플레이북"
+      ],
+      extraVariations: function (s) {
+        return [
+          "초보자용 " + s,
+          "비즈니스용 " + s,
+          s + " 전략",
+          s + " 팁",
+          s + " 도구"
+        ];
+      },
+      disclaimer:
+        "이 결과는 언어 패턴을 기반으로 생성된 키워드 아이디어입니다. " +
+        "실제 검색량·CPC·난이도 데이터가 아닙니다. " +
+        "콘텐츠나 광고에 투자하기 전에 신뢰할 수 있는 키워드 조사 도구로 수요를 확인하세요."
+    }
   };
 
-  const BLOG_TEMPLATES = [
-    "The Complete Guide to {kw}",
-    "How to Master {kw} in 2026",
-    "{kw}: What It Is and Why It Matters",
-    "10 Practical Tips for Better {kw}",
-    "{kw} Best Practices for Marketers",
-    "A Beginner’s Guide to {kw}",
-    "Common {kw} Mistakes and How to Avoid Them",
-    "How We Improved Results with {kw}",
-    "{kw} vs Alternatives: Which Should You Choose?",
-    "Step-by-Step {kw} Checklist"
-  ];
-
-  const FAQ_TEMPLATES = [
-    "What is {kw}?",
-    "How does {kw} work?",
-    "Why is {kw} important?",
-    "How much does {kw} cost?",
-    "What are the benefits of {kw}?",
-    "How do I get started with {kw}?",
-    "What are common {kw} mistakes?",
-    "Is {kw} worth it?",
-    "How long does {kw} take?",
-    "What tools do I need for {kw}?"
-  ];
-
-  const TOPIC_TEMPLATES = [
-    "{kw} strategy",
-    "{kw} for beginners",
-    "{kw} case studies",
-    "{kw} tools and software",
-    "{kw} metrics and KPIs",
-    "{kw} trends",
-    "{kw} implementation checklist",
-    "{kw} common challenges",
-    "Measuring ROI of {kw}",
-    "{kw} team structure and skills"
-  ];
-
-  const ALPHABET = "abcdefghijklmnopqrstuvwxyz".split("");
-
   /* ---------- Helpers ---------- */
-  function cleanSeed(seed) {
-    return (seed || "")
-      .toLowerCase()
-      .replace(/[^\w\s\-']/g, " ")
-      .replace(/\s+/g, " ")
-      .trim();
+  function cleanSeed(seed, lang) {
+    lang = lang || "en";
+    let s = (seed || "").trim();
+    if (lang === "en") {
+      s = s
+        .toLowerCase()
+        .replace(/[^\w\s\-']/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+    } else {
+      // Keep CJK characters; only collapse whitespace and strip most punctuation
+      s = s
+        .replace(/[^\w\s\-'\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+    return s;
   }
 
   function titleCase(str) {
@@ -123,15 +375,15 @@
     });
   }
 
-  function classifyIntent(phrase) {
+  function classifyIntent(phrase, pack) {
     const p = phrase.toLowerCase();
+    const mods = (pack && pack.intentModifiers) || LANG_PACKS.en.intentModifiers;
     let scores = { informational: 0, navigational: 0, commercial: 0, transactional: 0 };
-    Object.keys(INTENT_MODIFIERS).forEach(function (intent) {
-      INTENT_MODIFIERS[intent].forEach(function (mod) {
-        if (p.indexOf(mod) !== -1) scores[intent] += 1;
+    Object.keys(mods).forEach(function (intent) {
+      mods[intent].forEach(function (mod) {
+        if (p.indexOf(mod.toLowerCase()) !== -1) scores[intent] += 1;
       });
     });
-    // Default lean informational for bare keywords
     if (scores.informational === 0 && scores.navigational === 0 &&
         scores.commercial === 0 && scores.transactional === 0) {
       scores.informational = 1;
@@ -151,12 +403,9 @@
     options = options || {};
     const lang = options.language || "en";
     const country = options.country || "us";
-    // Currently English-focused; architecture allows expansion
-    if (lang !== "en") {
-      // Future: load language packs
-    }
+    const pack = LANG_PACKS[lang] || LANG_PACKS.en;
 
-    const s = cleanSeed(seed);
+    const s = cleanSeed(seed, lang);
     if (!s || s.length < 2) {
       return { error: "Enter a seed keyword of at least 2 characters." };
     }
@@ -167,75 +416,77 @@
     const alpha = [];
     const related = [];
 
-    // Prefix + seed
-    PREFIXES.forEach(function (pre) {
-      variations.push(pre + " " + s);
+    // Prefix + seed (space for Latin; no space for CJK when natural)
+    const joiner = (lang === "en") ? " " : "";
+    pack.prefixes.forEach(function (pre) {
+      if (lang === "en") {
+        variations.push(pre + " " + s);
+      } else {
+        variations.push(pre + s);
+        variations.push(s + pre);
+      }
     });
 
-    // Seed + suffix
-    SUFFIXES.forEach(function (suf) {
-      variations.push(s + " " + suf);
+    pack.suffixes.forEach(function (suf) {
+      if (lang === "en") {
+        variations.push(s + " " + suf);
+      } else {
+        variations.push(s + suf);
+      }
     });
 
-    // Simple plurals / forms
-    if (!s.endsWith("s")) variations.push(s + "s");
-    if (!s.endsWith("ing")) variations.push(s + "ing");
-    variations.push(s + " for beginners");
-    variations.push(s + " for business");
-    variations.push(s + " strategy");
-    variations.push(s + " tips");
-    variations.push(s + " tools");
+    if (lang === "en") {
+      if (!s.endsWith("s")) variations.push(s + "s");
+      if (!s.endsWith("ing")) variations.push(s + "ing");
+    }
+    if (pack.extraVariations) {
+      pack.extraVariations(s).forEach(function (v) {
+        variations.push(v);
+      });
+    }
 
-    // Long-tails (3–6 words)
-    const longPatterns = [
-      "how to improve " + s,
-      "best practices for " + s,
-      "step by step " + s + " guide",
-      s + " for small businesses",
-      "common " + s + " mistakes to avoid",
-      "how to measure " + s + " success",
-      s + " checklist for 2026",
-      "affordable " + s + " solutions",
-      s + " tools comparison",
-      "what makes a good " + s + " strategy"
-    ];
+    // Long-tails
+    const longPatterns = pack.longPatterns ? pack.longPatterns(s) : [];
     longPatterns.forEach(function (p) {
       longTails.push(p);
     });
 
     // Questions
-    QUESTION_STARTERS.forEach(function (q) {
-      questions.push(q + " " + s);
-    });
-    questions.push("what are the best " + s + " tools");
-    questions.push("how much should i spend on " + s);
-    questions.push("is " + s + " still relevant");
-
-    // Alphabetical
-    ALPHABET.forEach(function (letter) {
-      alpha.push(s + " " + letter);
-      alpha.push(letter + " " + s);
+    pack.questionStarters.forEach(function (q) {
+      if (lang === "en") {
+        questions.push(q + " " + s);
+      } else {
+        questions.push(s + q);
+        questions.push(q + s);
+      }
     });
 
-    // Related / semantic-ish expansions
-    const relatedMods = [
-      "strategy", "tactics", "framework", "process", "workflow",
-      "automation", "analytics", "reporting", "optimization", "audit",
-      "consultant", "freelancer", "agency", "platform", "software",
-      "roi", "kpi", "metrics", "dashboard", "playbook"
-    ];
-    relatedMods.forEach(function (m) {
-      related.push(s + " " + m);
+    // Alphabetical / kana / hangul starters
+    (pack.alphabet || []).forEach(function (letter) {
+      if (lang === "en") {
+        alpha.push(s + " " + letter);
+        alpha.push(letter + " " + s);
+      } else {
+        alpha.push(s + letter);
+        alpha.push(letter + s);
+      }
     });
 
-    // Deduplicate
+    // Related
+    (pack.relatedMods || []).forEach(function (m) {
+      if (lang === "en") {
+        related.push(s + " " + m);
+      } else {
+        related.push(s + m);
+      }
+    });
+
     const allRaw = unique(
       variations.concat(longTails).concat(questions).concat(alpha).concat(related)
     );
 
-    // Build structured items
     const items = allRaw.map(function (phrase, idx) {
-      const intent = classifyIntent(phrase);
+      const intent = classifyIntent(phrase, pack);
       const wordCount = phrase.split(/\s+/).length;
       let type = "variation";
       if (questions.indexOf(phrase) !== -1) type = "question";
@@ -252,18 +503,17 @@
       };
     });
 
-    // Blog titles, FAQs, topics
-    const blogTitles = BLOG_TEMPLATES.map(function (t) {
-      return t.replace(/\{kw\}/g, titleCase(s));
+    const displaySeed = (lang === "en") ? titleCase(s) : s;
+    const blogTitles = (pack.blogTemplates || []).map(function (t) {
+      return t.replace(/\{kw\}/g, displaySeed);
     });
-    const faqQuestions = FAQ_TEMPLATES.map(function (t) {
+    const faqQuestions = (pack.faqTemplates || []).map(function (t) {
       return t.replace(/\{kw\}/g, s);
     });
-    const topics = TOPIC_TEMPLATES.map(function (t) {
+    const topics = (pack.topicTemplates || []).map(function (t) {
       return t.replace(/\{kw\}/g, s);
     });
 
-    // Clusters by intent
     const clusters = {
       informational: [],
       navigational: [],
@@ -284,10 +534,7 @@
       blogTitles: blogTitles,
       faqQuestions: faqQuestions,
       topics: topics,
-      disclaimer:
-        "These are generated keyword ideas based on linguistic patterns. " +
-        "They are NOT real search volume, CPC or difficulty data. " +
-        "Validate demand with your preferred keyword research platform before prioritising content or campaigns."
+      disclaimer: pack.disclaimer || LANG_PACKS.en.disclaimer
     };
   }
 
