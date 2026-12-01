@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to measure train and station ads in Japan when there is no click | Shashikant</title>
+<meta name="description" content="How Japan's railway advertising estimates impressions, reach and frequency, and how a marketer can connect a station screen to branded search lift. A 5W1H guide with a worked example and a calculator.">
+<link rel="canonical" href="https://shashikant.jp/marketing-costs-japan/train-station-ad-measurement-japan/">
+<meta name="theme-color" content="#032155">
+<meta property="og:type" content="article"><meta property="og:title" content="How do you measure an impression when there is no click?">
+<meta property="og:description" content="Railway advertising in Japan, explained with 5W1H: exposure estimates, reach and frequency, and branded-search lift.">
+<meta property="og:image" content="https://shashikant.jp/marketing-costs-japan/train-station-ad-measurement-japan/platform-screen.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How do you measure an impression when there is no click? Railway advertising in Japan","author":{"@type":"Person","name":"Shashikant"},"datePublished":"2026-12-01","inLanguage":"en","about":["Out-of-home advertising","Train and station advertising in Japan","Advertising measurement","Branded search"]}</script>
+<style>
+:root{--navy:#032155;--ink:#1b2333;--mut:#5b6577;--line:#dfe4ee;--bg:#f6f8fc;--card:#fff;--acc:#d7263d;--ok:#12805c;--amb:#b8730a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.7 "Hiragino Sans","Yu Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff}
+a{color:#0b4fd1}a:hover{color:var(--acc)}
+.top{background:var(--navy);color:#fff;padding:12px 20px;font-size:14px}.top a{color:#cfe0ff;text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.crumb{font-size:13px;color:var(--mut);padding:18px 0 0}.crumb a{color:var(--mut)}
+h1{font-size:clamp(28px,4.6vw,44px);line-height:1.15;margin:14px 0 14px;letter-spacing:-.02em;color:var(--navy)}
+h2{font-size:clamp(23px,3.2vw,30px);line-height:1.25;margin:0 0 12px;color:var(--navy)}
+h3{font-size:19px;margin:26px 0 6px;color:var(--navy)}
+.lede{font-size:19px;color:#333b4d}
+.meta{font-size:13px;color:var(--mut);margin-bottom:18px}
+figure{margin:22px 0}figure img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);display:block}
+figcaption{font-size:13.5px;color:var(--mut);margin-top:8px}
+.w{display:inline-block;background:var(--navy);color:#fff;border-radius:8px;padding:2px 10px;font-weight:800;font-size:15px;letter-spacing:.04em;margin-right:8px;vertical-align:2px}
+section{padding:34px 0;border-top:1px solid var(--line)}
+.glance{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:18px 0}
+@media(max-width:640px){.glance{grid-template-columns:1fr}}
+.gc{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.gc b{display:block;color:var(--navy);font-size:15px;margin-bottom:2px}.gc span{font-size:15px;line-height:1.5;display:block}
+.box{background:var(--bg);border-left:4px solid var(--navy);border-radius:10px;padding:14px 18px;margin:18px 0}
+.box.warn{border-color:var(--amb);background:#fff8ec}.box.ok{border-color:var(--ok);background:#effaf5}
+.box p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:14px 0}th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}th{background:var(--bg);color:var(--navy);font-size:13.5px}
+code,.f{font-family:ui-monospace,Menlo,Consolas,monospace;background:#eef2fa;border-radius:6px;padding:1px 6px;font-size:.92em}
+.f{display:block;padding:10px 14px;margin:10px 0;font-size:15px}
+svg{max-width:100%;height:auto}
+.calc{background:var(--navy);color:#fff;border-radius:16px;padding:20px;margin:22px 0}
+.calc h3{color:#fff;margin-top:0}.calc label{display:block;font-size:13px;margin:10px 0 3px;color:#cfe0ff}
+.calc input{width:100%;padding:8px 10px;border-radius:8px;border:0;font:inherit;color:var(--ink)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:640px){.grid2{grid-template-columns:1fr}}
+.out{margin-top:14px;background:rgba(255,255,255,.1);border-radius:10px;padding:12px 14px;font-size:15px}.out b{color:#ffd166}
+.calc small{color:#b9c8ea;display:block;margin-top:10px;font-size:12.5px}
+ol.src li,ul.src li{margin:6px 0;font-size:15px}
+.rel{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;padding:0;list-style:none}@media(max-width:640px){.rel{grid-template-columns:1fr}}
+.rel li a{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;font-size:15px}
+.disc{font-size:13.5px;color:var(--mut);padding:24px 0 60px;border-top:1px solid var(--line)}
+.toc{font-size:15px;columns:2;column-gap:24px;padding-left:20px}@media(max-width:640px){.toc{columns:1}}
+</style></head><body>
+<div class="top"><div class="wrap" style="padding:0"><a href="https://shashikant.jp/">shashikant.jp</a> &nbsp;/&nbsp; <a href="https://shashikant.jp/marketing-costs-japan/">Advertising in Japan</a></div></div>
+<div class="wrap">
+<div class="crumb"><a href="https://shashikant.jp/">Home</a> › <a href="https://shashikant.jp/marketing-costs-japan/">Advertising in Japan</a> › <a href="https://shashikant.jp/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a> › Measuring them</div>
+<h1>How do you measure an impression when there is no click?</h1>
+<p class="meta">Railway advertising in Japan, explained with 5W1H · A field observation and guide · Updated December 2026</p>
+
+<p class="lede">I saw this advertising screen on a Tokyo station platform and it made me stop. The ad asks for no form and gives no URL. It names a problem, shows a brand name, and shows a search box. Whatever happens next, <em>happens in a search engine</em>, long after the train has left. So how would anyone know the screen worked?</p>
+
+<figure><img src="platform-screen.jpg" alt="A digital advertising screen on a Tokyo station platform wall, next to a platform door. The ad shows a problem headline, a brand name and a search box." width="1400" height="780">
+<figcaption>The screen that started this page. Photographed by the author on a Tokyo station platform. The advertisement belongs to its owner and is shown here only to discuss how the format works. This page has no data on how this campaign performed.</figcaption></figure>
+
+<h2>The short answer</h2>
+<p>Railway media in Japan can't count clicks, so it counts <strong>opportunities to see</strong>. Operators know passenger volumes by line and station. Those numbers are combined with where the unit is, the area from which it can be seen, and estimated visibility to give <em>modelled</em> impressions, reach and frequency. Newer services add smartphone location data to estimate who was exposed, then compare them with people who weren't. The numbers are estimates, not observations, and that is the point to understand before you buy or judge any of it.</p>
+
+<div class="glance" id="glance">
+<div class="gc"><b><span class="w" style="margin:0 6px 0 0">WHAT</span></b><span>A station screen that sends people to a search engine, and the question of how to measure that.</span></div>
+<div class="gc"><b><span class="w" style="margin:0 6px 0 0">WHERE</span></b><span>Platform walls, concourse pillars and door-top screens on Tokyo's railways. Position decides what counts as "seen".</span></div>
+<div class="gc"><b><span class="w" style="margin:0 6px 0 0">WHO</span></b><span>Commuters who pass the same unit again and again, and the operators, agencies and standards bodies that estimate their exposure.</span></div>
+<div class="gc"><b><span class="w" style="margin:0 6px 0 0">WHEN</span></b><span>Exposure builds over days and weeks. The search can come days or months after the first sighting.</span></div>
+<div class="gc"><b><span class="w" style="margin:0 6px 0 0">WHY</span></b><span>Repetition plus attention builds brand memory. Search then captures the memory when a need appears.</span></div>
+<div class="gc"><b><span class="w" style="margin:0 6px 0 0">HOW</span></b><span>A ladder: passenger counts → viewable area → impressions, reach, frequency → test-and-control lift in branded search and conversions.</span></div>
+</div>
+<p><strong>Jump to:</strong></p>
+<ol class="toc"><li><a href="#what">What am I actually measuring?</a></li><li><a href="#where">Where the screen sits</a></li><li><a href="#who">Who sees it, who measures it</a></li><li><a href="#when">When the effect shows up</a></li><li><a href="#why">Why the ad is built this way</a></li><li><a href="#how">How to measure it (with a calculator)</a></li><li><a href="#limits">Limits and common mistakes</a></li><li><a href="#checklist">Checklist before you buy</a></li><li><a href="#sources">Sources</a></li></ol>
+
+<section id="what"><h2><span class="w">WHAT</span>What am I actually measuring?</h2>
+<p>On the web, an impression is a logged event: a page loaded and an ad was served. On a railway platform nothing is logged when a person looks at a wall. So OOH (out-of-home) measurement counts <strong>exposure opportunities</strong> and discounts them step by step toward "likely seen".</p>
+<table><tr><th>Term</th><th>Plain meaning</th><th>Digital equivalent</th></tr>
+<tr><td><strong>Circulation</strong></td><td>People passing near the unit (for example station passenger counts).</td><td>Site traffic, before ad delivery</td></tr>
+<tr><td><strong>OTS</strong> (opportunity to see)</td><td>People inside the area from which the unit can physically be seen.</td><td>Served ad</td></tr>
+<tr><td><strong>OTC / VAC</strong></td><td>People who could see it given direction of travel and obstacles, then adjusted by a visibility factor to an estimate of people who likely saw it.</td><td>Viewable impression</td></tr>
+<tr><td><strong>Reach</strong></td><td>Unique people exposed at least once in a period.</td><td>Unique reach</td></tr>
+<tr><td><strong>Frequency</strong></td><td>Average number of exposures per exposed person.</td><td>Frequency</td></tr>
+<tr><td><strong>GRP</strong></td><td>Reach (%) × frequency. The common currency for comparing media.</td><td>—</td></tr>
+<tr><td><strong>CPM</strong></td><td>Cost per thousand impressions.</td><td>CPM</td></tr></table>
+<p>Industry bodies have been standardising this language. The Japan Advertising Agencies Association (JAAA) published an OOH measurement RFP in July 2024 that defines GRP as reach × frequency, and the Digital Signage Consortium (DSC) has published audience-measurement guidelines that define a screen viewing area and the impression concept (see sources). The point for a marketer: the vocabulary is the same one you already use for digital, but each number is <em>estimated</em>.</p></section>
+
+<section id="where"><h2><span class="w">WHERE</span>Where the screen sits decides what "seen" means</h2>
+<p>Look again at the platform photo. People come up the stairs, some pass the screen, and others stop opposite it to wait for the train. Those are very different exposures: a glance while walking versus a minute of idle attention. The DSC's OOH attention guidelines break attention into the same ingredients: who is there and how long they stay (walking or waiting), the physical placement (distance, angle, height, size, obstructions, brightness, motion) and the creative itself. They also say measurement should only be done for people inside the defined viewing area.</p>
+<figure><img src="door-top-screen.jpg" alt="Inside a train: a door-top pair of screens. The left screen plays an advertisement and the right screen shows the next-station route information." width="1280" height="720">
+<figcaption>Inside the train, a door-top pair of screens: advertising on one side, route information on the other (frame from the author's video). Transit media sellers describe this layout as giving advertising a natural place beside information passengers already look at. Whether any one person looked is still an estimate.</figcaption></figure>
+<figure><img src="in-train-posters.jpg" alt="Inside a train: hanging poster ads and door-top screens above the seats." width="1400" height="787">
+<figcaption>Hanging posters and screens in the same carriage. Different units sit at different heights and angles, so each has a different viewing area and different visibility. Advertising shown belongs to its owners.</figcaption></figure>
+<div class="box"><p><strong>Practical read:</strong> ask any seller <em>what area the unit can be seen from, what share of passengers stop there, and how they apply a visibility factor.</em> Two screens with the same passenger count can deliver very different real exposure.</p></div></section>
+
+<section id="who"><h2><span class="w">WHO</span>Who sees it, and who does the measuring</h2>
+<h3>The audience: repeat commuters</h3>
+<p>Many people use the same route every weekday, so the same screen can be met in the morning and again in the evening, five days a week. That is why transit sellers talk about reaching people and then reaching them <em>again</em>. In one third-party simulation for a seven-day all-Tokyo-area hanging poster set, the seller's guide shows an estimated reach of about 34% with an average of about 2.6 exposures per person. Treat that as an illustration of the format of the estimate, not as a benchmark for any campaign.</p>
+<h3>The estimators</h3>
+<ul><li><strong>Railway operators and their ad agencies</strong> hold the passenger data by line and station. JR East's agency (jeki) markets a service that turns location data into an estimated count of ad contacts and compares exposed and non-exposed groups for brand lift and store visits.</li>
+<li><strong>Location-data companies</strong> infer who rode a given line from sensors or app data. One example reported in Japanese trade media detects Yamanote Line rides among users of a points app to measure an in-train screen network.</li>
+<li><strong>Standards bodies</strong> (JAAA, the Digital Signage Consortium and, internationally, the World Out of Home Organization) define the terms so estimates are comparable.</li></ul>
+<h3>Who this page is for</h3>
+<p>Marketers and founders who will be asked to approve, run or judge a railway campaign in Japan, especially brands entering the market that rely on search to convert the demand an offline medium creates.</p></section>
+
+<section id="when"><h2><span class="w">WHEN</span>When the effect shows up</h2>
+<p>Two clocks matter. The first is <strong>exposure time</strong>: a campaign running for several weeks builds repetition. The second is <strong>decision time</strong>: the person may not need the product until much later.</p>
+<svg viewBox="0 0 820 200" role="img" aria-label="Customer journey: transit exposure, repeated exposure, brand memory, need arises, branded search, website, conversion. Digital reporting mostly sees only the last three steps." style="margin:14px 0">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#032155"/></marker></defs>
+<g font-family="system-ui,sans-serif" font-size="13" text-anchor="middle">
+<rect x="8" y="40" width="104" height="60" rx="10" fill="#e8efff" stroke="#032155"/><text x="60" y="66">Transit</text><text x="60" y="84">exposure</text>
+<rect x="124" y="40" width="104" height="60" rx="10" fill="#e8efff" stroke="#032155"/><text x="176" y="66">Repeated</text><text x="176" y="84">exposure</text>
+<rect x="240" y="40" width="104" height="60" rx="10" fill="#e8efff" stroke="#032155"/><text x="292" y="66">Brand</text><text x="292" y="84">memory</text>
+<rect x="356" y="40" width="104" height="60" rx="10" fill="#fff4dd" stroke="#b8730a"/><text x="408" y="66">Need</text><text x="408" y="84">arises</text>
+<rect x="472" y="40" width="104" height="60" rx="10" fill="#e6f7ef" stroke="#12805c"/><text x="524" y="66">Branded</text><text x="524" y="84">search</text>
+<rect x="588" y="40" width="104" height="60" rx="10" fill="#e6f7ef" stroke="#12805c"/><text x="640" y="66">Website</text><text x="640" y="84">visit</text>
+<rect x="704" y="40" width="104" height="60" rx="10" fill="#e6f7ef" stroke="#12805c"/><text x="756" y="75">Conversion</text>
+<g stroke="#032155" stroke-width="2" marker-end="url(#ar)"><line x1="112" y1="70" x2="122" y2="70"/><line x1="228" y1="70" x2="238" y2="70"/><line x1="344" y1="70" x2="354" y2="70"/><line x1="460" y1="70" x2="470" y2="70"/><line x1="576" y1="70" x2="586" y2="70"/><line x1="692" y1="70" x2="702" y2="70"/></g>
+<line x1="8" y1="125" x2="460" y2="125" stroke="#032155" stroke-width="3"/><text x="234" y="148" fill="#032155">Mostly invisible to digital reporting: days, weeks or months</text>
+<line x1="472" y1="125" x2="808" y2="125" stroke="#12805c" stroke-width="3"/><text x="640" y="148" fill="#12805c">What digital performance tools see well</text>
+</g></svg>
+<p>The practical consequence: a measurement window of one or two days after a campaign will understate the effect. Plan the window before launch, and keep a period <em>after</em> the campaign ends.</p></section>
+
+<section id="why"><h2><span class="w">WHY</span>Why the ad is built this way</h2>
+<p>Read the screen as a piece of search-aware design. It follows three steps: <strong>a problem the viewer may have</strong> (no hot water), <strong>one memorable name</strong>, and <strong>a search-box graphic</strong> that shows exactly what to do. It doesn't ask for a form or a long URL. A railway platform is a poor place to type, and a short brand name is easy to remember and easy to type later.</p>
+<p>This is why branded search is the natural place to look for an effect. Search marketing is excellent at measuring the bottom of the journey, but <strong>search does not create all the demand it captures</strong>. Some of the query volume may have been created earlier by something the search tools can't see, such as a screen on a railway platform.</p>
+<div class="box warn"><p><strong>Handle with care.</strong> This is a hypothesis to test, not a finding. I have no performance data for the campaign in my photo. Branded searches also rise for many other reasons: other media, seasonality, promotions, or competitors. That is exactly why you measure with a control (see HOW).</p></div></section>
+
+<section id="how"><h2><span class="w">HOW</span>How to measure it</h2>
+<h3>The measurement ladder</h3>
+<svg viewBox="0 0 820 250" role="img" aria-label="Four-step measurement ladder from passenger counts to incremental conversions" style="margin:8px 0 14px">
+<g font-family="system-ui,sans-serif" font-size="13">
+<rect x="10" y="170" width="190" height="70" rx="8" fill="#e8efff" stroke="#032155"/><text x="20" y="192" font-weight="700" fill="#032155">1 · Exposure estimate</text><text x="20" y="212">Passenger counts, viewing</text><text x="20" y="228">area, visibility factor</text>
+<rect x="215" y="125" width="190" height="115" rx="8" fill="#e8efff" stroke="#032155"/><text x="225" y="147" font-weight="700" fill="#032155">2 · Media metrics</text><text x="225" y="167">Impressions, reach,</text><text x="225" y="183">frequency, GRP, CPM</text>
+<rect x="420" y="80" width="190" height="160" rx="8" fill="#fff4dd" stroke="#b8730a"/><text x="430" y="102" font-weight="700" fill="#b8730a">3 · Response signals</text><text x="430" y="122">Branded search, direct</text><text x="430" y="138">traffic, QR or promo use,</text><text x="430" y="154">brand-lift survey</text>
+<rect x="625" y="35" width="185" height="205" rx="8" fill="#e6f7ef" stroke="#12805c"/><text x="635" y="57" font-weight="700" fill="#12805c">4 · Incrementality</text><text x="635" y="77">Test vs control areas,</text><text x="635" y="93">extra conversions caused,</text><text x="635" y="109">cost per extra conversion</text>
+<text x="10" y="20" fill="#5b6577">Each step costs more effort and answers a stronger question →</text></g></svg>
+<h3>Step 1–2: Read the media numbers</h3>
+<span class="f">Impressions = people who likely saw it × times they saw it<br>GRP = reach % × frequency<br>CPM = cost ÷ impressions × 1,000</span>
+<div class="box"><p><strong>Hypothetical example, to show the arithmetic.</strong> A 7-day station buy costs ¥2,200,000. The target group is 5,000,000 people. Estimated reach is 30%, so 1,500,000 people see it, with a frequency of 4. Impressions are 6,000,000. GRP is 30 × 4 = 120. CPM is ¥2,200,000 ÷ 6,000,000 × 1,000 ≈ ¥367. (The ¥2.2M is the order of magnitude of one published JR East station-network weekly price listed on <a href="https://shashikant.jp/marketing-costs-japan/train-station-advertising-japan/">my train and station advertising page</a>; every other number is invented.)</p></div>
+<p>CPM tells you the price of exposure, not whether it worked. Two buys with the same CPM can have very different effects, depending on creative, position and audience.</p>
+<h3>Step 3–4: Connect the screen to branded search</h3>
+<ol>
+<li><strong>Choose treated and control areas before launch.</strong> Use prefectures, or station catchments, that are similar in size and trend. Treated = where the screens run; control = comparable areas where they don't.</li>
+<li><strong>Define the brand-query set.</strong> In Japanese markets include the brand in katakana, kanji, English and likely misspellings, plus "brand + service" queries. Pull them for <em>both</em> Google and Yahoo! Japan where you can.</li>
+<li><strong>Collect a baseline</strong> of at least several weeks of daily brand-query volume in both areas, plus direct traffic and site sessions by region.</li>
+<li><strong>Run the campaign</strong> without changing other big levers in the test areas (a promotion or a TV flight will confuse the result).</li>
+<li><strong>Measure during and after.</strong> Keep tracking for several weeks after it ends. A lagging effect is common.</li>
+<li><strong>Compare changes, not levels</strong> (a "difference-in-differences"): the treated-area change minus the change you would expect from the control area's trend.</li>
+<li><strong>Convert it to money.</strong> Incremental searches × site conversion rate × value, divided into the cost. Report it as a range, not a single number.</li></ol>
+<div class="calc" id="calc"><h3>Try it: branded-search lift calculator</h3>
+<div class="grid2"><div><label>Treated area: average daily brand searches BEFORE</label><input type="number" id="tb" value="400"></div><div><label>Treated area: AFTER (campaign period)</label><input type="number" id="ta" value="520"></div>
+<div><label>Control area: BEFORE</label><input type="number" id="cb" value="380"></div><div><label>Control area: AFTER</label><input type="number" id="ca" value="399"></div>
+<div><label>Campaign days</label><input type="number" id="dd" value="7"></div><div><label>Campaign cost (¥)</label><input type="number" id="cc" value="2200000"></div>
+<div><label>Site conversion rate from a brand search (%)</label><input type="number" id="cr" value="3" step="0.1"></div><div><label>Value per conversion (¥)</label><input type="number" id="vv" value="30000"></div></div>
+<div class="out" id="o"></div>
+<small>All default numbers are invented for demonstration. Replace them with your own data. This simple version ignores statistical noise: with real data, check the spread of daily values and how well the control matched the treated area before the campaign.</small></div>
+<h3>Other signals worth adding</h3>
+<ul><li><strong>Brand-lift survey:</strong> ask exposed and non-exposed people about awareness and consideration.</li>
+<li><strong>Store or site visits:</strong> some vendors compare visit rates for exposed and non-exposed people using location data. One agency case reports a higher visit rate for people exposed on more days, which is useful but vendor-reported and not proof of causation.</li>
+<li><strong>QR codes, unique URLs, promo codes:</strong> cheap and direct, but they capture only the share of people willing to act on the spot.</li>
+<li><strong>Direct traffic and "typed-in" visits</strong> by region. Direct traffic is noisy, so only use it alongside a control.</li></ul></section>
+
+<section id="limits"><h2>Limits and common mistakes</h2>
+<table><tr><th>Mistake</th><th>Why it misleads</th></tr>
+<tr><td>Treating impressions as observed facts</td><td>They are modelled. Ask for the method, the viewing area and the visibility factor.</td></tr>
+<tr><td>Using passenger counts as "views"</td><td>Passing a screen isn't seeing it. Station volumes are an upper bound.</td></tr>
+<tr><td>Measuring only the week of the campaign</td><td>The effect lags. Include a post-period.</td></tr>
+<tr><td>No control group</td><td>You can't separate the screen from seasonality, promotions or other media.</td></tr>
+<tr><td>Crediting branded search to search ads</td><td>Branded queries may be created elsewhere. Report brand and non-brand separately. See my <a href="https://shashikant.jp/marketing-costs-japan/advertising-results-measurement-japan/">results-measurement guide</a>.</td></tr>
+<tr><td>Concluding "no lift" from a small test</td><td>A small campaign in a big market may be too weak to detect. Plan the test size in advance.</td></tr>
+<tr><td>Ignoring privacy rules</td><td>Location data is personal data in practice. Ask vendors how consent and anonymisation are handled, and check with a qualified adviser.</td></tr></table>
+<p>Also remember that <strong>unmeasured doesn't mean ineffective</strong>. Brand-building media often shows its effect slowly and indirectly. The aim is to measure what you reasonably can without pretending the rest is zero.</p></section>
+
+<section id="checklist"><h2>Checklist: questions to ask before you buy</h2>
+<ol><li>What is the viewing area for this exact unit, and how many people stop there?</li>
+<li>How is the visibility factor set, and who set it?</li>
+<li>Are the impressions modelled, sensor-based or camera-based? What is the data source?</li>
+<li>Do you report reach and frequency, or only impressions?</li>
+<li>Can the campaign be run in selected areas or on selected lines so a control is possible?</li>
+<li>What exposed/non-exposed studies (brand lift, visits) are included, and what is the sample size?</li>
+<li>What is the creative review lead time and the booking deadline?</li>
+<li>Who owns the data, and can I export daily results?</li></ol>
+<p>Related reading on this site: <a href="https://shashikant.jp/marketing-costs-japan/train-station-advertising-japan/">formats and prices</a>, <a href="https://shashikant.jp/marketing-costs-japan/advertising-results-measurement-japan/">measuring results</a>, and the <a href="https://shashikant.jp/free-tools/marketing-incrementality/">marketing incrementality tool</a>.</p></section>
+
+<section id="sources"><h2>Sources and notes</h2>
+<p style="font-size:15px">Checked December 2026. Vendor materials describe vendor services and results; I treat them as claims, not independent proof.</p>
+<ol class="src">
+<li>Digital Signage Consortium, <em>Audience Measurement Guideline 1.0</em> (March 2021): <a href="https://digital-signage.jp/wp-content/uploads/AudienceMeasurementGuideline1.0.pdf">PDF</a>.</li>
+<li>Digital Signage Consortium, <em>OOH Attention Measurement Guidelines Version 1.0</em> (placement, creative, dwell, viewing area): <a href="https://digital-signage.jp/wp-content/uploads/DSC_Attention_Guidelines_ver1_260818.pdf">PDF</a>.</li>
+<li>World Out of Home Organization, <em>Global OOH Audience Guidelines</em> (Japanese edition, 2022; OTS, reach, frequency, GRP, CPM): <a href="https://digital-signage.jp/wp-content/uploads/pdf/20221002_WOO-Global-OOH-Audience-Guidlines-Japanese_FINAL_Clean.pdf">PDF</a>.</li>
+<li>ISSOH, <em>OOH advertising: types, pricing and measurement</em> (summary of JOAA's VAC definition and JAAA's July 2024 OOH measurement RFP, GRP = reach × frequency): <a href="https://www.issoh.co.jp/column/details/5184/">article</a>.</li>
+<li>jeki (JR East Advertising), <em>OOH measurement with data</em> and <em>効果が見えるOOH</em> (location-based estimated contacts, exposed vs non-exposed comparison, brand lift and visit measurement): <a href="https://online-soudan.jeki.co.jp/information/blog/ooh_advertising/oohkoukasokutei/">measurement article</a> · <a href="https://online-soudan.jeki.co.jp/kikukoto-ooh/">service page</a>.</li>
+<li>Impress Web Tan, <em>In-train signage effect measurement by detecting Yamanote Line rides</em> (Feb 2022): <a href="https://webtan.impress.co.jp/n/2022/02/18/42370">article</a>.</li>
+<li>Transit-ad.com, <em>JR East advertising guide 2026</em> (door-top screen layout; illustrative reach 34.4% and frequency 2.58 simulation for a seven-day all-Tokyo-area hanging set): <a href="https://www.transit-ad.com/line/jreast/">guide</a>.</li>
+<li>unerry × jeki, line-selectable digital ads combined with transit ads using location data: <a href="https://www.unerry.co.jp/news/transportationadvertising_digitalad/">release</a>.</li>
+<li>This site: <a href="https://shashikant.jp/marketing-costs-japan/train-station-advertising-japan/">train and station advertising</a> (price ranges) and <a href="https://shashikant.jp/marketing-costs-japan/advertising-results-measurement-japan/">measuring results</a>.</li></ol></section>
+
+<section><h2>Keep exploring</h2>
+<ul class="rel">
+<li><a href="https://shashikant.jp/marketing-costs-japan/train-station-advertising-japan/">Train and station advertising in Japan</a></li>
+<li><a href="https://shashikant.jp/marketing-costs-japan/combining-advertising-media-japan/">Combining advertising media</a></li>
+<li><a href="https://shashikant.jp/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li>
+<li><a href="https://shashikant.jp/marketing-costs-japan/advertising-glossary-japan/">Advertising glossary</a></li>
+<li><a href="https://shashikant.jp/marketing-intelligence/pages/marketing-measurement.html">Marketing measurement</a></li>
+<li><a href="https://shashikant.jp/free-tools/marketing-incrementality/">Free tool: marketing incrementality</a></li></ul></section>
+
+<div class="disc">This page is an independent educational resource and is not an offer of services. It describes one advertisement observed in public and does not contain performance data for that campaign or advertiser. Photographs were taken by the author. Advertising creative shown remains the property of its owners and appears for commentary. Figures marked hypothetical are illustrations. Price and measurement details change, so confirm with the seller.</div>
+</div>
+<script>
+(function(){
+const $=i=>document.getElementById(i),n=i=>parseFloat($(i).value)||0,fmt=v=>Math.round(v).toLocaleString('en-US');
+function run(){
+ const tb=n('tb'),ta=n('ta'),cb=n('cb'),ca=n('ca'),d=n('dd'),cost=n('cc'),cr=n('cr')/100,val=n('vv');
+ if(!tb||!cb){$('o').textContent='Enter baseline values above zero.';return}
+ const ctlGrowth=ca/cb,expected=tb*ctlGrowth,extraDay=ta-expected,lift=extraDay/expected*100,extra=extraDay*d,conv=extra*cr,rev=conv*val;
+ $('o').innerHTML=`Control area changed by <b>${((ctlGrowth-1)*100).toFixed(1)}%</b>, so the treated area would be expected at about <b>${fmt(expected)}</b> searches a day.<br>Estimated extra brand searches: <b>${fmt(extraDay)}</b> a day, a lift of <b>${lift.toFixed(1)}%</b>, or <b>${fmt(extra)}</b> over the campaign.<br>Estimated extra conversions: <b>${fmt(conv)}</b>. Estimated value: <b>¥${fmt(rev)}</b>.<br>Cost per extra brand search: <b>${extra>0?'¥'+fmt(cost/extra):'–'}</b>. Cost per extra conversion: <b>${conv>0?'¥'+fmt(cost/conv):'–'}</b>.`;
+}
+['tb','ta','cb','ca','dd','cc','cr','vv'].forEach(i=>$(i).addEventListener('input',run));run();
+})();
+</script>
+</body></html>
