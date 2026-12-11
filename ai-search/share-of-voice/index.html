@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google Tag Manager -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NHZZRHMS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google Tag Manager -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Share of Voice | shashikant.jp</title>
+<meta name="description" content="Calculate mention, citation, and recommendation rates and competitive share of voice without mixing unlike AI search events.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/ai-search/share-of-voice/">
+<meta property="og:title" content="AI Share of Voice: Formulas, Denominators, and Honest Reporting">
+<meta property="og:description" content="Calculate mention, citation, and recommendation rates and competitive share of voice without mixing unlike AI search events.">
+<meta property="og:url" content="https://shashikant.jp/ai-search/share-of-voice/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"AI Share of Voice: Formulas, Denominators, and Honest Reporting","description":"Calculate mention, citation, and recommendation rates and competitive share of voice without mixing unlike AI search events.","inLanguage":"en","datePublished":"2026-12-10","dateModified":"2026-12-11","mainEntityOfPage":"https://shashikant.jp/ai-search/share-of-voice/","url":"https://shashikant.jp/ai-search/share-of-voice/","isAccessibleForFree":true,"wordCount":3200,"author":{"@type":"Person","name":"Shashikant","url":"https://shashikant.jp/"},"publisher":{"@type":"Organization","name":"shashikant.jp","url":"https://shashikant.jp/"},"about":[{"@type":"Thing","name":"AI share of voice"},{"@type":"Thing","name":"mention rate"},{"@type":"Thing","name":"citation rate"}],"isPartOf":{"@type":"CreativeWorkSeries","name":"AI Search Visibility Library","url":"https://shashikant.jp/ai-search/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"shashikant.jp","item":"https://shashikant.jp/"},{"@type":"ListItem","position":2,"name":"AI Search Library","item":"https://shashikant.jp/ai-search/"},{"@type":"ListItem","position":3,"name":"AI Share of Voice: Formulas, Denominators, and Honest Reporting","item":"https://shashikant.jp/ai-search/share-of-voice/"}]}]}</script>
+<style>
+:root{
+  --ink:#1b2438;--bg:#f6f7fb;--card:#fff;--line:#dde1ec;--gold:#9a6a12;--muted:#4f586d;
+  --accent:#0f6b73;--tint:#e8f3f4;--tintgold:#fbf1dc;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --ink:#e9ecf5;--bg:#0f1524;--card:#171f33;--line:#2a3452;--gold:#e5b95f;--muted:#a9b1c7;
+    --accent:#6fd3d8;--tint:#12303a;--tintgold:#2b2412;
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17.5px/1.75 system-ui,-apple-system,"Segoe UI","Hiragino Sans","Noto Sans JP",Roboto,sans-serif;border-top:6px solid var(--accent)}
+.skip-link{position:absolute;top:-100px;left:1rem;background:var(--gold);color:#111;padding:.5rem 1rem;z-index:100;font-weight:600;text-decoration:none;border-radius:0 0 6px 6px}
+.skip-link:focus{top:0}
+.site-header{background:var(--card);border-bottom:1px solid var(--line);font:0.95rem system-ui,sans-serif}
+.site-header .inner{max-width:48rem;margin:0 auto;padding:.85rem 1.25rem;display:flex;flex-wrap:wrap;gap:.85rem 1.25rem;align-items:center}
+.site-header a{color:var(--ink);text-decoration:none}
+.site-header a:hover{color:var(--accent)}
+.site-header strong a{color:var(--accent)}
+main{max-width:48rem;margin:0 auto;padding:2rem 1.25rem 4rem}
+h1,h2,h3{font-family:Charter,Georgia,"Times New Roman",serif;line-height:1.2;letter-spacing:-.01em}
+h1{font-size:clamp(1.8rem,4vw,2.6rem);margin:.5rem 0 .75rem}
+h2{font-size:1.55rem;margin:2.75rem 0 .6rem;padding:.1rem 0 .1rem .8rem;border-left:5px solid var(--accent)}
+h3{font-size:1.15rem;margin:2rem 0 .35rem;color:var(--accent)}
+p,li{max-width:42rem}
+.lead{font-size:1.15rem;color:var(--muted);border-left:4px solid var(--gold);padding-left:1rem;margin:1rem 0 1.5rem}
+.byline{display:inline-block;font-size:.85rem;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.2rem .85rem;margin:0 0 1.5rem}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+nav.toc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.25rem;margin:1.5rem 0;font-size:.95rem}
+nav.toc ol{margin:.5rem 0 0;padding-left:1.2rem}
+nav.crumb{background:none;border:0;padding:0;margin:0 0 .75rem;font-size:.9rem;color:var(--muted)}
+nav.crumb a{color:var(--accent);text-decoration:none}
+.takeaway,aside{background:var(--tint);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:0 12px 12px 0;padding:.85rem 1.1rem;margin:1.5rem 0}
+.takeaway .tag,.tag{font:700 .72rem system-ui;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:0 0 .35rem}
+figure.formula{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;margin:1.5rem 0}
+.scroll,div.scroll{overflow-x:auto;margin:1.5rem 0;border:1px solid var(--line);border-radius:12px;background:var(--card);-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.9rem}
+caption{caption-side:top;text-align:left;font-weight:600;padding:.6rem .8rem;color:var(--ink)}
+th,td{padding:.65rem .8rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--accent);color:#fff;font-weight:600}
+@media (prefers-color-scheme:dark){th{color:#0b1220}}
+.card-grid{display:grid;gap:1rem;margin:1.5rem 0}
+@media(min-width:640px){.card-grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem}
+.card h3{margin:.15rem 0 .45rem;border:0;padding:0;color:var(--ink);font-size:1.05rem}
+.site-footer{border-top:1px solid var(--line);background:var(--card);font-size:.88rem;color:var(--muted)}
+.site-footer .inner{max-width:48rem;margin:0 auto;padding:1.5rem 1.25rem 2.5rem}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:.65rem 1.1rem;margin:.6rem 0 1rem}
+.site-footer a{color:var(--accent);text-decoration:none}
+.muted{color:var(--muted)}
+ul.clean{padding-left:1.2rem}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NHZZRHMS" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="inner">
+<strong><a href="https://shashikant.jp/">shashikant.jp</a></strong>
+<a href="/ai-search/">AI Search Library</a>
+<a href="/ai-search/visibility-guide/">Guide</a>
+<a href="/marketing-intelligence/">Marketing Intelligence</a>
+</div></header>
+<main id="main">
+<nav class="crumb" aria-label="Breadcrumb"><a href="https://shashikant.jp/">Home</a> · <a href="/ai-search/">AI Search Library</a> · <span>AI Share of Voice: Formulas, Denominators, and H…</span></nav>
+<article>
+<h1>AI Share of Voice: Formulas, Denominators, and Honest Reporting</h1>
+<p><em>How to calculate mention rate, citation rate, recommendation rate, and competitive share of voice without mixing unlike events into one vanity number.</em></p>
+<p>By Shashi Kant. Prepared with AI assistance. 11 December 2026.</p>
+
+<div class="takeaway">
+<p class="tag">Key takeaway</p>
+<p>Share of voice in AI search is only meaningful when the numerator and denominator describe the same kind of event. A mention is not a citation. A citation is not a recommendation. Report them separately, then optionally derive competitive share against a defined peer set.</p>
+</div>
+
+<nav class="toc" aria-label="On this page"><strong>On this page</strong>
+<ol>
+<li><a href="#the-subject-in-plain-language">The subject in plain language</a></li>
+<li><a href="#why-it-matters">Why it matters</a></li>
+<li><a href="#definitions">Definitions</a></li>
+<li><a href="#formulas">Formulas</a></li>
+<li><a href="#worked-example">Worked example (hypothetical)</a></li>
+<li><a href="#denominators">Choosing denominators</a></li>
+<li><a href="#reporting">Reporting lines</a></li>
+<li><a href="#failure-modes">Failure modes</a></li>
+<li><a href="#related">Related pages</a></li>
+<li><a href="#questions">Questions readers ask</a></li>
+</ol></nav>
+
+<h2 id="the-subject-in-plain-language">The subject in plain language</h2>
+<p>Classic marketing “share of voice” compared advertising weight or media mentions inside a category. In AI search, the comparable idea is: among a defined set of prompts (and optionally a defined set of competing brands), how often does your organization appear, get cited, or get recommended?</p>
+<p>Appearance is not one event. A system can name a brand without linking a source. It can cite a URL without recommending the brand. It can recommend a category leader without showing a citation trail the reader can open. Treating those as interchangeable produces reports that cannot be audited.</p>
+
+<h2 id="why-it-matters">Why it matters</h2>
+<p>Teams are asked for a single “AI visibility score.” Vendors sometimes ship dashboards that collapse several behaviors into one index. Collapsing is convenient. It is also how unlike measurements become false trends. If citation rate rises while recommendation rate falls, a blended index may look flat and hide the operational signal.</p>
+<p>Honest share-of-voice work forces three decisions up front: which prompts, which platforms, and which event type. Without those, the percentage is theater.</p>
+
+<h2 id="definitions">Definitions</h2>
+<div class="scroll"><table>
+<caption>Event types used in Shashikant.jp measurement pages</caption>
+<thead><tr><th>Event</th><th>What counts</th><th>What does not count</th></tr></thead>
+<tbody>
+<tr><td>Mention</td><td>Brand or product name appears in the generated answer text</td><td>A URL that never names the brand; a competitor-only answer</td></tr>
+<tr><td>Citation</td><td>A visible source pointer (link, footnote, or labeled source) that resolves to your property</td><td>A paraphrase with no source; a mention without attribution UI</td></tr>
+<tr><td>Recommendation</td><td>The answer suggests the organization as a fit for the user’s task</td><td>Neutral encyclopedic mention; “one of many options” without selection language</td></tr>
+</tbody></table></div>
+<p>These are operational definitions for logging. Product UIs differ. Your codebook should show screenshots of what counts on each platform you track.</p>
+
+<h2 id="formulas">Formulas</h2>
+<figure class="formula">
+<p><strong>Mention rate</strong> = (prompts where brand is mentioned) ÷ (prompts observed) × 100</p>
+<p><strong>Citation rate</strong> = (prompts where brand URL/source is cited) ÷ (prompts observed) × 100</p>
+<p><strong>Recommendation rate</strong> = (prompts where brand is recommended) ÷ (prompts observed) × 100</p>
+<p><strong>Competitive mention share of voice</strong> = (prompts where you are mentioned) ÷ (prompts where any tracked brand in the peer set is mentioned) × 100</p>
+</figure>
+<p>Competitive share requires a fixed peer set. Changing the peer set between periods breaks trend lines. Document the set the way you would document a search volume keyword list.</p>
+
+<h2 id="worked-example">Worked example (hypothetical)</h2>
+<p>This example is labeled <strong>hypothetical</strong>. The numbers exist to show arithmetic, not a market benchmark.</p>
+<p>Northline Audit runs 120 prompts across two answer products over four weeks. Results:</p>
+<ul>
+<li>Mentions of Northline: 18</li>
+<li>Citations of Northline URLs: 7</li>
+<li>Recommendations of Northline: 10</li>
+<li>Prompts where at least one of six peers (including Northline) is mentioned: 60</li>
+</ul>
+<p>Rates:</p>
+<ul>
+<li>Mention rate = 18 ÷ 120 = <strong>15.0%</strong></li>
+<li>Citation rate = 7 ÷ 120 ≈ <strong>5.8%</strong></li>
+<li>Recommendation rate = 10 ÷ 120 ≈ <strong>8.3%</strong></li>
+<li>Competitive mention SoV = 18 ÷ 60 = <strong>30.0%</strong></li>
+</ul>
+<p>Notice that competitive SoV uses a different denominator (60, not 120). Reporting “30% share of voice” without saying “among prompts that mentioned any tracked peer” misleads readers into thinking Northline appears in 30% of all prompts.</p>
+
+<h2 id="denominators">Choosing denominators</h2>
+<p>Three common denominators, and when each is appropriate:</p>
+<ol>
+<li><strong>All prompts in the log</strong> — best for absolute rates (mention/citation/recommendation rate). Includes prompts that returned no brand at all.</li>
+<li><strong>Prompts that mentioned any peer</strong> — best for competitive share inside category conversations.</li>
+<li><strong>Prompts that produced any citation UI</strong> — useful when studying source behavior rather than brand naming.</li>
+</ol>
+<p>Never switch denominators mid-series without a version note. A “visibility up 40%” claim is meaningless if the denominator quietly changed.</p>
+
+<h2 id="reporting">Reporting lines</h2>
+<p>A minimal weekly report line might read:</p>
+<aside>
+<p>Platform A · 40 prompts · mention 6/40 (15%) · citation 2/40 (5%) · recommendation 3/40 (7.5%) · peer-set mention SoV 6/18 (33%). Codebook v3. Peer set unchanged.</p>
+</aside>
+<p>Attach the prompt list hash or filename so a colleague can re-run the set. If the product UI changed mid-week, split the period rather than blending incompatible interfaces.</p>
+
+<h2 id="failure-modes">Failure modes</h2>
+<ul>
+<li>Blending ChatGPT, Perplexity, and AI Overviews into one rate without platform columns.</li>
+<li>Counting a sidebar link as a citation on one platform and ignoring equivalent UI on another.</li>
+<li>Using branded prompts only, then claiming category leadership.</li>
+<li>Inferring “authority” from mention rate alone when the text is negative or purely comparative.</li>
+</ul>
+
+<h2 id="related">Related pages</h2>
+<ul>
+<li><a href="/ai-search/measure-ai-search-visibility/">How to Measure AI Search Visibility</a> — logging fields and cadence.</li>
+<li><a href="/ai-search/citations/">AI Search Citations</a> — source support checks.</li>
+<li><a href="/ai-search/how-ai-recommends-brands/">How AI Recommends Brands</a> — recommendation vs mention.</li>
+<li><a href="/ai-search/visibility-strategy/">Strategy</a> — when to invest in measurement vs content.</li>
+</ul>
+
+<h2 id="questions">Questions readers ask</h2>
+<h3>Is a higher mention rate always better?</h3>
+<p>No. Mentions can be critical, outdated, or confused with a different entity. Pair quantitative rates with qualitative coding of sentiment and accuracy.</p>
+<h3>Can I buy share of voice in AI answers?</h3>
+<p>Paid placements and ads, where they exist, are a different channel. Organic answer text is not a guaranteed inventory you purchase like search ads. Treat any claim of “paid AI SoV” as a product-specific statement that needs its own definition.</p>
+<h3>How many prompts are enough?</h3>
+<p>Enough that a single lucky or unlucky answer does not swing the rate beyond your decision threshold. For directional weekly monitoring, dozens per platform may suffice; for published research, pre-register the set and size.</p>
+<h3>Should competitive SoV include brands that never appear?</h3>
+<p>The peer set is defined in advance. Brands with zero mentions still belong in the set if they are true competitors; they simply contribute zeros to numerators while shaping interpretation of the category.</p>
+</article>
+</main>
+<footer class="site-footer"><div class="inner">
+<p><strong>AI Search Visibility Library</strong> on <a href="https://shashikant.jp/">shashikant.jp</a> — educational pages on GEO, AEO, LLMO, citations, and measurement.</p>
+<nav aria-label="Library">
+<a href="/ai-search/">Library home</a>
+<a href="/ai-search/visibility-guide/">Guide</a>
+<a href="/ai-search/measure-ai-search-visibility/">Measure</a>
+<a href="/ai-search/share-of-voice/">Share of voice</a>
+<a href="/ai-search/content-for-ai-search/">Content</a>
+<a href="/ai-search/visibility-strategy/">Strategy</a>
+</nav>
+<p class="muted">Educational content, not legal advice. Hypothetical examples are labeled. Verify primary sources. Labels: verified finding · industry interpretation · Shashikant.jp framework · hypothetical.</p>
+</div></footer>
+</body>
+</html>

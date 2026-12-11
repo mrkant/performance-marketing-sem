@@ -1,0 +1,18 @@
+# AI Search Visibility Library on shashikant.jp
+> Educational guides on AI search visibility, GEO, AEO, LLMO, citations, and measurement.
+
+Part of https://shashikant.jp/ (Marketing Intelligence & Growth Systems).
+
+## Pages
+- [Library home](https://shashikant.jp/ai-search/)
+- [Visibility guide](https://shashikant.jp/ai-search/visibility-guide/)
+- [Traditional to AI search](https://shashikant.jp/ai-search/traditional-search-to-ai-search/)
+- [How engines work](https://shashikant.jp/ai-search/how-ai-search-engines-work/)
+- [SEO vs GEO vs AEO vs LLMO](https://shashikant.jp/ai-search/seo-vs-geo-aeo-llmo/)
+- [Measure visibility](https://shashikant.jp/ai-search/measure-ai-search-visibility/)
+- [Share of voice](https://shashikant.jp/ai-search/share-of-voice/)
+- [Citations](https://shashikant.jp/ai-search/citations/)
+- [How AI recommends brands](https://shashikant.jp/ai-search/how-ai-recommends-brands/)
+- [Content for AI search](https://shashikant.jp/ai-search/content-for-ai-search/)
+- [Entity SEO](https://shashikant.jp/ai-search/entity-seo-brand-authority/)
+- [Strategy](https://shashikant.jp/ai-search/visibility-strategy/)
