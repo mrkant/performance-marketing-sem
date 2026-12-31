@@ -1,0 +1,30 @@
+"""Hub bars ("in this hub" menus) and which top menu each hub belongs to.
+A page gets a hub bar when its path starts with the hub's path."""
+HUBS = {
+ "/paid-search-japan/": {"name": "Paid search in Japan", "group": "search", "links": [
+   ("Start here", "/paid-search-japan/"), ("Click costs", "/paid-search-japan/cpc-japan/"),
+   ("Google Ads", "/paid-search-japan/google-ads-japan/"), ("LINEヤフー広告", "/paid-search-japan/yahoo-japan-search-ads/"),
+   ("Keywords", "/paid-search-japan/japanese-keyword-research-ppc/"), ("Shopping ads", "/paid-search-japan/google-shopping-ads-japan/"),
+   ("Brand keywords", "/paid-search-japan/brand-keyword-bidding/"), ("Audit", "/paid-search-japan/google-ads-audit-checklist/"),
+   ("Wasted spend", "/paid-search-japan/wasted-ad-spend/"), ("Agency report", "/paid-search-japan/ppc-agency-report/")]},
+ "/influencer-marketing-japan/": {"name": "Influencer marketing in Japan", "group": "media", "links": [
+   ("Start here", "/influencer-marketing-japan/"), ("Basics", "/influencer-marketing-japan/what-is-influencer-marketing/"),
+   ("Media kits", "/influencer-marketing-japan/how-to-read-a-media-kit/"), ("Red flags", "/influencer-marketing-japan/media-kit-red-flags/"),
+   ("Fake followers", "/influencer-marketing-japan/fake-followers/"), ("Costs", "/influencer-marketing-japan/cost-per-1000-views/"),
+   ("Results", "/influencer-marketing-japan/how-to-measure-influencer-marketing/"), ("Rules", "/influencer-marketing-japan/stealth-marketing-rule-japan/"),
+   ("PR labels", "/influencer-marketing-japan/how-to-label-sponsored-posts/"), ("Checklist", "/influencer-marketing-japan/media-kit-checklist/")]},
+ "/social-media-marketing-japan/": {"name": "Social media marketing in Japan", "group": "media", "links": [
+   ("Start here", "/social-media-marketing-japan/"), ("Basics", "/social-media-marketing-japan/what-is-social-media-marketing/"),
+   ("Platforms", "/social-media-marketing-japan/social-media-platforms-japan/"), ("Instagram", "/social-media-marketing-japan/instagram-japan/"),
+   ("X", "/social-media-marketing-japan/x-twitter-japan/"), ("Goals", "/social-media-marketing-japan/social-media-goals-kpis/"),
+   ("Paid social", "/social-media-marketing-japan/what-is-paid-social/"), ("LINEヤフー display", "/social-media-marketing-japan/line-yahoo-display-ads/"),
+   ("Results", "/social-media-marketing-japan/how-to-measure-social-media/"), ("Prize rules", "/social-media-marketing-japan/prize-limits-campaigns/"),
+   ("In-house or agency", "/social-media-marketing-japan/in-house-vs-agency/")]},
+ "/ai-search/": {"name": "AI search library", "group": "search", "links": [
+   ("Start here", "/ai-search/"), ("Complete guide", "/ai-search/visibility-guide/"),
+   ("How it works", "/ai-search/how-ai-search-engines-work/"), ("Search to AI search", "/ai-search/traditional-search-to-ai-search/"),
+   ("SEO vs GEO", "/ai-search/seo-vs-geo-aeo-llmo/"), ("Citations", "/ai-search/citations/"),
+   ("Recommendations", "/ai-search/how-ai-recommends-brands/"), ("Entity SEO", "/ai-search/entity-seo-brand-authority/"),
+   ("Content", "/ai-search/content-for-ai-search/"), ("Measure", "/ai-search/measure-ai-search-visibility/"),
+   ("Share of voice", "/ai-search/share-of-voice/"), ("Strategy", "/ai-search/visibility-strategy/")]},
+}
