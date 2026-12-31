@@ -45,6 +45,13 @@ HUBS = {
    ("Advertising media", "/marketing-costs-japan/paid-media-japan/"), ("TV", "/marketing-costs-japan/tv-advertising-japan/"),
    ("Trains and stations", "/marketing-costs-japan/train-station-advertising-japan/"), ("Measuring results", "/marketing-costs-japan/advertising-results-measurement-japan/"),
    ("Rules", "/marketing-costs-japan/marketing-rules-japan/"), ("FAQ", "/marketing-costs-japan/marketing-cost-faq-japan/")]},
+ "/marketing-intelligence/": {"name": "Marketing Intelligence", "group": "japan", "links": [
+   ("Start here", "/marketing-intelligence/"), ("Entering Japan", "/marketing-intelligence/pages/how-to-enter-japanese-market.html"),
+   ("Customer acquisition", "/marketing-intelligence/pages/customer-acquisition-japan.html"), ("Credibility", "/marketing-intelligence/pages/building-credibility-foreign-company-japan.html"),
+   ("SEO in Japan", "/marketing-intelligence/pages/seo-in-japan.html"), ("Fundamentals", "/marketing-intelligence/pages/fundamentals.html"),
+   ("Brand", "/marketing-intelligence/pages/brand-intelligence.html"), ("Luxury", "/marketing-intelligence/pages/luxury-strategy.html"),
+   ("Product", "/marketing-intelligence/pages/product-intelligence.html"), ("Pricing", "/marketing-intelligence/pages/pricing-strategy.html"),
+   ("Consumer psychology", "/marketing-intelligence/pages/consumer-psychology.html"), ("Case studies", "/marketing-intelligence/pages/case-studies.html")]},
  "/free-tools/": {"name": "Free tools", "group": "tools", "links": [
    ("All tools", "/free-tools/"), ("SEO + AI audit", "/free-tools/seo-ai-audit/"),
    ("Keyword research", "/free-tools/keyword-research/"), ("A/B test calculator", "/free-tools/ab-testing-calculator/"),
