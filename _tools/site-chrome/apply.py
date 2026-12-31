@@ -1,5 +1,5 @@
 """Put the shared header, hub bar and footer on pages.
-Usage: python3 -I _tools/site-chrome/apply.py <repo root> <folder> [<folder> ...]
+Usage: python3 -I _tools/site-chrome/apply.py <repo root> <folder or page.html> [...]
 Run again any time: it only replaces what sits between the sk-header / sk-footer markers.
 First run on a page: replaces the page's old <header> (and the skip link before it) and its old <footer>."""
 import sys, os, re, importlib.util
@@ -68,6 +68,9 @@ def apply(path, url):
 EXCLUDE = {"free-tools/marketing-incrementality/index.html"}
 changed = 0; total = 0
 for f in folders:
+    if f.endswith(".html"):  # a single page, such as a root page
+        p = os.path.join(root, f); rel = os.path.relpath(p, root)
+        total += 1; changed += apply(p, url_of(rel)); continue
     for d, _, fs in os.walk(os.path.join(root, f)):
         for name in sorted(fs):
             if not name.endswith(".html"): continue
