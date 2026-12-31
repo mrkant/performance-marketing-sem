@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brand keyword bidding (指名キーワード) in Japan | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Should you pay for search ads on your own brand name in Japan? What the research shows, what trademark rules allow, and how to run a fair pause test.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/paid-search-japan/brand-keyword-bidding/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Brand keyword bidding (指名キーワード) in Japan | shashikant.jp">
+<meta property="og:description" content="Should you pay for search ads on your own brand name in Japan? What the research shows, what trademark rules allow, and how to run a fair pause test.">
+<meta property="og:url" content="https://shashikant.jp/paid-search-japan/brand-keyword-bidding/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/paid-search-japan/og-paid-search-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Paid search in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/paid-search-japan/og-paid-search-japan.png">
+<meta name="twitter:title" content="Brand keyword bidding (指名キーワード) in Japan | shashikant.jp">
+<meta name="twitter:description" content="Should you pay for search ads on your own brand name in Japan? What the research shows, what trademark rules allow, and how to run a fair pause test.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/paid-search-japan/brand-keyword-bidding/#webpage",
+   "url": "https://shashikant.jp/paid-search-japan/brand-keyword-bidding/",
+   "name": "Brand keyword bidding (指名キーワード) in Japan | shashikant.jp",
+   "description": "Should you pay for search ads on your own brand name in Japan? What the research shows, what trademark rules allow, and how to run a fair pause test.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/paid-search-japan/brand-keyword-bidding/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/paid-search-japan/brand-keyword-bidding/#article",
+   "headline": "Brand keyword bidding in Japan: defend your name or save the money?",
+   "description": "Should you pay for search ads on your own brand name in Japan? What the research shows, what trademark rules allow, and how to run a fair pause test.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/paid-search-japan/og-paid-search-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/paid-search-japan/brand-keyword-bidding/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/paid-search-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Brand keyword advertising"
+    },
+    {
+     "@type": "Thing",
+     "name": "Incrementality testing"
+    },
+    {
+     "@type": "Thing",
+     "name": "Paid search"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "brand keyword bidding, 指名キーワード 広告 必要, 指名検索 広告 停止 テスト, brand search incrementality, 指名 非指名 分析",
+   "citation": [
+    "https://research.google/pubs/incremental-clicks-impact-of-search-advertising/",
+    "https://research.google/blog/studies-show-search-ads-drive-89-incremental-traffic/",
+    "https://research.google/blog/search-ads-pause-studies-update/",
+    "https://research.google/pubs/impact-of-ranking-of-organic-search-results-on-the-incrementality-of-search-ads/",
+    "https://www.thinkwithgoogle.com/_qs/documents/678/impact-of-ranking-of-organic-search-results-on-the-incrementality-of-search-ad_mIAayTX.pdf",
+    "https://econpapers.repec.org/RePEc:wly:emetrp:v:83:y:2015:i::p:155-174",
+    "https://faculty.haas.berkeley.edu/stadelis/BNT_ECMA_rev.pdf",
+    "https://support.google.com/adspolicy/answer/6118?hl=en",
+    "https://support.google.com/adspolicy/answer/6118?hl=ja",
+    "https://support.google.com/adspolicy/answer/3041059?hl=en",
+    "https://www.lycbiz.com/jp/terms-and-policies/yahoo/trademarks",
+    "https://www.lycbiz.com/jp/terms-and-policies/yahoo/tmrestriction",
+    "https://www.lycbiz.com/jp/service/yahoo-ads/search_results",
+    "https://www.lycbiz.com/jp/column/ly-ads/guideline/about_guideline/",
+    "https://support.google.com/google-ads/answer/13721847?hl=en",
+    "https://support.google.com/google-ads/answer/14505308?hl=en",
+    "https://support.google.com/google-ads/answer/14453047?hl=en",
+    "https://support.google.com/google-ads/answer/15910187",
+    "https://support.google.com/google-ads/answer/1752122?hl=en",
+    "https://support.google.com/google-ads/answer/6297?hl=en",
+    "https://support.google.com/google-ads/answer/2375416?hl=en-AU",
+    "https://support.google.com/google-ads/answer/2579754?hl=en",
+    "https://support.google.com/google-ads/answer/3097241?hl=en",
+    "https://support.google.com/webmasters/answer/17011259?hl=en",
+    "https://support.google.com/google-ads/answer/9342105?hl=ja",
+    "https://support.google.com/google-ads/answer/2453972?hl=en",
+    "https://support.google.com/google-ads/answer/1722043?hl=ja",
+    "https://www.lycbiz.com/jp/news/yahoo-ads/20250821/",
+    "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+    "https://www.sec.gov/Archives/edgar/data/0001060439/000095014800000415/0000950148-00-000415.txt",
+    "https://www.sec.gov/Archives/edgar/data/0001060439/000095014803000429/v88074e10vk.htm",
+    "https://adwords.googleblog.com/2015/10/happy-15th-birthday-adwords.html",
+    "https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf",
+    "https://www.lycbiz.com/jp/news/20260218/"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/paid-search-japan/brand-keyword-bidding/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Paid search in Japan",
+     "item": "https://shashikant.jp/paid-search-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Brand keyword bidding",
+     "item": "https://shashikant.jp/paid-search-japan/brand-keyword-bidding/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/paid-search-japan/brand-keyword-bidding/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Should I bid on my own brand name in Japan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only where the ads add orders you would not otherwise get. They tend to help when competitors, resellers or affiliates appear on your name or your organic result is weak, and to add little when you already rank first and nobody else advertises. Test with a regional pause rather than relying on reported CPA."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does my brand campaign have such a low CPA?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "People searching your name already intend to buy, your ad is highly relevant so clicks are cheap, and the platform credits the ad with the sale even if the customer would have clicked your free listing. The reported CPA measures orders after a click, not orders caused by the ad."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What did Google's research find about brand and organic rank?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A 2012 Google meta-analysis of 390 pause studies in Germany, France, the UK and the US found about 50% of ad clicks were incremental when the advertiser held the top organic result, about 82% at ranks 2 to 4 and about 96% at rank 5 or lower. It measured clicks, not sales, and did not cover Japan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What did the eBay experiment show?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In March 2012 eBay stopped brand keyword ads on Yahoo! and MSN while keeping them on Google. The authors report that natural search recaptured 99.5% of the lost click traffic, and their 2015 Econometrica paper says brand keyword ads had no measurable short-term benefit. They warned this may not apply to small or new brands."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a competitor use my brand name as a keyword?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Google's trademarks policy does not restrict trademarks used as keywords, though it can restrict them in ad text after the owner complains. LINEヤフー広告's trademark restriction covers search ad text and states that keywords are outside it. Legal questions about infringement need a qualified lawyer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I stop Performance Max from taking my brand traffic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Add a brand exclusion using a brand list. In Performance Max it covers Search, Shopping and YouTube search inventory, with an option to still allow Shopping ads on searches that mention excluded brands. Then run brand searches through a separate Search campaign so each can be judged on its own."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where are brand settings for Search campaigns now?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google says brand settings for Search campaigns move into the AI Max settings panel from 27 May 2025. Existing settings keep working outside AI Max, but adding a new brand list requires turning AI Max on. Brand inclusions can be set at campaign or ad group level, exclusions at campaign level."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How should I measure a brand pause test?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Compare total orders from all channels and total brand clicks, paid plus organic, between regions with and without ads. Paid CPA cannot measure the loss because it disappears in paused regions. Use the presence location option and avoid Golden Week, Obon and year-end at the start or end of the test."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need separate keywords for katakana and English brand spellings?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, in practice. Google's close variants include misspellings and different ways of writing a word, but its help page does not say katakana and Latin spellings of a brand are linked. Negative keywords do not match close variants, so list every spelling when excluding your brand from non-brand campaigns."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should affiliates be allowed to bid on my brand?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Affiliate programmes commonly forbid it, because affiliate ads on your name mostly intercept people already looking for you and then earn commission on them. State the rule and the covered spellings in your programme terms and check search results. LY's search ad page also notes that affiliate sites cannot place ads."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/paid-search-japan/brand-keyword-bidding/#howto",
+   "name": "Run a brand search ad pause test in Japan",
+   "description": "Switch off brand ads for part of the market and compare total orders and total brand clicks with a group that keeps the ads.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Write down the question",
+     "text": "Decide what you will measure (total orders and total brand clicks, paid plus organic) and what result would make you stop or keep brand ads.",
+     "url": "https://shashikant.jp/paid-search-japan/brand-keyword-bidding/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Split the market",
+     "text": "Divide prefectures into two groups with similar order history, keeping commuting areas together, and use the presence location option.",
+     "url": "https://shashikant.jp/paid-search-japan/brand-keyword-bidding/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Record a baseline",
+     "text": "Collect at least four weeks of orders and brand clicks for both groups with ads running, and note how much the ratio between them moves week to week.",
+     "url": "https://shashikant.jp/paid-search-japan/brand-keyword-bidding/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Pause brand ads in one group",
+     "text": "Turn off brand keywords in the test group only, on one platform at a time, and avoid starting or ending during Golden Week, Obon or year-end.",
+     "url": "https://shashikant.jp/paid-search-japan/brand-keyword-bidding/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Watch the auction",
+     "text": "Check auction insights and the search results for competitors, resellers or affiliates appearing on your name during the pause.",
+     "url": "https://shashikant.jp/paid-search-japan/brand-keyword-bidding/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Compare expected with actual",
+     "text": "Scale the test group's baseline by the control group's change, compare with actual orders, and check whether the gap is larger than normal weekly variation.",
+     "url": "https://shashikant.jp/paid-search-japan/brand-keyword-bidding/#step-6"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 7,
+     "name": "Decide and repeat",
+     "text": "Keep, reduce or stop brand ads based on the cost per extra order, and repeat the test when competitors or your organic ranking change.",
+     "url": "https://shashikant.jp/paid-search-japan/brand-keyword-bidding/#step-7"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="topbar"><div class="topbar-in">
+<a class="brand" href="/paid-search-japan/">Paid search in Japan</a>
+<nav class="topnav" aria-label="Paid search in Japan menu"><a href="/paid-search-japan/">Start here</a><a href="/paid-search-japan/cpc-japan/">Click costs</a><a href="/paid-search-japan/google-ads-japan/">Google Ads</a><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告</a><a href="/paid-search-japan/japanese-keyword-research-ppc/">Keywords</a></nav>
+<a class="tools" href="/marketing-costs-japan/#tools">Free tools</a>
+</div></header>
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li aria-current="page">Brand keyword bidding</li></ol></nav>
+<article>
+<h1>Brand keyword bidding in Japan: defend your name or save the money?</h1>
+<p class="standfirst">Ads on your own name (指名キーワード) usually look like the best campaign in the account. This page explains why that picture can mislead, when brand ads still earn their cost, and how to find out with a test rather than an opinion.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 22 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">Pay for ads on your own brand name only where they add orders you would not otherwise get. Brand clicks look cheap and high-converting because people searching your name already intend to buy, so platform reports overstate their value. Published studies from Google and eBay reached different results in other markets, so test your own account: pause brand ads in some regions and compare total orders.</p>
+<ul><li>Google's 2012 meta-analysis of <strong>390</strong> pause studies (Germany, France, UK, US) found about <strong>50%</strong> of ad clicks were incremental when the advertiser also held the top organic result.</li><li>In eBay's March 2012 test, natural search recovered <strong>99.5%</strong> of the click traffic lost when brand ads stopped on Yahoo! and MSN.</li><li>Google's trademark policy does <strong>not</strong> restrict trademarks used as keywords; it may restrict them in ad text after a complaint. LINEヤフー広告's trademark restriction also covers ad text only.</li><li>In Google, <strong>brand exclusions</strong> keep Performance Max off brand searches; in Search campaigns, brand settings moved into the AI Max panel from <strong>27 May 2025</strong>.</li></ul>
+</section>
+
+<h2>What are brand and non-brand keywords?</h2>
+<p>A brand keyword is a search term that contains your own company, shop or product name. In Japanese practice these are called 指名キーワード (shimei keywords, literally "naming" keywords), and the searches behind them are 指名検索 (searches by name). Everything else is a non-brand keyword, 非指名キーワード or 一般キーワード: category words such as "電気ケトル" (electric kettle) or problem words such as "ケトル 早く沸く" (kettle that boils fast), where the searcher has not yet chosen a maker.</p>
+<p>The split matters because the two groups do completely different jobs. Non-brand ads compete for people who have not decided. Brand ads appear in front of people who have already decided enough to type your name. Most of the debate about brand bidding comes from that second fact.</p>
+<dl class="defs">
+<dt>Pure brand (純指名)</dt>
+<dd>The name alone, in any spelling: "Nordlicht", "ノルトリヒト", "nordlicht kettle". (Nordlicht is an invented kitchenware brand used as an example throughout this page.)</dd>
+<dt>Brand plus modifier</dt>
+<dd>The name with another word: "ノルトリヒト 公式" (official), "ノルトリヒト 店舗" (shop), "ノルトリヒト 口コミ" (reviews), "ノルトリヒト 修理" (repair). Intent varies a lot between these. Someone checking reviews is still comparing; someone looking for repair is an existing customer.</dd>
+<dt>Competitor brand</dt>
+<dd>Another company's name. Bidding on it is a separate decision with its own trademark questions, covered further down.</dd>
+<dt>Non-brand</dt>
+<dd>Category, problem and feature searches with no brand name. These are where new customers are won or lost.</dd>
+</dl>
+
+<h2>Why do brand clicks look so cheap and profitable?</h2>
+<p>Brand clicks look good in reports because the people clicking were already on their way to you, so almost any measure you attach to them flatters the ad. Three mechanisms combine.</p>
+<ul>
+<li><strong>High intent.</strong> Someone who types your name has heard of you, often has visited before, and may be returning to buy. The conversion rate is high whatever the ad says.</li>
+<li><strong>Low click price.</strong> Google's Ad Rank takes into account the expected click-through rate, the relevance of the ad and the landing page experience. Your ad on your own name scores well on all three, and Google explains that the actual cost per click is set by what is needed to beat the advertiser ranked below you. When nobody else bids on your name, that can be very little.</li>
+<li><strong>Credit for the last click.</strong> Most ad platform reports give the conversion to the ad that was clicked. If the customer would have clicked your organic listing one line lower, the ad still receives the credit.</li>
+</ul>
+<p>The result is a campaign with a low cost per acquisition (CPA) and a high return on ad spend (ROAS) that is partly borrowed from other channels: television, word of mouth, earlier non-brand ads, marketplace listings and your own customer base. When brand and non-brand campaigns are mixed in one report, the brand results make the whole account look more efficient than its customer-winning part really is. Our guide to <a href="/paid-search-japan/cpc-japan/">click costs and budgets</a> shows how this distorts the average CPC as well.</p>
+<p>None of this means brand ads are useless. It means the number in the report answers "how many orders followed a brand ad click", not "how many orders happened because of the brand ad". Only the second number tells you whether the money is well spent. The general idea, called incrementality, is explained in our page on <a href="/marketing-costs-japan/advertising-results-measurement-japan/">how advertising results are measured</a>.</p>
+
+<h2>When does bidding on your own brand make sense?</h2>
+<p>Brand ads earn their cost when, without them, a meaningful share of searchers would end up somewhere other than your own site. The situations below are the usual reasons, and each one can be checked rather than assumed.</p>
+<ul class="check">
+<li><strong>Competitors appear on your name.</strong> If rival advertisers show ads when people search for you, your organic listing may sit below several ads. Google's auction insights report lists the other advertisers in the same auctions and how often they appear above you, though it shows nothing when your impression share is below 10%.</li>
+<li><strong>Resellers and marketplaces outrank you.</strong> For a foreign brand new to Japan, the first results for its name are often marketplace listings or import shops. A brand ad gives the official site a place at the top.</li>
+<li><strong>Affiliates bid on your name.</strong> If affiliates advertise on your brand and then claim commission for customers who were already looking for you, your own ad can stop that leak (and your affiliate terms should forbid it, as explained below).</li>
+<li><strong>You need to control the message.</strong> An ad lets you state a current offer, a launch date, a recall notice or a holiday delivery cut-off, which an organic snippet may not show.</li>
+<li><strong>Extra links help.</strong> Sitelink assets let one ad point to several pages, such as support, store finder and new products, which can save searchers a step.</li>
+<li><strong>A new product name has no organic ranking yet.</strong> During a launch, searches for the new name may find news articles or nothing useful from you.</li>
+<li><strong>Your organic result is weak.</strong> If your site does not rank first for its own name, for example because the Japanese site is new or uses only the English name, the ad may be the only way to appear at the top.</li>
+</ul>
+
+<h2>When is it money spent on clicks you would get anyway?</h2>
+<p>Brand ads are most likely to be wasted when you already hold the top organic result, nobody else advertises on your name, and the people searching are mostly existing customers. In that case the ad and the organic listing point to the same page, and many clicks simply move from the free link to the paid one. The money then buys nothing except a tidier report.</p>
+<p>Two further signs point the same way. First, the brand campaign's spend rises while total brand orders (paid plus organic) stay flat. Second, the paid and organic click counts for brand searches move in opposite directions whenever the ads are switched off or on. Our guide to <a href="/paid-search-japan/wasted-ad-spend/">wasted spend in Japanese search accounts</a> treats unexamined brand spend as one of the leaks to check, and the <a href="/paid-search-japan/google-ads-audit-checklist/">audit checklist</a> includes a brand section.</p>
+
+<h2>What does published research say about brand ads?</h2>
+<p>The two best-known pieces of evidence come from Google's own statisticians and from a field experiment at eBay. They point in different directions, they were run in the United States and Europe more than ten years ago, and neither covers Japan. Read them as a reason to test, not as an answer for your account.</p>
+
+<h3>Google's search ads pause studies (2011 and 2012)</h3>
+<p>In 2011 Google researchers David Chan, Yuan Yuan, Jim Koehler and Deepak Kumar published a meta-analysis of more than 400 cases where advertisers paused their search ads. They estimated "incremental ad clicks": the share of ad clicks that were not replaced by organic clicks when the ads stopped. The average was 89%, and Google's blog post of 21 July 2011 said the figure was consistently high across industries. A March 2012 update with more than 5,300 cases reported about 85% for paused campaigns.</p>
+<p>The study most relevant to brand bidding followed in 2012. Chan, Kumar, Ma and Koehler analysed 390 pause studies from Germany, France, the United Kingdom and the United States (266 of them in the US), run between April and October 2011. They grouped ad clicks by where the advertiser's own organic result ranked on the first page:</p>
+<div class="tablewrap"><table>
+<caption>Incremental ad clicks by the advertiser's organic rank (Google, 2012; averages across 390 studies, not Japan)</caption>
+<thead><tr><th scope="col">Advertiser's organic result on page one</th><th scope="col">Share of ad clicks estimated as incremental</th></tr></thead>
+<tbody>
+<tr><td>Ranked first</td><td>About 50%</td></tr>
+<tr><td>Ranked 2 to 4</td><td>About 82%</td></tr>
+<tr><td>Ranked 5 or lower</td><td>About 96%</td></tr>
+<tr><td>No organic result on page one</td><td>About 99% (regression estimate)</td></tr>
+</tbody></table></div>
+<p>The paper notes that high-ranking keywords are typically branded terms, but it does not report brand and non-brand separately. Its stated limits matter: it counted clicks, not sales; it included only advertisers who cut search spend by 95% or more; it treated an ad and an organic result as linked only when both showed the same domain; and the authors said results vary widely between advertisers and recommended geographic experiments for any single account. The authors were Google employees analysing Google data.</p>
+
+<h3>The eBay experiment (Econometrica, 2015)</h3>
+<p>Thomas Blake, Chris Nosko and Steven Tadelis reported a set of controlled experiments at eBay, published in Econometrica in 2015. In March 2012 eBay stopped its brand keyword ads on Yahoo! and MSN while continuing to buy them on Google as a comparison. The authors' working hypothesis was that people typing "eBay" were using search as navigation. According to the authors' manuscript, natural search recaptured 99.5% of the forgone click traffic once seasonality was accounted for, and the paper's abstract states that "brand keyword ads have no measurable short-term benefits".</p>
+<p>A second experiment switched off non-brand ads in 68 of the 210 US television market areas used by Nielsen. It found that ads mostly influenced new and infrequent eBay users, while frequent buyers, whose purchases were not affected, accounted for most of the ad spend, so average returns were negative. The authors themselves warned that the findings may not hold for small and new companies with no brand recognition.</p>
+
+<h3>How to read the two results together</h3>
+<p>The studies are less contradictory than they look. eBay was a household name whose site ranked first for its own name, and the test measured one very famous brand. Google's numbers are averages across many advertisers of different sizes, and even its top-rank group showed that about half of ad clicks were not replaced. Both suggest the same practical rule: the stronger and better known your organic position, the smaller the share of brand ad clicks that are truly extra. Neither tells you the share for a particular brand in Japan in 2027, and this page gives no such percentage because no published study we could verify measures it.</p>
+
+<h2>How do you test whether brand ads add sales?</h2>
+<p>Pause the brand ads for one part of the market, keep them running in a comparable part, and compare total orders and total brand clicks, not the paid figures. This is a holdout test, and it is the same logic the Google and eBay researchers used.</p>
+<h3>Choose a design</h3>
+<div class="tablewrap"><table>
+<caption>Three ways to run a brand pause test</caption>
+<thead><tr><th scope="col">Design</th><th scope="col">How it works</th><th scope="col">Strength</th><th scope="col">Weakness</th></tr></thead>
+<tbody>
+<tr><td>Geographic split</td><td>Turn brand ads off in some prefectures and keep them on in others, using location targeting.</td><td>Both groups share the same calendar, news and season.</td><td>Needs enough orders in each group; people travel and commute across prefecture lines.</td></tr>
+<tr><td>On/off over time</td><td>Run ads for a period, switch them off for a period of the same length, then compare.</td><td>Simple; works for small accounts that cannot be split.</td><td>Seasons, sales and news differ between the periods.</td></tr>
+<tr><td>Platform split</td><td>Pause brand ads on one search platform and keep them on the other, as eBay did.</td><td>Easy to set up.</td><td>Google and Yahoo! JAPAN users are not identical groups, so the comparison is weaker.</td></tr>
+</tbody></table></div>
+<p>Both platforms support region targeting in Japan. Google Ads lets you target regions within a country and offers a choice between people located in an area ("presence") and people who are in or interested in it. For a test, choose presence, so that people in a paused prefecture do not see the ad because they showed interest in an advertised one. LINEヤフー広告 検索広告 targets prefectures (都道府県) and municipalities, and since 3 September 2025 also a radius of 1 to 80 km around a point.</p>
+<h3>Measure the right things</h3>
+<ul>
+<li><strong>Total brand clicks:</strong> paid plus organic, from the same regions and dates. Google Ads' paid and organic report shows ad clicks, organic clicks and the two combined for each query once Search Console is linked. It covers text ads only, and organic data starts from the date the link began importing.</li>
+<li><strong>Total orders or leads</strong> from all channels in each region, from your own sales system, not from the ad platform.</li>
+<li><strong>Revenue and margin</strong>, if order values differ between regions.</li>
+<li><strong>What competitors do:</strong> note any new advertiser appearing on your name during the test.</li>
+</ul>
+<p>Paid CPA is deliberately not on the list. In the paused regions it disappears by definition, so it cannot tell you anything about the loss.</p>
+<h3>Mind the Japanese calendar</h3>
+<p>Avoid letting a test period start or end inside a holiday period that changes buying behaviour. In 2027 the national holidays of Golden Week fall on 29 April and 3, 4 and 5 May. Obon in mid-August is not a national holiday, although 山の日 on 11 August is, and many companies close around it. The year-end and New Year period, the bonus months and large sale events also shift demand. A geographic split protects you from most calendar effects because both groups live through the same dates, but a time-based test does not. If you must test over a holiday, compare with the same weeks of the previous year as well.</p>
+
+<div class="card"><h3>A worked example (illustrative figures only)</h3>
+<p>Nordlicht sells kettles and pans online in Japan. It splits its prefectures into two groups of similar size and order history, then pauses brand ads in group B for four weeks while keeping them in group A.</p>
+<p><strong>Before the test</strong> (four weeks, ads on everywhere): group A had 3,000 orders and group B had 2,000. So B normally runs at about 0.667 of A. Week by week, that ratio moved between 0.64 and 0.69.</p>
+<p><strong>During the test:</strong> group A, with ads, had 3,150 orders. If the pause changed nothing, B should have had about 3,150 × 0.667 = 2,100. Group B actually had 2,058. The apparent loss is 42 orders, or 2% of the expected figure.</p>
+<p><strong>Clicks:</strong> in B, total brand clicks were expected at 14,700 and came in at 13,300 after organic clicks rose to replace most of the missing ad clicks. So about 1,400 clicks, roughly 9.5%, were lost, but only about 2% of orders. Lost clicks are not the same as lost sales.</p>
+<p><strong>Cost:</strong> the paused ads would have cost ¥300,000 in group B over the four weeks. The platform had credited them with 700 conversions in the period before the test, a reported CPA of about ¥430. Measured against the 42 orders that actually went missing, the cost per extra order is about ¥7,100.</p>
+<p><strong>But check the noise first:</strong> using the weekly ratio range of 0.64 to 0.69, the expected figure for B could reasonably be anywhere from about 2,016 to 2,174. The actual 2,058 sits inside that range, so this test cannot tell a small loss from no loss at all. The honest conclusion is "brand ads added few or no orders in this period", and the next step is a longer test or a larger split, not a confident percentage.</p></div>
+<p>Our free <a href="/free-tools/marketing-incrementality/">incrementality calculator</a> does the expected-versus-actual arithmetic for you once you have the holdout and test figures.</p>
+
+<h2>Can competitors bid on your brand name in Japan?</h2>
+<p>Yes. Neither Google nor LINEヤフー広告 stops other advertisers from using your trademark as a keyword, but both have procedures that can limit its use in ad text.</p>
+<h3>Google Ads</h3>
+<p>Google's trademarks policy says it will not restrict "using trademarks as keywords". It can restrict a trademark in the ad text after the owner complains, in particular where the ad comes from a direct competitor or uses the mark in a confusing or misleading way. Resellers and informational sites are not restricted if the ad and landing page make clear what they are, and a seller's landing page must show how to buy and commercial details such as prices. Only trademark owners can complain, through Google's content reporting process, and Google accepts complaints only against specific advertisers in the countries and industries where the owner has shown rights. Google says its ad products abide by local trademark laws. The policy's Japanese version says the same thing.</p>
+<h3>LINEヤフー広告</h3>
+<p>LY Corporation's page on search ad trademark restrictions states that its restriction applies to use in the ad text of search ads and that keywords are outside it (キーワードは、本申請による制限の対象外です). Only a trademark owner, or an agent the owner authorises, may apply, and only for a registered mark. The owner can ask to restrict named advertisers, or to allow only named advertisers and restrict everyone else. An advertiser who wants to use a restricted mark must get permission directly from the owner, and the owner then files a permission request with LY. Retailers who need the mark to sell the goods can use an inquiry form. If keyword insertion puts a restricted mark into the ad text, that keyword can be stopped too.</p>
+<p>Separately, LY's page on registered trademarks says advertisers guarantee in their advertising contract that they will not infringe others' trademark rights, and that a trademark does not give control over a word as such (商標権は、もとより「言葉」そのものをすべて排他的に支配(コントロール)することができる権利ではありません). Complaints go by post with five sets of documents and must come from the owner or a Japanese-qualified lawyer, and LY does not promise removal.</p>
+<p>So the practical defence against competitors on your name is mostly commercial, not legal: watch the auction, keep your own ad strong, and use the complaint routes for misleading ad text. Whether a particular use infringes Japanese trademark law is a legal question for a qualified lawyer, and this page does not discuss court cases.</p>
+
+<h2>What about affiliates and resellers on your brand?</h2>
+<p>Affiliate programmes commonly forbid partners from bidding on the advertiser's brand terms, because an affiliate ad on your name mainly intercepts people who were already looking for you and then earns commission on them. If you run a programme through a Japanese affiliate network (ASP), state the rule plainly in the programme terms, list the spellings it covers, and check your search results and search terms reports for affiliate ads. LY Corporation's search ad service page also carries a note that performance-reward sites, typified by affiliate sites (アフィリエイトサイトに代表される成果報酬型サイト), cannot place ads.</p>
+<p>Authorised resellers are a different case. Under Google's policy they may use your mark in ad text if they really sell the product and say they are a reseller. If you want them off your brand searches, that is a matter for your contract with them. Ad text that implies a reseller is the official shop (公式) when it is not is also a misleading-claim issue; LY's ad standards require objective evidence for claims such as superlatives and comparisons, and Japan's 景品表示法 (Act against Unjustifiable Premiums and Misleading Representations) sits behind both platforms' rules.</p>
+
+<h2>How do katakana, English and misspelled brand names affect brand campaigns?</h2>
+<p>A foreign brand in Japan is searched in several scripts, and each spelling is a separate keyword unless the platform links them. Nordlicht might be searched as "Nordlicht", "nordlicht", "ノルトリヒト", "ノルドリヒト" or a misspelling such as "nordlict". Our guide to <a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research for search ads</a> covers how to collect these spellings.</p>
+<ul>
+<li><strong>Close variants.</strong> Google's exact and phrase match include close variants such as misspellings and different ways of writing the same word; its Japanese help page gives 振り込み and 振込 as an example. It does not say that katakana and Latin spellings of a brand are treated as variants, so add both yourself.</li>
+<li><strong>Negatives do not stretch.</strong> Google says negative keywords do not match close variants. When you exclude brand terms from non-brand campaigns, list every spelling you found, or brand searches will leak into those campaigns and inflate their results.</li>
+<li><strong>Brand lists.</strong> Google's brand lists, used for brand settings, match a brand across languages without separate spellings (Google's example is YouTube written in several scripts). A small foreign brand may not be in Google's brand library yet; Google lets you request it if the brand has at least one of a logo, trademark, domain name, dominant product name or business name.</li>
+<li><strong>Both platforms.</strong> LINEヤフー広告 has its own match types. Build the brand keyword list for each platform separately and compare the search terms each one reports. See <a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 検索広告 explained</a>.</li>
+</ul>
+
+<h2>How do Performance Max and AI Max handle brand searches?</h2>
+<p>Automated Google campaigns can serve on your brand searches unless you tell them not to, and then they collect the easy brand conversions in their own results. Google provides brand settings for this.</p>
+<div class="tablewrap"><table>
+<caption>Google brand settings (from Google Ads Help, checked 31 December 2026)</caption>
+<thead><tr><th scope="col">Setting</th><th scope="col">Where it works</th><th scope="col">What it does</th></tr></thead>
+<tbody>
+<tr><td>Brand exclusions</td><td>Performance Max and Search</td><td>Stops the campaign serving on queries associated with the brands in the list. In Performance Max it covers Search, Shopping and YouTube search inventory, with an option to still allow Shopping ads on searches that mention excluded brands.</td></tr>
+<tr><td>Brand inclusions</td><td>Search only</td><td>Limits the campaign to queries related to the listed brands, so it will not serve on queries without a brand name.</td></tr>
+<tr><td>Brand lists</td><td>Account level, applied to campaigns</td><td>The list of brands used by both settings. Exclusions take priority over inclusions. There is no extra cost.</td></tr>
+</tbody></table></div>
+<p>For Search campaigns, Google says brand settings move into the AI Max settings panel from 27 May 2025. New users turn on AI Max to reach them; existing settings keep working outside AI Max, but adding a new brand list requires AI Max. Google's AI Max help describes brand inclusions at campaign or ad group level and brand exclusions at campaign level. A common structure is a Performance Max or non-brand campaign with your own brand excluded, plus a separate brand Search campaign, so each can be judged on its own. Google also warns that brand settings limit traffic and may reduce reach, so use them where the split is genuinely needed. More on these campaign types is in our page on <a href="/marketing-costs-japan/ai-max-performance-max-ai-mode-japan/">AI Max, Performance Max and ads in AI Mode</a>.</p>
+
+<h2>Why do brand click costs rise?</h2>
+<p>Brand CPCs usually rise because more advertisers enter the auction for your name. Google explains that you pay what is needed to beat the Ad Rank of the advertiser below you, so a competitor, reseller or affiliate arriving on your brand raises your price even if nothing else changes. Other common causes are automated bidding raising bids on terms that convert well, broad match spreading brand budgets onto generic searches, and brand terms being mixed into campaigns whose bid targets were set for non-brand traffic. Check the auction insights report, the search terms report and the bid strategy settings before deciding that the market itself has become more expensive.</p>
+
+<h2>How should brand and non-brand results be reported?</h2>
+<p>Report them as two separate lines, always. A useful monthly view shows, for each platform:</p>
+<ul>
+<li>Brand: spend, paid clicks, organic clicks, total brand clicks, orders and the date of the last pause test.</li>
+<li>Non-brand: spend, clicks, conversions, CPA or ROAS, and new versus returning customers where your data allows.</li>
+<li>Competitor terms, if you bid on them, as a third line with their own target.</li>
+<li>Any Performance Max or AI Max campaign, with a note on whether your brand is excluded.</li>
+</ul>
+<p>If an agency report shows one blended ROAS, ask for the split. Our guide to <a href="/paid-search-japan/ppc-agency-report/">reading a paid search agency report</a> lists the questions to ask. In Search Console, remember that some queries are anonymised for privacy, so query-level organic brand totals can be incomplete.</p>
+
+<h2>How did keyword advertising begin, in Japan and elsewhere?</h2>
+<p>Paying to appear for a specific search word started in the United States. GoTo.com, incorporated in September 1997, announced its pay-for-performance search service in February 1998 and, according to its 1999 annual report, officially launched it on 1 June 1998. Advertisers bid for placement and paid their bid when someone clicked. The company renamed itself Overture Services on 8 October 2001. Google's AdWords arrived in October 2000, according to Google's own anniversary post.</p>
+<p>In Japan, Overture's annual report for 2002 says it launched its service for Japan in December 2002 and lists Yahoo Japan among the affiliate relationships signed that year. On 27 July 2010 Yahoo! JAPAN announced it would adopt Google's search technology and search ad delivery system. Its ad product, Yahoo!広告, was renamed LINEヤフー広告 on 1 April 2026, and its search ads are now LINEヤフー広告 検索広告. Brand bidding has been part of the market as long as keyword auctions have existed, because a brand name is simply another word that people type.</p>
+
+<h2>How does the brand debate differ in Japan and abroad?</h2>
+<div class="tablewrap"><table>
+<caption>Brand keyword bidding: Japan compared with other markets</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">Japan</th><th scope="col">Outside Japan</th></tr></thead>
+<tbody>
+<tr><td>Platforms</td><td>Google Ads and LINEヤフー広告 検索広告, each with its own auction and rules.</td><td>Usually Google, with Microsoft Advertising in some markets.</td></tr>
+<tr><td>Trademark rules for keywords</td><td>Google's global policy does not restrict trademarks as keywords; LY's restriction covers ad text, not keywords.</td><td>Google's country requirements page records policy changes in more than 100 countries in 2009, across Europe in 2010, and for Australia, Brazil, China, Hong Kong, Macau, New Zealand, South Korea and Taiwan from 23 April 2013. Japan is not listed there.</td></tr>
+<tr><td>Brand spellings</td><td>Latin, katakana, sometimes kanji or hiragana, plus misspellings in each.</td><td>Mainly one script, with misspellings and local-language versions.</td></tr>
+<tr><td>Published evidence</td><td>No published brand pause study for Japan that we could verify.</td><td>Google's pause studies (Germany, France, UK, US) and the eBay experiment (US).</td></tr>
+<tr><td>Testing calendar</td><td>Golden Week, Obon, year-end and New Year.</td><td>Local holidays and sale events, such as the late-November sales in the US.</td></tr>
+</tbody></table></div>
+<p>The underlying question is the same everywhere: does the ad change what the searcher does? What differs in Japan is the number of spellings to cover, the second platform to test, and the absence of local published evidence, which makes your own test more important rather than less. For the wider picture of how Japanese search ads work, start at the <a href="/paid-search-japan/">paid search in Japan guide</a>.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>Should I bid on my own brand name in Japan?</summary><p>Only where the ads add orders you would not otherwise get. They tend to help when competitors, resellers or affiliates appear on your name or your organic result is weak, and to add little when you already rank first and nobody else advertises. Test with a regional pause rather than relying on reported CPA.</p></details><details><summary>Why does my brand campaign have such a low CPA?</summary><p>People searching your name already intend to buy, your ad is highly relevant so clicks are cheap, and the platform credits the ad with the sale even if the customer would have clicked your free listing. The reported CPA measures orders after a click, not orders caused by the ad.</p></details><details><summary>What did Google&#x27;s research find about brand and organic rank?</summary><p>A 2012 Google meta-analysis of 390 pause studies in Germany, France, the UK and the US found about 50% of ad clicks were incremental when the advertiser held the top organic result, about 82% at ranks 2 to 4 and about 96% at rank 5 or lower. It measured clicks, not sales, and did not cover Japan.</p></details><details><summary>What did the eBay experiment show?</summary><p>In March 2012 eBay stopped brand keyword ads on Yahoo! and MSN while keeping them on Google. The authors report that natural search recaptured 99.5% of the lost click traffic, and their 2015 Econometrica paper says brand keyword ads had no measurable short-term benefit. They warned this may not apply to small or new brands.</p></details><details><summary>Can a competitor use my brand name as a keyword?</summary><p>Yes. Google's trademarks policy does not restrict trademarks used as keywords, though it can restrict them in ad text after the owner complains. LINEヤフー広告's trademark restriction covers search ad text and states that keywords are outside it. Legal questions about infringement need a qualified lawyer.</p></details><details><summary>How do I stop Performance Max from taking my brand traffic?</summary><p>Add a brand exclusion using a brand list. In Performance Max it covers Search, Shopping and YouTube search inventory, with an option to still allow Shopping ads on searches that mention excluded brands. Then run brand searches through a separate Search campaign so each can be judged on its own.</p></details><details><summary>Where are brand settings for Search campaigns now?</summary><p>Google says brand settings for Search campaigns move into the AI Max settings panel from 27 May 2025. Existing settings keep working outside AI Max, but adding a new brand list requires turning AI Max on. Brand inclusions can be set at campaign or ad group level, exclusions at campaign level.</p></details><details><summary>How should I measure a brand pause test?</summary><p>Compare total orders from all channels and total brand clicks, paid plus organic, between regions with and without ads. Paid CPA cannot measure the loss because it disappears in paused regions. Use the presence location option and avoid Golden Week, Obon and year-end at the start or end of the test.</p></details><details><summary>Do I need separate keywords for katakana and English brand spellings?</summary><p>Yes, in practice. Google's close variants include misspellings and different ways of writing a word, but its help page does not say katakana and Latin spellings of a brand are linked. Negative keywords do not match close variants, so list every spelling when excluding your brand from non-brand campaigns.</p></details><details><summary>Should affiliates be allowed to bid on my brand?</summary><p>Affiliate programmes commonly forbid it, because affiliate ads on your name mostly intercept people already looking for you and then earn commission on them. State the rule and the covered spellings in your programme terms and check search results. LY's search ad page also notes that affiliate sites cannot place ads.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>Incremental Clicks Impact of Search Advertising (David Chan, Yuan Yuan, Jim Koehler, Deepak Kumar, 2011), Google Research. <a href="https://research.google/pubs/incremental-clicks-impact-of-search-advertising/" rel="noopener">https://research.google/pubs/incremental-clicks-impact-of-search-advertising/</a> (checked 31 December 2026)</li><li>Studies Show Search Ads Drive 89% Incremental Traffic (21 July 2011), Google Research blog. <a href="https://research.google/blog/studies-show-search-ads-drive-89-incremental-traffic/" rel="noopener">https://research.google/blog/studies-show-search-ads-drive-89-incremental-traffic/</a> (checked 31 December 2026)</li><li>Search Ads Pause Studies Update (12 March 2012), Google Research blog. <a href="https://research.google/blog/search-ads-pause-studies-update/" rel="noopener">https://research.google/blog/search-ads-pause-studies-update/</a> (checked 31 December 2026)</li><li>Impact of Ranking of Organic Search Results on the Incrementality of Search Ads (Chan, Kumar, Ma, Koehler, 2012), Google Research. <a href="https://research.google/pubs/impact-of-ranking-of-organic-search-results-on-the-incrementality-of-search-ads/" rel="noopener">https://research.google/pubs/impact-of-ranking-of-organic-search-results-on-the-incrementality-of-search-ads/</a> (checked 31 December 2026)</li><li>Impact of Ranking of Organic Search Results on the Incrementality of Search Ads, full paper dated 19 March 2012 (PDF), Google, via Think with Google. <a href="https://www.thinkwithgoogle.com/_qs/documents/678/impact-of-ranking-of-organic-search-results-on-the-incrementality-of-search-ad_mIAayTX.pdf" rel="noopener">https://www.thinkwithgoogle.com/_qs/documents/678/impact-of-ranking-of-organic-search-results-on-the-incrementality-of-search-ad_mIAayTX.pdf</a> (checked 31 December 2026)</li><li>Consumer Heterogeneity and Paid Search Effectiveness: A Large-Scale Field Experiment, Econometrica 83, pp. 155-174 (2015), Thomas Blake, Chris Nosko, Steven Tadelis; Econometric Society (record on RePEc). <a href="https://econpapers.repec.org/RePEc:wly:emetrp:v:83:y:2015:i::p:155-174" rel="noopener">https://econpapers.repec.org/RePEc:wly:emetrp:v:83:y:2015:i::p:155-174</a> (checked 31 December 2026)</li><li>Consumer Heterogeneity and Paid Search Effectiveness, authors&#x27; manuscript dated 12 August 2014, forthcoming in Econometrica (PDF), Steven Tadelis, UC Berkeley Haas. <a href="https://faculty.haas.berkeley.edu/stadelis/BNT_ECMA_rev.pdf" rel="noopener">https://faculty.haas.berkeley.edu/stadelis/BNT_ECMA_rev.pdf</a> (checked 31 December 2026)</li><li>Trademarks policy (keywords not restricted; ad text may be restricted after a complaint), Google Advertising Policies Help. <a href="https://support.google.com/adspolicy/answer/6118?hl=en" rel="noopener">https://support.google.com/adspolicy/answer/6118?hl=en</a> (checked 31 December 2026)</li><li>商標 (Japanese version of the trademarks policy), Google 広告ポリシー ヘルプ. <a href="https://support.google.com/adspolicy/answer/6118?hl=ja" rel="noopener">https://support.google.com/adspolicy/answer/6118?hl=ja</a> (checked 31 December 2026)</li><li>Trademarks: country requirements (2009, 2010 and 23 April 2013 changes), Google Advertising Policies Help. <a href="https://support.google.com/adspolicy/answer/3041059?hl=en" rel="noopener">https://support.google.com/adspolicy/answer/3041059?hl=en</a> (checked 31 December 2026)</li><li>登録商標について (trademark complaints for LINEヤフー広告), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/terms-and-policies/yahoo/trademarks" rel="noopener">https://www.lycbiz.com/jp/terms-and-policies/yahoo/trademarks</a> (checked 31 December 2026)</li><li>検索広告における商標使用制限について (restriction covers ad text, not keywords), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/terms-and-policies/yahoo/tmrestriction" rel="noopener">https://www.lycbiz.com/jp/terms-and-policies/yahoo/tmrestriction</a> (checked 31 December 2026)</li><li>検索広告: where ads appear and who may advertise (affiliate sites not accepted), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/service/yahoo-ads/search_results" rel="noopener">https://www.lycbiz.com/jp/service/yahoo-ads/search_results</a> (checked 31 December 2026)</li><li>広告掲載基準の概要 (superlatives and comparisons need objective evidence; total-price display), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/guideline/about_guideline/" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/guideline/about_guideline/</a> (checked 31 December 2026)</li><li>About brand settings for Search and Performance Max, Google Ads Help. <a href="https://support.google.com/google-ads/answer/13721847?hl=en" rel="noopener">https://support.google.com/google-ads/answer/13721847?hl=en</a> (checked 31 December 2026)</li><li>Apply brand exclusions to Performance Max or Search campaigns, Google Ads Help. <a href="https://support.google.com/google-ads/answer/14505308?hl=en" rel="noopener">https://support.google.com/google-ads/answer/14505308?hl=en</a> (checked 31 December 2026)</li><li>Apply brand inclusions to Search campaigns, Google Ads Help. <a href="https://support.google.com/google-ads/answer/14453047?hl=en" rel="noopener">https://support.google.com/google-ads/answer/14453047?hl=en</a> (checked 31 December 2026)</li><li>Optimize Google Ads with AI Max for Search campaigns, Google Ads Help. <a href="https://support.google.com/google-ads/answer/15910187" rel="noopener">https://support.google.com/google-ads/answer/15910187</a> (checked 31 December 2026)</li><li>About Ad Rank, Google Ads Help. <a href="https://support.google.com/google-ads/answer/1752122?hl=en" rel="noopener">https://support.google.com/google-ads/answer/1752122?hl=en</a> (checked 31 December 2026)</li><li>Actual cost-per-click (CPC): definition, Google Ads Help. <a href="https://support.google.com/google-ads/answer/6297?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6297?hl=en</a> (checked 31 December 2026)</li><li>About sitelink assets (12 characters in double-width languages), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2375416?hl=en-AU" rel="noopener">https://support.google.com/google-ads/answer/2375416?hl=en-AU</a> (checked 31 December 2026)</li><li>About the auction insights report, Google Ads Help. <a href="https://support.google.com/google-ads/answer/2579754?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2579754?hl=en</a> (checked 31 December 2026)</li><li>About measuring paid and organic search results (paid and organic report), Google Ads Help. <a href="https://support.google.com/google-ads/answer/3097241?hl=en" rel="noopener">https://support.google.com/google-ads/answer/3097241?hl=en</a> (checked 31 December 2026)</li><li>Performance report: anonymized queries, Search Console Help. <a href="https://support.google.com/webmasters/answer/17011259?hl=en" rel="noopener">https://support.google.com/webmasters/answer/17011259?hl=en</a> (checked 31 December 2026)</li><li>類似パターンについて (Japanese examples: 振り込み / 振込), Google 広告 ヘルプ. <a href="https://support.google.com/google-ads/answer/9342105?hl=ja" rel="noopener">https://support.google.com/google-ads/answer/9342105?hl=ja</a> (checked 31 December 2026)</li><li>About negative keywords (they do not match close variants), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2453972?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2453972?hl=en</a> (checked 31 December 2026)</li><li>広告の対象地域を設定する (location targeting, presence and interest options), Google 広告 ヘルプ. <a href="https://support.google.com/google-ads/answer/1722043?hl=ja" rel="noopener">https://support.google.com/google-ads/answer/1722043?hl=ja</a> (checked 31 December 2026)</li><li>【検索広告】地域ターゲティングにおける半径指定機能の追加 (21 August 2025, radius from 3 September 2025), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/yahoo-ads/20250821/" rel="noopener">https://www.lycbiz.com/jp/news/yahoo-ads/20250821/</a> (checked 31 December 2026)</li><li>国民の祝日について (2027 holiday list), Cabinet Office (内閣府). <a href="https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html" rel="noopener">https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html</a> (checked 31 December 2026)</li><li>GoTo.com, Inc. Form 10-K for fiscal 1999 (service officially launched 1 June 1998), US Securities and Exchange Commission (EDGAR). <a href="https://www.sec.gov/Archives/edgar/data/0001060439/000095014800000415/0000950148-00-000415.txt" rel="noopener">https://www.sec.gov/Archives/edgar/data/0001060439/000095014800000415/0000950148-00-000415.txt</a> (checked 31 December 2026)</li><li>Overture Services, Inc. Form 10-K for fiscal 2002 (name change 2001; Japan service December 2002), US Securities and Exchange Commission (EDGAR). <a href="https://www.sec.gov/Archives/edgar/data/0001060439/000095014803000429/v88074e10vk.htm" rel="noopener">https://www.sec.gov/Archives/edgar/data/0001060439/000095014803000429/v88074e10vk.htm</a> (checked 31 December 2026)</li><li>Happy 15th birthday, AdWords (28 October 2015), Inside AdWords, Google. <a href="https://adwords.googleblog.com/2015/10/happy-15th-birthday-adwords.html" rel="noopener">https://adwords.googleblog.com/2015/10/happy-15th-birthday-adwords.html</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN press release on adopting Google search and search-ad technology, 27 July 2010 (PDF), LY Corporation (archive of Yahoo Japan Corporation). <a href="https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf" rel="noopener">https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf</a> (checked 31 December 2026)</li><li>LINEヤフー広告 統合のお知らせ (Yahoo!広告 検索広告 renamed LINEヤフー広告 検索広告, released 1 April 2026), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/20260218/" rel="noopener">https://www.lycbiz.com/jp/news/20260218/</a> (checked 31 December 2026)</li></ol>
+<p class="note">Official sources are Google Ads and Google advertising policy help pages, LINEヤフー for Business pages, the Cabinet Office holiday list and US SEC filings. The Google pause studies are company research by Google staff; the eBay study is a peer-reviewed academic paper, with figures taken from the authors' accepted manuscript. Neither study covers Japan. The Nordlicht figures are invented for illustration. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/free-tools/marketing-incrementality/"><b>Free incrementality calculator</b><span>Check how many sales an ad really added compared with a holdout.</span></a><a href="/paid-search-japan/japanese-keyword-research-ppc/"><b>Japanese keyword research for search ads</b><span>Kana, kanji and romaji spellings, close variants and negatives.</span></a><a href="/marketing-costs-japan/ai-max-performance-max-ai-mode-japan/"><b>AI Max, Performance Max and ads in AI Mode</b><span>What the automated campaign types change, and the controls to ask about.</span></a><a href="/paid-search-japan/ppc-agency-report/"><b>Reading a paid search agency report in Japan</b><span>Which numbers matter, what the terms mean and the questions to ask.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/paid-search-japan/">Hub: paid search in Japan</a></li><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 検索広告</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted spend</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li></ul></nav>
+</main>
+<footer class="site"><div>
+<p><a href="/">shashikant.jp</a> · <a href="/paid-search-japan/">Paid search in Japan</a> · <a href="/japan-ecommerce/">Japan E-commerce</a> · <a href="/marketing-costs-japan/">Advertising in Japan</a> · <a href="/marketing-intelligence/">Marketing Intelligence</a></p>
+<p><a href="/about.html">About shashikant.jp</a> · <a href="/privacy.html">Privacy</a></p>
+<p>Educational content. Not legal or tax advice and not an offer of services.</p>
+</div></footer>
+</body>
+</html>
