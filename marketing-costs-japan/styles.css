@@ -16,8 +16,8 @@ p,li{max-width:42rem}
 .price{font-weight:700;color:var(--gold);background:var(--tintgold);padding:0 .35rem;border-radius:4px;white-space:nowrap}
 a{color:var(--accent);text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
-nav{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.25rem;margin:1.5rem 0;font-size:.95rem}
-nav ol{margin:.5rem 0 0;padding-left:1.2rem;columns:2}
+nav:not([class^="sk-"]){background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.25rem;margin:1.5rem 0;font-size:.95rem}
+nav:not([class^="sk-"]) ol{margin:.5rem 0 0;padding-left:1.2rem;columns:2}
 nav.crumb{background:none;border:0;padding:0;margin:0 0 .75rem;font-size:.9rem}
 nav.crumb a+a::before{content:" › ";color:var(--muted);margin:0 .15em;pointer-events:none}
 .tw{overflow-x:auto;margin:1.5rem 0;border:1px solid var(--line);border-radius:12px;background:var(--card);-webkit-overflow-scrolling:touch}
@@ -38,7 +38,7 @@ ul.rel a{display:block;background:var(--card);border:1px solid var(--line);borde
 ul.rel a:hover{transform:translateY(-2px);border-color:var(--accent)}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}ul.rel a{transition:none}}
-@media (max-width:34rem){nav ol{columns:1}h1{font-size:2rem}body{font-size:17px}h2{font-size:1.4rem}}
+@media (max-width:34rem){nav:not([class^="sk-"]) ol{columns:1}h1{font-size:2rem}body{font-size:17px}h2{font-size:1.4rem}}
 @media print{body{background:#fff;color:#000;font-size:12pt;border:0}.skip-link,nav.crumb{display:none}a[href]::after{content:" (" attr(href) ")";font-size:.8em;color:#555}a[href^="./"]::after,a[href^="../"]::after,a[href^="#"]::after{content:none}h2{page-break-after:avoid}table{min-width:0}.tw{overflow:visible}th{background:#ddd;color:#000}}
 
 header.site{position:sticky;top:0;z-index:50;background:var(--card);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1rem;padding:.55rem 1rem}
