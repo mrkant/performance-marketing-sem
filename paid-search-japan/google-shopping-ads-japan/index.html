@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Shopping ads and Merchant Center in Japan | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="How Google Shopping ads work for stores in Japan: Merchant Center setup, tax-inclusive yen prices, JAN codes, Japanese titles, free listings and campaigns.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/paid-search-japan/google-shopping-ads-japan/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Google Shopping ads and Merchant Center in Japan | shashikant.jp">
+<meta property="og:description" content="How Google Shopping ads work for stores in Japan: Merchant Center setup, tax-inclusive yen prices, JAN codes, Japanese titles, free listings and campaigns.">
+<meta property="og:url" content="https://shashikant.jp/paid-search-japan/google-shopping-ads-japan/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/paid-search-japan/og-paid-search-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Paid search in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/paid-search-japan/og-paid-search-japan.png">
+<meta name="twitter:title" content="Google Shopping ads and Merchant Center in Japan | shashikant.jp">
+<meta name="twitter:description" content="How Google Shopping ads work for stores in Japan: Merchant Center setup, tax-inclusive yen prices, JAN codes, Japanese titles, free listings and campaigns.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/paid-search-japan/google-shopping-ads-japan/#webpage",
+   "url": "https://shashikant.jp/paid-search-japan/google-shopping-ads-japan/",
+   "name": "Google Shopping ads and Merchant Center in Japan | shashikant.jp",
+   "description": "How Google Shopping ads work for stores in Japan: Merchant Center setup, tax-inclusive yen prices, JAN codes, Japanese titles, free listings and campaigns.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/paid-search-japan/google-shopping-ads-japan/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/paid-search-japan/google-shopping-ads-japan/#article",
+   "headline": "Google Shopping ads and Merchant Center in Japan",
+   "description": "How Google Shopping ads work for stores in Japan: Merchant Center setup, tax-inclusive yen prices, JAN codes, Japanese titles, free listings and campaigns.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/paid-search-japan/og-paid-search-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/paid-search-japan/google-shopping-ads-japan/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/paid-search-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Google Shopping ads"
+    },
+    {
+     "@type": "Thing",
+     "name": "Google Merchant Center"
+    },
+    {
+     "@type": "Thing",
+     "name": "Product feed"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "Google Shopping ads Japan, Googleショッピング広告, Merchant Center 設定 方法, 商品フィード 最適化, Google 無料リスティング",
+   "citation": [
+    "https://support.google.com/google-ads/answer/2454022?hl=en",
+    "https://support.google.com/merchants/answer/7052112?hl=en",
+    "https://support.google.com/merchants/answer/7052209?hl=en",
+    "https://support.google.com/merchants/answer/160637",
+    "https://support.google.com/merchants/answer/17252069",
+    "https://support.google.com/merchants/answer/15285007?hl=en-GB",
+    "https://support.google.com/merchants/answer/14286818?hl=en",
+    "https://support.google.com/merchants/answer/11586344?hl=en",
+    "https://support.google.com/merchants/answer/6324484?hl=en",
+    "https://support.google.com/merchants/answer/14011730?hl=en",
+    "https://support.google.com/merchants/answer/12472091?hl=en",
+    "https://support.google.com/merchants/answer/11586438?hl=en",
+    "https://support.google.com/merchants/answer/15624855?hl=en",
+    "https://support.google.com/merchants/answer/6324415?hl=en",
+    "https://support.google.com/merchants/answer/6324468?hl=en",
+    "https://support.google.com/merchants/answer/6324350?hl=en",
+    "https://support.google.com/merchants/answer/6324461?hl=en",
+    "https://support.google.com/merchants/answer/6324471?hl=en",
+    "https://support.google.com/merchants/answer/6150127?hl=en",
+    "https://support.google.com/merchants/answer/13889434?hl=en-AU",
+    "https://support.google.com/merchants/answer/14732762",
+    "https://support.google.com/merchants/answer/3057972?hl=en-ZA",
+    "https://support.google.com/merchants/answer/14549080?hl=en",
+    "https://support.google.com/google-ads/answer/6275296?hl=en",
+    "https://support.google.com/google-ads/answer/13810170?hl=en-GB",
+    "https://support.google.com/google-ads/answer/13825980?hl=en",
+    "https://support.google.com/google-ads/answer/6275317?hl=en",
+    "https://support.google.com/google-ads/answer/6309035",
+    "https://support.google.com/google-ads/answer/11576060",
+    "https://blog.google/products/ads-commerce/upgrade-to-performance-max/",
+    "https://blog.google/products/shopping/its-now-free-to-sell-on-google",
+    "https://commerce.googleblog.com/2012/05/building-better-shopping-experience.html",
+    "https://commerce.googleblog.com/2012/11/google-shopping-goes-global.html",
+    "https://developers.google.com/search/blog/2010/10/google-merchant-center?hl=ja",
+    "https://developers.google.com/shopping-content/guides/sunset",
+    "https://support.google.com/google-ads/answer/2375370?hl=ja",
+    "https://www.gs1jp.org/code/jan/about_jan.html",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm",
+    "https://www.nta.go.jp/publication/pamph/shohi/r03kaisei.pdf",
+    "https://www.no-trouble.caa.go.jp/what/mailorder/advertising.html",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/double_price/",
+    "https://www.lycbiz.com/jp/news/yahoo-ads/20231204",
+    "https://www.lycbiz.com/jp/column/ly-ads/searchads/shopping/service-information/shopping-search-ads/?list=27101",
+    "https://www.lycbiz.com/jp/news/ly-ads/20261007/"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/paid-search-japan/google-shopping-ads-japan/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Paid search in Japan",
+     "item": "https://shashikant.jp/paid-search-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Google Shopping ads",
+     "item": "https://shashikant.jp/paid-search-japan/google-shopping-ads-japan/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/paid-search-japan/google-shopping-ads-japan/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How are Google Shopping ads different from text search ads?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Shopping ads are matched to searches from the product data you send to Merchant Center, not from keywords, and they show a product image, title, price and store name. Shopping campaigns charge per click. Your levers are data quality, product groups, bids and campaign settings rather than keyword lists and ad copy."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should prices in a Japanese product feed include consumption tax?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Google's tax page lists Japan among the countries where the feed price must include tax and match the landing page, and Japan's 総額表示 rule has required tax-inclusive prices for consumers since 1 April 2021. By contrast, Google asks for tax-exclusive feed prices in the United States and Canada."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use a JAN code as the GTIN?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Google accepts JAN as an 8 or 13-digit GTIN. Use the code the manufacturer assigned and never invent one. In Japan, GS1 Japan lends the company prefixes that JAN codes are built from. Items without a GTIN, such as many private-label products, can use brand and MPN instead."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is Merchant Center Next?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It was the name of the newer Merchant Center interface. Google said in August 2024 that all retailers would be upgraded to it by September, and in July 2026 said it would simply be called Google Merchant Center again. Guides that mention Merchant Center Next describe the interface stores use today."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why was my Merchant Center account suspended for misrepresentation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually because the site does not clearly show who the seller is, the full cost or the terms. Google suspends serious cases without warning and gives 7 or 28 days to fix most others. In Japan, a complete 特定商取引法に基づく表記 page matching Merchant Center's business information prevents many problems. This is not legal advice."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are free listings available in Japan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Google marks Japan as a country where the Shopping tab is available to users, and free listings can appear there and on other Google surfaces at no cost. Shipping settings are mandatory in Japan, and Google says free listing status does not guarantee that products are shown."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I use Standard Shopping or Performance Max?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Standard Shopping gives more control, manual or automated bids and clearer reporting. Performance Max reaches more Google channels with goal-based automation. When campaigns overlap, Google says the campaign with the highest Ad Rank serves. Google offers an experiment to test one against the other on your own data."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many conversions does Target ROAS need for Shopping?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google's help page says a Shopping campaign needs at least 15 conversions per Merchant Center ID in the last 30 days, with conversion tracking in place. Google suggests setting the first target from your average conversion value divided by cost over the last four weeks."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does LINEヤフー広告 have shopping ads?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. LY Corporation's 検索連動型ショッピング広告 began delivery gradually from 10 January 2024. The ads show product images, names and prices, are charged per click, and appear in places such as Yahoo! JAPAN search results. Advertisers need Yahoo! JAPAN 商品情報掲載 and a separate shopping account."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long can a Google Shopping product title be?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google allows 1 to 150 characters and says users usually notice only the first 70 or fewer, depending on screen size. Put the brand, product type and key specifications first, in the script Japanese shoppers search with, and leave out prices, shipping offers and other promotional text."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/paid-search-japan/google-shopping-ads-japan/#howto",
+   "name": "Set up Google Shopping ads for a store selling in Japan",
+   "description": "Prepare Merchant Center, the product feed and a first campaign for Japanese shoppers.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Enter business information",
+     "text": "Add the business name, registered address and customer service details, matching the legal notice on your site.",
+     "url": "https://shashikant.jp/paid-search-japan/google-shopping-ads-japan/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Verify and claim the website",
+     "text": "Prove you control the store with a tag, file, Tag Manager, Analytics or platform method, then claim the domain for your account.",
+     "url": "https://shashikant.jp/paid-search-japan/google-shopping-ads-japan/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Set shipping and returns",
+     "text": "Enter shipping costs in yen, which Google requires for Japan, and set your return policy to match the site.",
+     "url": "https://shashikant.jp/paid-search-japan/google-shopping-ads-japan/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Prepare tax-inclusive yen prices",
+     "text": "Send prices in JPY that include consumption tax and match the product pages.",
+     "url": "https://shashikant.jp/paid-search-japan/google-shopping-ads-japan/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Load and fix products",
+     "text": "Add a small set of products with correct titles, images and GTINs, fix the diagnostics, then load the rest.",
+     "url": "https://shashikant.jp/paid-search-japan/google-shopping-ads-japan/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Link Google Ads and launch",
+     "text": "Link the accounts, set up conversion tracking with order value, and start a Standard Shopping or Performance Max campaign.",
+     "url": "https://shashikant.jp/paid-search-japan/google-shopping-ads-japan/#step-6"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="topbar"><div class="topbar-in">
+<a class="brand" href="/paid-search-japan/">Paid search in Japan</a>
+<nav class="topnav" aria-label="Paid search in Japan menu"><a href="/paid-search-japan/">Start here</a><a href="/paid-search-japan/cpc-japan/">Click costs</a><a href="/paid-search-japan/google-ads-japan/">Google Ads</a><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告</a><a href="/paid-search-japan/japanese-keyword-research-ppc/">Keywords</a></nav>
+<a class="tools" href="/marketing-costs-japan/#tools">Free tools</a>
+</div></header>
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li aria-current="page">Google Shopping ads</li></ol></nav>
+<article>
+<h1>Google Shopping ads and Merchant Center in Japan</h1>
+<p class="standfirst">Shopping ads are built from your product data, not from keywords. This page explains what Merchant Center needs from a store selling in Japan, where Japanese rules change the work, and how to choose between Standard Shopping and Performance Max.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 25 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">Google Shopping ads show a product's photo, title, price and store name, and Google matches them to searches from the product data you send to Merchant Center, not from keywords. A store selling in Japan needs verified business details, shipping costs, yen prices that include consumption tax, correct JAN codes where products have them, and a site that clearly shows who the seller is. You pay per click.</p>
+<ul><li>Shopping ads use your Merchant Center <strong>product data, not keywords</strong>, and Shopping campaigns charge per click.</li><li>For Japan, Google says the feed price must <strong>include tax</strong>, which matches Japan's tax-inclusive display rule (総額表示) in force since <strong>1 April 2021</strong>.</li><li>Japan is on Google's list of countries where <strong>shipping costs are required</strong> for Shopping ads and free listings.</li><li>Google calls a JAN code a GTIN-13 and accepts it as an <strong>8 or 13-digit</strong> number. In Japan, GS1 Japan issues the company prefixes that JAN codes are built from.</li></ul>
+</section>
+
+<h2>What are Google Shopping ads, and how are they different from text search ads?</h2>
+<p>Google Shopping ads are product ads built from a store's product data rather than from keywords and ad text. Google's help page puts it simply: Shopping ads use your existing Merchant Center product data, not keywords, to decide how and where to show. Each ad carries a product photo, a title, a price, the store name and sometimes more, so the shopper sees the item before clicking. In Japan you will hear them called Googleショッピング広告, and older Japanese articles sometimes use the earlier English name, Product Listing Ads (PLA).</p>
+<p>The practical difference from a text search ad is where your control sits. With text ads you choose keywords, write headlines and decide what each search should trigger. With Shopping ads you supply facts about each product, and Google decides which searches those facts fit. Your levers are the quality of the data, the way you group products, your bids and the campaign settings.</p>
+<div class="tablewrap"><table>
+<caption>Shopping ads and text search ads compared</caption>
+<thead><tr><th scope="col">Feature</th><th scope="col">Text search ads</th><th scope="col">Shopping ads</th></tr></thead>
+<tbody>
+<tr><td>What triggers the ad</td><td>Keywords you choose, with match types</td><td>Product data in Merchant Center (titles, descriptions, categories, identifiers)</td></tr>
+<tr><td>What the ad shows</td><td>Headlines, descriptions and assets you write</td><td>Product image, title, price, store name and other details from the data</td></tr>
+<tr><td>Main account needed</td><td>Google Ads</td><td>Google Ads linked to Google Merchant Center</td></tr>
+<tr><td>How Shopping campaigns charge</td><td>Per click</td><td>Per click, when someone clicks through to your landing page or a Google-hosted local inventory page</td></tr>
+<tr><td>Where the work goes</td><td>Keyword lists, negative keywords, ad copy</td><td>Product data quality, product groups, bids, negative keywords</td></tr>
+</tbody></table></div>
+<p>Google's help page says Shopping campaigns can appear on the Shopping tab, on Google Search next to results, on Google Images and, if you opt in, on search partner sites. Performance Max campaigns can show Shopping ads across a wider set of Google channels. Because the price is shown in the ad, a shopper who clicks has already seen what the item costs, which is one reason product ads suit stores with clear, competitive prices. The wider picture of how search ads work in Japan is in our <a href="/paid-search-japan/">paid search guide</a>, and account-level matters such as billing are covered in <a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a>.</p>
+
+<h2>How did Google Shopping develop, in Japan and abroad?</h2>
+<p>Google Shopping began as a free product search service and moved to a paid model in 2012 and 2013. The dates below come only from Google's own blogs and help pages.</p>
+<ul>
+<li><strong>October 2010, Japan.</strong> Google's Japanese webmaster blog published a post titled 「Google Merchant Center がオープンしました」, announcing that Merchant Center was open.</li>
+<li><strong>31 May 2012, United States.</strong> Google announced that Google Product Search in the US would move to a commercial model, renamed Google Shopping, with ranking based on relevance and bid price in the way Product Listing Ads already worked. The transition was due to finish that autumn.</li>
+<li><strong>15 November 2012, Japan and nine other countries.</strong> Google said the same commercial model would come to the United Kingdom, Germany, France, Japan, Italy, Spain, the Netherlands, Brazil, Australia and Switzerland. The first major change was set for 13 February 2013, with the full transition expected by the end of the second quarter of 2013.</li>
+<li><strong>21 April 2020, United States.</strong> Google announced free listings: Shopping tab results would consist primarily of free listings, starting in the US before the end of that April, with a stated aim to expand globally before the end of the year.</li>
+<li><strong>27 January 2022.</strong> Google announced that Smart Shopping campaigns would be upgraded to Performance Max, with a one-click upgrade tool from April and automatic upgrades from July through September. Google's help page on the upgrade says it would be finished by the end of September.</li>
+<li><strong>August 2024.</strong> Google said all retailers would be upgraded to the new Merchant Center interface, then called Merchant Center Next, by September.</li>
+<li><strong>July 2026.</strong> Google said Merchant Center Next would simply be called Google Merchant Center again.</li>
+<li><strong>18 August 2026.</strong> Google sunset the Content API for Shopping. Developers must use the Merchant API instead.</li>
+</ul>
+<p>The pattern is the same in Japan and abroad: the paid model arrived in Japan a few months after the US, and the later changes (free listings, Performance Max, the new Merchant Center) were global product changes rather than Japanese ones. What differs in Japan is the setting around the ads, which the rest of this page covers: tax-inclusive prices, Japanese product codes, Japanese consumer law, a second search engine with its own shopping format, and large marketplaces with their own search.</p>
+
+<h2>What is Merchant Center, and what is it called now?</h2>
+<p>Google Merchant Center is the free tool where a store registers its business, its website and its product data so that Google can show the products in ads and free listings. Since July 2026 Google uses the plain name Google Merchant Center again for the interface it had called Merchant Center Next. If a guide or agency talks about "Merchant Center Next", it is describing the same product you will see today, and older guides that show the "classic" interface describe screens that most stores no longer have.</p>
+<p>Merchant Center now calls the ways product data comes in "data sources"; its help page title notes they were previously known as feeds. Google lists six ways to add products: automatically from your online store (using schema.org markup on your pages), by connecting an e-commerce platform, from a file that you upload once or host at a web address Google fetches every 24 hours, from a Google Sheets template that syncs every 24 hours, through the Merchant API, and one by one in the product editor, which Google says is available only to accounts that already have offers. Japanese marketers still say 商品フィード (product feed), and this page uses "feed" and "data source" for the same thing.</p>
+
+<h2>How do you set up Merchant Center for a store selling in Japan?</h2>
+<p>Set up the business, the website, shipping, returns and prices before you load products. Each step below is required or strongly advised by Google's own help pages, and each has a Japanese detail worth knowing.</p>
+<ol class="steps">
+<li id="step-1"><strong>Enter business information.</strong> Google asks for a business name, the registered address and customer service details (a website address showing your contact details, an email on your own domain and a business phone number). Google says it requires "basic and verifiable information" and that missing or wrong details can lead to warnings, disapprovals or suspension. Use the same company name and address that appear on your site's legal notice.</li>
+<li id="step-2"><strong>Verify and claim the website.</strong> Verifying proves you can edit the store; claiming reserves the address for your Merchant Center account. Google offers email verification, an HTML tag or file, Google Tag Manager, Google Analytics and platform-based methods, and may verify automatically through Search Console. Google notes that a single URL can only be claimed by one account, which matters if an agency or a marketplace partner has claimed your domain in its own account.</li>
+<li id="step-3"><strong>Set shipping.</strong> Japan is on Google's list of countries where shipping costs are required for Shopping ads and free listings. Google advises using the account shipping settings first and the shipping attribute only for per-product exceptions. Enter costs in yen and delivery times you can actually meet.</li>
+<li id="step-4"><strong>Set a return policy.</strong> Google's help page presents the return policy as information you may choose to provide, with fields for the policy address, the return window in days, restocking fees and refund time, and it asks stores to show clear return information on the website. Its free listings page lists return policy information among what to add. Under Japanese law, return terms (返品特約) are also one of the items a mail-order seller must show in its advertising, as explained below.</li>
+<li id="step-5"><strong>Prepare prices in yen including tax.</strong> Google's tax page lists Japan among the countries where the product price must include VAT or GST and must match the landing page. Japan's supported currency in Merchant Center is JPY.</li>
+<li id="step-6"><strong>Add products and fix issues.</strong> Load a small set first, read the diagnostics, fix the errors, then load the rest. A feed with a few hundred clean products teaches you more than one with ten thousand disapprovals.</li>
+<li id="step-7"><strong>Link Google Ads and create the campaign.</strong> Shopping and Performance Max campaigns read products from the linked Merchant Center account. Start with conversion tracking in place, because value-based bidding needs it.</li>
+</ol>
+
+<h2>What product data does Google require?</h2>
+<p>Every product needs a small set of required attributes, plus identifiers that depend on the product. The table summarises Google's product data specification as it read on 31 December 2026.</p>
+<div class="tablewrap"><table>
+<caption>Main product attributes and Google's rules</caption>
+<thead><tr><th scope="col">Attribute</th><th scope="col">Required?</th><th scope="col">Google's main rules</th></tr></thead>
+<tbody>
+<tr><td>id</td><td>Yes</td><td>Up to 50 characters; unique per product, ideally the SKU; keep it the same when you update.</td></tr>
+<tr><td>title</td><td>Yes</td><td>Up to 150 characters; must match the landing page; no promotional text or capitals for emphasis.</td></tr>
+<tr><td>description</td><td>Yes</td><td>Up to 5,000 characters; describe only the product.</td></tr>
+<tr><td>link</td><td>Yes</td><td>The product page on your verified domain, starting with http or https.</td></tr>
+<tr><td>image_link</td><td>Yes</td><td>The main image, crawlable by Google. From 31 January 2027 images must be at least 500 x 500 pixels.</td></tr>
+<tr><td>availability</td><td>Yes</td><td>in_stock, out_of_stock, preorder or backorder.</td></tr>
+<tr><td>price</td><td>Yes</td><td>A number with an ISO 4217 currency code, for example JPY; for Japan, including tax.</td></tr>
+<tr><td>gtin</td><td>When the product has one</td><td>The manufacturer's barcode number; must pass the GS1 check digit; never invented.</td></tr>
+<tr><td>brand</td><td>For most new products</td><td>Up to 70 characters; leave empty for unbranded items rather than writing "N/A" or "Generic".</td></tr>
+<tr><td>mpn</td><td>Only without a GTIN</td><td>The manufacturer part number, up to 70 characters.</td></tr>
+<tr><td>condition</td><td>For used or refurbished items</td><td>new, refurbished or used.</td></tr>
+</tbody></table></div>
+<p>Clothing has extra required attributes. Google's specification lists age group, gender, colour and size for apparel, and variants such as sizes need an item group ID so Google can treat them as one product family.</p>
+
+<h2>How do JAN codes work as GTINs?</h2>
+<p>A JAN code is the Japanese name for a GTIN, the global product barcode number. GS1 Japan (一般財団法人流通システム開発センター) explains that GTINs are also called JAN codes (Japanese Article Number) within Japan, and that it lends GS1 company prefixes that start with 45 or 49 and are 9, 10 or 7 digits long. A standard 13-digit JAN is made of the company prefix, an item reference and one check digit; GS1 Japan also describes an 8-digit short type. A brand registers with GS1 Japan for a company prefix and then numbers its own products.</p>
+<p>Google's GTIN page accepts "JAN (in Japan / GTIN-13)" as an 8 or 13-digit number and adds rules that catch many stores out:</p>
+<ul>
+<li>Use the GTIN the manufacturer assigned. Google says not to guess or make one up, and that if you are unsure, you should not submit one.</li>
+<li>Each variant, such as each colour or size, needs its own GTIN.</li>
+<li>Restricted prefixes (02, 04 or 2) and coupon prefixes (05, 98 or 99) are not accepted. Codes that a shop prints for its own internal use are not manufacturer GTINs.</li>
+<li>Products that have a GTIN cannot be submitted without it, and Google says products with missing or incorrect GTINs may have limited visibility.</li>
+<li>Private-label and store-brand items often have no GTIN. Submit brand and MPN instead; Google's specification says the identifier_exists attribute should be set to no only when a product really lacks the identifiers it would need.</li>
+</ul>
+<p>For a foreign brand selling into Japan, the barcode on the box is usually an EAN-13 or UPC already, and both are GTINs that Google accepts. You do not need a new Japanese code just to run Shopping ads, but Japanese retail partners may ask about JAN registration for their own systems, which is a separate question.</p>
+
+<h2>How should prices and consumption tax appear in a Japanese feed?</h2>
+<p>Prices in a Japanese feed must include consumption tax and must match what the landing page shows. Google's tax page tells advertisers in the United States and Canada to exclude tax from the feed price, and tells advertisers in a long list of other countries, Japan among them, to include VAT or GST. Japanese law points the same way. The National Tax Agency's guidance on 総額表示 (total price display) says a business that shows prices to consumers in advance must show the tax-inclusive price, and gives examples such as "11,000円（税込）" or "11,000円（税抜価格10,000円、消費税額等1,000円）" at the 10% standard rate. The agency's April 2021 notice says tax-inclusive display has been required since 1 April 2021, when a temporary exemption that had run since 1 October 2013 ended.</p>
+<p>Three practical points follow.</p>
+<ul>
+<li><strong>Pick one price and use it everywhere.</strong> If the product page shows 11,000円（税込）, the feed should say 11000 JPY. A feed that sends the pre-tax 10,000 yen while the page shows 11,000 yen breaks Google's rule that the feed price must match the landing page.</li>
+<li><strong>Send the price the customer pays.</strong> Whatever consumption tax rate applies to an item, the feed price is the tax-inclusive amount shown on the product page, not a pre-tax list price from your accounting system.</li>
+<li><strong>Show sale prices honestly.</strong> Google's sale_price attribute expects you to keep the full price in the price attribute, show both prices on the landing page and charge only the sale price at checkout. In Japan, comparison prices are regulated under 景品表示法 (the Act against Unjustifiable Premiums and Misleading Representations). The Consumer Affairs Agency says that using a price at which the same product was sold "over a recent, substantial period" (最近相当期間にわたって販売されていた価格) as the comparison is not likely to be misleading, while comparisons with a different product or with vague or inaccurate reference prices may be.</li>
+</ul>
+<p>Do not confuse the tax in the feed with the tax on your advertising bill. Google adds 10% Japanese consumption tax to Google Ads charges for accounts with a Japanese address, as the Google Ads in Japan page explains. That is a cost of buying the ads; the feed price is what your customer pays for the product.</p>
+
+<h2>How do you write Japanese product titles and descriptions?</h2>
+<p>Put the words a shopper would search for in the first part of the title, in the script they would use. Google allows titles of 1 to 150 characters, says users will usually notice only the first 70 or fewer depending on screen size, and advises putting the most important details first and using the space available. Titles must not carry promotional text such as prices, sale dates, shipping, delivery dates or your company name. Descriptions can run to 5,000 characters, and Google suggests putting the key details in the first 160 to 500 characters.</p>
+<p>Japanese adds decisions that English titles do not have.</p>
+<ul>
+<li><strong>Script choice.</strong> The same product may be searched in kanji, hiragana, katakana or English. A stainless frying pan may be searched as フライパン, and a foreign brand name may be searched in katakana as well as in Latin letters. Put the most common form first and the other form later if it reads naturally. Japanese keyword research, covered elsewhere in this hub, shows which spellings people actually use.</li>
+<li><strong>Specifications buyers filter on.</strong> Size in centimetres, capacity in litres, compatibility (for example IH対応 for induction hobs) and material are the details Japanese product pages put up front.</li>
+<li><strong>Consistency with the page.</strong> Google requires the title to describe the product on the landing page. A feed title that is far richer than the page title can look inconsistent, so update both.</li>
+<li><strong>No decorative symbols.</strong> Google does not allow gimmicky characters or capitals for emphasis. Brackets such as 【】 used for promotional slogans (送料無料, ポイント10倍) belong in your store, not in the feed title.</li>
+</ul>
+<div class="card"><h3>A worked title (illustrative)</h3>
+<p>Suppose a kitchenware brand sells a 20 cm stainless steel pot. A weak title would be "New Arrival! Stylish Pot - Free Shipping". A stronger Japanese title, built from the facts a shopper compares, might read: 「[ブランド名] 両手鍋 20cm ステンレス IH対応 2.5L 蓋付き」. It starts with the brand and the product type, then size, material, hob compatibility, capacity and what is included, and it carries no promotional text. The brand name, sizes and capacity here are invented for the example.</p></div>
+<p>Images need the same discipline. Google's image rules reject promotional overlays, prices, watermarks, added logos and placeholders such as "no image available", and from 31 January 2027 every image must be at least 500 x 500 pixels; Google recommends 1500 x 1500 pixels or more. If your current images were made for a store page with text banners, prepare clean versions for the feed.</p>
+
+<h2>Why do Merchant Center accounts get suspended for misrepresentation, and what does a Japanese store need on its site?</h2>
+<p>Most suspensions come from a site that does not clearly show who the seller is, what the full cost is and what the terms are. Google's misrepresentation policy bans hiding or misrepresenting business details, using a false or virtual address, failing to show the full cost including taxes, fees and shipping, and hiding delivery times or refund restrictions before purchase. For the most serious cases, Google says accounts will be suspended on detection without warning. For most other issues it sends a warning and gives 7 or 28 calendar days to fix them, and account reviews typically take 7 business days.</p>
+<p>Google's minimum for contact information is low: its help page asks you to show at least one of a business address, phone number, email, contact form or social media business profile on the store. Japanese law asks for more. The Consumer Affairs Agency's guide to 特定商取引法 (the Act on Specified Commercial Transactions) lists what mail-order advertising must show, including:</p>
+<ul class="check">
+<li>the selling price and the shipping cost</li>
+<li>any other amounts the buyer must pay, such as installation or cash-on-delivery fees</li>
+<li>when and how payment is made, and when the goods are delivered</li>
+<li>how an order can be withdrawn or cancelled, including any special return terms (返品特約)</li>
+<li>the seller's responsibility if goods do not conform to the contract, where the seller has terms on it</li>
+<li>the business name, address and telephone number, and for a company advertising online, the name of the representative or the person responsible for mail-order business</li>
+</ul>
+<p>Japanese stores usually collect these on one page titled 特定商取引法に基づく表記, linked from every page footer. Keeping that page complete, and making sure the names and addresses on it match Merchant Center's business information, removes the most common reasons for a misrepresentation review. This is general information, not legal advice; check the agency's guide or a lawyer for your case, and see our <a href="/japan-ecommerce/ecommerce-law-japan/">e-commerce compliance overview</a>.</p>
+
+<h2>What are free listings, and do they work in Japan?</h2>
+<p>Free listings let products appear on Google at no cost, alongside any paid ads. Google's help page lists places where they can appear, including the Shopping tab, rich results in Search, Google Images, Google Lens and other Google surfaces, and it names Japan among the countries where the Shopping knowledge panel is available. Google's supported countries table marks Japan as a country where the Shopping tab is available to users. Google says free listings are usually on by default, and administrators can switch them on or off in Merchant Center.</p>
+<p>The requirements are the same foundations a paid campaign needs: Google's policies, the required product attributes, shipping settings (mandatory in Japan) and return policy information. Google is clear that free listing status does not guarantee that products are shown. Because they cost nothing, there is rarely a reason to switch them off while your data is in good order.</p>
+<p>One Japan-specific feature is worth knowing. Since March 2024 Google has offered its loyalty program to merchants in Japan who list products through free listings, letting them show redeemable points benefits on Google surfaces. Points (ポイント) are a familiar part of shopping in Japan, so a store with a points programme can show that benefit where shoppers compare products.</p>
+
+<h2>Standard Shopping or Performance Max: which campaign type should you use?</h2>
+<p>Standard Shopping gives more control and clearer reporting; Performance Max reaches more Google channels with more automation. Smart Shopping no longer exists as a separate type, since it was upgraded to Performance Max in 2022.</p>
+<div class="tablewrap"><table>
+<caption>Two ways to run Shopping ads in Google Ads</caption>
+<thead><tr><th scope="col">Question</th><th scope="col">Standard Shopping</th><th scope="col">Performance Max</th></tr></thead>
+<tbody>
+<tr><td>Where ads can show</td><td>Shopping tab, Search, Google Images, search partners if chosen</td><td>A wider set: Shopping tab, Search, Images, Display, YouTube, Gmail, Demand Gen and Maps through local inventory ads</td></tr>
+<tr><td>Bidding</td><td>Manual CPC or automated bidding such as Target ROAS</td><td>Automated, goal-based bidding only</td></tr>
+<tr><td>Product control</td><td>Product groups with your own bids</td><td>Listing groups decide which products are included; bids are automated</td></tr>
+<tr><td>Best suited to</td><td>Learning which products sell, tight budgets, clear reporting</td><td>Stores with reliable conversion value data and enough volume for automation</td></tr>
+</tbody></table></div>
+<p>How the two interact matters if you run both. Google's help page on Performance Max says that when campaigns overlap, Google Ads prioritises the campaign with the highest Ad Rank, rather than giving Performance Max automatic priority; a Search campaign keyword that exactly matches the query is preferred over Performance Max. Between several Standard Shopping campaigns, the campaign priority setting (low, medium or high) decides which campaign bids for a shared product: the highest-priority campaign bids even if a lower-priority one bids more, and when priorities are equal the highest bid is used. Google also offers an experiment that tests an existing Shopping campaign against a Performance Max campaign with a traffic split, which is the cleanest way to compare them on your own data. For what the automated campaign types change, see <a href="/marketing-costs-japan/ai-max-performance-max-ai-mode-japan/">AI Max, Performance Max and ads in AI Mode</a>.</p>
+
+<h2>How do product groups and ROAS bidding work?</h2>
+<p>Product groups divide your catalogue so that each group can have its own bid or be excluded. Google lets you subdivide by item ID, brand, category, product type, condition, custom labels, channel and channel exclusivity, up to 7 levels deep, with up to 5,000 product groups in each ad group of a Shopping campaign. Custom labels (up to five) are the most useful for a Japanese store because they let you group products by things Google cannot see, such as margin band, season (for example a summer gift label for お中元 items) or bestseller status. Products must belong to a product group to be eligible for ads.</p>
+<p>Target ROAS is the usual automated bidding choice for stores. Google defines the target as the average conversion value you want for each unit of currency spent, and suggests starting from your average conversion value divided by cost over the last four weeks. A Shopping campaign needs at least 15 conversions per Merchant Center ID in the last 30 days before Target ROAS is available, and conversion tracking must be in place.</p>
+<p class="formula">ROAS = conversion value ÷ ad cost</p>
+<div class="card"><h3>A worked example (illustrative numbers, not benchmarks)</h3>
+<p>Suppose the kitchenware brand above sells a pot for 11,000 yen including tax, and keeps 3,300 yen of gross profit per sale after product cost, shipping and payment fees. To break even on advertising, ad cost per sale must not exceed 3,300 yen, so the break-even ROAS is 11,000 ÷ 3,300, or about 3.33 (333%). If the brand wants half the profit to remain, it can spend 1,650 yen per sale and needs a ROAS of about 6.67 (667%).</p>
+<p>Two adjustments make the target honest. First, decide whether conversion value includes or excludes consumption tax and use the same basis for margin, since a tax-inclusive value flatters ROAS by the tax. Second, add the 10% consumption tax that Google charges on the ad cost itself if your business cannot reclaim it. These figures are invented for the example.</p></div>
+<p>Our guide to <a href="/marketing-costs-japan/advertising-results-measurement-japan/">how advertising results are measured</a> explains ROAS, CPA and their limits, and <a href="/paid-search-japan/cpc-japan/">click costs and budgets in Japan</a> shows how to work out an affordable click cost from the same margin figures.</p>
+
+<h2>Are local inventory ads and product ratings available in Japan?</h2>
+<p>Yes for local inventory ads, and product ratings depend on the general Shopping availability that Japan has. Google's local inventory overview lists Japan among the regions for local inventory ads and for free local listings, which let a retailer with physical shops show what is in stock nearby. Google describes working with retailers that have physical shops, so this format suits retailers with stores rather than online-only brands.</p>
+<p>Google's product ratings eligibility page says ratings can be used in countries where Shopping ads and free listings are available, which includes Japan. A store needs at least 50 reviews across all its products, must update its reviews data source at least monthly, and should expect onboarding to take two to four weeks. Reviews should come from a genuine collection process. In Japan, reviews that are really advertising can also raise questions under Japan's stealth marketing rule (ステマ規制).</p>
+
+<h2>Does LINEヤフー広告 have a shopping ad format?</h2>
+<p>Yes. LY Corporation runs 検索連動型ショッピング広告 (search-linked shopping ads, SSA) inside LINEヤフー広告 検索広告, using a separate shopping account. Its announcement says the related account features became available on 5 December 2023 and ad delivery began gradually from 10 January 2024, at first at the top of the commerce search module on smartphones. LY's column published on 26 October 2026 lists the Yahoo! JAPAN search results page, the smartphone answer screen of its Agent i assistant and the Yahoo!オークション product search results among the placements. The ads show product images, names, prices and information about the selling site, and the advertiser pays when a user clicks, not when the ad is shown. The column says advertisers need Yahoo! JAPAN 商品情報掲載 (product information listing) and must register product data before creating a campaign.</p>
+<p>Access has widened recently. From 26 October 2026 advertisers who sign up online can open a shopping account and pay by credit card after use, where before this route was not available. This is separate from selling and advertising inside the Yahoo!ショッピング marketplace itself.</p>
+
+<h2>How do Shopping ads compete with Japanese marketplaces?</h2>
+<p>Shoppers in Japan can also search for products directly on Amazon.co.jp, Rakuten Ichiba or Yahoo!ショッピング, so a Shopping ad competes for the same purchase as marketplace listings, not only with other independent stores. That changes the questions a brand should ask before it puts budget into Shopping ads.</p>
+<ul>
+<li><strong>Where does the sale happen?</strong> If most buyers prefer a marketplace for its points, delivery promises and saved payment details, sending Google traffic to your own store may convert less well than the same item listed there.</li>
+<li><strong>Is your own store price competitive?</strong> Shopping ads show the price in the ad, so a shopper can compare it with other offers for the same product before clicking. A higher price on your own store than elsewhere is visible at a glance.</li>
+<li><strong>What does each channel really cost?</strong> Marketplace fees and Google click costs are different cost structures; compare them per order, not per click. Our page on <a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">e-commerce and marketplace costs</a> sets out the pieces.</li>
+</ul>
+<p>How products are ranked inside the marketplaces themselves is a separate discipline, explained in <a href="/japan-ecommerce/amazon-seo-japan/">marketplace search ranking on Amazon and Rakuten</a>.</p>
+
+<h2>How do Shopping ads in Japan differ from other countries?</h2>
+<p>The product is the same worldwide, but the inputs and the competition differ. The table sets Japan beside the United States, where Shopping ads started, and Europe.</p>
+<div class="tablewrap"><table>
+<caption>Japan compared with other markets</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">Japan</th><th scope="col">Outside Japan</th></tr></thead>
+<tbody>
+<tr><td>Feed price</td><td>Include tax, matching the 総額表示 rule</td><td>United States and Canada: exclude tax. Many other countries: include VAT or GST.</td></tr>
+<tr><td>Product codes</td><td>JAN (GTIN-13 or 8 digits), issued from GS1 Japan prefixes</td><td>UPC in North America, EAN in Europe; all are GTINs</td></tr>
+<tr><td>Seller disclosures</td><td>特定商取引法 lists the items mail-order advertising must show</td><td>Each country has its own consumer and e-commerce rules</td></tr>
+<tr><td>Shipping data</td><td>Required for Shopping ads and free listings</td><td>Also required in the other countries on Google's list of 30, including the US and UK</td></tr>
+<tr><td>Other search engines' shopping ads</td><td>LINEヤフー広告 runs its own search-linked shopping ads</td><td>Varies by market</td></tr>
+</tbody></table></div>
+<p>Outside Japan, Shopping ads can also change for legal reasons in one country. Google's help page on Shopping ads notes that Google is temporarily removing Shopping ads and local inventory ads in Italy from 16 December 2026, in response to an interim injunction application, while free listings stay. It is a reminder that the format depends on each country's legal setting, which is why this page treats Japanese law as part of the setup rather than an afterthought.</p>
+
+<h2>What do feed management tools do?</h2>
+<p>Feed management tools take product data from a store or database and reshape it into what Merchant Center needs: mapping fields, fixing titles, adding custom labels, filtering out products and sending data to several channels at once. Merchant Center itself can do part of this through its data source settings and supplemental data, and Google recommends the Merchant API for large or frequently changing catalogues. Since the Content API for Shopping was sunset on 18 August 2026, any older tool or script that used it must have moved to the Merchant API.</p>
+<p>When you compare tools, ask practical questions rather than reading feature lists.</p>
+<ul class="check">
+<li>Can it handle Japanese text without corrupting characters, and can it write rules per script?</li>
+<li>Does it send the same tax-inclusive price that the site shows, updated as often as prices change?</li>
+<li>Can it add custom labels from your own data, such as margin or season?</li>
+<li>Does it use the Merchant API rather than a retired connection?</li>
+<li>Can you see and export every rule it applies, so that you are not locked in?</li>
+</ul>
+<p>A store platform's own Google integration is often enough for a small catalogue. Add a separate tool when you sell through several channels or need rules your platform cannot express. When you review an existing account, our <a href="/paid-search-japan/google-ads-audit-checklist/">paid search audit checklist</a> includes Shopping checks, and <a href="/paid-search-japan/wasted-ad-spend/">wasted spend in Japanese search accounts</a> shows where product campaigns commonly leak money, such as search terms that do not match what you sell.</p>
+
+<h2>What should you check before launching Shopping ads in Japan?</h2>
+<ul class="check">
+<li>Business name, address and contact details are the same in Merchant Center and on the 特定商取引法に基づく表記 page.</li>
+<li>The domain is verified and claimed by your own Merchant Center account.</li>
+<li>Shipping costs and delivery times are set in yen; return terms are set and shown on the site.</li>
+<li>Every feed price includes consumption tax and matches the product page.</li>
+<li>GTINs are the manufacturer's real codes; unbranded items use brand and MPN or none.</li>
+<li>Titles lead with the words Japanese shoppers search, with no promotional text.</li>
+<li>Images are clean, without overlays, and at least 500 x 500 pixels before 31 January 2027.</li>
+<li>Conversion tracking records order value on a basis you have decided (with or without tax).</li>
+<li>Free listings are switched on; product groups or listing groups reflect your margins.</li>
+</ul>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>How are Google Shopping ads different from text search ads?</summary><p>Shopping ads are matched to searches from the product data you send to Merchant Center, not from keywords, and they show a product image, title, price and store name. Shopping campaigns charge per click. Your levers are data quality, product groups, bids and campaign settings rather than keyword lists and ad copy.</p></details><details><summary>Should prices in a Japanese product feed include consumption tax?</summary><p>Yes. Google's tax page lists Japan among the countries where the feed price must include tax and match the landing page, and Japan's 総額表示 rule has required tax-inclusive prices for consumers since 1 April 2021. By contrast, Google asks for tax-exclusive feed prices in the United States and Canada.</p></details><details><summary>Can I use a JAN code as the GTIN?</summary><p>Yes. Google accepts JAN as an 8 or 13-digit GTIN. Use the code the manufacturer assigned and never invent one. In Japan, GS1 Japan lends the company prefixes that JAN codes are built from. Items without a GTIN, such as many private-label products, can use brand and MPN instead.</p></details><details><summary>What is Merchant Center Next?</summary><p>It was the name of the newer Merchant Center interface. Google said in August 2024 that all retailers would be upgraded to it by September, and in July 2026 said it would simply be called Google Merchant Center again. Guides that mention Merchant Center Next describe the interface stores use today.</p></details><details><summary>Why was my Merchant Center account suspended for misrepresentation?</summary><p>Usually because the site does not clearly show who the seller is, the full cost or the terms. Google suspends serious cases without warning and gives 7 or 28 days to fix most others. In Japan, a complete 特定商取引法に基づく表記 page matching Merchant Center's business information prevents many problems. This is not legal advice.</p></details><details><summary>Are free listings available in Japan?</summary><p>Yes. Google marks Japan as a country where the Shopping tab is available to users, and free listings can appear there and on other Google surfaces at no cost. Shipping settings are mandatory in Japan, and Google says free listing status does not guarantee that products are shown.</p></details><details><summary>Should I use Standard Shopping or Performance Max?</summary><p>Standard Shopping gives more control, manual or automated bids and clearer reporting. Performance Max reaches more Google channels with goal-based automation. When campaigns overlap, Google says the campaign with the highest Ad Rank serves. Google offers an experiment to test one against the other on your own data.</p></details><details><summary>How many conversions does Target ROAS need for Shopping?</summary><p>Google's help page says a Shopping campaign needs at least 15 conversions per Merchant Center ID in the last 30 days, with conversion tracking in place. Google suggests setting the first target from your average conversion value divided by cost over the last four weeks.</p></details><details><summary>Does LINEヤフー広告 have shopping ads?</summary><p>Yes. LY Corporation's 検索連動型ショッピング広告 began delivery gradually from 10 January 2024. The ads show product images, names and prices, are charged per click, and appear in places such as Yahoo! JAPAN search results. Advertisers need Yahoo! JAPAN 商品情報掲載 and a separate shopping account.</p></details><details><summary>How long can a Google Shopping product title be?</summary><p>Google allows 1 to 150 characters and says users usually notice only the first 70 or fewer, depending on screen size. Put the brand, product type and key specifications first, in the script Japanese shoppers search with, and leave out prices, shipping offers and other promotional text.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>About Shopping ads (product data, not keywords; CPC charging; where ads appear), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2454022?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2454022?hl=en</a> (checked 31 December 2026)</li><li>Product data specification (required attributes, character limits), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/7052112?hl=en" rel="noopener">https://support.google.com/merchants/answer/7052112?hl=en</a> (checked 31 December 2026)</li><li>About tax information for your products (Japan in the list of countries where prices include tax), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/7052209?hl=en" rel="noopener">https://support.google.com/merchants/answer/7052209?hl=en</a> (checked 31 December 2026)</li><li>Supported languages and currencies (Japan: JPY; Shopping tab available to users), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/160637" rel="noopener">https://support.google.com/merchants/answer/160637</a> (checked 31 December 2026)</li><li>Merchant Center Next is now Merchant Center (July 2026), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/17252069" rel="noopener">https://support.google.com/merchants/answer/17252069</a> (checked 31 December 2026)</li><li>Merchant Center Next: upgrading all retailers by September (August 2024), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/15285007?hl=en-GB" rel="noopener">https://support.google.com/merchants/answer/15285007?hl=en-GB</a> (checked 31 December 2026)</li><li>Add your business information, Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/14286818?hl=en" rel="noopener">https://support.google.com/merchants/answer/14286818?hl=en</a> (checked 31 December 2026)</li><li>About online store URL verification and claiming, Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/11586344?hl=en" rel="noopener">https://support.google.com/merchants/answer/11586344?hl=en</a> (checked 31 December 2026)</li><li>Shipping [shipping] attribute (countries where shipping costs are required, incl. Japan), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/6324484?hl=en" rel="noopener">https://support.google.com/merchants/answer/6324484?hl=en</a> (checked 31 December 2026)</li><li>Set up your return policies for Shopping ads and free listings, Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/14011730?hl=en" rel="noopener">https://support.google.com/merchants/answer/14011730?hl=en</a> (checked 31 December 2026)</li><li>How to fix: Missing contact information on your online store, Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/12472091?hl=en" rel="noopener">https://support.google.com/merchants/answer/12472091?hl=en</a> (checked 31 December 2026)</li><li>How to upload your products to Merchant Center, Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/11586438?hl=en" rel="noopener">https://support.google.com/merchants/answer/11586438?hl=en</a> (checked 31 December 2026)</li><li>Data source (previously known as &quot;Feeds&quot;), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/15624855?hl=en" rel="noopener">https://support.google.com/merchants/answer/15624855?hl=en</a> (checked 31 December 2026)</li><li>Title [title] attribute (1 to 150 characters; first 70 or fewer usually noticed), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/6324415?hl=en" rel="noopener">https://support.google.com/merchants/answer/6324415?hl=en</a> (checked 31 December 2026)</li><li>Description [description] attribute (1 to 5,000 characters), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/6324468?hl=en" rel="noopener">https://support.google.com/merchants/answer/6324468?hl=en</a> (checked 31 December 2026)</li><li>Image link [image_link] attribute (500 x 500 pixels minimum from 31 January 2027), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/6324350?hl=en" rel="noopener">https://support.google.com/merchants/answer/6324350?hl=en</a> (checked 31 December 2026)</li><li>GTIN [gtin] attribute (JAN: 8 or 13 digits; restricted prefixes), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/6324461?hl=en" rel="noopener">https://support.google.com/merchants/answer/6324461?hl=en</a> (checked 31 December 2026)</li><li>Sale price [sale_price] attribute, Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/6324471?hl=en" rel="noopener">https://support.google.com/merchants/answer/6324471?hl=en</a> (checked 31 December 2026)</li><li>Misrepresentation policy (enforcement, 7 or 28 days to fix), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/6150127?hl=en" rel="noopener">https://support.google.com/merchants/answer/6150127?hl=en</a> (checked 31 December 2026)</li><li>Free listings for products (surfaces, requirements), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/13889434?hl=en-AU" rel="noopener">https://support.google.com/merchants/answer/13889434?hl=en-AU</a> (checked 31 December 2026)</li><li>Update: Loyalty program now available in Japan (March 2024), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/14732762" rel="noopener">https://support.google.com/merchants/answer/14732762</a> (checked 31 December 2026)</li><li>Local inventory ads and free local listings overview (country lists incl. Japan), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/3057972?hl=en-ZA" rel="noopener">https://support.google.com/merchants/answer/3057972?hl=en-ZA</a> (checked 31 December 2026)</li><li>Product Ratings eligibility (minimum 50 reviews), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/14549080?hl=en" rel="noopener">https://support.google.com/merchants/answer/14549080?hl=en</a> (checked 31 December 2026)</li><li>Use campaign priority for Standard Shopping campaigns, Google Ads Help. <a href="https://support.google.com/google-ads/answer/6275296?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6275296?hl=en</a> (checked 31 December 2026)</li><li>How Performance Max interacts with other campaigns in your account, Google Ads Help. <a href="https://support.google.com/google-ads/answer/13810170?hl=en-GB" rel="noopener">https://support.google.com/google-ads/answer/13810170?hl=en-GB</a> (checked 31 December 2026)</li><li>Set up Standard Shopping campaign vs. Performance Max experiments, Google Ads Help. <a href="https://support.google.com/google-ads/answer/13825980?hl=en" rel="noopener">https://support.google.com/google-ads/answer/13825980?hl=en</a> (checked 31 December 2026)</li><li>Manage a Shopping campaign with product groups (7 levels, 5,000 product groups per ad group), Google Ads Help. <a href="https://support.google.com/google-ads/answer/6275317?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6275317?hl=en</a> (checked 31 December 2026)</li><li>Set up Target ROAS bidding for Shopping campaigns (15 conversions per Merchant Center ID in 30 days), Google Ads Help. <a href="https://support.google.com/google-ads/answer/6309035" rel="noopener">https://support.google.com/google-ads/answer/6309035</a> (checked 31 December 2026)</li><li>Learn more about Smart Shopping and Local campaign upgrades to Performance Max, Google Ads Help. <a href="https://support.google.com/google-ads/answer/11576060" rel="noopener">https://support.google.com/google-ads/answer/11576060</a> (checked 31 December 2026)</li><li>Upgrade to Performance Max (27 January 2022), Google, The Keyword. <a href="https://blog.google/products/ads-commerce/upgrade-to-performance-max/" rel="noopener">https://blog.google/products/ads-commerce/upgrade-to-performance-max/</a> (checked 31 December 2026)</li><li>It&#x27;s now free to sell on Google (21 April 2020), Google, The Keyword. <a href="https://blog.google/products/shopping/its-now-free-to-sell-on-google" rel="noopener">https://blog.google/products/shopping/its-now-free-to-sell-on-google</a> (checked 31 December 2026)</li><li>Building a better shopping experience (31 May 2012), Google Commerce Blog. <a href="https://commerce.googleblog.com/2012/05/building-better-shopping-experience.html" rel="noopener">https://commerce.googleblog.com/2012/05/building-better-shopping-experience.html</a> (checked 31 December 2026)</li><li>Google Shopping goes global (15 November 2012; Japan included), Google Commerce Blog. <a href="https://commerce.googleblog.com/2012/11/google-shopping-goes-global.html" rel="noopener">https://commerce.googleblog.com/2012/11/google-shopping-goes-global.html</a> (checked 31 December 2026)</li><li>Google Merchant Center がオープンしました (October 2010, title only), Google Search Central Blog (Japanese). <a href="https://developers.google.com/search/blog/2010/10/google-merchant-center?hl=ja" rel="noopener">https://developers.google.com/search/blog/2010/10/google-merchant-center?hl=ja</a> (checked 31 December 2026)</li><li>Content API for Shopping: deprecation and sunset (sunset 18 August 2026; updated 7 December 2026), Google for Developers. <a href="https://developers.google.com/shopping-content/guides/sunset" rel="noopener">https://developers.google.com/shopping-content/guides/sunset</a> (checked 31 December 2026)</li><li>日本の消費税について (Japanese consumption tax on Google Ads, statements issued by Google合同会社), Google 広告 ヘルプ. <a href="https://support.google.com/google-ads/answer/2375370?hl=ja" rel="noopener">https://support.google.com/google-ads/answer/2375370?hl=ja</a> (checked 31 December 2026)</li><li>GS1事業者コード・GTIN（JANコード）とは, GS1 Japan (一般財団法人流通システム開発センター). <a href="https://www.gs1jp.org/code/jan/about_jan.html" rel="noopener">https://www.gs1jp.org/code/jan/about_jan.html</a> (checked 31 December 2026)</li><li>No.6902 「総額表示」の義務付け (as of 1 April 2026), National Tax Agency (国税庁). <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm</a> (checked 31 December 2026)</li><li>消費税法改正のお知らせ 令和3年4月 (tax-inclusive display required from 1 April 2021, PDF), National Tax Agency (国税庁). <a href="https://www.nta.go.jp/publication/pamph/shohi/r03kaisei.pdf" rel="noopener">https://www.nta.go.jp/publication/pamph/shohi/r03kaisei.pdf</a> (checked 31 December 2026)</li><li>通信販売広告について (required items in mail-order advertising), Consumer Affairs Agency, 特定商取引法ガイド. <a href="https://www.no-trouble.caa.go.jp/what/mailorder/advertising.html" rel="noopener">https://www.no-trouble.caa.go.jp/what/mailorder/advertising.html</a> (checked 31 December 2026)</li><li>二重価格表示 (comparison prices under 景品表示法), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/double_price/" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/double_price/</a> (checked 31 December 2026)</li><li>検索連動型ショッピング広告 delivery from 10 January 2024 (posted 4 December 2023, updated 11 January 2024), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/yahoo-ads/20231204" rel="noopener">https://www.lycbiz.com/jp/news/yahoo-ads/20231204</a> (checked 31 December 2026)</li><li>検索連動型ショッピング広告とは (published 26 October 2026), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/searchads/shopping/service-information/shopping-search-ads/?list=27101" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/searchads/shopping/service-information/shopping-search-ads/?list=27101</a> (checked 31 December 2026)</li><li>検索広告（ショッピング）アカウント: credit card postpay and online sign-up from 26 October 2026, LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/ly-ads/20261007/" rel="noopener">https://www.lycbiz.com/jp/news/ly-ads/20261007/</a> (checked 31 December 2026)</li></ol>
+<p class="note">All sources are official: Google help pages and blogs, GS1 Japan, the National Tax Agency, the Consumer Affairs Agency and LY Corporation. Worked examples use invented figures. Legal points are general information, not legal advice. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/paid-search-japan/google-ads-japan/"><b>Google Ads in Japan</b><span>Billing, consumption tax, Japanese ad text limits and policies.</span></a><a href="/marketing-costs-japan/ai-max-performance-max-ai-mode-japan/"><b>AI Max, Performance Max and ads in AI Mode</b><span>What the automated campaign types change, and the controls to ask about.</span></a><a href="/japan-ecommerce/amazon-seo-japan/"><b>Marketplace search ranking: Amazon and Rakuten</b><span>How products are ordered in Amazon.co.jp and Rakuten Ichiba search, and what a seller controls.</span></a><a href="/japan-ecommerce/ecommerce-law-japan/"><b>E-commerce compliance in Japan</b><span>The rules an online store has to follow.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/paid-search-japan/">Hub: paid search in Japan</a></li><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 検索広告</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/brand-keyword-bidding/">Brand keyword bidding</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted spend</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li></ul></nav>
+</main>
+<footer class="site"><div>
+<p><a href="/">shashikant.jp</a> · <a href="/paid-search-japan/">Paid search in Japan</a> · <a href="/japan-ecommerce/">Japan E-commerce</a> · <a href="/marketing-costs-japan/">Advertising in Japan</a> · <a href="/marketing-intelligence/">Marketing Intelligence</a></p>
+<p><a href="/about.html">About shashikant.jp</a> · <a href="/privacy.html">Privacy</a></p>
+<p>Educational content. Not legal or tax advice and not an offer of services.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wasted ad spend (広告費の無駄) in Japan search ads | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Where money leaks in Google Ads and LINEヤフー広告 search accounts in Japan, which report shows each leak, and how to size the waste from your own data.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/paid-search-japan/wasted-ad-spend/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Wasted ad spend (広告費の無駄) in Japan search ads | shashikant.jp">
+<meta property="og:description" content="Where money leaks in Google Ads and LINEヤフー広告 search accounts in Japan, which report shows each leak, and how to size the waste from your own data.">
+<meta property="og:url" content="https://shashikant.jp/paid-search-japan/wasted-ad-spend/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/paid-search-japan/og-paid-search-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Paid search in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/paid-search-japan/og-paid-search-japan.png">
+<meta name="twitter:title" content="Wasted ad spend (広告費の無駄) in Japan search ads | shashikant.jp">
+<meta name="twitter:description" content="Where money leaks in Google Ads and LINEヤフー広告 search accounts in Japan, which report shows each leak, and how to size the waste from your own data.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/paid-search-japan/wasted-ad-spend/#webpage",
+   "url": "https://shashikant.jp/paid-search-japan/wasted-ad-spend/",
+   "name": "Wasted ad spend (広告費の無駄) in Japan search ads | shashikant.jp",
+   "description": "Where money leaks in Google Ads and LINEヤフー広告 search accounts in Japan, which report shows each leak, and how to size the waste from your own data.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/paid-search-japan/wasted-ad-spend/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/paid-search-japan/wasted-ad-spend/#article",
+   "headline": "Wasted ad spend in Japanese search accounts: where it leaks and how to find it",
+   "description": "Where money leaks in Google Ads and LINEヤフー広告 search accounts in Japan, which report shows each leak, and how to size the waste from your own data.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/paid-search-japan/og-paid-search-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/paid-search-japan/wasted-ad-spend/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/paid-search-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Wasted advertising spend"
+    },
+    {
+     "@type": "Thing",
+     "name": "Search engine marketing"
+    },
+    {
+     "@type": "Thing",
+     "name": "Invalid clicks"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "wasted ad spend, 広告費 無駄 改善, 無駄な広告費 計算 方法, 検索パートナー オフ, 不正クリック 対策",
+   "citation": [
+    "https://support.google.com/google-ads/answer/2472708?hl=en",
+    "https://support.google.com/google-ads/answer/11386930?hl=en",
+    "https://support.google.com/google-ads/answer/2453972?hl=en",
+    "https://support.google.com/google-ads/answer/7478529?hl=en",
+    "https://www.lycbiz.com/jp/column/ly-ads/marketing/what-is-keyword-match-type/",
+    "https://www.lycbiz.com/jp/column/ly-ads/marketing/what-query/",
+    "https://www.lycbiz.com/jp/column/ly-ads/searchads/service-information/ads-script_5",
+    "https://support.google.com/google-ads/answer/1722038?hl=en",
+    "https://support.google.com/google-ads/answer/9376662?hl=en",
+    "https://support.google.com/google-ads/answer/2453994?hl=en",
+    "https://www.lycbiz.com/jp/column/ly-ads/searchads/marketing/search_ads_targeting",
+    "https://support.google.com/google-ads/answer/1722047?hl=en",
+    "https://support.google.com/google-ads/answer/17078188?hl=en",
+    "https://support.google.com/google-ads/answer/2454072?hl=en",
+    "https://support.google.com/google-ads/answer/7193800?hl=en",
+    "https://support.google.com/google-ads/answer/2404244?hl=en",
+    "https://support.google.com/google-ads/answer/2732132?hl=en",
+    "https://support.google.com/google-ads/answer/7065882?hl=en-GB",
+    "https://support.google.com/google-ads/answer/42995?hl=en",
+    "https://support.google.com/google-ads/answer/11182074?hl=en",
+    "https://www.lycbiz.com/jp/column/ly-ads/guideline/invalidtraffic/",
+    "https://www.lycorp.co.jp/ja/news/release/008695/",
+    "https://support.google.com/google-ads/answer/10279006",
+    "https://support.google.com/adspolicy/answer/16428019?hl=en",
+    "https://support.google.com/google-ads/answer/10370710?hl=en",
+    "https://support.google.com/google-ads/answer/2756257?hl=en",
+    "https://support.google.com/google-ads/answer/13810170?hl=en",
+    "https://support.google.com/google-ads/answer/7103314?hl=en",
+    "https://support.google.com/google-ads/answer/2375370?hl=ja",
+    "https://support.google.com/google-ads/answer/13020501?hl=en",
+    "https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf",
+    "https://www.lycbiz.com/jp/news/20260218/"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/paid-search-japan/wasted-ad-spend/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Paid search in Japan",
+     "item": "https://shashikant.jp/paid-search-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Wasted spend",
+     "item": "https://shashikant.jp/paid-search-japan/wasted-ad-spend/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/paid-search-japan/wasted-ad-spend/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is wasted ad spend in search advertising?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is money paid for clicks that had no realistic chance of producing the result the campaign is for, and that a setting, keyword or fix you control could have avoided. It is narrower than spend that did not convert, because every account pays for some clicks that do not convert."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I calculate wasted ad spend from my own data?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Add up the cost of search terms you labelled irrelevant, clicks from locations you do not serve, and the excess cost of weak segments above your target CPA. Divide the total by total search spend. Also note the unseen share: spend on search terms the report does not show."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I turn off Google search partners?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only if your own data shows they cost more per result than Google Search. Search partners are included by default in Search campaigns. Add the Network (with search partners) segment, compare cost per conversion, and untick Include Google search partners in the campaign's Networks setting if they do not pay back."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why do Japanese negative keywords need several spellings?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google states that negative keywords do not match close variants or other expansions. A Japanese idea can be written in kanji, hiragana, katakana or roman letters, so a negative in one spelling leaves the others open. List each spelling you actually see in the search terms report."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Google charge for invalid clicks?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google says you will not be charged for invalid clicks or impressions. Clicks found invalid before billing are removed from reports and bills, and invalid activity found later is credited as a billing adjustment. You can add the Invalid clicks column to your campaigns table to see them."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I report suspected click fraud to Google?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Submit an invalid traffic investigation request for activity within the last 60 days. Prepare your 10-digit customer ID, the date range, affected campaigns and keywords, server logs with IP addresses and GCLIDs, and a short explanation. Google says reviews usually take several business days."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does LINEヤフー広告 handle invalid clicks?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "LY Corporation states that impressions and clicks it judges invalid are not charged and are kept out of the ad management tool's figures. Its June 2024 transparency report said invalid clicks and similar traffic detected in advance on Yahoo!広告 in the year to March 2024 equalled about ¥30.2 billion in ad cost."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why do I get clicks from outside Japan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google's default location option, Presence or interest, also reaches people who show interest in your target area. Switching to Presence limits ads to people likely to be in, or regularly in, the area. Check the Matched locations view in the Locations report to see where clicks came from."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can auto-applied recommendations raise my budget?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google's help page says budget raising is not included in auto-apply and that auto-applying will not increase your budget. Some types can widen targeting, such as adding broad match keywords, adding search partners or using Display expansion, so check which types are switched on."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is all spend without conversions wasted?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Learning periods for new bid strategies, planned tests with a budget and end date, research searches that convert later, justified brand protection and clicks that convert offline can all look unproductive in last-click reports. Test whether such spend adds sales before cutting it."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/paid-search-japan/wasted-ad-spend/#howto",
+   "name": "Find and size wasted spend in a Japanese search account",
+   "description": "Use the platforms' own reports to label each leak, put a yen figure on it and decide what to fix first.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Check pages and tracking first",
+     "text": "Test the main landing pages on a phone and confirm that one test order or enquiry records exactly one conversion.",
+     "url": "https://shashikant.jp/paid-search-japan/wasted-ad-spend/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Label search terms",
+     "text": "Export the search terms report and the 検索クエリー list, sort by cost, and label each term relevant, irrelevant or unsure.",
+     "url": "https://shashikant.jp/paid-search-japan/wasted-ad-spend/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Check locations",
+     "text": "Open the Matched locations view and the LINEヤフー広告 regional criteria, and total the cost from areas you do not serve.",
+     "url": "https://shashikant.jp/paid-search-japan/wasted-ad-spend/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Split by network",
+     "text": "Add the Network (with search partners) segment and compare cost per conversion for Google Search, search partners and any Display Expansion.",
+     "url": "https://shashikant.jp/paid-search-japan/wasted-ad-spend/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Split by hour and day",
+     "text": "Use the Hour of day and Day of the week segments and work out the excess cost above your target CPA for each weak segment.",
+     "url": "https://shashikant.jp/paid-search-japan/wasted-ad-spend/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Review settings that widen reach",
+     "text": "Check auto-apply recommendations, location options, overlapping campaigns and the Invalid clicks column.",
+     "url": "https://shashikant.jp/paid-search-japan/wasted-ad-spend/#step-6"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 7,
+     "name": "Add up and rank",
+     "text": "Sum the waste lines without double counting, note the unseen share, and fix leaks in order of size times confidence.",
+     "url": "https://shashikant.jp/paid-search-japan/wasted-ad-spend/#step-7"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="topbar"><div class="topbar-in">
+<a class="brand" href="/paid-search-japan/">Paid search in Japan</a>
+<nav class="topnav" aria-label="Paid search in Japan menu"><a href="/paid-search-japan/">Start here</a><a href="/paid-search-japan/cpc-japan/">Click costs</a><a href="/paid-search-japan/google-ads-japan/">Google Ads</a><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告</a><a href="/paid-search-japan/japanese-keyword-research-ppc/">Keywords</a></nav>
+<a class="tools" href="/marketing-costs-japan/#tools">Free tools</a>
+</div></header>
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li aria-current="page">Wasted spend</li></ol></nav>
+<article>
+<h1>Wasted ad spend in Japanese search accounts: where it leaks and how to find it</h1>
+<p class="standfirst">Most wasted spend in a search account is not dramatic fraud. It is a steady trickle of clicks that could never have become customers. This page shows where that trickle starts, which report reveals it, and how to put a yen figure on it using your own numbers.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 24 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">Money in a Japanese search account usually leaks through search terms that cannot convert, clicks from outside the target area, networks and placements nobody chose on purpose, hours and segments that never pay back, existing customers looking for a login page, and broken pages or tracking. Size each leak from the search terms, location, network and hour reports, then fix the largest confident leak first.</p>
+<ul><li>Google's location setting defaults to <strong>Presence or interest</strong>. Switching to <strong>Presence</strong> limits ads to people likely to be in, or regularly in, the target area.</li><li>Search partners are <strong>included by default</strong> in Google Search campaigns. Compare them with the <strong>Network (with search partners)</strong> segment before deciding.</li><li>Google does not charge for clicks it identifies as invalid, and you can request an investigation of activity within the last <strong>60 days</strong>.</li><li>Negative keywords <strong>do not match close variants</strong>, so each Japanese spelling you want to block has to be listed.</li></ul>
+</section>
+
+<h2>What counts as wasted ad spend in a search account?</h2>
+<p>Wasted ad spend is money paid for clicks that had no realistic chance of producing the result the campaign exists for, and that you could have avoided with a setting, a keyword or a fix you already control. That definition is narrower than "spend that did not convert". Every search account pays for clicks that do not convert; that is how the auction works. Waste is the part that was predictable.</p>
+<p>The distinction matters because the two call for different actions. A keyword that converts at a cost per order you cannot afford is a bidding problem. A search for a job vacancy triggering an ad for a kitchenware shop is a targeting problem. A landing page that returns an error is a maintenance problem. Treating all three as "waste" and cutting budget across the board usually removes good traffic with the bad.</p>
+<p>In Japanese practitioner language the topic usually appears as 広告費の無駄 (wasted advertising cost) and 無駄クリック (wasted clicks). The searches behind this page, such as 広告費 無駄 改善 and 無駄な広告費 計算 方法, ask two questions: where does it happen, and how much is it? The rest of this page answers both, leak by leak, and then gives a method for adding them up.</p>
+<p>If you are new to the platforms themselves, start with the <a href="/paid-search-japan/">paid search guide for Japan</a>, which explains the auction, the two main platforms and Japanese ad text limits.</p>
+
+<h2>Why do Japanese search accounts leak in their own ways?</h2>
+<p>The leaks are the same kinds as anywhere, but four features of the Japanese market change how they show up.</p>
+<ul>
+<li><strong>Several scripts for one idea.</strong> A single concept can be searched in kanji, hiragana, katakana or roman letters. Broad matching handles many of these for positive keywords, but negative keywords do not stretch the same way, so a block list built from one spelling leaves gaps. The <a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research guide</a> covers the spelling problem in detail.</li>
+<li><strong>Two search platforms.</strong> Most advertisers run Google Ads and LINEヤフー広告 検索広告 (the search ads of LINEヤフー広告, formerly Yahoo!広告) side by side. Each has its own reports, its own names for the same idea and its own defaults, so a leak fixed in one account often stays open in the other.</li>
+<li><strong>Short, stacked queries.</strong> Japanese searchers often type a noun followed by a qualifier, such as a product name plus 求人 (job vacancies) or やり方 (how to). The qualifier carries the intent, and it is exactly the part a loose match type can ignore.</li>
+<li><strong>Consumption tax and invoices.</strong> Google adds 10% consumption tax for accounts with a Japanese address. When you size waste, compare like with like: the cost column in a report and the tax-inclusive invoice are different numbers.</li>
+</ul>
+
+<h2>Where does the money usually leak?</h2>
+<p>The table below is a map of the common leaks and the place in each platform where you can see them. Each one is explained in its own section further down.</p>
+<div class="tablewrap"><table>
+<caption>Common leaks in Japanese search accounts and where to see them</caption>
+<thead><tr><th scope="col">Leak</th><th scope="col">Google Ads: where to look</th><th scope="col">LINEヤフー広告 検索広告: where to look</th><th scope="col">Usual first fix</th></tr></thead>
+<tbody>
+<tr><td>Search terms that cannot convert</td><td>Search terms report (Insights and reports)</td><td>Keyword list, then 「検索クエリーを表示」</td><td>Negative keywords (対象外キーワード)</td></tr>
+<tr><td>Clicks from outside the target area</td><td>Locations report: Matched locations view</td><td>Check the 地域ターゲティング criteria chosen</td><td>Presence setting; tighter regions</td></tr>
+<tr><td>Search partner traffic</td><td>Network (with search partners) segment</td><td>Check delivery settings in the account</td><td>Keep, or untick search partners</td></tr>
+<tr><td>Display Expansion on Search</td><td>Network segment; campaign network settings</td><td>Not applicable</td><td>Turn off or cap with channel priority</td></tr>
+<tr><td>Unprofitable hours and days</td><td>Hour of day and Day of the week segments; Day and Hour view</td><td>曜日・時間帯 settings</td><td>Ad schedule</td></tr>
+<tr><td>Existing customers</td><td>Search terms report (ログイン, マイページ)</td><td>検索クエリー list</td><td>Negatives or a separate campaign</td></tr>
+<tr><td>Invalid clicks</td><td>Invalid clicks column; Invalid traffic card</td><td>Clicks judged invalid are not charged</td><td>Investigation request if needed</td></tr>
+<tr><td>Broken pages or tracking</td><td>Ad status (Destination not working); conversion diagnostics</td><td>Ad review status; conversion checks</td><td>Fix page or tag; data exclusions</td></tr>
+<tr><td>Overlap between campaigns</td><td>Search terms by campaign; Performance Max insights</td><td>検索クエリー by campaign</td><td>One home per query</td></tr>
+<tr><td>Budget spread too thin</td><td>Search lost IS (budget)</td><td>Campaign budget and delivery reports in the account</td><td>Fewer, better-funded campaigns</td></tr>
+</tbody></table></div>
+<p class="note">Report names are as the platforms' own help pages describe them on 31 December 2026. Menus move; if a name differs in your account, search the help centre for it.</p>
+
+<h2>How do irrelevant search terms waste money?</h2>
+<p>Irrelevant search terms are the largest and most common leak, because every looser match type trades control for reach. Google's broad match and LINEヤフー広告's インテントマッチ (intent match) both let the platform show your ad for searches it judges related in meaning, not only for searches containing your words. That is useful for finding new demand, and it is also how a keyword for a pan ends up paying for a search about a pan recipe.</p>
+<h3>How to see it</h3>
+<p>In Google Ads the search terms report lists the actual searches that triggered your ads. Google notes that terms without enough query activity are omitted for privacy, and search terms insights groups some of them into themes. In LINEヤフー広告 検索広告, LY Corporation's own column shows the path: open the keyword list in the campaign management tab and press 「検索クエリーを表示」 (show search queries). The same column notes that low-volume queries are not shown, for privacy.</p>
+<p>Read the report sorted by cost, not by clicks. Then add a column you fill in yourself: relevant, irrelevant, or unsure. That simple label is the raw material for the waste calculation later on this page.</p>
+<h3>Japanese qualifiers that often signal the wrong intent</h3>
+<p>The words below are examples, not a universal block list. Whether each one is waste depends on your business: a recruitment firm wants 求人, and a software firm with a free plan may want 無料.</p>
+<div class="tablewrap"><table>
+<caption>Example qualifiers to review in the search terms report (examples only)</caption>
+<thead><tr><th scope="col">Qualifier</th><th scope="col">Meaning</th><th scope="col">Why it may not convert</th><th scope="col">Variants to check</th></tr></thead>
+<tbody>
+<tr><td>求人</td><td>job vacancies</td><td>The searcher wants a job, not your product</td><td>採用, バイト, アルバイト, 転職</td></tr>
+<tr><td>無料</td><td>free</td><td>Looking for a no-cost option</td><td>タダ, フリー, free</td></tr>
+<tr><td>中古</td><td>second-hand</td><td>Wants a used item you do not sell</td><td>リサイクル, 買取 (buying-in)</td></tr>
+<tr><td>自作</td><td>home-made, DIY</td><td>Wants to build it themselves</td><td>手作り, DIY</td></tr>
+<tr><td>やり方</td><td>how to do it</td><td>Wants instructions, not a purchase</td><td>方法, 使い方</td></tr>
+<tr><td>意味 / とは</td><td>meaning / what is</td><td>Wants a definition</td><td>読み方 (how to read)</td></tr>
+</tbody></table></div>
+<p>Take a kitchenware brand bidding on 鉄フライパン (iron frying pan). Searches such as 鉄フライパン 中古 or 鉄フライパン 自作 are unlikely buyers. A B2B software firm bidding on 勤怠管理システム (attendance management system) may see 勤怠管理 意味 or 勤怠管理 エクセル 無料 自作, which come from people who want to understand the term or avoid buying software altogether.</p>
+<h3>The close-variant trap</h3>
+<p>Google states that negative keywords "won't match to close variants or other expansions". A negative keyword for 求人 does not block アルバイト, and a negative in katakana does not cover the same word in roman letters. List each spelling you actually see in the report. Google also lets you keep one account-level negative list that applies to eligible Search and Shopping inventory, which suits company-wide exclusions such as 求人.</p>
+<p>On LINEヤフー広告 the equivalent is the 対象外キーワード (excluded keyword). The 検索クエリー list has a 「対象外キーワードとして追加」 button, so you can exclude a query directly from the list. LY Corporation also publishes a LINEヤフー広告 スクリプト example that finds poor-performing queries and registers them as excluded keywords automatically, because, as its column points out, wider matching keeps producing new queries.</p>
+<h3>When a negative would cost you sales</h3>
+<p>Do not add a negative because a word looks informational. Searches such as 比較 (comparison), おすすめ (recommended) and 口コミ (reviews) often come from people close to buying. Check the conversion column for each qualifier before excluding it, and prefer phrase or exact negatives when a single word appears in both good and bad searches.</p>
+
+<h2>Are you paying for clicks from outside Japan?</h2>
+<p>You may be, because Google's default location option also reaches people who show interest in your target area without being there. Google describes "Presence or interest" as the default and recommended option, covering people in, regularly in, or interested in your targeted locations. The alternative, "Presence", limits ads to people likely to be located, or regularly located, in those areas.</p>
+<p>For a business that can only deliver in Japan, interest from abroad is rarely worth paying for, unless you sell to people planning a trip or a move. Google's own troubleshooting page for clicks from outside the target area recommends the Presence option, suggests adding local place names to ad text, and notes that a country-level target may show ads to people searching on that country's Google domain even when their IP address is outside it.</p>
+<p>To measure it, open the Locations report and use the Matched locations view, which Google says shows performance by the locations where your ads appeared, whether those were physical locations or locations of interest. Compare it with the Targeted locations view.</p>
+<p>LINEヤフー広告 検索広告 works differently. LY Corporation's targeting column explains that regional delivery is judged by the criteria you select among three: the user's location (ユーザーの所在地), a place named in the search keyword (検索キーワードに含まれる地域), and a place the user has shown interest in (ユーザーが関心を示している地域). Check which criteria each campaign uses; a business that serves one prefecture usually wants the first one.</p>
+
+<h2>Should you turn off search partners?</h2>
+<p>Not automatically; turn them off when your own data shows they cost more per result than Google Search and you cannot fix that with bids. Search partners are non-Google sites in the Google Search Network where search ads can appear. Google says they are "included by default" and that you can opt out at any time by unticking "Include Google search partners" in the campaign's Networks setting. This is the decision behind the Japanese search 検索パートナー オフ.</p>
+<p>Google is open that clicks from these sites "may not always reflect highly targeted traffic". It also states that click-through rate on search partner sites does not affect your Quality Score on Google. On the other side, Smart Bidding lists the search partner as one of its auction-time signals, so an automated strategy can already bid differently there.</p>
+<p>To decide, add the <strong>Network (with search partners)</strong> segment to your campaign table. Compare cost per conversion and conversion rate for Google Search and for search partners over a period long enough to include several dozen conversions. Google now also offers Search Partner Network placement reporting for Search, Shopping and App campaigns, inside the Content suitability report in Report editor, which lists partner sites with impressions. Google notes that a site appears only if it meets a minimum activity condition, such as 5 or more impressions in the selected period.</p>
+<p>For LINEヤフー広告 検索広告, LY Corporation's product pages describe the Yahoo! JAPAN search results page as the place the ads appear and do not describe a separate partner setting. Check the delivery settings in your own account rather than assuming it mirrors Google.</p>
+
+<h2>What does Display Expansion do to a Search campaign?</h2>
+<p>Display Expansion lets a Search campaign also show ads on the Google Display Network, using the campaign's existing settings. Display clicks behave very differently from search clicks, so when this setting is on, search and display results are mixed in one campaign's numbers. Google's help page explains that, under the earlier set-up, Display Expansion "automatically delivered ads on the Google Display Network using unspent budget". Since October 2026 Google offers priority tiers and optional daily budget caps for the display share, and it says Search campaigns with Display Expansion will move to this channel prioritization from February 2027.</p>
+<p>Check each Search campaign's network settings, then split its results with the Network segment. If the display share has a much higher cost per conversion and you did not set it up for awareness on purpose, turn it off or give it a low priority with a small cap.</p>
+
+<h2>Do night-time and weekend hours waste money?</h2>
+<p>They can, especially when a conversion needs a person on your side, such as a phone call or a same-day reply. Use the <strong>Hour of day</strong> and <strong>Day of the week</strong> segments, or the Day and Hour view on the ad schedule page, to compare cost per conversion by time.</p>
+<p>How you act depends on the bidding strategy. Google states that Smart Bidding does not apply manual time-based bid adjustments, but it does "respect your Ad Schedule settings": the ads follow the days and times you set. Smart Bidding already uses weekday and time of day as signals, so with Target CPA or Target ROAS the usual waste is not a bad bid at 2 a.m. but ads running at hours when your business cannot handle the conversion. A call-only offer shown while the call centre is closed is the clearest case. Under manual bidding, you can lower bids for weak hours with bid adjustments.</p>
+<p>LINEヤフー広告 検索広告 has the same tool under the name 曜日・時間帯ターゲティング (day and time targeting), which LY Corporation says can be set in one-hour units. Before changing either platform, check that the account time zone is Japan time, so the hours in the report are the hours your staff work.</p>
+
+<h2>Are existing customers clicking your ads?</h2>
+<p>Often yes, and each of those clicks is paid for. Customers who already have an account search for the brand name with words such as ログイン (log in), マイページ (my page), 解約 (cancel a contract), 問い合わせ (contact) or 電話番号 (phone number). If brand campaigns use broad or intent matching, these searches trigger ads and the clicks are counted as if they were new demand.</p>
+<p>Find them in the search terms report and the 検索クエリー list by filtering for these words. The fix is usually a negative keyword in the brand campaign, or a small separate campaign that sends existing customers straight to the support page if you want to keep the click. A search for 解約 is a retention matter for the business, not an acquisition opportunity, and should not count towards your cost per new customer.</p>
+
+<h2>Are you paying for brand clicks you would get anyway?</h2>
+<p>Possibly. Searches for your own brand name often produce a sale whether or not an ad appears, because your organic listing sits just below. The answer depends on competitors bidding on your name and on how your organic result looks, and it can only be settled with a test. This question has its own page: <a href="/paid-search-japan/brand-keyword-bidding/">brand keyword bidding: defend or save?</a> explains the test design. For the purposes of this page, keep brand and non-brand campaigns separate, so that cheap brand conversions do not hide waste in the rest of the account.</p>
+
+<h2>What about click fraud and invalid clicks?</h2>
+<p>Invalid clicks are a real issue, but on Google Ads most of them are filtered before you pay. Google defines invalid clicks as clicks "that don't represent a genuine interest in your business", including accidental clicks, clicks from bots and other automated tools, and deliberate clicks meant to raise your costs. Its help page on invalid traffic adds fraudulent placements and competitors clicking to raise spend to the examples.</p>
+<p>What Google says it does:</p>
+<ul>
+<li>Clicks identified as invalid before billing are removed from your reports and your bill: "You won't be charged for invalid clicks or impressions."</li>
+<li>If invalid activity is found after you were billed, you receive a credit as a billing adjustment. You can find these under Billing, Summary, in the Adjustments list, as "Invalid activity" entries.</li>
+<li>Campaign metrics are frozen at the end of the month, so the credits do not appear in campaign figures; Google points to the Invalid Activity Credit Report in Report editor for adjusted numbers.</li>
+<li>The account Overview page has an Invalid traffic card, and you can add the <strong>Invalid clicks</strong> column to the campaigns table.</li>
+</ul>
+<p>If you still suspect a problem, Google accepts an invalid traffic investigation request for activity within the last 60 days. Prepare your 10-digit customer ID, the date range, the campaigns, ad groups and keywords affected, server logs with IP addresses, device details and GCLIDs (Google click identifiers), and a short explanation of why the traffic looks wrong. Google says reviews usually take several business days. It also warns that many people can share one IP address through network address translation, so repeated clicks from one address are not proof of fraud on their own. This is relevant in Japan, where many office and mobile users reach the internet through shared addresses.</p>
+<p>On the LINEヤフー広告 side, LY Corporation's guideline column states that impressions and clicks it judges invalid are not charged, and that they are kept out of the figures in the ad management tool. In its June 2024 transparency report, LY Corporation said that in the year to March 2024 it detected in advance invalid clicks and similar traffic on Yahoo!広告 equivalent to about ¥30.2 billion (約302億円) in ad cost, and did not charge for it.</p>
+<p>A practical 不正クリック 対策 (click fraud countermeasure) for most advertisers is therefore not a third-party tool but a habit: add the Invalid clicks column, watch for sudden spikes in clicks without matching sessions in your analytics, and file a request with evidence when something looks wrong. This page gives no figure for how much fraud is "normal", because no official source publishes one for Japanese search ads.</p>
+
+<h2>Can auto-applied recommendations widen your targeting?</h2>
+<p>Yes, if you have opted into the relevant types. Google lets advertisers apply certain recommendations automatically. The list on Google's help page includes "Add broad match keywords", "Add keywords", "Expand your reach with Google search partners", "Use Display expansion" and "Use targeting expansion", alongside bidding and ad changes. Each of these can bring back a leak you closed by hand.</p>
+<p>Google is explicit on one point that is often misreported: its page says budget raising "isn't included" in auto-apply and that auto-applying "won't increase your budget". The risk is wider targeting, not a larger budget.</p>
+<p>Check the auto-apply settings on the Recommendations page, and use the History tab and Change history to see what was applied and when. If you work with an agency, ask which types are switched on and why; the <a href="/paid-search-japan/google-ads-audit-checklist/">audit checklist</a> includes this question.</p>
+
+<h2>How do broken pages and tracking errors waste money?</h2>
+<p>They waste money twice: once on the click that lands on a dead page, and again when automated bidding learns from wrong conversion data. Google's "Destination not working" policy covers pages that return errors such as 404 or 500 to its crawler, pages behind a login, redirect loops and time-outs. Affected ads are disapproved, which stops that spend, but a page that works for Google's crawler and fails for some real visitors, for example a mobile layout that hides the order button, keeps charging.</p>
+<p>Tracking errors are harder to spot. If a conversion tag is removed during a site update, Smart Bidding sees a sudden drop in conversions and lowers bids on traffic that is in fact still converting. If a tag fires twice, it sees false success and raises bids. Google provides data exclusions for these cases: you mark the affected dates so Smart Bidding ignores that conversion data. Google's guidance is not to use them "frequently or for extended periods", to cover at least 90% of the clicks with issues, and to include the typical conversion delay in the date range.</p>
+<p>After any site release, test the main landing pages on a phone, place a test order or enquiry, and check that exactly one conversion is recorded. The <a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a> guide covers conversion and consent set-up.</p>
+
+<h2>Do duplicate campaigns and Performance Max overlap cost you money?</h2>
+<p>Overlap rarely makes you bid against yourself, but it does put money in the wrong place. Google states that keywords from the same account that are eligible for the same search "don't compete with each other in the auction"; only one of them can trigger an ad. The rules decide which one: an exact match keyword identical to the search is preferred over any broad or phrase keyword and over Performance Max; next come phrase and broad keywords, AI Max ad groups and Performance Max search themes identical to the search; after that, relevance and then Ad Rank decide.</p>
+<p>The cost of overlap shows up in three ways. First, the search may be served by a campaign with a looser target or the wrong landing page. Second, conversions are split across campaigns, so each one has less data for its bidding to learn from. Third, reports become hard to read, because the same search appears in two places with two costs.</p>
+<p>Google's page on Performance Max explains that a Search keyword that matches the query exactly, or is spell-corrected to it, is preferred over Performance Max; otherwise the campaign with the higher Ad Rank serves. So if you run both, protect your most valuable queries with exact match keywords in Search, and review what Performance Max is buying. Our page on <a href="/marketing-costs-japan/ai-max-performance-max-ai-mode-japan/">AI Max, Performance Max and ads in AI Mode</a> covers the controls in more depth.</p>
+
+<h2>Is your budget spread too thin?</h2>
+<p>A budget that is too small for the number of campaigns wastes money quietly, because every campaign learns slowly and none reaches the volume that bidding needs. Google's Search lost IS (budget) column shows the percentage of time your ads were not shown because of insufficient budget, while Search lost IS (rank) shows the share lost to low Ad Rank. When many campaigns each lose a large share to budget, the account is trying to cover too much.</p>
+<p>Google's Smart Bidding page suggests judging performance over periods with at least 30 conversions, or 50 for Target ROAS. If your budget cannot produce that in a reasonable time for each campaign, merge campaigns or drop the weakest themes until it can. The <a href="/paid-search-japan/cpc-japan/">click cost and budget guide</a> shows how to work out a test budget from your own margin and conversion rate.</p>
+
+<h2>How do you calculate wasted spend from your own data?</h2>
+<p>The method is to add up the cost of each leak you can see and label it, rather than to apply someone else's percentage. Five formulas cover most cases.</p>
+<p class="formula">Irrelevant query waste = sum of cost of search terms you labelled irrelevant</p>
+<p class="formula">Location waste = cost of clicks from matched locations you do not serve</p>
+<p class="formula">Segment excess = segment cost − (segment conversions × target CPA), counted only when the result is above zero</p>
+<p class="formula">Identified waste share = total identified waste ÷ total search spend</p>
+<p class="formula">Unseen share = 1 − (cost shown in the search terms report ÷ total search spend)</p>
+<p>The segment excess formula is for hours, days, devices or networks that convert, but too expensively. It counts only the part of the cost above what your target cost per acquisition (CPA) would have justified, so it does not treat useful conversions as waste. The unseen share tells you how much spend went to search terms the platform did not show, which you cannot label either way.</p>
+<div class="card"><h3>A worked example (illustrative figures, not benchmarks)</h3>
+<p>Suppose a kitchenware brand spends ¥1,200,000 a month on Google search ads, before consumption tax. Its target CPA is ¥6,000.</p>
+<ul>
+<li>The search terms report shows ¥1,020,000 of that cost. The unseen share is 1 − (1,020,000 ÷ 1,200,000) = 15%.</li>
+<li>Terms labelled irrelevant (中古, 自作, 求人 and similar) cost ¥96,000 and produced no orders.</li>
+<li>Brand searches containing ログイン or マイページ cost ¥30,000.</li>
+<li>The Matched locations view shows ¥18,000 of clicks from outside Japan.</li>
+<li>Hours from midnight to 6 a.m. cost ¥60,000 and produced 6 orders. At the ¥6,000 target, 6 orders justify ¥36,000, so the segment excess is ¥60,000 − ¥36,000 = ¥24,000.</li>
+</ul>
+<p>Total identified waste is ¥96,000 + ¥30,000 + ¥18,000 + ¥24,000 = <strong>¥168,000</strong>, or 14% of spend. Over a year at the same rate that is ¥2,016,000. The brand should also note that 15% of spend sits in unseen terms, so the true figure could be higher or lower.</p></div>
+<p>Three rules keep the calculation honest. Use the same date range for every line. Count each yen once: if a click from abroad was also an irrelevant term, put it in one line only. And record the labels you used, so the next review can be compared with this one.</p>
+
+<h2>Which fixes should come first?</h2>
+<p>Fix in order of size multiplied by confidence, and start with changes that are easy to reverse. A simple way to rank is to give each leak three scores and sort by the product:</p>
+<ol>
+<li><strong>Size:</strong> the monthly yen figure from the calculation above.</li>
+<li><strong>Confidence:</strong> how sure you are that the spend cannot convert. A search for 求人 by a shop that is not hiring is near certain; a weak night-time hour with few clicks is a guess.</li>
+<li><strong>Reversibility:</strong> a negative keyword can be removed in seconds; turning off a network or restructuring campaigns resets learning and takes longer to judge.</li>
+</ol>
+<p>In practice, broken pages and tracking come first regardless of size, because every other number depends on them. Then clear irrelevant terms and existing-customer searches, then location settings, then networks, then schedules, and only after that larger structural work such as merging campaigns. Make one type of change at a time and allow enough days to judge it before the next.</p>
+
+<h2>What is not waste?</h2>
+<p>Some spend that looks unproductive is a cost of learning, and cutting it can make an account worse.</p>
+<ul>
+<li><strong>Learning periods.</strong> When a Smart Bidding strategy is new or changed, results swing while it learns. Google's guidance is to judge performance over a long enough period rather than reacting to the first days.</li>
+<li><strong>Deliberate tests.</strong> Spend on a new keyword theme, a new region or a new landing page is an experiment. Set a budget and an end date in advance; it is waste only if the test runs on after it has answered the question.</li>
+<li><strong>Upper-funnel searches.</strong> Comparison and research searches convert later and often through another channel. Last-click reports undercount them. Judge them with longer windows or a holdout test.</li>
+<li><strong>Brand protection when competitors bid on your name.</strong> Paying for your own brand can be justified when a test shows you lose sales without it. See the brand bidding page linked above.</li>
+<li><strong>Clicks that convert offline.</strong> A B2B enquiry that turns into a contract three months later looks like a non-converting click unless offline results are imported.</li>
+</ul>
+<p>When you are unsure whether a block of spend adds sales, test it. The <a href="/free-tools/marketing-incrementality/">incrementality calculator</a> helps you compare a group that saw ads with a holdout that did not.</p>
+
+<h2>How did concern about wasted spend develop?</h2>
+<p>Paying per click, rather than per impression, was meant to protect advertisers from paying for ads nobody noticed. It moved the risk to a different place: clicks that are counted but worthless. From the early years of search advertising, platforms built filters for automated and duplicate clicks, and invalid traffic became a standard part of their help centres. Google now says its invalid traffic defences are accredited by the Media Rating Council, an industry accreditation body.</p>
+<p>The second shift came with automation. As match types loosened and bidding moved to machine learning, the main source of waste moved from manual mistakes to settings that quietly widen reach: broad matching, network expansion and recommendations applied automatically. Control now depends less on bids and more on the quality of the signals you feed in, especially conversion data.</p>
+<p>In Japan, Yahoo! JAPAN announced in July 2010 that it would adopt Google's search and search ad technology, yet advertisers kept two separate accounts and managed them side by side. The 2026 merger of Yahoo!広告 and LINE広告 into LINEヤフー広告 changed names, but the habit of checking two platforms remains. LY Corporation's practice of publishing annual transparency figures, such as the June 2024 report quoted above, gives Japanese advertisers more official data on invalid traffic than most markets have. The <a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 検索広告 guide</a> explains what changed in 2026.</p>
+
+<h2>How does this compare with search advertising outside Japan?</h2>
+<div class="tablewrap"><table>
+<caption>Waste controls: Japan compared with other markets</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">In Japan</th><th scope="col">Outside Japan</th></tr></thead>
+<tbody>
+<tr><td>Platforms to check</td><td>Google Ads and LINEヤフー広告 検索広告, each with its own reports</td><td>Usually Google Ads, sometimes Microsoft Advertising or a local engine</td></tr>
+<tr><td>Negative keyword spelling</td><td>Kanji, hiragana, katakana and roman letters for one idea; each needs its own negative</td><td>Mostly singular, plural and misspellings</td></tr>
+<tr><td>Location leaks</td><td>Interest from abroad and travellers; one time zone for the whole country</td><td>Cross-border searches and several time zones in large countries</td></tr>
+<tr><td>Regional criteria</td><td>LINEヤフー広告 lets you choose location, place in the query or place of interest</td><td>Google's Presence or interest and Presence options apply everywhere</td></tr>
+<tr><td>Invalid traffic data</td><td>LY Corporation publishes yearly transparency figures</td><td>Google's help centre explains filtering and credits; each account sees its own Invalid clicks column</td></tr>
+<tr><td>Tax in cost figures</td><td>10% consumption tax added to Google invoices for Japanese addresses</td><td>Depends on local VAT or sales tax rules</td></tr>
+</tbody></table></div>
+
+<h2>How often should you check for waste?</h2>
+<ul class="check">
+<li>Weekly in the first months of a campaign: search terms, new negatives, landing page checks.</li>
+<li>Monthly: locations, networks, hours and days, invalid clicks column, auto-apply history.</li>
+<li>After every site release: test orders and conversion counts.</li>
+<li>Quarterly: campaign overlap, budget spread and the full waste calculation.</li>
+</ul>
+<p>If an agency runs the account, ask for the waste calculation as part of the monthly report. Our guide to <a href="/paid-search-japan/ppc-agency-report/">reading a paid search agency report</a> lists the lines worth asking for.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>What is wasted ad spend in search advertising?</summary><p>It is money paid for clicks that had no realistic chance of producing the result the campaign is for, and that a setting, keyword or fix you control could have avoided. It is narrower than spend that did not convert, because every account pays for some clicks that do not convert.</p></details><details><summary>How do I calculate wasted ad spend from my own data?</summary><p>Add up the cost of search terms you labelled irrelevant, clicks from locations you do not serve, and the excess cost of weak segments above your target CPA. Divide the total by total search spend. Also note the unseen share: spend on search terms the report does not show.</p></details><details><summary>Should I turn off Google search partners?</summary><p>Only if your own data shows they cost more per result than Google Search. Search partners are included by default in Search campaigns. Add the Network (with search partners) segment, compare cost per conversion, and untick Include Google search partners in the campaign's Networks setting if they do not pay back.</p></details><details><summary>Why do Japanese negative keywords need several spellings?</summary><p>Google states that negative keywords do not match close variants or other expansions. A Japanese idea can be written in kanji, hiragana, katakana or roman letters, so a negative in one spelling leaves the others open. List each spelling you actually see in the search terms report.</p></details><details><summary>Does Google charge for invalid clicks?</summary><p>No. Google says you will not be charged for invalid clicks or impressions. Clicks found invalid before billing are removed from reports and bills, and invalid activity found later is credited as a billing adjustment. You can add the Invalid clicks column to your campaigns table to see them.</p></details><details><summary>How do I report suspected click fraud to Google?</summary><p>Submit an invalid traffic investigation request for activity within the last 60 days. Prepare your 10-digit customer ID, the date range, affected campaigns and keywords, server logs with IP addresses and GCLIDs, and a short explanation. Google says reviews usually take several business days.</p></details><details><summary>How does LINEヤフー広告 handle invalid clicks?</summary><p>LY Corporation states that impressions and clicks it judges invalid are not charged and are kept out of the ad management tool's figures. Its June 2024 transparency report said invalid clicks and similar traffic detected in advance on Yahoo!広告 in the year to March 2024 equalled about ¥30.2 billion in ad cost.</p></details><details><summary>Why do I get clicks from outside Japan?</summary><p>Google's default location option, Presence or interest, also reaches people who show interest in your target area. Switching to Presence limits ads to people likely to be in, or regularly in, the area. Check the Matched locations view in the Locations report to see where clicks came from.</p></details><details><summary>Can auto-applied recommendations raise my budget?</summary><p>Google's help page says budget raising is not included in auto-apply and that auto-applying will not increase your budget. Some types can widen targeting, such as adding broad match keywords, adding search partners or using Display expansion, so check which types are switched on.</p></details><details><summary>Is all spend without conversions wasted?</summary><p>No. Learning periods for new bid strategies, planned tests with a budget and end date, research searches that convert later, justified brand protection and clicks that convert offline can all look unproductive in last-click reports. Test whether such spend adds sales before cutting it.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>About the search terms report, Google Ads Help. <a href="https://support.google.com/google-ads/answer/2472708?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2472708?hl=en</a> (checked 31 December 2026)</li><li>About search terms insights, Google Ads Help. <a href="https://support.google.com/google-ads/answer/11386930?hl=en" rel="noopener">https://support.google.com/google-ads/answer/11386930?hl=en</a> (checked 31 December 2026)</li><li>About negative keywords (they do not match close variants), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2453972?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2453972?hl=en</a> (checked 31 December 2026)</li><li>About keyword matching options, Google Ads Help. <a href="https://support.google.com/google-ads/answer/7478529?hl=en" rel="noopener">https://support.google.com/google-ads/answer/7478529?hl=en</a> (checked 31 December 2026)</li><li>キーワードのマッチタイプとは (完全一致, フレーズ一致, インテントマッチ; updated 13 August 2024), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/marketing/what-is-keyword-match-type/" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/marketing/what-is-keyword-match-type/</a> (checked 31 December 2026)</li><li>検索クエリーとは (「検索クエリーを表示」, 「対象外キーワードとして追加」; published 20 January 2022), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/marketing/what-query/" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/marketing/what-query/</a> (checked 31 December 2026)</li><li>対象外キーワードの自動登録 (LINEヤフー広告 スクリプト; published 5 November 2024), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/searchads/service-information/ads-script_5" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/searchads/service-information/ads-script_5</a> (checked 31 December 2026)</li><li>About advanced location options (Presence or interest; Presence), Google Ads Help. <a href="https://support.google.com/google-ads/answer/1722038?hl=en" rel="noopener">https://support.google.com/google-ads/answer/1722038?hl=en</a> (checked 31 December 2026)</li><li>Prevent clicks outside of your geo-targeted locations, Google Ads Help. <a href="https://support.google.com/google-ads/answer/9376662?hl=en" rel="noopener">https://support.google.com/google-ads/answer/9376662?hl=en</a> (checked 31 December 2026)</li><li>About measuring geographic performance (Matched locations and Targeted locations views), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2453994?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2453994?hl=en</a> (checked 31 December 2026)</li><li>検索広告のターゲティング (地域, 曜日・時間帯, デバイス; updated 23 July 2026), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/searchads/marketing/search_ads_targeting" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/searchads/marketing/search_ads_targeting</a> (checked 31 December 2026)</li><li>About the Google Search Network (search partners included by default), Google Ads Help. <a href="https://support.google.com/google-ads/answer/1722047?hl=en" rel="noopener">https://support.google.com/google-ads/answer/1722047?hl=en</a> (checked 31 December 2026)</li><li>About Search Partner Network full placement reporting (Content suitability report), Google Ads Help. <a href="https://support.google.com/google-ads/answer/17078188?hl=en" rel="noopener">https://support.google.com/google-ads/answer/17078188?hl=en</a> (checked 31 December 2026)</li><li>Use segments in your tables (Network (with search partners), Hour of day, Day of the week), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2454072?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2454072?hl=en</a> (checked 31 December 2026)</li><li>About Display Expansion on Search campaigns (channel prioritization; transition from February 2027), Google Ads Help. <a href="https://support.google.com/google-ads/answer/7193800?hl=en" rel="noopener">https://support.google.com/google-ads/answer/7193800?hl=en</a> (checked 31 December 2026)</li><li>About ad scheduling (Day and Hour view), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2404244?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2404244?hl=en</a> (checked 31 December 2026)</li><li>About bid adjustments (Smart Bidding respects ad schedules), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2732132?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2732132?hl=en</a> (checked 31 December 2026)</li><li>About Smart Bidding (auction-time signals incl. weekday and time of day, search partner), Google Ads Help. <a href="https://support.google.com/google-ads/answer/7065882?hl=en-GB" rel="noopener">https://support.google.com/google-ads/answer/7065882?hl=en-GB</a> (checked 31 December 2026)</li><li>Invalid clicks: definition (filtered out of metrics and billing; credits), Google Ads Help. <a href="https://support.google.com/google-ads/answer/42995?hl=en" rel="noopener">https://support.google.com/google-ads/answer/42995?hl=en</a> (checked 31 December 2026)</li><li>About invalid traffic (Invalid clicks column, credits, investigation requests within 60 days), Google Ads Help. <a href="https://support.google.com/google-ads/answer/11182074?hl=en" rel="noopener">https://support.google.com/google-ads/answer/11182074?hl=en</a> (checked 31 December 2026)</li><li>無効トラフィック対策 (invalid impressions and clicks are not charged; published 12 February 2025), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/guideline/invalidtraffic/" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/guideline/invalidtraffic/</a> (checked 31 December 2026)</li><li>広告サービス品質に関する透明性レポートを公開 (FY2023 figures; press release, 25 June 2024), LY Corporation. <a href="https://www.lycorp.co.jp/ja/news/release/008695/" rel="noopener">https://www.lycorp.co.jp/ja/news/release/008695/</a> (checked 31 December 2026)</li><li>About applying recommendations automatically (budget raising not included), Google Ads Help. <a href="https://support.google.com/google-ads/answer/10279006" rel="noopener">https://support.google.com/google-ads/answer/10279006</a> (checked 31 December 2026)</li><li>Destination not working (policy), Google Advertising Policies Help. <a href="https://support.google.com/adspolicy/answer/16428019?hl=en" rel="noopener">https://support.google.com/adspolicy/answer/16428019?hl=en</a> (checked 31 December 2026)</li><li>About data exclusions (conversion data outages and Smart Bidding), Google Ads Help. <a href="https://support.google.com/google-ads/answer/10370710?hl=en" rel="noopener">https://support.google.com/google-ads/answer/10370710?hl=en</a> (checked 31 December 2026)</li><li>About ad group and asset group prioritization within a Google Ads account, Google Ads Help. <a href="https://support.google.com/google-ads/answer/2756257?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2756257?hl=en</a> (checked 31 December 2026)</li><li>How Performance Max interacts with other campaigns in your account, Google Ads Help. <a href="https://support.google.com/google-ads/answer/13810170?hl=en" rel="noopener">https://support.google.com/google-ads/answer/13810170?hl=en</a> (checked 31 December 2026)</li><li>Get impression share data (Search lost IS (budget) and Search lost IS (rank)), Google Ads Help. <a href="https://support.google.com/google-ads/answer/7103314?hl=en" rel="noopener">https://support.google.com/google-ads/answer/7103314?hl=en</a> (checked 31 December 2026)</li><li>日本の消費税について (Japanese consumption tax on Google Ads, statements issued by Google合同会社), Google 広告 ヘルプ. <a href="https://support.google.com/google-ads/answer/2375370?hl=ja" rel="noopener">https://support.google.com/google-ads/answer/2375370?hl=ja</a> (checked 31 December 2026)</li><li>About Smart Bidding learning status and evaluating performance, Google Ads Help. <a href="https://support.google.com/google-ads/answer/13020501?hl=en" rel="noopener">https://support.google.com/google-ads/answer/13020501?hl=en</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN press release on adopting Google search and search-ad technology, 27 July 2010 (PDF), LY Corporation (archive of Yahoo Japan Corporation). <a href="https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf" rel="noopener">https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf</a> (checked 31 December 2026)</li><li>LINEヤフー広告 統合のお知らせ (Yahoo!広告 検索広告 renamed LINEヤフー広告 検索広告, released 1 April 2026), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/20260218/" rel="noopener">https://www.lycbiz.com/jp/news/20260218/</a> (checked 31 December 2026)</li></ol>
+<p class="note">All sources are official pages of Google and LY Corporation (LINEヤフー). No third-party benchmarks are used; every yen figure in the worked example is illustrative. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/paid-search-japan/google-ads-audit-checklist/"><b>Paid search audit checklist for Japan accounts</b><span>A section-by-section check of a Google Ads or LINEヤフー広告 account.</span></a><a href="/paid-search-japan/brand-keyword-bidding/"><b>Brand keyword bidding: defend or save?</b><span>When paying for your own brand name adds sales, and how to test it.</span></a><a href="/paid-search-japan/japanese-keyword-research-ppc/"><b>Japanese keyword research for search ads</b><span>Kana, kanji and romaji spellings, close variants and negatives.</span></a><a href="/free-tools/marketing-incrementality/"><b>Free incrementality calculator</b><span>Check how many sales an ad really added compared with a holdout.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/paid-search-japan/">Hub: paid search in Japan</a></li><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 検索広告</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/paid-search-japan/brand-keyword-bidding/">Brand keyword bidding</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Audit checklist</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li></ul></nav>
+</main>
+<footer class="site"><div>
+<p><a href="/">shashikant.jp</a> · <a href="/paid-search-japan/">Paid search in Japan</a> · <a href="/japan-ecommerce/">Japan E-commerce</a> · <a href="/marketing-costs-japan/">Advertising in Japan</a> · <a href="/marketing-intelligence/">Marketing Intelligence</a></p>
+<p><a href="/about.html">About shashikant.jp</a> · <a href="/privacy.html">Privacy</a></p>
+<p>Educational content. Not legal or tax advice and not an offer of services.</p>
+</div></footer>
+</body>
+</html>

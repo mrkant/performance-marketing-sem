@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paid search audit checklist for Japan accounts | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="A section-by-section audit of a Google Ads or LINEヤフー広告 検索広告 account in Japan: ownership, tax, tracking, settings, Japanese ads, automation and reporting.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Paid search audit checklist for Japan accounts | shashikant.jp">
+<meta property="og:description" content="A section-by-section audit of a Google Ads or LINEヤフー広告 検索広告 account in Japan: ownership, tax, tracking, settings, Japanese ads, automation and reporting.">
+<meta property="og:url" content="https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/paid-search-japan/og-paid-search-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Paid search in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/paid-search-japan/og-paid-search-japan.png">
+<meta name="twitter:title" content="Paid search audit checklist for Japan accounts | shashikant.jp">
+<meta name="twitter:description" content="A section-by-section audit of a Google Ads or LINEヤフー広告 検索広告 account in Japan: ownership, tax, tracking, settings, Japanese ads, automation and reporting.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/#webpage",
+   "url": "https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/",
+   "name": "Paid search audit checklist for Japan accounts | shashikant.jp",
+   "description": "A section-by-section audit of a Google Ads or LINEヤフー広告 検索広告 account in Japan: ownership, tax, tracking, settings, Japanese ads, automation and reporting.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/#article",
+   "headline": "Paid search audit checklist for Japan accounts",
+   "description": "A section-by-section audit of a Google Ads or LINEヤフー広告 検索広告 account in Japan: ownership, tax, tracking, settings, Japanese ads, automation and reporting.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/paid-search-japan/og-paid-search-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/paid-search-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Paid search account audit"
+    },
+    {
+     "@type": "Thing",
+     "name": "Google Ads"
+    },
+    {
+     "@type": "Thing",
+     "name": "LINEヤフー広告"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "Google Ads audit checklist, リスティング広告 監査 チェックリスト, 広告アカウント 診断, LINEヤフー広告 アカウント 診断, paid search audit Japan",
+   "citation": [
+    "https://support.google.com/google-ads/answer/9978556?hl=en",
+    "https://support.google.com/google-ads/answer/12864492?hl=en",
+    "https://support.google.com/google-ads/answer/7268503",
+    "https://support.google.com/google-ads/answer/9842104?hl=en",
+    "https://support.google.com/google-ads/answer/2375370?hl=ja",
+    "https://www.invoice-kohyo.nta.go.jp/regno-search/detail?selRegNo=1010401089234",
+    "https://www.lycbiz.com/jp/news/yahoo-ads/20230830/",
+    "https://www.nta.go.jp/publication/pamph/shohi/cross/01.htm",
+    "https://support.google.com/google-ads/answer/11461796?hl=en-GB",
+    "https://support.google.com/google-ads/answer/10632359?hl=en",
+    "https://support.google.com/google-ads/answer/3438531?hl=en",
+    "https://support.google.com/google-ads/answer/9888656?hl=en",
+    "https://support.google.com/google-ads/answer/2998031?hl=en",
+    "https://support.google.com/google-ads/answer/10000067?hl=en",
+    "https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/gaibusoushin_kiritsu.html",
+    "https://support.google.com/google-ads/answer/1722038?hl=en",
+    "https://support.google.com/google-ads/answer/1722078?hl=en",
+    "https://support.google.com/google-ads/answer/1722047?hl=en",
+    "https://support.google.com/google-ads/answer/7193800?hl=en",
+    "https://support.google.com/google-ads/answer/9342105?hl=ja",
+    "https://support.google.com/google-ads/answer/2472708?hl=en",
+    "https://support.google.com/google-ads/answer/2453972?hl=en",
+    "https://support.google.com/google-ads/answer/1704389?hl=en-GB",
+    "https://support.google.com/google-ads/answer/2375416?hl=en-AU",
+    "https://support.google.com/google-ads/answer/7684791?hl=en",
+    "https://support.google.com/google-ads/answer/9921843?hl=en",
+    "https://support.google.com/google-ads/answer/2684542?hl=en",
+    "https://www.mof.go.jp/tax_policy/summary/consumption/sougakuhyoji_gaiyou.htm",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm",
+    "https://www.no-trouble.caa.go.jp/what/mailorder/",
+    "https://support.google.com/google-ads/answer/13020501?hl=en",
+    "https://support.google.com/google-ads/answer/6268637?hl=en",
+    "https://support.google.com/google-ads/answer/6385220?hl=en",
+    "https://support.google.com/google-ads/answer/7103314?hl=en",
+    "https://support.google.com/google-ads/answer/10724817?hl=en-GB",
+    "https://support.google.com/google-ads/answer/14505308?hl=en",
+    "https://support.google.com/google-ads/answer/15910366?hl=en",
+    "https://support.google.com/google-ads/answer/16470459?hl=en",
+    "https://support.google.com/google-ads/answer/10279006",
+    "https://support.google.com/google-ads/answer/9061546?hl=en",
+    "https://support.google.com/google-ads/answer/19888",
+    "https://www.lycbiz.com/jp/column/ly-ads/technique/access/",
+    "https://www.lycbiz.com/jp/column/ly-ads/marketing/how-to-create-ad-text/",
+    "https://go.lycbiz.com/rs/265-EZN-548/images/ly-ads_searchads_priceguide.pdf",
+    "https://www.lycbiz.com/jp/column/ly-ads/marketing/search-ads-exam/",
+    "https://www.lycbiz.com/jp/column/ly-ads/guideline/about_guideline/",
+    "https://www.lycbiz.com/jp/column/ly-ads/marketing/what-is-keyword-match-type/",
+    "https://www.lycbiz.com/jp/column/ly-ads/searchads/technique/autobidtype",
+    "https://www.lycbiz.com/jp/news/ly-ads/20261208/",
+    "https://www.lycbiz.com/jp/news/ly-ads/20260624/",
+    "https://www.lycbiz.com/jp/news/20260218/",
+    "https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf",
+    "https://blog.google/technology/ads/new-advertising-brands/",
+    "https://www.lycorp.co.jp/ja/news/release/000846/",
+    "https://www.caa.go.jp/notice/entry/039459/"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Paid search in Japan",
+     "item": "https://shashikant.jp/paid-search-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Audit checklist",
+     "item": "https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What should a paid search audit in Japan check first?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ownership and conversion tracking. Check who holds Admin access, whether the advertiser owns the account and payments profile, and whether conversions are counted once with the right value. Every later finding, from bids to budgets, depends on trustworthy conversion data in an account the business controls."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I change a Google Ads account's currency or time zone later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google says the currency and time zone of a standard Google Ads account are permanently set when the account is created. To use yen or Japan time after setting something else, you need a new account, so check both at the start of any audit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I find double-counted conversions?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open Goals, then Conversions, then Summary, and list the primary actions. A purchase tracked by both the Google Ads tag and a Google Analytics import, with both set to primary, is counted twice for bidding. Google makes Analytics-based conversions secondary by default to prevent this. Confirm with a test order."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a high optimization score a sign of a good account?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not on its own. Google calls optimization score an estimate of how well an account is set to perform, from 0 to 100%, based partly on available recommendations, and says Quality Score does not use it. A high score shows recommendations were applied, not that the account is profitable."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Ad Strength affect where my ads show?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google says Ad Strength isn't used to calculate Ad Rank, Quality Score or auction wins, and doesn't directly influence serving eligibility. The ratings run from Incomplete to Excellent. Use it as a hint about how many varied headlines and descriptions an ad has, not as a grade."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I still set a language for Google Search campaigns?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google's help page says that from September 2026 the campaign-level language setting is removed for Search campaigns, and Search ads match based on the language of the ads. So audit the ads: Japanese ads for Japanese searches, and separate English ads if you want English speakers in Japan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does a LINEヤフー広告 audit add to a Google audit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A separate account with ビジネスID roles, its own review that usually takes about 3 business days, match types including インテントマッチ, six automatic bidding strategies, and from 15 December 2026 a measurement tag and conversion API for search ads. None of this shows in Google Ads, so audit it separately."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which Japanese ad claims need evidence?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Superlatives and comparisons. LINEヤフー広告 says No.1 or 最安値 claims must show the third-party source, research organisation and survey year in the ad, with data no older than one year. Misleading claims can also breach 景品表示法, so check every claim word against evidence you hold."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What must an online store's landing page show in Japan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tax-inclusive prices for consumers, and the mail-order items listed under Article 11 of 特定商取引法, such as price and shipping, payment and delivery timing, return conditions, and the seller's name, address and telephone number. Most stores put these on a dedicated 特定商取引法に基づく表記 page."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How often should a search account be audited?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A full audit once a year suits a stable account, with a light monthly check of disapprovals, search terms, change history, billing and budget-limited campaigns. Run a full audit at once when you take over an account, change agency, move the site, change the conversion tag or launch Performance Max or AI Max."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/#howto",
+   "name": "Audit a Google Ads or LINEヤフー広告 search account in Japan",
+   "description": "Check a Japanese search account in order, from ownership and tracking to automation and Japanese copy, then prioritise the findings.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Prepare the business facts",
+     "text": "Write down what counts as a result, what it is worth, where you sell and who has worked on the account, then get read-only access and export settings and change history.",
+     "url": "https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Check ownership and access",
+     "text": "List every user and access level, linked manager accounts, security settings and the payments profile on Google, and the ビジネスID roles on LINEヤフー広告.",
+     "url": "https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Check billing and tax",
+     "text": "Confirm currency and time zone, the 10% consumption tax on statements and that qualified invoices with a registration number reach your finance team.",
+     "url": "https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Test conversion tracking",
+     "text": "List primary and secondary actions, look for duplicates, check counting and values, then place a test order and confirm it is counted once.",
+     "url": "https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Review settings, keywords and ads",
+     "text": "Check location options, networks, schedules, search terms, negatives in every spelling, asset counts, double-width text limits and policy status.",
+     "url": "https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Check landing pages and law",
+     "text": "Confirm Japanese pages, mobile speed, tax-inclusive prices and the 特定商取引法 disclosure page for online stores.",
+     "url": "https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/#step-6"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 7,
+     "name": "Review bidding, automation and history",
+     "text": "Compare targets with real data, read impression share, check Performance Max, AI Max and auto-applied recommendations, and save change history.",
+     "url": "https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/#step-7"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 8,
+     "name": "Prioritise and report",
+     "text": "Score each finding by impact and effort, then write a report with evidence, owners and a priority list.",
+     "url": "https://shashikant.jp/paid-search-japan/google-ads-audit-checklist/#step-8"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to content</a>
+<header class="topbar"><div class="topbar-in">
+<a class="brand" href="/paid-search-japan/">Paid search in Japan</a>
+<nav class="topnav" aria-label="Paid search in Japan menu"><a href="/paid-search-japan/">Start here</a><a href="/paid-search-japan/cpc-japan/">Click costs</a><a href="/paid-search-japan/google-ads-japan/">Google Ads</a><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告</a><a href="/paid-search-japan/japanese-keyword-research-ppc/">Keywords</a></nav>
+<a class="tools" href="/marketing-costs-japan/#tools">Free tools</a>
+</div></header>
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li aria-current="page">Audit checklist</li></ol></nav>
+<article>
+<h1>Paid search audit checklist for Japan accounts</h1>
+<p class="standfirst">Twelve sections to check in a Japanese search account, what each check protects you from, and where to find it in Google Ads and LINEヤフー広告. Written for owners and marketers who want to see the account for themselves.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 24 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">Audit a Japanese search account in twelve sections: ownership and access, billing and tax, conversion tracking, campaign settings, keywords and negatives, ads and assets, landing pages, bidding and budgets, automation, change history, LINEヤフー広告 specifics, and a review of the Japanese copy. Check ownership and tracking first, because every other number depends on them, then rank findings by impact and effort.</p>
+<ul><li>A Google Ads account's <strong>currency and time zone are set permanently</strong> when the account is created, so check both before anything else.</li><li>Conversions created from Google Analytics key events are <strong>secondary by default</strong>, which Google says prevents the same event being counted twice for bidding.</li><li>Google says Ad Strength <strong>isn't used to calculate Ad Rank, Quality Score, or auction wins</strong>, and that optimization score is an estimate from 0 to 100% that Quality Score does not use.</li><li>LINEヤフー広告 review usually takes <strong>about 3 business days</strong>, and claims such as No.1 or 最安値 need a third-party source, the research organisation and the survey year shown in the ad.</li></ul>
+</section>
+
+<h2>What is a paid search audit, and what should it cover?</h2>
+<p>A paid search audit is a structured check of an advertising account against what the business needs, the platform's own rules and the law, done by someone who is not making changes at the same time. It is different from routine optimisation. Optimisation asks "what should we change this week?" An audit asks "can we trust what this account tells us, and is it built the way we think it is?"</p>
+<p>In Japan that question has more parts than in most markets. Many advertisers run two search platforms, Google Ads and LINEヤフー広告 検索広告 (the former Yahoo!広告, renamed on 1 April 2026). Ads are written in a language where each character counts double against Google's limits. Invoices must work with the qualified invoice system (インボイス制度). Landing pages for online stores carry legal disclosure duties. A checklist written for an English-language account misses most of this.</p>
+<p>The checklist below is organised in twelve sections. Each section says why it matters, what to check and where to look. Work through them in order: the early sections decide whether the later numbers mean anything. If you are new to the platforms, start with the <a href="/paid-search-japan/">paid search in Japan guide</a>, then come back.</p>
+<p class="note">This page teaches the audit; it does not repeat the detail of fixing each leak. For the common sources of wasted money, see <a href="/paid-search-japan/wasted-ad-spend/">wasted spend in Japanese search accounts</a>.</p>
+
+<h2>How do you prepare before opening the account?</h2>
+<p>Good audits start with the business, not the interface. Before you look at a single campaign, write down four things in one short note:</p>
+<ol>
+<li><strong>What counts as a result.</strong> An online order, a quote request, a phone call, a trial sign-up. One main result per business line.</li>
+<li><strong>What a result is worth.</strong> Gross profit per order, or the value of a qualified lead. Without this, no cost per acquisition can be called good or bad.</li>
+<li><strong>Where you sell.</strong> All of Japan or some prefectures, domestic delivery only or overseas too, Japanese speakers only or English speakers in Japan as well.</li>
+<li><strong>Who has worked on the account</strong> and for how long: in-house staff, a current agency, a former agency.</li>
+</ol>
+<p>Then ask for read-only access for the auditor and agree a review period, usually the last full 90 days plus the same period a year earlier if it exists. Export the campaign list, the conversion action list and the change history for that period before starting, so the evidence does not move while you work.</p>
+
+<h2>Section 1: Who owns and controls the account?</h2>
+<p>Ownership comes first because an account you do not control is a history you can lose. If an agency created the account under its own organisation, its own payments profile or its own manager account with ownership rights, ending the relationship can mean starting again with no data. Our page on <a href="/agency-governance-japan/">agency governance in Japan</a> covers the contract side; this section covers what to see in the account.</p>
+<ul class="check">
+<li><strong>List every user and their access level.</strong> Google Ads has five levels: Email-only, Billing, Read-only, Standard and Admin. Google says only Admin users can give account access, change access levels and cancel invitations. At least one Admin should be a person employed by the advertiser, signed in with a company address.</li>
+<li><strong>Check manager account links.</strong> Google explains that if a linked manager account has ownership, that manager's admins can also edit user access, managers and product links in your account. Know which manager accounts are linked and whether any has ownership.</li>
+<li><strong>Remove people who have left.</strong> Google's security guidance is to revoke access for anyone who no longer works on the account, give each person their own Google Account rather than shared logins, and grant the lowest access level that does the job.</li>
+<li><strong>Check security settings.</strong> Google lists 2-Step Verification, allowed email domains and multi-party approval among its account security options. Note which are switched on.</li>
+<li><strong>Check the payments profile.</strong> Google describes the payments profile as holding the legal name and address of whoever is responsible for paying, the payment methods, tax information and the contacts. It should be in the advertiser's legal name unless you have deliberately chosen agency billing.</li>
+<li><strong>Check LINEヤフー広告 access separately.</strong> Access there runs through a ビジネスID (business ID) and its own roles, covered in Section 11.</li>
+</ul>
+<p>One more check belongs here: who receives the platforms' policy and billing emails. If they all go to an agency inbox, the advertiser will not hear about a suspended payment method or a disapproved ad until someone forwards it.</p>
+
+<h2>Section 2: Are billing, tax and invoices right for Japan?</h2>
+<p>Billing errors are rarely dramatic, but they cost money every month and are tedious to correct later. They are also the part of the audit that an accountant, not a marketer, will ask about.</p>
+<ul class="check">
+<li><strong>Currency and time zone.</strong> Google says both are permanently set when an account is created. An account set to US dollars or to another country's time zone cannot be switched to yen or Japan time; only a new account can. A wrong time zone quietly shifts every ad schedule and every daily report.</li>
+<li><strong>Consumption tax on Google statements.</strong> Google's Japanese help page says a 10% consumption tax (JCT) applies to Google Ads accounts with a business address in Japan, and that monthly statements are issued by Google合同会社 (Google LLC Japan) as the reseller.</li>
+<li><strong>Qualified invoice number.</strong> The National Tax Agency's public register lists グーグル合同会社 with registration number T1010401089234, effective from 1 October 2023. Your finance team needs documents that show it to claim input tax credit.</li>
+<li><strong>LINEヤフー広告 documents.</strong> LY Corporation says that under the invoice system, the qualified invoice is the monthly usage statement (月次利用明細) for prepaid accounts and the invoice (請求書) for postpaid accounts.</li>
+<li><strong>Agency mark-ups and fees on separate lines.</strong> If an agency rebills media, check that the media cost, the fee and tax can be told apart. The <a href="/paid-search-japan/ppc-agency-report/">agency report guide</a> explains what a clear monthly report shows.</li>
+</ul>
+<p>For overseas advertisers without a Japanese business address, tax treatment differs; the National Tax Agency explains the reverse charge rules for business-to-business digital services from abroad. Ask your tax adviser rather than assuming the Japanese rate applies.</p>
+
+<h2>Section 3: Is conversion tracking counting the right things, once?</h2>
+<p>Conversion tracking is the most important section of any audit, because automated bidding learns from it. If the account counts the wrong thing, or counts the right thing twice, Smart Bidding will pursue the error efficiently.</p>
+<ul class="check">
+<li><strong>Primary and secondary actions.</strong> Google says primary actions are reported in the "Conversions" column and used for bidding, while secondary actions appear in "All conversions" for observation only, unless they belong to a custom goal. Google also warns that misconfiguring these settings can stop Smart Bidding optimising well. Open Goals, then Conversions, then Summary, and list which actions are primary.</li>
+<li><strong>Duplicates.</strong> The classic error is a purchase counted by both the Google Ads tag and a Google Analytics import, with both set to primary. Google sets conversions created from Analytics key events to secondary by default to prevent counting the same event twice for bidding. If someone changed that, ask why.</li>
+<li><strong>Counting setting.</strong> Google offers "Every" (each conversion after an ad interaction) and "One" (one per click). Google recommends Every for sales and One for leads where only the fact of a lead matters. A lead form set to Every can count one enquiry several times.</li>
+<li><strong>Values.</strong> If you bid for value, check that each purchase sends its real order value, in yen, and whether that value includes tax and shipping. Pick one rule and write it down.</li>
+<li><strong>Enhanced conversions.</strong> Google describes them as sending hashed first-party data, using SHA256, to supplement existing tracking, with versions for web and for leads. Check whether they are on and whether your privacy notice covers them.</li>
+<li><strong>Offline results.</strong> For B2B and phone sales, Google's offline conversion imports use the click ID (GCLID) saved with each lead; Google names enhanced conversions for leads as the recommended form. A B2B account that only counts form submissions cannot tell good leads from bad ones.</li>
+<li><strong>Consent handling.</strong> Google describes consent mode as passing visitors' consent choices to Google, in a basic form (tags wait for the banner) or an advanced form (cookieless pings while consent is denied). Note which is in use. In Japan, also check whether the site's disclosure meets the 外部送信規律 (external transmission rule), in force since 16 June 2023, if it applies to your business.</li>
+</ul>
+<p>Test, do not trust: place a test order or submit a test lead, then confirm it appears once, with the right value, in the right action.</p>
+
+<h2>Section 4: Do campaign settings send ads to the right people?</h2>
+<p>Settings are where accounts drift. They are set once at launch and rarely revisited, and several have changed meaning in the past year.</p>
+<ul class="check">
+<li><strong>Location option.</strong> Google offers "Presence or interest" (the default and recommended option, which also reaches people showing interest in your locations) and "Presence" (people likely to be in, or regularly in, the locations). A store that only delivers inside Japan may prefer Presence, so that people abroad researching Japan do not click. Exclusions use Presence by default.</li>
+<li><strong>Language.</strong> Google's help page says that from September 2026 the campaign-level language setting is removed for Search campaigns, and that Search ads will automatically match based on the language of your ads. An audit should therefore check the ads themselves: Japanese ads for Japanese searches and, if you want English speakers in Japan, separate English ads. Language settings still apply to some other channels inside Performance Max.</li>
+<li><strong>Search partners.</strong> Google includes search partner sites by default and says you can opt out at any time by unticking "Include Google search partners" in the campaign's network settings. Compare results with and without partners before deciding.</li>
+<li><strong>Display Expansion.</strong> A Search campaign can also show on the Display Network if "Include Google Display Network" is ticked. Google's help page says that from February 2027 Search campaigns with Display Expansion move to a channel prioritization model. Make sure anyone who turned it on did so on purpose.</li>
+<li><strong>Ad schedule.</strong> Check that schedules match when the business can answer calls or ship orders, read in the account's own time zone.</li>
+<li><strong>Brand and non-brand separation.</strong> Searches for your own name should sit in their own campaign with their own budget. Our page on <a href="/paid-search-japan/brand-keyword-bidding/">brand keyword bidding</a> explains how to test whether they add sales.</li>
+</ul>
+
+<h2>Section 5: Are keywords, match types and negatives under control?</h2>
+<p>Japanese keywords come in several spellings: kanji, hiragana, katakana, romaji and English loanwords. Google's Japanese help shows 振り込み and 振込 treated as close variants of each other, which is useful for reach but makes the search terms report essential reading. Our <a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research guide</a> covers the spelling side in depth.</p>
+<ul class="check">
+<li><strong>Read the search terms report</strong> for the review period. Google says it shows terms used by a significant number of people; low-volume terms are omitted for privacy, so the report never shows everything.</li>
+<li><strong>Check the match type column</strong>, which Google says shows how closely each search term relates to your keywords.</li>
+<li><strong>Check negatives for spelling coverage.</strong> Google states that negative keywords "won't match to close variants or other expansions", although they do account for casing and misspellings. A negative in kanji will not reliably block the same word in katakana, so add each spelling you want to block.</li>
+<li><strong>Check negatives for collateral damage.</strong> A negative added to stop one unwanted search can also stop useful ones that share a word. For example, a negative for 無料 (free) aimed at people looking for freebies may also catch searches that mention 送料無料 (free shipping). Read each negative list against your own offer.</li>
+<li><strong>Look for keywords with spend and no results</strong> over a period long enough to judge, and for duplicate keywords competing across campaigns.</li>
+</ul>
+
+<h2>Section 6: Are the ads and assets complete, compliant and readable?</h2>
+<p>Japanese ad text is short. Google counts each double-width character, including Japanese, as two towards the limit, so a 30-character headline holds about 15 Japanese characters and a 90-character description about 45. Sitelink text allows 25 characters in most languages and 12 in double-width languages.</p>
+<ul class="check">
+<li><strong>Asset counts.</strong> Google's responsive search ads take 3 to 15 headlines and 2 to 4 descriptions. An ad with the minimum gives the system few combinations to test.</li>
+<li><strong>Pinning.</strong> Google notes that pinning a headline or description makes it show only in that position, which reduces combinations. Pinning a legally required wording is a good reason; habit is not.</li>
+<li><strong>Ad Strength in context.</strong> Ratings run Incomplete, Poor, Average, Good and Excellent. Google says the rating isn't used to calculate Ad Rank, Quality Score or auction wins and doesn't directly affect serving eligibility. Treat it as a hint about variety, not a grade.</li>
+<li><strong>Policy status.</strong> Filter ads and assets by status. Google defines "Eligible (limited)" as complying with policy but restricted in where and when the ad can show. Disapproved assets should have a recorded fix or appeal.</li>
+<li><strong>Sitelinks and other assets.</strong> Google needs at least two sitelinks for them to show in Search ads. Check that sitelink text fits in 12 Japanese characters without being cut mid-word.</li>
+<li><strong>Prices and offers in ads</strong> must match the landing page on the day, including tax-inclusive pricing (see Section 7).</li>
+</ul>
+
+<h2>Section 7: Do the landing pages meet Japanese expectations and rules?</h2>
+<p>The click is only half the transaction. Japanese buyers expect a page in natural Japanese, readable on a phone, with the price they will actually pay. Two legal rules shape what an online store's page must show.</p>
+<ul class="check">
+<li><strong>Japanese page for Japanese ads.</strong> Sending a Japanese ad to an English page wastes the click. On LINEヤフー広告 the landing page, including how well it fits the ad and keywords, is part of the review.</li>
+<li><strong>Mobile and speed.</strong> Open each main landing page on a phone over a mobile connection. Note anything that stalls, shifts or hides the call to action.</li>
+<li><strong>Tax-inclusive prices (総額表示).</strong> The Ministry of Finance explains that Japan first required tax-inclusive price display to consumers in April 2004, and that the rule applies whatever the medium, including internet pages and email advertising. The National Tax Agency describes the same duty under the law as of 1 April 2026. Its example shows a ¥9,800 pre-tax price as ¥10,780 including 10% tax.</li>
+<li><strong>特定商取引法 (Act on Specified Commercial Transactions) disclosure.</strong> For mail-order sales, including online stores, the Consumer Affairs Agency lists what advertising must show under Article 11, such as the price and shipping, payment timing and method, delivery timing, return conditions, and the seller's name, address and telephone number. Most stores put these on a dedicated 特定商取引法に基づく表記 page linked from every page.</li>
+<li><strong>Returns wording.</strong> The same guide says buyers can cancel and return within 8 days of delivery unless the advertising shows a return policy (返品特約), which then takes priority. If your policy differs, check it is shown.</li>
+<li><strong>Feeds.</strong> If you run Shopping ads, prices and availability in the product feed must match the page; see <a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads in Japan</a>.</li>
+</ul>
+
+<h2>Section 8: Are bidding and budgets set realistically?</h2>
+<p>Bidding problems usually come from targets that do not match the data the account has, or from budgets that silently cap a campaign that is working.</p>
+<ul class="check">
+<li><strong>Learning status.</strong> Google says Learning status appears after a new strategy, a change in the campaigns or keywords in a strategy, or a significant goal change; that it never lasts more than 7 days; and that performance can take one to two conversion cycles to settle. Judge results over two conversion cycles or two weeks, whichever is longer.</li>
+<li><strong>Enough data for the target.</strong> Google's Target ROAS help asks for at least 15 conversions in the past 30 days for Search. A target set on thin data is a guess the system will try hard to hit.</li>
+<li><strong>Target realism.</strong> Compare each target CPA or ROAS with what the account has actually achieved. A target far better than history usually throttles volume rather than improving efficiency. The <a href="/paid-search-japan/cpc-japan/">click cost and budget guide</a> shows how to work out an affordable cost per click from your margin.</li>
+<li><strong>Limited by budget.</strong> Google shows this status when budget is holding back a campaign. It is not always a problem: it may be a deliberate cap. The question is whether the capped campaign is your most profitable one.</li>
+<li><strong>Impression share.</strong> Google defines Search lost IS (budget) as the share of time ads did not show because of insufficient budget, and Search lost IS (rank) as the share lost to poor Ad Rank. The first points to money, the second to bids or quality.</li>
+</ul>
+
+<h2>Section 9: What is automation doing without you noticing?</h2>
+<p>Automation is not a fault, but every automated feature should be on because someone chose it. Our page on <a href="/marketing-costs-japan/ai-max-performance-max-ai-mode-japan/">AI Max, Performance Max and ads in AI Mode</a> explains the features; the audit checks how they are configured.</p>
+<ul class="check">
+<li><strong>Performance Max overlap.</strong> Google defines Performance Max as a goal-based campaign type with access to all Google Ads inventory. Google says Search campaigns containing an exact-matched keyword are prioritised over Performance Max, and that search themes rank equally with phrase and broad match keywords. Check whether Performance Max is collecting your brand searches; Google's brand exclusions can stop that.</li>
+<li><strong>AI Max for Search.</strong> Google lists search term matching, text customization and final URL expansion as its features, and it works only with Search campaigns. Check whether it is on per campaign, then use its reports: Google says you can add a "Source" column to the search terms report to see which feature produced a match, and the keywords report shows totals for "AI Max expanded matches" and "AI Max landing page matches".</li>
+<li><strong>Generated text.</strong> Assets created by text customization are marked "Google AI" in the "Added by" column. In Japan, have a Japanese reader check them, because generated copy can contain claims your business cannot support.</li>
+<li><strong>Auto-applied recommendations.</strong> Google applies recommendations automatically only if "Automatically apply recommendations" is turned on, and it can be turned off at any time. Check the History tab and change history to see what was applied.</li>
+<li><strong>Optimization score in its place.</strong> Google calls optimization score "an estimate of how well your Google Ads account is set to perform", from 0 to 100%, based on statistics, settings and the impact of available recommendations, and says Quality Score does not use it. A high score means many recommendations are applied, not that the account makes money. Never use it as the audit's grade.</li>
+</ul>
+
+<h2>Section 10: What does change history reveal?</h2>
+<p>Change history is the account's diary. Google says it shows changes to the account, campaigns and ad groups on a timeline beside performance data, with a User column showing the email address of whoever made each change, and that data older than two years is not available.</p>
+<ul class="check">
+<li><strong>Who changes what.</strong> Count changes by user for the review period. An account where nobody has changed anything for months is not being managed; an account with hundreds of automated changes is being managed by the system.</li>
+<li><strong>Changes before performance shifts.</strong> For each sharp move in cost or conversions, look for a change in the days before: a new bid strategy, a tag edit, a budget change, a recommendation applied.</li>
+<li><strong>Changes nobody remembers.</strong> Items made by Google (recommendations, automated assets) or by unknown addresses deserve a question.</li>
+<li><strong>Export it.</strong> Because data ages out after two years, save a copy at each audit so you keep a longer record than the platform does.</li>
+</ul>
+
+<h2>Section 11: What does a LINEヤフー広告 検索広告 audit add?</h2>
+<p>LINEヤフー広告 検索広告 is a separate platform with its own account, rules and features, so a Google-focused audit misses it entirely. Our <a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 検索広告 guide</a> explains how the platform works; these are the audit checks.</p>
+<ul class="check">
+<li><strong>Access roles.</strong> LY Corporation's column (20 May 2024) describes company-wide roles of ツール管理者 (tool administrator, who handles payments and adds users) and ツール利用者 (tool user), plus per-account levels of 管理権限 (management), 登録更新権限 (edit) and 参照権限 (view only). It notes that LINE and Yahoo! JAPAN business IDs merged into one ビジネスID on 30 June 2025. Check that the advertiser's own staff hold the tool administrator role.</li>
+<li><strong>Review status.</strong> LY says review usually takes about 3 business days and covers titles, descriptions, keywords and the landing page. Rejected items show as 掲載不可 or 掲載停止; the 審査状況詳細 (review details) shows the reason and the fix, after which you request re-review.</li>
+<li><strong>Match types.</strong> LY offers 完全一致 (exact), フレーズ一致 (phrase) and インテントマッチ (intent match). Intent match is the former 部分一致 (broad match), renamed on 16 July 2024 with no change in function. Check that intent match keywords have negative lists (対象外キーワード) behind them.</li>
+<li><strong>Automatic bidding.</strong> LY lists six automatic bidding strategies. Its column recommends 30 or more conversions in the past 30 days for a target cost per conversion and 50 or more for a target return on ad spend. Check each campaign's strategy against its data.</li>
+<li><strong>Measurement.</strong> From 15 December 2026, LY says its measurement tag and a new conversion API can be used for search ads, with some conversion goals renamed (for example 購入/販売 became 商品購入). Legacy tags still work, so check which tag each conversion uses and whether reports refer to the old names.</li>
+<li><strong>History.</strong> The search ads tool has an operation history (操作履歴) screen with downloadable files. Save one with each audit, as for Google.</li>
+<li><strong>Prepaid balance.</strong> On a prepaid account, ads stop when the deposited balance runs out. Check whether an automatic top-up is set and who receives balance alerts.</li>
+</ul>
+
+<h2>Section 12: How do you check Japanese ads if your team does not read Japanese?</h2>
+<p>Many foreign advertisers approve Japanese ads they cannot read. That is the riskiest habit in an international account, and it can be fixed with a simple method.</p>
+<ol class="steps">
+<li><strong>Use a native reviewer who is not the writer.</strong> The person checking should be a native Japanese reader with no stake in the copy, ideally someone who knows your product.</li>
+<li><strong>Back-translate.</strong> Ask for a literal English translation of every headline and description. You are checking meaning, not style: does each line say only what you can prove?</li>
+<li><strong>Compare with the landing page.</strong> Every price, offer, delivery promise and product name in the ad must appear on the page, in the same terms, with tax-inclusive prices.</li>
+<li><strong>Flag claim words.</strong> Superlatives and comparisons need evidence. LY's guideline says 最上級表示 (superlatives) and comparison ads need objective research or a cited source, and its review column says No.1 or 最安値 (lowest price) claims must show the third-party source, research organisation and survey year in the ad, with data no older than one year. Misleading claims also fall under 景品表示法 (the Act against Unjustifiable Premiums and Misleading Representations); see <a href="/marketing-costs-japan/marketing-rules-japan/">marketing rules in Japan</a>.</li>
+<li><strong>Check the count.</strong> Paste each line into the platform's editor rather than trusting a word processor; both platforms count Japanese characters as double.</li>
+<li><strong>Keep a glossary.</strong> Record the approved Japanese name of each product and feature so that new ads, generated assets and landing pages use the same words.</li>
+</ol>
+
+<h2>How often should you audit a search account?</h2>
+<p>A full audit once a year is a reasonable rhythm for a stable account, with a shorter monthly check in between. Some events justify a full audit straight away.</p>
+<ul>
+<li><strong>Monthly light check:</strong> new disapprovals, search terms with spend and no results, change history since last month, billing documents received, budget-limited campaigns.</li>
+<li><strong>Full audit triggers:</strong> taking over an account, changing agency, a site migration or new checkout, a change of conversion tag, switching bid strategy across the account, launching Performance Max or AI Max, or a platform change such as LINEヤフー広告's April 2026 rename and its December 2026 measurement update.</li>
+<li><strong>Before a budget increase:</strong> spending more on an account with broken tracking only buys more uncertainty.</li>
+</ul>
+
+<h2>How do you prioritise and write up the findings?</h2>
+<p>An audit that lists sixty findings with equal weight is hard to act on. Score each finding for impact and effort, then sort.</p>
+<div class="card"><h3>A worked example (illustrative scores, not data from a real account)</h3>
+<p>Imagine a kitchenware brand selling online across Japan. The auditor scores impact from 1 (minor) to 3 (affects money or trust across the account) and effort from 1 (an hour) to 3 (a project).</p>
+<div class="tablewrap"><table>
+<caption>Example findings scored by impact and effort</caption>
+<thead><tr><th scope="col">Finding</th><th scope="col">Impact</th><th scope="col">Effort</th><th scope="col">Order</th></tr></thead>
+<tbody>
+<tr><td>Purchase counted by Google Ads tag and Analytics import, both primary</td><td>3</td><td>1</td><td>Fix first</td></tr>
+<tr><td>Location set to Presence or interest although the shop ships only in Japan</td><td>2</td><td>1</td><td>Quick win</td></tr>
+<tr><td>No 特定商取引法 page linked from landing pages</td><td>3</td><td>2</td><td>Schedule now</td></tr>
+<tr><td>Sitelinks cut off because text exceeds 12 Japanese characters</td><td>1</td><td>1</td><td>Quick win</td></tr>
+<tr><td>Brand searches mixed into non-brand campaigns</td><td>2</td><td>2</td><td>Schedule</td></tr>
+<tr><td>No offline import for phone orders</td><td>2</td><td>3</td><td>Plan as a project</td></tr>
+</tbody></table></div>
+<p>High impact and low effort comes first. High impact and high effort becomes a planned project with an owner. Low impact and high effort may never be worth doing, and saying so is part of a good audit.</p></div>
+<h3>A short template for the audit report</h3>
+<ol>
+<li><strong>Summary:</strong> the three to five findings that matter most, in plain words.</li>
+<li><strong>Scope:</strong> accounts, platforms, review period, access used, and what was not checked.</li>
+<li><strong>Findings by section:</strong> what was seen, the evidence (an export or screenshot), why it matters, the suggested fix, the owner and the effort.</li>
+<li><strong>Action list:</strong> findings in priority order.</li>
+<li><strong>Questions for the business:</strong> decisions only the advertiser can make, such as the value of a lead.</li>
+<li><strong>Appendix:</strong> exports of settings, conversion actions and change history.</li>
+</ol>
+<p>Keep facts and opinions apart. "Search partners are on" is a fact. "Search partners should be off" is a recommendation that needs evidence from your own results.</p>
+
+<h2>What should a third-party audit cover, and how do you judge the auditor?</h2>
+<p>An outside audit is useful when nobody inside the business can read the account, or when you want a second view of an agency's work. It should cover all twelve sections above, on both platforms if you run both, and include a Japanese-reading review of the ads and landing pages.</p>
+<ul class="check">
+<li>The auditor works from read-only access and makes no changes during the audit.</li>
+<li>The auditor says whether they also sell account management, and keeps the findings separate from any offer.</li>
+<li>Every finding has evidence you can check yourself.</li>
+<li>The report does not use optimization score or Ad Strength as a grade.</li>
+<li>Savings are shown as estimates with the method stated, never as guarantees.</li>
+<li>Access is removed when the audit ends.</li>
+</ul>
+<p>Be wary of an audit whose main conclusion is that you need a new agency, or one that cannot explain a finding without logging in. A neutral audit leaves you able to decide for yourself. To read your current agency's reports with the same eye, see <a href="/paid-search-japan/ppc-agency-report/">reading a paid search agency report</a>.</p>
+
+<h2>How do audits in Japan differ from audits elsewhere?</h2>
+<div class="tablewrap"><table>
+<caption>Japan compared with a typical single-platform market</caption>
+<thead><tr><th scope="col">Area</th><th scope="col">Japan</th><th scope="col">Elsewhere</th></tr></thead>
+<tbody>
+<tr><td>Platforms</td><td>Google Ads and LINEヤフー広告 検索広告, each with its own account, review and tags</td><td>Often one main search platform, so one audit covers most spend</td></tr>
+<tr><td>Ad text</td><td>Japanese counts double; about 15 characters per Google headline and 12 per sitelink</td><td>Single-width languages use the full character limits</td></tr>
+<tr><td>Tax documents</td><td>10% consumption tax and qualified invoices with a registration number</td><td>VAT, GST or sales tax rules, with reverse charge in some cross-border cases</td></tr>
+<tr><td>Price display</td><td>Tax-inclusive prices required for consumers</td><td>Varies; some markets show prices before sales tax</td></tr>
+<tr><td>Store disclosures</td><td>特定商取引法 Article 11 items, usually on a dedicated page</td><td>Different consumer and company disclosure laws by country</td></tr>
+<tr><td>Claims</td><td>No.1 and lowest-price claims need visible sources on LINEヤフー広告, and 景品表示法 applies</td><td>Platform policies and local advertising law apply, with different evidence rules</td></tr>
+<tr><td>Spelling</td><td>Kanji, kana, romaji and loanword variants for one idea</td><td>Mostly plurals, misspellings and synonyms</td></tr>
+</tbody></table></div>
+
+<h2>How did account audits develop?</h2>
+<p>Early search account audits were mostly keyword work: reading lists of keywords and manual bids, checking ad text and trimming waste. As platforms added automated bidding, broad matching and campaign types that span many channels, the weight of an audit moved towards measurement and settings, because the system now acts on whatever the conversion data says.</p>
+<p>Some dated points help explain today's Japanese accounts. In July 2010 Yahoo Japan announced it would adopt Google's search and search-ad technology. Google announced in June 2018 that AdWords was becoming Google Ads. LY Corporation began on 1 October 2023, the same day the qualified invoice system started, and renamed Yahoo!広告 as LINEヤフー広告 on 1 April 2026. The Consumer Affairs Agency published a survey report on No.1 claims on 26 September 2024, a sign of how closely superlatives are watched. In 2026 alone, Google changed how Search language targeting works and LY added a conversion API for search ads. Each change is a reason to re-run part of the checklist.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>What should a paid search audit in Japan check first?</summary><p>Ownership and conversion tracking. Check who holds Admin access, whether the advertiser owns the account and payments profile, and whether conversions are counted once with the right value. Every later finding, from bids to budgets, depends on trustworthy conversion data in an account the business controls.</p></details><details><summary>Can I change a Google Ads account&#x27;s currency or time zone later?</summary><p>No. Google says the currency and time zone of a standard Google Ads account are permanently set when the account is created. To use yen or Japan time after setting something else, you need a new account, so check both at the start of any audit.</p></details><details><summary>How do I find double-counted conversions?</summary><p>Open Goals, then Conversions, then Summary, and list the primary actions. A purchase tracked by both the Google Ads tag and a Google Analytics import, with both set to primary, is counted twice for bidding. Google makes Analytics-based conversions secondary by default to prevent this. Confirm with a test order.</p></details><details><summary>Is a high optimization score a sign of a good account?</summary><p>Not on its own. Google calls optimization score an estimate of how well an account is set to perform, from 0 to 100%, based partly on available recommendations, and says Quality Score does not use it. A high score shows recommendations were applied, not that the account is profitable.</p></details><details><summary>Does Ad Strength affect where my ads show?</summary><p>Google says Ad Strength isn't used to calculate Ad Rank, Quality Score or auction wins, and doesn't directly influence serving eligibility. The ratings run from Incomplete to Excellent. Use it as a hint about how many varied headlines and descriptions an ad has, not as a grade.</p></details><details><summary>Do I still set a language for Google Search campaigns?</summary><p>Google's help page says that from September 2026 the campaign-level language setting is removed for Search campaigns, and Search ads match based on the language of the ads. So audit the ads: Japanese ads for Japanese searches, and separate English ads if you want English speakers in Japan.</p></details><details><summary>What does a LINEヤフー広告 audit add to a Google audit?</summary><p>A separate account with ビジネスID roles, its own review that usually takes about 3 business days, match types including インテントマッチ, six automatic bidding strategies, and from 15 December 2026 a measurement tag and conversion API for search ads. None of this shows in Google Ads, so audit it separately.</p></details><details><summary>Which Japanese ad claims need evidence?</summary><p>Superlatives and comparisons. LINEヤフー広告 says No.1 or 最安値 claims must show the third-party source, research organisation and survey year in the ad, with data no older than one year. Misleading claims can also breach 景品表示法, so check every claim word against evidence you hold.</p></details><details><summary>What must an online store&#x27;s landing page show in Japan?</summary><p>Tax-inclusive prices for consumers, and the mail-order items listed under Article 11 of 特定商取引法, such as price and shipping, payment and delivery timing, return conditions, and the seller's name, address and telephone number. Most stores put these on a dedicated 特定商取引法に基づく表記 page.</p></details><details><summary>How often should a search account be audited?</summary><p>A full audit once a year suits a stable account, with a light monthly check of disapprovals, search terms, change history, billing and budget-limited campaigns. Run a full audit at once when you take over an account, change agency, move the site, change the conversion tag or launch Performance Max or AI Max.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>About access levels in your Google Ads account (Email-only, Billing, Read-only, Standard, Admin), Google Ads Help. <a href="https://support.google.com/google-ads/answer/9978556?hl=en" rel="noopener">https://support.google.com/google-ads/answer/9978556?hl=en</a> (checked 31 December 2026)</li><li>Review who has access to your Google Ads account (security best practices), Google Ads Help. <a href="https://support.google.com/google-ads/answer/12864492?hl=en" rel="noopener">https://support.google.com/google-ads/answer/12864492?hl=en</a> (checked 31 December 2026)</li><li>About payments profiles, Google Ads Help. <a href="https://support.google.com/google-ads/answer/7268503" rel="noopener">https://support.google.com/google-ads/answer/7268503</a> (checked 31 December 2026)</li><li>About your language, number format, time zone, and currency settings (currency and time zone set permanently), Google Ads Help. <a href="https://support.google.com/google-ads/answer/9842104?hl=en" rel="noopener">https://support.google.com/google-ads/answer/9842104?hl=en</a> (checked 31 December 2026)</li><li>日本の消費税について (Japanese consumption tax on Google Ads, statements issued by Google合同会社), Google 広告 ヘルプ. <a href="https://support.google.com/google-ads/answer/2375370?hl=ja" rel="noopener">https://support.google.com/google-ads/answer/2375370?hl=ja</a> (checked 31 December 2026)</li><li>適格請求書発行事業者公表サイト: グーグル合同会社, registration T1010401089234 from 1 October 2023, National Tax Agency (国税庁). <a href="https://www.invoice-kohyo.nta.go.jp/regno-search/detail?selRegNo=1010401089234" rel="noopener">https://www.invoice-kohyo.nta.go.jp/regno-search/detail?selRegNo=1010401089234</a> (checked 31 December 2026)</li><li>インボイス制度への対応 (qualified invoices for search ads), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/yahoo-ads/20230830/" rel="noopener">https://www.lycbiz.com/jp/news/yahoo-ads/20230830/</a> (checked 31 December 2026)</li><li>国境を越えた役務の提供に係る消費税の課税関係について (reverse charge on business-to-business digital services from abroad), National Tax Agency. <a href="https://www.nta.go.jp/publication/pamph/shohi/cross/01.htm" rel="noopener">https://www.nta.go.jp/publication/pamph/shohi/cross/01.htm</a> (checked 31 December 2026)</li><li>About primary and secondary conversion actions, Google Ads Help. <a href="https://support.google.com/google-ads/answer/11461796?hl=en-GB" rel="noopener">https://support.google.com/google-ads/answer/11461796?hl=en-GB</a> (checked 31 December 2026)</li><li>Create Google Ads conversions based on Google Analytics key events (secondary by default), Google Ads Help. <a href="https://support.google.com/google-ads/answer/10632359?hl=en" rel="noopener">https://support.google.com/google-ads/answer/10632359?hl=en</a> (checked 31 December 2026)</li><li>About conversion counting options (Every and One), Google Ads Help. <a href="https://support.google.com/google-ads/answer/3438531?hl=en" rel="noopener">https://support.google.com/google-ads/answer/3438531?hl=en</a> (checked 31 December 2026)</li><li>About enhanced conversions, Google Ads Help. <a href="https://support.google.com/google-ads/answer/9888656?hl=en" rel="noopener">https://support.google.com/google-ads/answer/9888656?hl=en</a> (checked 31 December 2026)</li><li>About offline conversion imports (GCLID, enhanced conversions for leads), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2998031?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2998031?hl=en</a> (checked 31 December 2026)</li><li>About consent mode, Google Ads Help. <a href="https://support.google.com/google-ads/answer/10000067?hl=en" rel="noopener">https://support.google.com/google-ads/answer/10000067?hl=en</a> (checked 31 December 2026)</li><li>外部送信規律 (in force 16 June 2023), Ministry of Internal Affairs and Communications (総務省). <a href="https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/gaibusoushin_kiritsu.html" rel="noopener">https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/gaibusoushin_kiritsu.html</a> (checked 31 December 2026)</li><li>About advanced location options (Presence or interest, Presence), Google Ads Help. <a href="https://support.google.com/google-ads/answer/1722038?hl=en" rel="noopener">https://support.google.com/google-ads/answer/1722038?hl=en</a> (checked 31 December 2026)</li><li>About language targeting (Search campaign language setting removed from September 2026), Google Ads Help. <a href="https://support.google.com/google-ads/answer/1722078?hl=en" rel="noopener">https://support.google.com/google-ads/answer/1722078?hl=en</a> (checked 31 December 2026)</li><li>About the Google Search Network (search partners included by default), Google Ads Help. <a href="https://support.google.com/google-ads/answer/1722047?hl=en" rel="noopener">https://support.google.com/google-ads/answer/1722047?hl=en</a> (checked 31 December 2026)</li><li>About Display Expansion on Search campaigns (moves to channel prioritization from February 2027), Google Ads Help. <a href="https://support.google.com/google-ads/answer/7193800?hl=en" rel="noopener">https://support.google.com/google-ads/answer/7193800?hl=en</a> (checked 31 December 2026)</li><li>類似パターンについて (Japanese examples: 振り込み / 振込), Google 広告 ヘルプ. <a href="https://support.google.com/google-ads/answer/9342105?hl=ja" rel="noopener">https://support.google.com/google-ads/answer/9342105?hl=ja</a> (checked 31 December 2026)</li><li>About the search terms report, Google Ads Help. <a href="https://support.google.com/google-ads/answer/2472708?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2472708?hl=en</a> (checked 31 December 2026)</li><li>About negative keywords (they do not match close variants), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2453972?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2453972?hl=en</a> (checked 31 December 2026)</li><li>Text ads: character limits, double-width languages, Google Ads Help. <a href="https://support.google.com/google-ads/answer/1704389?hl=en-GB" rel="noopener">https://support.google.com/google-ads/answer/1704389?hl=en-GB</a> (checked 31 December 2026)</li><li>About sitelink assets (12 characters in double-width languages), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2375416?hl=en-AU" rel="noopener">https://support.google.com/google-ads/answer/2375416?hl=en-AU</a> (checked 31 December 2026)</li><li>About responsive search ads (asset counts and character limits), Google Ads Help. <a href="https://support.google.com/google-ads/answer/7684791?hl=en" rel="noopener">https://support.google.com/google-ads/answer/7684791?hl=en</a> (checked 31 December 2026)</li><li>About Ad Strength for responsive search ads, Google Ads Help. <a href="https://support.google.com/google-ads/answer/9921843?hl=en" rel="noopener">https://support.google.com/google-ads/answer/9921843?hl=en</a> (checked 31 December 2026)</li><li>Eligible (limited): definition, Google Ads Help. <a href="https://support.google.com/google-ads/answer/2684542?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2684542?hl=en</a> (checked 31 December 2026)</li><li>総額表示の概要 (tax-inclusive price display to consumers from April 2004, including internet advertising), Ministry of Finance (財務省). <a href="https://www.mof.go.jp/tax_policy/summary/consumption/sougakuhyoji_gaiyou.htm" rel="noopener">https://www.mof.go.jp/tax_policy/summary/consumption/sougakuhyoji_gaiyou.htm</a> (checked 31 December 2026)</li><li>No.6902 「総額表示」の義務付け (law as of 1 April 2026), National Tax Agency (国税庁). <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm</a> (checked 31 December 2026)</li><li>特定商取引法ガイド: 通信販売 (advertising disclosures, Article 11; misleading ads, Article 12; returns within 8 days, Article 15-3), Consumer Affairs Agency (消費者庁). <a href="https://www.no-trouble.caa.go.jp/what/mailorder/" rel="noopener">https://www.no-trouble.caa.go.jp/what/mailorder/</a> (checked 31 December 2026)</li><li>About Smart Bidding learning status and evaluating performance, Google Ads Help. <a href="https://support.google.com/google-ads/answer/13020501?hl=en" rel="noopener">https://support.google.com/google-ads/answer/13020501?hl=en</a> (checked 31 December 2026)</li><li>About Target ROAS bidding (15 conversions in 30 days for Search), Google Ads Help. <a href="https://support.google.com/google-ads/answer/6268637?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6268637?hl=en</a> (checked 31 December 2026)</li><li>Fix the Limited by budget status, Google Ads Help. <a href="https://support.google.com/google-ads/answer/6385220?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6385220?hl=en</a> (checked 31 December 2026)</li><li>Get impression share data, Google Ads Help. <a href="https://support.google.com/google-ads/answer/7103314?hl=en" rel="noopener">https://support.google.com/google-ads/answer/7103314?hl=en</a> (checked 31 December 2026)</li><li>About Performance Max campaigns (exact-match Search keywords prioritised), Google Ads Help. <a href="https://support.google.com/google-ads/answer/10724817?hl=en-GB" rel="noopener">https://support.google.com/google-ads/answer/10724817?hl=en-GB</a> (checked 31 December 2026)</li><li>Apply brand exclusions to Performance Max or Search campaigns, Google Ads Help. <a href="https://support.google.com/google-ads/answer/14505308?hl=en" rel="noopener">https://support.google.com/google-ads/answer/14505308?hl=en</a> (checked 31 December 2026)</li><li>Optimize Google Ads with AI Max for Search campaigns, Google Ads Help. <a href="https://support.google.com/google-ads/answer/15910366?hl=en" rel="noopener">https://support.google.com/google-ads/answer/15910366?hl=en</a> (checked 31 December 2026)</li><li>About reporting in AI Max for Search campaigns, Google Ads Help. <a href="https://support.google.com/google-ads/answer/16470459?hl=en" rel="noopener">https://support.google.com/google-ads/answer/16470459?hl=en</a> (checked 31 December 2026)</li><li>About applying recommendations automatically, Google Ads Help. <a href="https://support.google.com/google-ads/answer/10279006" rel="noopener">https://support.google.com/google-ads/answer/10279006</a> (checked 31 December 2026)</li><li>About optimization score, Google Ads Help. <a href="https://support.google.com/google-ads/answer/9061546?hl=en" rel="noopener">https://support.google.com/google-ads/answer/9061546?hl=en</a> (checked 31 December 2026)</li><li>About change history (data older than 2 years not available), Google Ads Help. <a href="https://support.google.com/google-ads/answer/19888" rel="noopener">https://support.google.com/google-ads/answer/19888</a> (checked 31 December 2026)</li><li>LINEヤフー広告のアカウント権限付与の流れ (account permissions; published 20 May 2024), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/technique/access/" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/technique/access/</a> (checked 31 December 2026)</li><li>広告文の作り方 (character counting: full-width and half-width kana count 2), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/marketing/how-to-create-ad-text/" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/marketing/how-to-create-ad-text/</a> (checked 31 December 2026)</li><li>LINEヤフー広告 検索広告 料金ガイド (as of April 2026, PDF), LY Corporation. <a href="https://go.lycbiz.com/rs/265-EZN-548/images/ly-ads_searchads_priceguide.pdf" rel="noopener">https://go.lycbiz.com/rs/265-EZN-548/images/ly-ads_searchads_priceguide.pdf</a> (checked 31 December 2026)</li><li>検索広告の審査とは (usually about 3 business days; No.1 claims need evidence; 4 September 2023), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/marketing/search-ads-exam/" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/marketing/search-ads-exam/</a> (checked 31 December 2026)</li><li>広告掲載基準の概要 (superlatives and comparisons need objective evidence; total-price display), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/guideline/about_guideline/" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/guideline/about_guideline/</a> (checked 31 December 2026)</li><li>キーワードのマッチタイプとは (完全一致, フレーズ一致, インテントマッチ; updated 13 August 2024), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/marketing/what-is-keyword-match-type/" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/marketing/what-is-keyword-match-type/</a> (checked 31 December 2026)</li><li>自動入札の種類 (six automatic bidding strategies), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/searchads/technique/autobidtype" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/searchads/technique/autobidtype</a> (checked 31 December 2026)</li><li>検索広告でコンバージョンAPIと共通の計測タグに対応 (from 15 December 2026), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/ly-ads/20261208/" rel="noopener">https://www.lycbiz.com/jp/news/ly-ads/20261208/</a> (checked 31 December 2026)</li><li>システムメンテナンスのお知らせ (refers to the 操作履歴 screen for search ads; posted 24 June 2026, updated 10 July 2026), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/ly-ads/20260624/" rel="noopener">https://www.lycbiz.com/jp/news/ly-ads/20260624/</a> (checked 31 December 2026)</li><li>LINEヤフー広告 統合のお知らせ (Yahoo!広告 検索広告 renamed LINEヤフー広告 検索広告, released 1 April 2026), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/20260218/" rel="noopener">https://www.lycbiz.com/jp/news/20260218/</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN press release on adopting Google search and search-ad technology, 27 July 2010 (PDF), LY Corporation (archive of Yahoo Japan Corporation). <a href="https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf" rel="noopener">https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf</a> (checked 31 December 2026)</li><li>Introducing simpler brands and solutions for advertisers and publishers (27 June 2018), Google Blog. <a href="https://blog.google/technology/ads/new-advertising-brands/" rel="noopener">https://blog.google/technology/ads/new-advertising-brands/</a> (checked 31 December 2026)</li><li>LINEヤフー株式会社 始動 (1 October 2023), LY Corporation. <a href="https://www.lycorp.co.jp/ja/news/release/000846/" rel="noopener">https://www.lycorp.co.jp/ja/news/release/000846/</a> (checked 31 December 2026)</li><li>「No.1表示に関する実態調査報告書」の公表について (26 September 2024), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/notice/entry/039459/" rel="noopener">https://www.caa.go.jp/notice/entry/039459/</a> (checked 31 December 2026)</li></ol>
+<p class="note">All sources are official: Google help pages and blog, LY Corporation pages and columns, and Japanese government pages (Ministry of Finance, National Tax Agency, Consumer Affairs Agency, Ministry of Internal Affairs and Communications). The impact and effort scores in the worked example are illustrative. This is an educational resource, not an offer of services and not legal or tax advice. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/paid-search-japan/wasted-ad-spend/"><b>Wasted spend in Japanese search accounts</b><span>The common leaks, how to find them in your own data and what to fix first.</span></a><a href="/paid-search-japan/ppc-agency-report/"><b>Reading a paid search agency report in Japan</b><span>Which numbers matter, what the terms mean and the questions to ask.</span></a><a href="/agency-governance-japan/"><b>Agency governance in Japan</b><span>Ownership, access and accountability when working with agencies.</span></a><a href="/paid-search-japan/yahoo-japan-search-ads/"><b>LINEヤフー広告 検索広告 explained</b><span>The former Yahoo!広告: review rules, match types and what changed in 2026.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/paid-search-japan/">Hub: paid search in Japan</a></li><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 検索広告</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/paid-search-japan/brand-keyword-bidding/">Brand keyword bidding</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted spend</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li></ul></nav>
+</main>
+<footer class="site"><div>
+<p><a href="/">shashikant.jp</a> · <a href="/paid-search-japan/">Paid search in Japan</a> · <a href="/japan-ecommerce/">Japan E-commerce</a> · <a href="/marketing-costs-japan/">Advertising in Japan</a> · <a href="/marketing-intelligence/">Marketing Intelligence</a></p>
+<p><a href="/about.html">About shashikant.jp</a> · <a href="/privacy.html">Privacy</a></p>
+<p>Educational content. Not legal or tax advice and not an offer of services.</p>
+</div></footer>
+</body>
+</html>
