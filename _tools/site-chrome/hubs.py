@@ -15,6 +15,8 @@ HUBS = {
    ("E-commerce", "/seo-japan/ecommerce-seo-japan/"), ("Audit", "/seo-japan/seo-audit-checklist/"),
    ("Traffic drops", "/seo-japan/seo-traffic-drop/"), ("Migrations", "/seo-japan/site-migration-seo/"),
    ("Hiring help", "/seo-japan/seo-agency-japan/"), ("Foreign brands", "/seo-japan/international-seo-japan/"),
+   ("Writing", "/seo-japan/japanese-seo-writing/"), ("Search Console", "/seo-japan/google-search-console/"),
+   ("Not indexed", "/seo-japan/crawled-currently-not-indexed/"), ("AI content", "/seo-japan/ai-content-seo/"),
    ("Complete guide", "/marketing-intelligence/pages/seo-in-japan.html"), ("Costs", "/marketing-costs-japan/seo-cost-japan/"),
    ("Free audit tool", "/free-tools/seo-ai-audit/")]},
  "/influencer-marketing-japan/": {"name": "Influencer marketing in Japan", "group": "media", "links": [

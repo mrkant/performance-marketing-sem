@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-written content and SEO in Japan | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="What Google says about generative AI content, where scaled content abuse begins, and which Japanese laws apply to AI drafts, with a human review workflow.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/seo-japan/ai-content-seo/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="AI-written content and SEO in Japan | shashikant.jp">
+<meta property="og:description" content="What Google says about generative AI content, where scaled content abuse begins, and which Japanese laws apply to AI drafts, with a human review workflow.">
+<meta property="og:url" content="https://shashikant.jp/seo-japan/ai-content-seo/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEO in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta name="twitter:title" content="AI-written content and SEO in Japan | shashikant.jp">
+<meta name="twitter:description" content="What Google says about generative AI content, where scaled content abuse begins, and which Japanese laws apply to AI drafts, with a human review workflow.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+pre{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0;overflow-x:auto;max-width:100%;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+pre code{font:inherit}
+:not(pre)>code{overflow-wrap:anywhere}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/seo-japan/ai-content-seo/#webpage",
+   "url": "https://shashikant.jp/seo-japan/ai-content-seo/",
+   "name": "AI-written content and SEO in Japan | shashikant.jp",
+   "description": "What Google says about generative AI content, where scaled content abuse begins, and which Japanese laws apply to AI drafts, with a human review workflow.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/seo-japan/ai-content-seo/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/seo-japan/ai-content-seo/#article",
+   "headline": "AI-written content and SEO in Japan",
+   "description": "What Google says about generative AI content, where scaled content abuse begins, and which Japanese laws apply to AI drafts, with a human review workflow.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/seo-japan/og-seo-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/seo-japan/ai-content-seo/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/seo-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Generative AI content"
+    },
+    {
+     "@type": "Thing",
+     "name": "Search engine optimisation"
+    },
+    {
+     "@type": "Thing",
+     "name": "Copyright"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "AI content SEO, 生成AI コンテンツ SEO, scaled content abuse, AIと著作権, AI記事 ファクトチェック",
+   "citation": [
+    "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+    "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content?hl=ja",
+    "https://developers.google.com/search/docs/essentials/spam-policies",
+    "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "https://developers.google.com/search/docs/appearance/ranking-systems-guide",
+    "https://developers.google.com/search/blog/2023/02/google-search-and-ai-content",
+    "https://developers.google.com/search/blog/2024/03/core-update-spam-policies",
+    "https://support.google.com/webmasters/answer/9044175?hl=en",
+    "https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/",
+    "https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf",
+    "https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/",
+    "https://www.lycbiz.com/jp/news/20260218/",
+    "https://www.bunka.go.jp/seisaku/chosakuken/aiandcopyright.html",
+    "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/pdf/94037901_01.pdf",
+    "https://www.bunka.go.jp/english/policy/copyright/pdf/94055801_01.pdf",
+    "https://www.bunka.go.jp/seisaku/chosakuken/pdf/94097701_01.pdf",
+    "https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/h30_hokaisei/pdf/r1406693_17.pdf",
+    "https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/pdf/94387501_01.pdf",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/",
+    "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm",
+    "https://copyright.gov/newsnet/2025/1060.html",
+    "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/seo-japan/ai-content-seo/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "SEO in Japan",
+     "item": "https://shashikant.jp/seo-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI-written content",
+     "item": "https://shashikant.jp/seo-japan/ai-content-seo/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/seo-japan/ai-content-seo/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does Google penalise AI-generated content?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not for being AI-generated. Google's guidance says generative AI can help with research and structure, but content must meet Search Essentials and the spam policies. Using these tools to generate many pages without adding value for users may break the scaled content abuse policy. The test is purpose and value, not the tool."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What exactly is scaled content abuse?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google's spam policies define it as many pages generated for the primary purpose of manipulating search rankings and not helping users. Examples include generating many pages with AI without adding value, scraping or automatically translating content where little value is provided, stitching content from other pages, and pages that make little sense to a reader."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does Google ask me to check in AI-written content?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google asks publishers to manually fact-check and review all AI-generated content before publishing, because models can produce inaccurate statements, called hallucinations. The review should include title elements, meta descriptions, structured data and image alt text, since these can appear in search results."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have to label AI-written pages?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google recommends AI or automation disclosures where someone might wonder how content was created, and when it would be reasonably expected. For shops, Merchant Center requires AI-generated images to carry the IPTC TrainedAlgorithmicMedia value and AI-generated product titles and descriptions to be labelled. A label never makes a false claim acceptable."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is E-E-A-T a ranking factor for AI content?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google says E-E-A-T itself isn't a specific ranking factor, but its systems use a mix of factors that can identify content with good E-E-A-T, and trust is the most important aspect. For Your Money or Your Life topics such as health and finance, its systems give even more weight to strong E-E-A-T."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can AI-written text infringe copyright in Japan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. 文化庁's guidance of 15 March 2024 says AI output infringes on the same test as human work: similarity (類似性) to the creative expression of an existing work and reliance (依拠性) on it. Its checklist of 31 July 2024 suggests checking output for similarity, for example by internet search, before use."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who owns copyright in AI-generated text in Japan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Under 文化庁's guidance, material generated autonomously by AI or from simple prompts is not a copyright work. A person who uses AI as a tool can be the author if they had creative intention and made a creative contribution, and creative human additions or corrections are generally protected. The guidance is not legally binding."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which Japanese laws apply to claims in AI-written ads and pages?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "景品表示法 covers misleading quality and price claims; if a business cannot give a reasonable basis for a performance claim on request, it is treated as misleading under Article 7(2). Its stealth marketing rule, in force since 1 October 2023, regulates the advertiser. 薬機法 Articles 66 and 68 apply to any person advertising medicines or medical devices."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I machine-translate my English articles into Japanese?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can, with care. Google's scaled content abuse policy names automated transformations such as translating where little value is provided to users. Translate selected pages, then have a fluent editor localise names, tax-inclusive prices, dates and examples, and check the metadata, as Google's generative AI guidance asks."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/seo-japan/ai-content-seo/#howto",
+   "name": "Review an AI-assisted page before publishing it on a Japanese site",
+   "description": "A human review workflow for AI-drafted pages, built from Google's guidance and Japanese rules on advertising and copyright.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Decide why the page should exist",
+     "text": "Write one sentence on the reader and the question; merge pages that only target a keyword variant.",
+     "url": "https://shashikant.jp/seo-japan/ai-content-seo/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Gather your own material",
+     "text": "Collect product facts, tests, photos, tax-inclusive prices and the official sources you will cite.",
+     "url": "https://shashikant.jp/seo-japan/ai-content-seo/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Draft with the model and keep records",
+     "text": "Use the model for structure and a first draft, and keep the prompt, date and output.",
+     "url": "https://shashikant.jp/seo-japan/ai-content-seo/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Check every claim",
+     "text": "List names, numbers, dates, prices and legal statements, verify each at a primary source and delete the rest.",
+     "url": "https://shashikant.jp/seo-japan/ai-content-seo/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Check legal exposure",
+     "text": "Remove unsupported superlatives, health effects, unproven origin claims and invented reviews, and check for close similarity to existing pages.",
+     "url": "https://shashikant.jp/seo-japan/ai-content-seo/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Edit as a Japanese reader",
+     "text": "Have a fluent editor fix tone and spelling consistency and review title, meta description, structured data and alt text.",
+     "url": "https://shashikant.jp/seo-japan/ai-content-seo/#step-6"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 7,
+     "name": "Add authorship and disclosure",
+     "text": "Name the responsible person and review date, and describe AI use where readers would reasonably expect it.",
+     "url": "https://shashikant.jp/seo-japan/ai-content-seo/#step-7"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 8,
+     "name": "Recheck after publishing",
+     "text": "Set review dates for facts that change and update the page when they do.",
+     "url": "https://shashikant.jp/seo-japan/ai-content-seo/#step-8"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item" data-current=""><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/seo-japan/seo-traffic-drop/">Recover a traffic drop</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/japan-ecommerce/retail-media-japan/">Amazon and Rakuten ads</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/seo-japan/">SEO in Japan</a><a class="sk-hubbar__link" href="/seo-japan/">Start here</a><a class="sk-hubbar__link" href="/seo-japan/japanese-keyword-research-seo/">Keywords</a><a class="sk-hubbar__link" href="/seo-japan/technical-seo-japan/">Technical</a><a class="sk-hubbar__link" href="/seo-japan/hreflang-japan/">hreflang</a><a class="sk-hubbar__link" href="/seo-japan/ecommerce-seo-japan/">E-commerce</a><a class="sk-hubbar__link" href="/seo-japan/seo-audit-checklist/">Audit</a><a class="sk-hubbar__link" href="/seo-japan/seo-traffic-drop/">Traffic drops</a><a class="sk-hubbar__link" href="/seo-japan/site-migration-seo/">Migrations</a><a class="sk-hubbar__link" href="/seo-japan/seo-agency-japan/">Hiring help</a><a class="sk-hubbar__link" href="/seo-japan/international-seo-japan/">Foreign brands</a><a class="sk-hubbar__link" href="/seo-japan/japanese-seo-writing/">Writing</a><a class="sk-hubbar__link" href="/seo-japan/google-search-console/">Search Console</a><a class="sk-hubbar__link" href="/seo-japan/crawled-currently-not-indexed/">Not indexed</a><a class="sk-hubbar__link" href="/seo-japan/ai-content-seo/" aria-current="page">AI content</a><a class="sk-hubbar__link" href="/marketing-intelligence/pages/seo-in-japan.html">Complete guide</a><a class="sk-hubbar__link" href="/marketing-costs-japan/seo-cost-japan/">Costs</a><a class="sk-hubbar__link" href="/free-tools/seo-ai-audit/">Free audit tool</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/seo-japan/">SEO in Japan</a></li><li aria-current="page">AI-written content</li></ol></nav>
+<article>
+<h1>AI-written content and SEO in Japan</h1>
+<p class="standfirst">Search engines and Japanese law ask the same question of every page: is what it says true and useful? This guide explains what that means when a language model writes the first draft.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 20 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">Google does not ban AI-written content. Its guidance says generative AI can help with research and structure, but every page must meet Search Essentials and the spam policies, and a person should fact-check all AI output, including titles and structured data. Generating many pages without adding value can break the scaled content abuse policy. In Japan, 景品表示法, 薬機法 and 著作権法 judge the published page, whoever drafted it.</p>
+<ul><li>Google's spam policy defines <strong>scaled content abuse</strong> as many pages generated for the primary purpose of manipulating rankings and not helping users. The tool used is not the test.</li><li>Google asks you to fact-check AI output, including <strong>title elements, meta descriptions, structured data and image alt text</strong>, before publishing.</li><li>文化庁's guidance of <strong>15 March 2024</strong> says AI output infringes copyright on the same test as human work: <strong>類似性</strong> (similarity) and <strong>依拠性</strong> (reliance).</li><li>Under 景品表示法, if a business cannot give a reasonable basis for a performance claim when 消費者庁 asks, the claim is <strong>treated as misleading</strong> (Article 7(2)).</li></ul>
+</section>
+
+<h2>What does Google say about AI-written content?</h2>
+<p>Google treats generative AI as a tool whose output is judged like any other content. Its Search Central page on generative AI content, last updated on 1 December 2026, says such tools can be useful for researching a topic and for adding structure to original content. The same page says the content still has to meet Search Essentials and Google's spam policies, and that using these tools to generate many pages without adding value for users may break the policy on scaled content abuse.</p>
+<p>The Japanese version of that page, titled ウェブサイトで生成 AI によるコンテンツを使用するための Google 検索のガイダンス and updated on 8 December 2026, uses the term 大量生成されたコンテンツの不正使用 for scaled content abuse. That is the phrase to search for when you brief a Japanese team or read Japanese commentary.</p>
+<p>Three points from Google's guidance shape everything else on this page:</p>
+<ul>
+<li><strong>Accuracy is your job.</strong> Google explains that generative models predict likely sequences of words and can produce inaccurate statements, which it calls hallucinations (ハルシネーション in the Japanese version). It asks publishers to manually fact-check and review all AI-generated content before publishing.</li>
+<li><strong>Metadata counts as content.</strong> The review covers title elements, meta descriptions, structured data and image alt text, because all of them can appear in search results.</li>
+<li><strong>Context helps readers.</strong> Google suggests explaining how content was made, in a way that suits your audience, and adding image metadata where appropriate.</li>
+</ul>
+<p>Google's page also points to two sections of its Search Quality Rater Guidelines, 4.6.5 on scaled content abuse and 4.6.6 on low-effort, low-originality main content, as a way to evaluate your own pages. It adds that the rater guidelines do not directly influence ranking. This guide does not describe how Google might detect machine-written text, because Google's documents do not say. Its spam policies say only that violations are detected through automated systems and, as needed, human review.</p>
+<p>Since Yahoo! JAPAN's organic results have used Google's search technology since the 2010 agreement, the same guidance governs both of the main places Japanese users search. For how Japanese search works in general, start at the <a href="/seo-japan/">SEO in Japan hub</a>.</p>
+
+<h2>What is scaled content abuse, and where is the line?</h2>
+<p>Scaled content abuse is a spam policy about purpose and value, not about technology. Google's spam policies, last updated on 23 November 2026, define it as many pages "generated for the primary purpose of manipulating search rankings and not helping users". The policy lists examples, which in summary are:</p>
+<ul>
+<li>using generative AI or similar tools to generate many pages without adding value for users;</li>
+<li>scraping feeds, search results or other content to generate many pages, including through automated transformations "like synonymizing, translating", where little value is provided;</li>
+<li>stitching together content from different web pages without adding value;</li>
+<li>creating several sites to hide the scaled nature of the content;</li>
+<li>creating many pages that make little or no sense to a reader but contain search keywords.</li>
+</ul>
+<p>Two neighbouring policies matter for AI workflows. <strong>Scraping</strong> covers republishing content from other sites without adding original value, including copying and lightly changing it "by substituting synonyms" or using automated techniques. <strong>Thin affiliation</strong> covers affiliate pages whose product descriptions and reviews are copied from the merchant with no added value. Google's Manual actions report also lists an action called "Thin content with little or no added value", with scraped content and doorways among its examples.</p>
+<div class="tablewrap"><table>
+<caption>Where common AI uses sit against Google's policies (this site's reading of the official text)</caption>
+<thead><tr><th scope="col">Practice</th><th scope="col">What the policies say</th><th scope="col">A safer way to do it</th></tr></thead>
+<tbody>
+<tr><td>A model outlines a guide that an expert then writes and checks</td><td>Google names research and structure as useful uses</td><td>Keep the expert's notes and the fact-check record</td></tr>
+<tr><td>One template filled for hundreds of towns or product variants</td><td>Many pages without added value is the first example of scaled content abuse</td><td>Publish only pages with facts unique to each case; merge the rest</td></tr>
+<tr><td>Machine-translating an English blog into Japanese in bulk</td><td>Automated translating is named where little value is provided</td><td>Translate selected pages, then have a fluent editor localise them</td></tr>
+<tr><td>Rewriting a competitor's article with a model</td><td>Scraping covers slight changes such as substituted synonyms</td><td>Write from your own knowledge, data and tests</td></tr>
+<tr><td>Generating product copy from a supplier feed</td><td>Thin affiliation and scraping cover copied descriptions with no added value</td><td>Add your own measurements, use cases and care instructions</td></tr>
+</tbody></table></div>
+<p>Notice that none of the rows turns on whether a model was used. The same table would apply to a team of writers paid to produce the same pages by hand. The <a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a> includes a section on spam risks if you need to review an existing site.</p>
+
+<h2>How do "helpful content" and Who, How and Why apply to AI-assisted pages?</h2>
+<p>Google's page on helpful, reliable, people-first content, last updated on 5 October 2026, gives a test that fits AI work well: three questions about who created the content, how it was created and why. Google calls "why" "perhaps the most important question". A page made to answer a real reader's question passes that test more easily than a page made because a keyword tool showed a gap.</p>
+<p>The same page lists warning signs of content made for search engines first. Several describe AI workflows directly, including "using extensive automation to produce content on many topics", producing lots of content on many topics in the hope that some performs, and mainly summarising what others say without adding much value. Another warning sign is writing to a word count; Google says it has no preferred word count. Long AI text is not more helpful because it is long.</p>
+<p>On quality signals, the page says E-E-A-T (experience, expertise, authoritativeness and trust) "itself isn't a specific ranking factor", but that a mix of factors that can identify content with good E-E-A-T is useful, that trust is the most important of the four aspects, and that for "Your Money or Your Life" topics such as health and finance its systems give even more weight to content that shows strong E-E-A-T. That is why a model's confident paragraph on a medical or legal question carries more risk than one on how to season an iron pan.</p>
+<p>History explains the wording. Google's ranking systems guide, last updated on 1 December 2026, says the helpful content system launched in 2022 and became part of its core ranking systems in March 2024. There is no separate "helpful content update" to wait for now; the ideas are part of how core ranking assesses pages.</p>
+
+<h2>Do you have to say that AI was used?</h2>
+<p>Google recommends disclosure where readers would reasonably expect it, not everywhere. Its helpful content page says AI or automation disclosures are useful for content where someone might think "How was this created?", and suggests adding them "when it would be reasonably expected". It also strongly encourages accurate authorship information, such as bylines, where readers might expect them. An accurate byline names the person who stands behind the content; inventing an expert to sign AI text would be the opposite of accurate.</p>
+<p>For online shops there is a firmer rule. Google's generative AI guidance says Merchant Center requires AI-generated images to carry the IPTC DigitalSourceType value TrainedAlgorithmicMedia, and that AI-generated product data such as titles and descriptions must be specified separately and labelled as AI-generated. If your store feeds products to Google, check this before you let a model write product titles.</p>
+<p>In Japan, the 消費者庁 pages on 景品表示法 and the 厚生労働省 page on 薬機法 advertising do not single out AI. They judge the representation a reader sees. A label saying "drafted with AI" does not make a false claim acceptable, and a true, well-supported claim does not become unlawful because a model drafted the sentence. For guidance on how to phrase disclosure lines and dates so that AI answers quote them correctly, see <a href="/ai-search/content-for-ai-search/">website content for AI search</a>.</p>
+
+<h2>What does fact-checking an AI draft involve for a Japanese page?</h2>
+<p>Fact-checking means tracing every checkable statement to a source you opened, and deleting what you cannot trace. Models are fluent in Japanese, which makes their errors harder to see: a wrong date in polite, well-formed Japanese reads as authoritative. Treat each draft as a list of claims, not as finished prose.</p>
+<ul class="check">
+<li><strong>Names and products.</strong> Services in Japan are renamed often. LY Corporation's search ads, formerly Yahoo!広告 検索広告, were renamed LINEヤフー広告 検索広告 from 1 April 2026. A model trained on older text may use the old names as if they were current.</li>
+<li><strong>Prices.</strong> The National Tax Agency explains that businesses showing prices to consumers in advance must show the tax-inclusive price (総額表示). With a 10% standard rate, its examples include "11,000円（税込）" and "11,000円". A draft built from material written for other markets may show prices without tax.</li>
+<li><strong>Dates and eras.</strong> Japanese documents often use the era calendar (令和8年 is 2026). Check every conversion, and check that "now" in the draft means the date you publish, not the model's training date.</li>
+<li><strong>Numbers.</strong> Delete any statistic without a primary source. Industry averages and market shares produced by a model with no citation should be treated as unverified.</li>
+<li><strong>Law.</strong> Check article numbers and effective dates against the ministry's own page. Paraphrases of laws are where models go wrong most quietly.</li>
+<li><strong>Metadata.</strong> Read the title element, meta description, structured data and alt text as carefully as the body, as Google's guidance asks.</li>
+<li><strong>Japanese consistency.</strong> Check for mixed spellings of the same term (表記ゆれ) and a mix of です・ます and だ・である styles; the guide to <a href="/seo-japan/japanese-seo-writing/">writing for Japanese readers</a> covers both.</li>
+</ul>
+<p>Accuracy matters more now that AI features quote pages. Google launched AI Mode in Japanese on 9 September 2025, and AI answers that draw on your page can repeat an error to people who never visit it. The guide to <a href="/ai-search/how-ai-search-engines-work/">how AI search engines work</a> explains how those systems pick and use sources.</p>
+
+<h2>Which Japanese advertising laws apply to what an AI draft says?</h2>
+<p>Japanese advertising law applies to the claim, so a commercial page drafted by a model is treated like any other advertisement of the business. Three sets of rules come up most often.</p>
+<h3>景品表示法 (Act against Unjustifiable Premiums and Misleading Representations)</h3>
+<p>消費者庁's overview describes two main kinds of misleading representation. 優良誤認表示 (Article 5(1)) shows goods or services as significantly better than they really are, or better than a competitor's when that is untrue. 有利誤認表示 (Article 5(2)) makes prices or other terms look significantly more favourable than they really are. A model asked to "make the copy more persuasive" will tend to drift towards exactly these: "the best-rated", "lasts a lifetime", "cheaper than anywhere else".</p>
+<p>The 不実証広告規制 (substantiation rule) makes evidence the deciding point. 消費者庁 can set a period and ask a business for material showing a reasonable basis for a claim about effect or performance. If none is submitted, or the material is not accepted as a reasonable basis, the representation is treated as misleading for the purpose of a cease-and-desist order (Article 7(2)), and is presumed misleading for a surcharge order (Article 8(3)). In practice, every performance claim in an AI draft needs evidence you hold before publishing, not evidence you plan to find later.</p>
+<p>The Prime Minister has also designated further misleading representations by notice. 消費者庁 lists seven, including unfair representations of a product's country of origin and representations that consumers find hard to recognise as a business's advertising. The second one is the stealth marketing rule, a violation since 1 October 2023. 消費者庁 says the regulated party is the business that supplies the goods or services, the advertiser, and that what is regulated is advertising consumers cannot recognise as advertising. A business that posts invented customer reviews of its own products, written by a person or a model, should read the <a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">stealth marketing rule</a> first.</p>
+<h3>薬機法 (Pharmaceuticals and Medical Devices Act)</h3>
+<p>If a page touches medicines, quasi-drugs, medical devices or regenerative medicine products, 厚生労働省's page on advertising rules applies. Article 66 bans false or exaggerated advertising of the name, manufacturing method, efficacy, effects or performance of such products, and it begins with 何人も ("any person"), so it is not limited to the maker. Article 68 bans advertising the name or efficacy of products that have not been approved or certified. A revision promulgated on 4 December 2019 introduced a surcharge of 4.5% of the total consideration for breaches of Article 66(1), with no order where the amount would be below ¥2,250,000. If a model adds health benefits to a product description, remove them unless a specialist confirms they are allowed.</p>
+<p>The wider set of Japanese advertising rules, including 特定商取引法 for online sales, is covered in <a href="/marketing-costs-japan/marketing-rules-japan/">marketing rules and compliance in Japan</a>.</p>
+
+<h2>Can AI-written text infringe copyright in Japan, and who owns it?</h2>
+<p>The 文化庁 (Agency for Cultural Affairs) has published the main official guidance. 「AIと著作権に関する考え方について」 is dated 15 March 2024 and was compiled by the Legal Subcommittee of the Copyright Subdivision of the Cultural Council; the English overview of May 2024 says it is not legally binding. A practical 「AIと著作権に関するチェックリスト＆ガイダンス」 followed on 31 July 2024. As of 31 December 2026, the Agency's AI and copyright index page lists these as its core documents.</p>
+<h3>When does output infringe?</h3>
+<p>At the generation and use stage, the guidance says infringement is judged on the same test as any other work, whether a person or AI made it. Two elements are needed: 類似性 (similarity), meaning the essential features of the existing work's creative expression can be directly perceived, and 依拠性 (reliance), meaning the new work drew on the existing one. Shared ideas alone are not similarity. The English overview adds that reliance may be presumed where the user had access to the work or the output is highly similar, and is generally assumed when the work was in the training data, even if the user did not know it.</p>
+<p>For a publisher, the checklist turns this into habits. It suggests checking output for similarity to existing works before use, for example through internet searches, and keeping prompts and generation records traceable. It notes that entering a work's title or a character's name in a prompt can support a finding of reliance, and that inputting a work in order to produce similar output may fall outside Article 30-4, the exception for uses that do not aim at enjoying the work. The 文化庁's earlier explanation of Articles 30-4, 47-4 and 47-5 is dated 24 October 2019. The checklist says it is not binding: following every item does not guarantee freedom from liability, and missing one does not by itself create liability.</p>
+<h3>Is AI output protected at all?</h3>
+<p>The overview says material generated autonomously by AI, or from simple prompts, is not a 著作物 (copyright work). A person who uses AI as a tool can be the author if they had creative intention and made a creative contribution. Detailed instructions that specify creative expression count for more than long prompts that only suggest an idea; many attempts alone do not count; and human additions or corrections that are themselves creative expression are generally protected. For a website, the practical point is that unedited AI text may be easy for others to reuse, while your own edits, examples and data are what you can protect.</p>
+<h3>Quoting other people's pages</h3>
+<p>If you quote another page while fact-checking, the 文化庁's 著作権テキスト (as of April 2026) sets out the conditions for 引用 under Article 32: the work has been published, the use follows fair practice and stays within a justified scope, your text is the main part and the quotation the subordinate part, the quoted part is clearly marked, for example with 「」 brackets, and the source is shown as Article 48 requires. It also notes that bare facts and data, and ideas themselves, are not protected. A fact you verified can be stated in your own words; another writer's sentences cannot be borrowed by rewording them.</p>
+
+<h2>How do you run an AI-assisted page through human review?</h2>
+<p>A workable process gives one named person responsibility for each page and keeps a record of what was checked. The steps below are this site's suggestion, built from the official guidance above.</p>
+<ol class="steps">
+<li id="step-1"><strong>Decide why the page should exist.</strong> Write one sentence on the reader and the question. If the answer is "to rank for a keyword variant", merge it into an existing page instead.</li>
+<li id="step-2"><strong>Gather your own material first.</strong> Product facts, test results, photos, prices including tax, and the official sources you will cite. A model can arrange material; it cannot supply experience you do not have.</li>
+<li id="step-3"><strong>Use the model for structure and a first draft.</strong> Keep the prompt, the date and the model output in the page's file, as the 文化庁 checklist suggests for traceability.</li>
+<li id="step-4"><strong>Extract and check every claim.</strong> List each name, number, date, price and legal statement; open the primary source for each; delete what you cannot verify.</li>
+<li id="step-5"><strong>Check legal exposure.</strong> Remove superlatives without evidence, health effects, origin claims you cannot prove and invented reviews. Search distinctive phrases to check the draft does not closely resemble an existing page.</li>
+<li id="step-6"><strong>Edit as a Japanese reader.</strong> A fluent editor fixes tone, 表記ゆれ, units and examples, then reviews the title, meta description, structured data and alt text.</li>
+<li id="step-7"><strong>Add accurate authorship and, where expected, a disclosure.</strong> Name the responsible person and the review date; describe AI use where a reader would wonder how the page was made.</li>
+<li id="step-8"><strong>Recheck after publishing.</strong> Set a review date for facts that change, such as product names, prices and laws, and update the page when they do.</li>
+</ol>
+<p>If you outsource content, put the same steps into the contract; the guide to <a href="/seo-japan/seo-agency-japan/">hiring an SEO company in Japan</a> lists the questions to ask about AI use.</p>
+
+<h2>A worked example: a kitchenware brand's plan for 120 pages (illustrative)</h2>
+<p>The figures in this example are invented for illustration. A European kitchenware brand entering Japan wants organic traffic for its knives and iron pans. A content tool proposes 120 pages from one template: "the best knife for [dish]" for 120 Japanese dishes, each about 1,500 characters, generated in an afternoon.</p>
+<p>Run the plan through the policies. Most of the 120 pages would say the same thing with a different dish name, which matches the first example of scaled content abuse. Then run it through the review workflow: if an editor needs, say, 90 minutes to check claims, Japanese and metadata on each page, 120 pages need 180 hours of review. The brand has one Japanese editor for about 20 hours a month. The plan is not reviewable, so it is not publishable.</p>
+<p>The brand instead groups the dishes by what changes the choice of knife: fish, vegetables, meat and bread. That gives four guides, plus eight pages on questions real customers asked its Japanese distributor, such as rust care for carbon steel in a humid summer. Twelve pages at 90 minutes each is 18 hours, within one month's capacity. The model drafts the structure; the brand adds its own measurements of blade length and weight, care instructions from its manual and prices in yen including tax.</p>
+<p>The fact-check removes three claims from the drafts: "never rusts" (the carbon steel does rust without care, so it would be a 優良誤認 risk), "the most popular knife in Japan" (no evidence held) and "forged in Japan" for a model made in Europe (an origin claim, one of the designated misleading representations). The final pages are fewer, but each one can be defended line by line.</p>
+
+<h2>How is this different in Japan and outside Japan?</h2>
+<p>Search policy is the same everywhere because Google's spam policies and guidance are global; the law around the page differs. Outside Japan, the U.S. Copyright Office's report on copyrightability, released on 29 January 2025, concluded that prompts alone do not give enough control for protection, while human creative arrangement or modification of AI output can be protected. The U.S. Federal Trade Commission announced a final rule on 14 August 2024 banning fake reviews and testimonials, including reviews that misrepresent their author, "such as AI-generated fake reviews".</p>
+<div class="tablewrap"><table>
+<caption>AI-written content: Japan compared with outside Japan</caption>
+<thead><tr><th scope="col">Question</th><th scope="col">Japan</th><th scope="col">Outside Japan (examples)</th></tr></thead>
+<tbody>
+<tr><td>Search policy</td><td>Google's guidance and spam policies; Yahoo! JAPAN organic results use Google's technology</td><td>The same Google policies; other engines publish their own guidelines</td></tr>
+<tr><td>Copyright in AI output</td><td>文化庁 guidance: creative intention and creative contribution decide; simple prompts are not enough</td><td>U.S. Copyright Office (2025): prompts alone are not enough; human arrangement or modification can be protected</td></tr>
+<tr><td>Infringement by output</td><td>類似性 and 依拠性, as for human work</td><td>Each country's own copyright law</td></tr>
+<tr><td>Invented reviews</td><td>Stealth marketing rule under 景品表示法 since 1 October 2023; the advertiser is regulated</td><td>U.S. FTC rule (announced 14 August 2024) names AI-generated fake reviews</td></tr>
+<tr><td>Performance claims</td><td>Reasonable basis on request, or treated as misleading (Article 7(2))</td><td>Varies by country</td></tr>
+<tr><td>Prices on the page</td><td>Tax-inclusive price display to consumers (総額表示)</td><td>Set by each country's tax and consumer rules</td></tr>
+</tbody></table></div>
+<p>A foreign brand that reuses AI copy written for another market should therefore expect to change it for Japan, not only translate it. The guide to <a href="/seo-japan/international-seo-japan/">SEO for foreign brands entering Japan</a> covers the wider launch.</p>
+
+<h2>How did the rules on automated content develop?</h2>
+<p>Automatically produced pages are older than generative AI, and so are the rules against them. Google's ranking systems guide says Panda, announced in 2011 to address low-quality content, became part of the core ranking systems in 2015, and Penguin, announced in 2012 against link spam, was integrated in 2016. The helpful content system followed in 2022 and became part of core ranking in March 2024.</p>
+<p>When large language models became widely available, Google published "Google Search's guidance about AI-generated content" on its Search Central Blog in February 2023. In March 2024 it published a post announcing a core update together with new spam policies. Today's spam policy page carries the scaled content abuse definition quoted above, and the generative AI guidance page was last updated on 1 December 2026.</p>
+<p>In Japan the debate moved through copyright. The 文化庁's explanation of the flexible exceptions, including Article 30-4, is dated 24 October 2019. The earliest AI and copyright seminar on its index page was held on 19 June 2023, the 考え方 followed on 15 March 2024 and the checklist on 31 July 2024. On the advertising side, the stealth marketing rule took effect on 1 October 2023, which matters to anyone tempted to fill a site with generated reviews.</p>
+
+<h2>Which mistakes are most common with AI-written pages?</h2>
+<ul>
+<li><strong>Publishing the template, not the page.</strong> Hundreds of near-identical pages are a policy risk, whatever wrote them.</li>
+<li><strong>Checking the body but not the metadata.</strong> A wrong price in the meta description is still a wrong price in search results.</li>
+<li><strong>Trusting fluent Japanese.</strong> Natural-sounding text can still carry old product names, wrong eras or tax-exclusive prices.</li>
+<li><strong>Inventing authority.</strong> Fake reviewers, fake experts and unsupported "No.1" claims create search and legal problems at once.</li>
+<li><strong>Rewording a competitor.</strong> Substituting synonyms is named in the scraping policy and does not remove copyright questions.</li>
+<li><strong>Treating disclosure as a fix.</strong> A label does not repair a false claim; only correcting the claim does.</li>
+</ul>
+<p>If traffic has already fallen after a large content push, the guide to <a href="/seo-japan/seo-traffic-drop/">recovering from an organic traffic drop</a> explains how to find the cause before changing more pages.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>Does Google penalise AI-generated content?</summary><p>Not for being AI-generated. Google's guidance says generative AI can help with research and structure, but content must meet Search Essentials and the spam policies. Using these tools to generate many pages without adding value for users may break the scaled content abuse policy. The test is purpose and value, not the tool.</p></details><details><summary>What exactly is scaled content abuse?</summary><p>Google's spam policies define it as many pages generated for the primary purpose of manipulating search rankings and not helping users. Examples include generating many pages with AI without adding value, scraping or automatically translating content where little value is provided, stitching content from other pages, and pages that make little sense to a reader.</p></details><details><summary>What does Google ask me to check in AI-written content?</summary><p>Google asks publishers to manually fact-check and review all AI-generated content before publishing, because models can produce inaccurate statements, called hallucinations. The review should include title elements, meta descriptions, structured data and image alt text, since these can appear in search results.</p></details><details><summary>Do I have to label AI-written pages?</summary><p>Google recommends AI or automation disclosures where someone might wonder how content was created, and when it would be reasonably expected. For shops, Merchant Center requires AI-generated images to carry the IPTC TrainedAlgorithmicMedia value and AI-generated product titles and descriptions to be labelled. A label never makes a false claim acceptable.</p></details><details><summary>Is E-E-A-T a ranking factor for AI content?</summary><p>Google says E-E-A-T itself isn't a specific ranking factor, but its systems use a mix of factors that can identify content with good E-E-A-T, and trust is the most important aspect. For Your Money or Your Life topics such as health and finance, its systems give even more weight to strong E-E-A-T.</p></details><details><summary>Can AI-written text infringe copyright in Japan?</summary><p>Yes. 文化庁's guidance of 15 March 2024 says AI output infringes on the same test as human work: similarity (類似性) to the creative expression of an existing work and reliance (依拠性) on it. Its checklist of 31 July 2024 suggests checking output for similarity, for example by internet search, before use.</p></details><details><summary>Who owns copyright in AI-generated text in Japan?</summary><p>Under 文化庁's guidance, material generated autonomously by AI or from simple prompts is not a copyright work. A person who uses AI as a tool can be the author if they had creative intention and made a creative contribution, and creative human additions or corrections are generally protected. The guidance is not legally binding.</p></details><details><summary>Which Japanese laws apply to claims in AI-written ads and pages?</summary><p>景品表示法 covers misleading quality and price claims; if a business cannot give a reasonable basis for a performance claim on request, it is treated as misleading under Article 7(2). Its stealth marketing rule, in force since 1 October 2023, regulates the advertiser. 薬機法 Articles 66 and 68 apply to any person advertising medicines or medical devices.</p></details><details><summary>Can I machine-translate my English articles into Japanese?</summary><p>You can, with care. Google's scaled content abuse policy names automated transformations such as translating where little value is provided to users. Translate selected pages, then have a fluent editor localise names, tax-inclusive prices, dates and examples, and check the metadata, as Google's generative AI guidance asks.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>Google Search&#x27;s guidance on using generative AI content on your website (last updated 1 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/fundamentals/using-gen-ai-content" rel="noopener">https://developers.google.com/search/docs/fundamentals/using-gen-ai-content</a> (checked 31 December 2026)</li><li>ウェブサイトで生成 AI によるコンテンツを使用するための Google 検索のガイダンス (Japanese version; last updated 8 December 2026), Google 検索セントラル. <a href="https://developers.google.com/search/docs/fundamentals/using-gen-ai-content?hl=ja" rel="noopener">https://developers.google.com/search/docs/fundamentals/using-gen-ai-content?hl=ja</a> (checked 31 December 2026)</li><li>Spam policies for Google web search: scaled content abuse, scraping, site reputation abuse, thin affiliation (last updated 23 November 2026), Google Search Central. <a href="https://developers.google.com/search/docs/essentials/spam-policies" rel="noopener">https://developers.google.com/search/docs/essentials/spam-policies</a> (checked 31 December 2026)</li><li>Creating helpful, reliable, people-first content (Who, How and Why; AI disclosure; last updated 5 October 2026), Google Search Central. <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" rel="noopener">https://developers.google.com/search/docs/fundamentals/creating-helpful-content</a> (checked 31 December 2026)</li><li>A guide to Google Search ranking systems (helpful content system part of core ranking from March 2024; Panda 2015, Penguin 2016; last updated 1 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/ranking-systems-guide" rel="noopener">https://developers.google.com/search/docs/appearance/ranking-systems-guide</a> (checked 31 December 2026)</li><li>Google Search&#x27;s guidance about AI-generated content (February 2023), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2023/02/google-search-and-ai-content" rel="noopener">https://developers.google.com/search/blog/2023/02/google-search-and-ai-content</a> (checked 31 December 2026)</li><li>What web creators should know about our March 2024 core update and new spam policies (March 2024), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2024/03/core-update-spam-policies" rel="noopener">https://developers.google.com/search/blog/2024/03/core-update-spam-policies</a> (checked 31 December 2026)</li><li>Manual actions report (incl. Thin content with little or no added value; reviews can take several days or weeks), Search Console Help. <a href="https://support.google.com/webmasters/answer/9044175?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9044175?hl=en</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN への検索技術と検索連動型広告配信システムの提供について (27 July 2010), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/" rel="noopener">https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN press release on adopting Google search and search-ad technology, 27 July 2010 (PDF), LY Corporation (archive of Yahoo Japan Corporation). <a href="https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf" rel="noopener">https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf</a> (checked 31 December 2026)</li><li>AI モードの日本語での提供開始 (9 September 2025), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/" rel="noopener">https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/</a> (checked 31 December 2026)</li><li>LINEヤフー広告 統合のお知らせ (Yahoo!広告 検索広告 renamed LINEヤフー広告 検索広告, released 1 April 2026), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/20260218/" rel="noopener">https://www.lycbiz.com/jp/news/20260218/</a> (checked 31 December 2026)</li><li>AIと著作権について (index of the Agency&#x27;s AI and copyright materials), Agency for Cultural Affairs (文化庁). <a href="https://www.bunka.go.jp/seisaku/chosakuken/aiandcopyright.html" rel="noopener">https://www.bunka.go.jp/seisaku/chosakuken/aiandcopyright.html</a> (checked 31 December 2026)</li><li>AIと著作権に関する考え方について (15 March 2024, PDF), 文化審議会著作権分科会法制度小委員会, published by 文化庁. <a href="https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/pdf/94037901_01.pdf" rel="noopener">https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/pdf/94037901_01.pdf</a> (checked 31 December 2026)</li><li>General Understanding on AI and Copyright in Japan: Overview (May 2024, PDF; not legally binding), Legal Subcommittee under the Copyright Subdivision of the Cultural Council; Japan Copyright Office. <a href="https://www.bunka.go.jp/english/policy/copyright/pdf/94055801_01.pdf" rel="noopener">https://www.bunka.go.jp/english/policy/copyright/pdf/94055801_01.pdf</a> (checked 31 December 2026)</li><li>AIと著作権に関するチェックリスト＆ガイダンス (31 July 2024, PDF), Agency for Cultural Affairs (文化庁) Copyright Division. <a href="https://www.bunka.go.jp/seisaku/chosakuken/pdf/94097701_01.pdf" rel="noopener">https://www.bunka.go.jp/seisaku/chosakuken/pdf/94097701_01.pdf</a> (checked 31 December 2026)</li><li>デジタル化・ネットワーク化の進展に対応した柔軟な権利制限規定に関する基本的な考え方 (Articles 30-4, 47-4 and 47-5; 24 October 2019, PDF), Agency for Cultural Affairs (文化庁). <a href="https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/h30_hokaisei/pdf/r1406693_17.pdf" rel="noopener">https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/h30_hokaisei/pdf/r1406693_17.pdf</a> (checked 31 December 2026)</li><li>著作権テキスト (as of April 2026, PDF: quotation under Article 32, source attribution under Article 48, protection period), Agency for Cultural Affairs (文化庁). <a href="https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/pdf/94387501_01.pdf" rel="noopener">https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/pdf/94387501_01.pdf</a> (checked 31 December 2026)</li><li>表示規制の概要 (優良誤認表示, 有利誤認表示, 不実証広告規制 Article 7(2), designated notices), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/</a> (checked 31 December 2026)</li><li>令和5年10月1日からステルスマーケティングは景品表示法違反となります (the advertiser is regulated), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/</a> (checked 31 December 2026)</li><li>医薬品等の広告規制について (Articles 66 to 68; surcharge of 4.5%; 医薬品等適正広告基準 of 29 September 2017), Ministry of Health, Labour and Welfare (厚生労働省). <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html" rel="noopener">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html</a> (checked 31 December 2026)</li><li>No.6902 「総額表示」の義務付け (law as of 1 April 2026), National Tax Agency (国税庁). <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm</a> (checked 31 December 2026)</li><li>Copyright Office Releases Part 2 of Artificial Intelligence Report (copyrightability; 29 January 2025), U.S. Copyright Office. <a href="https://copyright.gov/newsnet/2025/1060.html" rel="noopener">https://copyright.gov/newsnet/2025/1060.html</a> (checked 31 December 2026)</li><li>Federal Trade Commission Announces Final Rule Banning Fake Reviews and Testimonials (14 August 2024), U.S. Federal Trade Commission. <a href="https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials" rel="noopener">https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials</a> (checked 31 December 2026)</li></ol>
+<p class="note">All sources are official: Google Search Central and Search Console Help, LY Corporation, and Japanese and US government bodies. The 文化庁 guidance is not legally binding, and this page is not legal advice; for a specific claim or product, ask a qualified lawyer or the relevant authority. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/ai-search/content-for-ai-search/"><b>Website content for AI search</b><span>How to write pages that AI answers can quote.</span></a><a href="/seo-japan/japanese-seo-writing/"><b>Writing for Japanese readers, not translating</b><span>How to write Japanese pages people and search engines understand, instead of translated copy.</span></a><a href="/marketing-costs-japan/marketing-rules-japan/"><b>Marketing rules and compliance in Japan</b><span>The advertising laws that sit around every ad: misleading claims, prizes, health products.</span></a><a href="/seo-japan/seo-audit-checklist/"><b>SEO audit checklist for Japan</b><span>A section-by-section check of a Japanese website&#x27;s organic search health.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/seo-japan/">SEO in Japan</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit</a></li><li><a href="/seo-japan/seo-traffic-drop/">Traffic drop</a></li><li><a href="/seo-japan/seo-traffic-drop/real-drop-or-tracking/">Real drop or tracking?</a></li><li><a href="/seo-japan/site-migration-seo/">Site migrations</a></li><li><a href="/seo-japan/seo-agency-japan/">Hiring SEO help</a></li><li><a href="/seo-japan/international-seo-japan/">Foreign brands</a></li><li><a href="/seo-japan/japanese-seo-writing/">Writing in Japanese</a></li><li><a href="/seo-japan/google-search-console/">Search Console</a></li><li><a href="/seo-japan/crawled-currently-not-indexed/">Pages not indexed</a></li><li><a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan: the complete guide for international businesses</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li><li><a href="/free-tools/seo-ai-audit/">Free SEO + AI audit tool</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>

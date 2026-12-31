@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crawled, currently not indexed: fixes | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Every reason in Search Console&#x27;s Page indexing report, in English and Japanese, what Google says each one means, how to fix it, and when not indexing is normal.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/seo-japan/crawled-currently-not-indexed/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Crawled, currently not indexed: fixes | shashikant.jp">
+<meta property="og:description" content="Every reason in Search Console&#x27;s Page indexing report, in English and Japanese, what Google says each one means, how to fix it, and when not indexing is normal.">
+<meta property="og:url" content="https://shashikant.jp/seo-japan/crawled-currently-not-indexed/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEO in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta name="twitter:title" content="Crawled, currently not indexed: fixes | shashikant.jp">
+<meta name="twitter:description" content="Every reason in Search Console&#x27;s Page indexing report, in English and Japanese, what Google says each one means, how to fix it, and when not indexing is normal.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+pre{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0;overflow-x:auto;max-width:100%;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+pre code{font:inherit}
+:not(pre)>code{overflow-wrap:anywhere}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/seo-japan/crawled-currently-not-indexed/#webpage",
+   "url": "https://shashikant.jp/seo-japan/crawled-currently-not-indexed/",
+   "name": "Crawled, currently not indexed: fixes | shashikant.jp",
+   "description": "Every reason in Search Console's Page indexing report, in English and Japanese, what Google says each one means, how to fix it, and when not indexing is normal.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/seo-japan/crawled-currently-not-indexed/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/seo-japan/crawled-currently-not-indexed/#article",
+   "headline": "Why pages are not indexed, and how to fix it",
+   "description": "Every reason in Search Console's Page indexing report, in English and Japanese, what Google says each one means, how to fix it, and when not indexing is normal.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/seo-japan/og-seo-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/seo-japan/crawled-currently-not-indexed/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/seo-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Search engine indexing"
+    },
+    {
+     "@type": "Thing",
+     "name": "Google Search Console Page indexing report"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "crawled currently not indexed, クロール済み - インデックス未登録, 検出 - インデックス未登録, Page indexing report, インデックス未登録 原因",
+   "citation": [
+    "https://support.google.com/webmasters/answer/7440203?hl=en",
+    "https://support.google.com/webmasters/answer/7440203?hl=ja",
+    "https://support.google.com/webmasters/answer/12482179?hl=en",
+    "https://support.google.com/webmasters/answer/12482179?hl=ja",
+    "https://support.google.com/webmasters/answer/9679690?hl=en",
+    "https://support.google.com/webmasters/answer/9679690?hl=ja",
+    "https://developers.google.com/search/docs/fundamentals/how-search-works",
+    "https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget",
+    "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl",
+    "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+    "https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting",
+    "https://developers.google.com/crawling/docs/troubleshooting/http-status-codes",
+    "https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests",
+    "https://developers.google.com/search/docs/crawling-indexing/block-indexing",
+    "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+    "https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation",
+    "https://developers.google.com/search/docs/crawling-indexing/url-structure",
+    "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "https://developers.google.com/search/docs/appearance/ai-features",
+    "https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/",
+    "https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/",
+    "https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf",
+    "https://www.w3.org/International/questions/qa-html-encoding-declarations",
+    "https://encoding.spec.whatwg.org/",
+    "https://blogs.bing.com/webmaster/2025/7/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search/",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm",
+    "https://developers.google.com/search/blog/2018/01/introducing-new-search-console",
+    "https://developers.google.com/search/blog/2018/06/new-url-inspection-tool-more-in-search",
+    "https://developers.google.com/search/blog/2021/01/index-coverage-data-improvements"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/seo-japan/crawled-currently-not-indexed/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "SEO in Japan",
+     "item": "https://shashikant.jp/seo-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Pages not indexed",
+     "item": "https://shashikant.jp/seo-japan/crawled-currently-not-indexed/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/seo-japan/crawled-currently-not-indexed/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does Crawled - currently not indexed mean?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google fetched the page but did not add it to its index. The Japanese label is クロール済み - インデックス未登録. Google says this is common and not necessarily a problem, because it does not index every page. For pages that matter, inspect the URL, rule out duplicates and blocks, improve the content, then request indexing once."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between Crawled and Discovered - currently not indexed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Crawled means Google fetched the page and chose not to index it. Discovered (検出 - インデックス未登録) means Google knows the URL but has not crawled it yet, usually because crawling was expected to overload the site, so the last crawl date is empty. Check server health, duplicate URLs and filter parameters."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should every page on my site be indexed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google's help page says not to expect every URL to be indexed; only canonical pages need to be. Alternates with a correct canonical, redirected old URLs, deliberate noindex pages, removed 404 pages and private login pages are normally not indexed. Google also suggests that sites under 500 pages probably don't need the report."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does Validate fix take?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google says validation typically takes up to about two weeks, and sometimes longer. Click Validate fix (修正を検証) once, after fixing every known instance, and do not click again until it passes or fails. Validation covers only URLs known to have that issue. Filtering by a sitemap of key pages can make it quicker."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will requesting indexing several times help?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google says requesting a recrawl multiple times for the same URL won't get it crawled any faster. Request indexing needs an owner or full user of the property and has a quota for individual URLs. Google says crawling can take from a few days to a few weeks, and a request does not guarantee inclusion."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does Google choose a different canonical than the one I set?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A redirect and rel=canonical are strong signals and a sitemap listing is weak, so mixed signals weaken your choice. Google also prefers HTTPS unless there are problems. If your declared canonical is not similar to the page, Google will not choose it. Compare the declared and Google-selected canonical in URL Inspection and align your signals."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a 404 in the Page indexing report a problem?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not necessarily. Google says 404 responses are not a problem when a page was removed with no replacement, and recommends fixing only the 404s you link to yourself or list in a sitemap. If the page moved, use a 301 redirect. The report shows 404 errors only for errors seen in the past month."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a page blocked by robots.txt still be indexed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Google says a robots.txt block does not guarantee the page won't be indexed through other means, and such URLs can appear as Indexed, though blocked by robots.txt, usually with a limited snippet. To keep the page out, remove the robots.txt block and use noindex, because Google must be able to crawl the page to see noindex."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does a page need to be indexed to appear in AI Overviews or AI Mode?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Google's AI features page says a page must be indexed and eligible to be shown in Google Search with a snippet, and that indexing and serving are not guaranteed. AI Mode has been available in Japanese since 9 September 2025, and Yahoo! JAPAN's web results use Google's search technology, so an unindexed page misses all three."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/seo-japan/crawled-currently-not-indexed/#howto",
+   "name": "Work through Search Console's Page indexing report",
+   "description": "Seven steps, based on Google's Search Console Help and Search Central documentation, for finding which non-indexed URLs need fixing.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Filter to submitted pages",
+     "text": "Use the sitemap filter so you start with URLs you asked Google to index.",
+     "url": "https://shashikant.jp/seo-japan/crawled-currently-not-indexed/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Sort reasons into intended and unintended",
+     "text": "Alternates, redirects, deliberate noindex, removed 404s and private 401 or 403 pages are usually intended.",
+     "url": "https://shashikant.jp/seo-japan/crawled-currently-not-indexed/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Fix server and access errors first",
+     "text": "Check Crawl Stats host status, firewalls and bot protection, verifying Googlebot by DNS or Google's IP range files.",
+     "url": "https://shashikant.jp/seo-japan/crawled-currently-not-indexed/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Resolve duplicates",
+     "text": "Compare declared and Google-selected canonicals in URL Inspection and make redirects, canonical tags and sitemaps agree.",
+     "url": "https://shashikant.jp/seo-japan/crawled-currently-not-indexed/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Review crawled but not indexed pages that matter",
+     "text": "Check the crawled HTML, the encoding and the content's value, then merge or improve.",
+     "url": "https://shashikant.jp/seo-japan/crawled-currently-not-indexed/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Reduce wasted crawling",
+     "text": "Control filter and sort parameters, return 404 for empty combinations and remove junk URLs from sitemaps.",
+     "url": "https://shashikant.jp/seo-japan/crawled-currently-not-indexed/#step-6"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 7,
+     "name": "Validate and wait",
+     "text": "Click Validate fix once per issue, allow up to about two weeks, and request indexing only for a few key URLs.",
+     "url": "https://shashikant.jp/seo-japan/crawled-currently-not-indexed/#step-7"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item" data-current=""><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/seo-japan/seo-traffic-drop/">Recover a traffic drop</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/japan-ecommerce/retail-media-japan/">Amazon and Rakuten ads</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/seo-japan/">SEO in Japan</a><a class="sk-hubbar__link" href="/seo-japan/">Start here</a><a class="sk-hubbar__link" href="/seo-japan/japanese-keyword-research-seo/">Keywords</a><a class="sk-hubbar__link" href="/seo-japan/technical-seo-japan/">Technical</a><a class="sk-hubbar__link" href="/seo-japan/hreflang-japan/">hreflang</a><a class="sk-hubbar__link" href="/seo-japan/ecommerce-seo-japan/">E-commerce</a><a class="sk-hubbar__link" href="/seo-japan/seo-audit-checklist/">Audit</a><a class="sk-hubbar__link" href="/seo-japan/seo-traffic-drop/">Traffic drops</a><a class="sk-hubbar__link" href="/seo-japan/site-migration-seo/">Migrations</a><a class="sk-hubbar__link" href="/seo-japan/seo-agency-japan/">Hiring help</a><a class="sk-hubbar__link" href="/seo-japan/international-seo-japan/">Foreign brands</a><a class="sk-hubbar__link" href="/seo-japan/japanese-seo-writing/">Writing</a><a class="sk-hubbar__link" href="/seo-japan/google-search-console/">Search Console</a><a class="sk-hubbar__link" href="/seo-japan/crawled-currently-not-indexed/" aria-current="page">Not indexed</a><a class="sk-hubbar__link" href="/seo-japan/ai-content-seo/">AI content</a><a class="sk-hubbar__link" href="/marketing-intelligence/pages/seo-in-japan.html">Complete guide</a><a class="sk-hubbar__link" href="/marketing-costs-japan/seo-cost-japan/">Costs</a><a class="sk-hubbar__link" href="/free-tools/seo-ai-audit/">Free audit tool</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/seo-japan/">SEO in Japan</a></li><li aria-current="page">Pages not indexed</li></ol></nav>
+<article>
+<h1>Why pages are not indexed, and how to fix it</h1>
+<p class="standfirst">Search Console tells you why a URL is not in Google's index, but the labels are terse and some of them describe perfectly normal behaviour. This guide explains each reason in English and Japanese, and what to do about it.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 21 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">"Crawled - currently not indexed" (クロール済み - インデックス未登録) means Google fetched the page but chose not to add it to its index. Google says this is common and not necessarily a problem, because it does not index every page. For pages that matter, check them in the URL Inspection tool, rule out duplicates and blocks, make the content clearly worth indexing, then request indexing once.</p>
+<ul><li>The Page indexing report sorts non-indexed URLs into <strong>15 reasons</strong>, plus <strong>2 warnings</strong> for pages that are indexed but have a problem.</li><li>"Discovered - currently not indexed" (検出 - インデックス未登録) means Google knows the URL but has <strong>not crawled it yet</strong>, usually to avoid overloading the site.</li><li>After you fix an issue and click Validate fix (修正を検証), validation typically takes <strong>up to about two weeks</strong>, sometimes longer.</li><li>Google's own advice: <strong>don't expect every URL to be indexed</strong>. Only canonical pages need to be, and sites under 500 pages probably don't need the report.</li></ul>
+</section>
+
+<h2>What does "not indexed" mean in Search Console?</h2>
+<p>A URL marked not indexed is one that Google knows about but is not keeping in its index, so it cannot appear in Google Search. Search Console's Page indexing report (ページ インデックス登録レポート) gives every known URL one of two statuses, Indexed (登録済み) or Not indexed (未登録), and attaches a reason to each URL in the second group. Google is careful to say that Not indexed "may or may not be an error". Many reasons describe Google doing exactly what your site asked it to do.</p>
+<p>The report splits its findings into two tables. "Why pages aren't indexed" (ページがインデックスに登録されなかった理由) lists the reasons that kept URLs out. "Improve page experience" (ページ エクスペリエンスの改善) lists warnings for pages that were indexed but have something worth fixing. Each reason also has a Source column, either Google or Website (ウェブサイト). Google says you can generally fix only issues whose source is Website.</p>
+<p>A few limits shape how you read the report:</p>
+<ul class="check">
+<li>Google suggests that sites with fewer than 500 pages probably don't need this report. For a small site, inspecting key URLs one by one is often enough.</li>
+<li>The example list under each reason is capped at 1,000 rows and is not guaranteed to be complete. You cannot search or filter the report by URL.</li>
+<li>The sitemap filter shows All known pages (すべての既知のページ), All submitted pages (すべての送信済みページ), Unsubmitted pages only (未送信ページのみ) or one Specific sitemap URL (特定のサイトマップ URL). Problems among submitted pages deserve attention first.</li>
+<li>Not found (404) entries appear only for errors seen in the past month, and a resolved issue drops out of the table 90 days after its last instance disappears.</li>
+</ul>
+<p>Setting up Search Console, the other reports and the Japanese menu names are covered in the <a href="/seo-japan/google-search-console/">Search Console guide for Japanese sites</a>. The general mechanics of crawling and indexing, robots.txt, canonical tags and status codes are explained in the <a href="/seo-japan/technical-seo-japan/">technical SEO guide</a>. This page stays with the reasons.</p>
+
+<h2>Which reasons can the Page indexing report show?</h2>
+<p>The report uses a fixed list of labels. The Japanese labels below are copied from Google's Japanese help page, because a Japanese colleague or agency will quote them exactly as the interface shows them.</p>
+<div class="tablewrap"><table>
+<caption>Page indexing report reasons, English and Japanese labels, and what Google says each means</caption>
+<thead><tr><th scope="col">English label</th><th scope="col">Japanese label</th><th scope="col">What it means</th><th scope="col">Usual response</th></tr></thead>
+<tbody>
+<tr><td>Server error (5xx)</td><td>サーバーエラー（5xx）</td><td>The server returned a 500-level error, timed out or was busy</td><td>Fix hosting; check firewalls do not block Googlebot</td></tr>
+<tr><td>Redirect error</td><td>リダイレクト エラー</td><td>Chain too long, a loop, a URL over the maximum length, or a bad or empty URL in the chain</td><td>Fix the redirect</td></tr>
+<tr><td>URL blocked by robots.txt</td><td>URL が robots.txt によってブロックされています。</td><td>Crawling is blocked; this does not guarantee the page stays out of the index</td><td>Fine if intended; otherwise change robots.txt</td></tr>
+<tr><td>URL marked 'noindex'</td><td>URL に noindex が指定されています</td><td>A noindex rule stopped indexing</td><td>Fine if intended; otherwise remove the rule</td></tr>
+<tr><td>Soft 404</td><td>ソフト 404</td><td>The page says "not found" but returns a success code</td><td>Return a real 404, or add real content</td></tr>
+<tr><td>Blocked due to unauthorized request (401)</td><td>未承認のリクエスト（401）が原因でブロックされました</td><td>The page needs authorisation Googlebot does not have</td><td>Fine for private pages; otherwise remove the login</td></tr>
+<tr><td>Not found (404)</td><td>見つかりませんでした（404）</td><td>The URL returned 404</td><td>Fine if removed; 301 if moved</td></tr>
+<tr><td>Blocked due to access forbidden (403)</td><td>アクセス禁止（403）が原因でブロックされました</td><td>The server refused Googlebot</td><td>Allow access if the page should be public</td></tr>
+<tr><td>URL blocked due to other 4xx issue</td><td>他の 4xx の問題が原因で、URL がブロックされました</td><td>Any other 4xx error</td><td>Debug with URL Inspection</td></tr>
+<tr><td>Crawled - currently not indexed</td><td>クロール済み - インデックス未登録</td><td>Crawled, but Google did not index it</td><td>Often nothing; check important pages</td></tr>
+<tr><td>Discovered - currently not indexed</td><td>検出 - インデックス未登録</td><td>Known, but not crawled yet</td><td>Check site speed, duplicates and crawl load</td></tr>
+<tr><td>Alternate page with proper canonical tag</td><td>代替ページ（適切な canonical タグあり）</td><td>A variant that correctly points to an indexed canonical</td><td>No action</td></tr>
+<tr><td>Duplicate without user-selected canonical</td><td>重複していますが、ユーザーが正規ページとして選択していません</td><td>No canonical declared; Google chose another URL</td><td>Declare a canonical, or make the page distinct</td></tr>
+<tr><td>Duplicate, Google chose different canonical than user</td><td>重複しています。Google により、ユーザーがマークしたページとは異なるページが正規ページとして選択されました</td><td>Google preferred a different URL to the one you declared</td><td>Align your signals</td></tr>
+<tr><td>Page with redirect</td><td>ページにリダイレクトがあります</td><td>A non-canonical URL that redirects</td><td>No action if the redirect is intended</td></tr>
+<tr><td>Indexed, though blocked by robots.txt (warning)</td><td>robots.txt によりブロックされましたが、インデックスに登録しました</td><td>Indexed from links despite the block; snippets will likely be limited</td><td>Decide: index it, or unblock and use noindex</td></tr>
+<tr><td>Page indexed without content (warning)</td><td>コンテンツのない状態でページがインデックスに登録されています</td><td>Indexed, but Google could not read the content</td><td>Check for cloaking or an unsupported format</td></tr>
+</tbody></table></div>
+<p>Indexed URLs carry the reason "Page is indexed" (ページはインデックスに登録済みです). Google notes that being indexed still does not guarantee that a page will appear in search results.</p>
+
+<h2>What does "Crawled - currently not indexed" mean, and how do you fix it?</h2>
+<p>It means Googlebot fetched the page and Google then decided not to add it to the index for now. Google's help page puts it plainly: Google "doesn't index all pages across the web", so this status is common and not necessarily a problem. The report gives no specific cause. Google's guide to how Search works adds context: indexing is not guaranteed, it "depends on the content of the page and its metadata", and the common indexing issues it lists include low-quality content, robots meta rules and site designs that make indexing difficult.</p>
+<p>That gives you a sensible order of checks for the pages that matter. Do not run them on every URL in the list; pick the pages you would be unhappy to lose.</p>
+<ol class="steps">
+<li><strong>Confirm it is a page you want indexed.</strong> Tag archives, print views, internal search results and thin variant pages often belong here. If the page has no search purpose, leave it.</li>
+<li><strong>Inspect the URL.</strong> In the URL Inspection tool (URL 検査ツール), check the crawl date, that crawling and indexing are allowed, and the canonical Google selected. If Google chose another URL as canonical, it is a duplicate problem, covered below.</li>
+<li><strong>Look at what Google received.</strong> Open View crawled page (クロール済みのページを表示) and read the HTML. If the main text is missing because it loads only after a script runs, or the Japanese text appears garbled, the page Google saw is not the page your readers see.</li>
+<li><strong>Judge the content honestly.</strong> Google's people-first content guidance asks whether a page provides "original information, reporting, research, or analysis" and "substantial value when compared to other pages in search results". A product page that repeats the maker's specification sheet, or fifty city pages that differ only by the place name, give Google little reason to keep another copy.</li>
+<li><strong>Strengthen its place on the site.</strong> Link to it from relevant pages with descriptive anchor text, and list it in the XML sitemap if it is canonical.</li>
+<li><strong>Request indexing once.</strong> After a real change, use Request indexing (インデックス登録をリクエスト). Google says repeated requests for the same URL won't get it crawled any faster.</li>
+</ol>
+<p>If many important pages show this status at once and you suspect a fault on Google's side, the help page points you to a form for reporting a site-wide indexing problem. For copy that reads as if it was written for Japanese readers rather than translated, see <a href="/seo-japan/japanese-seo-writing/">writing for Japanese readers</a>.</p>
+
+<h2>What does "Discovered - currently not indexed" mean?</h2>
+<p>It means Google has found the URL, usually from a link or a sitemap, but has not crawled it yet. Google explains that it typically postponed the crawl because crawling at that moment was expected to overload the site, which is why the last crawl date in the report is empty. Nothing about the page itself has been judged, because Google has not read it.</p>
+<p>Google's crawl budget guide is the relevant document here. It defines crawl budget as "the set of URLs that Google can and wants to crawl" and names two parts. The crawl capacity limit rises when the site is healthy and falls when it slows down or returns 5xx or 429 errors. Crawl demand depends on factors such as the site's size, how often it changes, page quality and relevance. The guide is written for large sites, which it describes as over 1 million unique pages changing about weekly, or over 10,000 unique pages changing daily, and for sites with many URLs in this status. Google says these are not exact thresholds.</p>
+<p>What you can act on:</p>
+<ul class="check">
+<li><strong>Server health.</strong> Open the Crawl Stats report (クロールの統計情報レポート) and its Host status (ホストのステータス). It looks back 90 days at robots.txt fetching, DNS resolution and server connectivity (サーバー接続), and marks an issue in the last week as recent.</li>
+<li><strong>Duplicate and junk URLs.</strong> Google's guide says duplicate URLs and URLs you don't want crawled waste a lot of crawling time, and that soft 404 pages keep being crawled. Filter and sort parameters on a Japanese shop can turn a few hundred products into many thousands of URLs.</li>
+<li><strong>Faceted navigation.</strong> Google's faceted navigation guide suggests disallowing filter parameters in robots.txt when filtered pages need not be indexed. Where they must be crawled, it suggests keeping parameter order consistent and returning 404 when a filter combination has no results.</li>
+<li><strong>Not noindex.</strong> Google advises against using noindex to save crawl budget, because Google will still request the page and then drop it.</li>
+</ul>
+<p>A short, illustrative robots.txt rule for a shop whose colour and sort filters should not be crawled:</p>
+<pre><code>User-agent: *
+Disallow: /*?*color=
+Disallow: /*?*sort=</code></pre>
+<p>Remember that robots.txt stops crawling, not indexing. Use it for URL spaces you never want fetched, not to hide pages.</p>
+
+<h2>Why does Google choose a different canonical page?</h2>
+<p>When several URLs show substantially the same content, Google groups them and indexes one as the canonical; the others appear in the report as duplicates or alternates. Three reasons belong to this family, and only two can need work.</p>
+<dl class="defs">
+<dt>Alternate page with proper canonical tag (代替ページ（適切な canonical タグあり）)</dt>
+<dd>The page correctly points to a canonical that is indexed. Google says no action is needed. The help page adds that Search Console does not detect alternate language pages, so this is not a check on your <a href="/seo-japan/hreflang-japan/">hreflang set-up</a>.</dd>
+<dt>Duplicate without user-selected canonical (重複していますが、ユーザーが正規ページとして選択していません)</dt>
+<dd>You declared no canonical, and Google picked another URL. Google calls this "working as intended". If Google picked the wrong URL, declare your preferred one explicitly; if the page is not really a duplicate, make its content clearly different.</dd>
+<dt>Duplicate, Google chose different canonical than user (重複しています。Google により…)</dt>
+<dd>You declared a canonical, but Google indexed a different URL. Inspect the URL and compare the canonical you declared with the Google-selected canonical (Google が選択した正規 URL). If your declared canonical is not similar to the page, Google will not choose it.</dd>
+</dl>
+<p>Google's canonical documentation ranks the signals: a redirect and a <code>rel="canonical"</code> link are strong signals, a sitemap listing is weak, and Google prefers HTTPS pages over equivalent HTTP pages unless there are problems such as an invalid certificate or an HTTPS page that redirects through HTTP. Pointing different methods at different URLs weakens your preference. Its troubleshooting guide lists common causes: localised pages in the same language, a CMS or plugin writing the wrong canonical, a misconfigured server returning one domain's content for another, hacked pages with injected canonicals, and copies of your content on other sites. It also says Google may keep fixed pages clustered for up to two weeks.</p>
+<h3>Japanese sources of duplicates</h3>
+<p>Japanese sites have a few duplicate patterns of their own. Google treats differently written URLs as different addresses, and its URL guidance says that <code>/APPLE</code> and <code>/apple</code> are distinct URLs. In Japanese the same logic covers full-width and half-width characters (ＡＢＣ and ABC) and kana or kanji spellings of the same word. If a CMS accepts all of them, one page can be reachable at several addresses.</p>
+<p>Price display is another source. Japan's consumption tax rules require businesses that show prices to consumers in advance to show the tax-inclusive total (総額表示), and the National Tax Agency gives formats such as 11,000円（税込） or 11,000円（税抜価格10,000円）. A parts supplier that also serves trade buyers might add a switch that shows tax-exclusive prices on a parameter URL, for example <code>?tax=excl</code>. That is an illustrative case: the variant page is the same page with different price text, so it should carry a canonical to the consumer version, which shows the total as the rule requires.</p>
+
+<h2>What do the blocking and error reasons need?</h2>
+<p>Most of the remaining reasons are mechanical: something on the server answered in a way that prevented indexing. Decide first whether the block was intended.</p>
+<h3>robots.txt and noindex</h3>
+<p>"URL blocked by robots.txt" stops crawling but, as Google says, "does not guarantee that the page won't be indexed through some other means". If the URL is linked from elsewhere it can turn up as the warning "Indexed, though blocked by robots.txt", usually with a limited snippet. To keep such a page out, Google's advice is to remove the robots.txt block and use noindex, because the noindex documentation requires that the page "must not be blocked by a robots.txt file" for the rule to be seen. For "URL marked 'noindex'", Google's help page congratulates you if you did not want the page indexed; if you did, remove the rule, run a live test and request indexing. One caution from Google's JavaScript guide: do not put noindex in the original HTML of a page you want indexed, because Google may skip rendering and never see a script that removes it.</p>
+<h3>Server, access and redirect errors</h3>
+<p>For Server error (5xx), Google suggests checking host availability in Crawl Stats and testing with URL Inspection. Its status code documentation explains why it matters: already indexed URLs that return server errors are kept at first but eventually dropped. A common hidden cause is bot protection. Google's help page says to make sure firewalls or protection systems are not blocking Googlebot. Before you allow or block a crawler, verify it: Google describes a reverse DNS lookup that should resolve to googlebot.com, google.com or googleusercontent.com, a forward lookup that matches the original IP, or a check against its published IP range files.</p>
+<p>The 401 and 403 reasons mean the server demanded a login or refused access. For genuinely private pages, such as a member area or a trade price list, that is correct. For a public page, let signed-out visitors in. Google's status code guide also says not to use 401 or 403 to limit crawl rate. A Redirect error means a chain that is too long, a loop, an overlong URL or a broken target; Google's help page suggests a tool such as Lighthouse to trace it.</p>
+<h3>404, soft 404 and Page with redirect</h3>
+<p>Google says 404 responses "are not necessarily a problem" when a page was removed without a replacement, and recommends fixing only the 404s that you link to yourself or list in a sitemap. If the page moved, use a 301. A Soft 404 is a page that looks like an error, such as an empty category reading お探しの商品は見つかりませんでした (the item you were looking for was not found), but returns a success code. Return a real 404 for missing pages, or add content so the page is clearly not an error; on single-page apps Google suggests redirecting to a URL that returns 404 or adding noindex to error views. Shop-specific cases such as sold-out and discontinued products are in the <a href="/seo-japan/ecommerce-seo-japan/">e-commerce SEO guide</a>. "Page with redirect" is the expected state for old URLs after a move; check that their targets are indexed, as the <a href="/seo-japan/site-migration-seo/">site migration guide</a> explains.</p>
+<h3>Page indexed without content</h3>
+<p>This warning means the URL is in the index but Google could not read its content. Google names cloaking and an unsupported format as possible causes, and says it is not a robots.txt block. Inspect the URL and compare the crawled HTML with what a browser shows. On Japanese sites, also confirm the encoding: the W3C advises always using UTF-8, notes that the HTTP header takes precedence over the meta charset, and the WHATWG Encoding Standard lists EUC-JP, ISO-2022-JP and Shift_JIS as legacy Japanese encodings.</p>
+
+<h2>How do you check a single URL?</h2>
+<p>The URL Inspection tool is the place to confirm any reason for a specific page. Its verdict is one of three: URL is on Google (URL は Google に登録されています), URL is on Google, but has issues (URL は Google に登録されていますが注意事項があります), or URL is not on Google (URL が Google に登録されていません). The page indexing section shows Last crawl (前回のクロール), Crawl allowed? (クロールを許可？), Page fetch (ページの取得), Indexing allowed? (インデックス登録を許可？) and the Google-selected canonical.</p>
+<p>Test Live URL (公開 URL をテスト) fetches the page now and shows a screenshot under View tested page (テスト済みのページを表示). Google is clear about its limits: the live test does not check duplicates, manual actions, spam policy violations or removal requests, and Google does not use the live test result for indexing. A clean live test therefore does not mean a page will be indexed.</p>
+<p>Request indexing needs an owner or full user of the property, and there is a quota for individual URLs. For many URLs, an updated sitemap is the better route. Google's recrawl page says crawling "can take anywhere from a few days to a few weeks", and that a request does not guarantee inclusion. Its noindex documentation adds that a revisit can take months for less important pages.</p>
+
+<h2>How does "Validate fix" work?</h2>
+<p>Validation asks Google to recheck the known URLs with one issue after you have fixed all of them. Click Validate fix (修正を検証) once and do not click again until it passes or fails. Google says it typically takes up to about two weeks, and sometimes longer. Validation covers only the URLs known to have that issue, not the whole site.</p>
+<div class="tablewrap"><table>
+<caption>Validation states in the Page indexing report</caption>
+<thead><tr><th scope="col">State</th><th scope="col">Japanese label</th><th scope="col">Meaning</th></tr></thead>
+<tbody>
+<tr><td>Not started</td><td>開始前</td><td>Validation has not been requested</td></tr>
+<tr><td>Started</td><td>開始</td><td>Under way; no remaining instance found yet</td></tr>
+<tr><td>Looking good</td><td>修正を確認しました</td><td>Every instance checked so far is fixed</td></tr>
+<tr><td>Passed</td><td>合格</td><td>All known instances are gone</td></tr>
+<tr><td>N/A</td><td>該当なし</td><td>Google found the issue fixed without a request</td></tr>
+<tr><td>Failed</td><td>不合格</td><td>A threshold of pages still has the issue</td></tr>
+</tbody></table></div>
+<p>Each URL also has its own state: Pending (保留中), Passed, Failed or Other (その他), which means the URL could not be reached and is treated like Passed. If validation fails, fix the remaining URLs and start again; Pending and Failed URLs are rechecked. Google's tip is to filter by a sitemap that contains only your key pages, which can make validation quicker.</p>
+
+<h2>When is not indexing normal?</h2>
+<p>Often. Google's help page says "Don't expect every URL on your site to be indexed": only canonical pages need to be. A healthy Japanese site will usually show URLs under several reasons on purpose:</p>
+<ul class="check">
+<li>Alternates with a correct canonical, such as sort, tracking and tax-display variants.</li>
+<li>Page with redirect for old URLs after a rebuild or a move from <code>http</code> to <code>https</code>.</li>
+<li>URL marked 'noindex' for thank-you pages, internal search results and campaign entry forms.</li>
+<li>Not found (404) for products and articles removed with no replacement.</li>
+<li>URL blocked by robots.txt for basket, account and filter URL spaces.</li>
+<li>401 or 403 for member and trade areas.</li>
+</ul>
+<p>Worry when the pattern changes, not when it exists. Google's troubleshooting notes describe two warning signs: a drop in indexed pages with no matching errors, which can mean robots.txt, noindex or a login now blocks existing pages, and a spike in errors, which often follows a template change or a sitemap that lists blocked URLs. If organic traffic has already fallen, start with the <a href="/seo-japan/seo-traffic-drop/">traffic drop guide</a>.</p>
+
+<h2>Why does indexing matter for AI answers in Japan?</h2>
+<p>Because the same index feeds them. Google's page on its AI features says that to be eligible for its generative AI features, such as AI Overviews and AI Mode, a page "must be indexed and eligible to be shown in Google Search with a snippet", and that indexing and serving are not guaranteed. AI Mode has been available in Japanese since 9 September 2025. Yahoo! JAPAN has used Google's search technology for its web results since the agreement announced in July 2010. A page stuck in クロール済み - インデックス未登録 is therefore missing from Google, from Yahoo! JAPAN's web results and from Google's AI answers at the same time. How AI systems then choose which indexed pages to cite is covered in <a href="/ai-search/how-ai-search-engines-work/">how AI search engines work</a>.</p>
+
+<h2>How is this different in Japan and elsewhere?</h2>
+<p>The reasons and their meanings are identical worldwide. What changes is where problems come from and how a team talks about them.</p>
+<div class="tablewrap"><table>
+<caption>Indexing problems: Japanese sites compared with sites elsewhere</caption>
+<thead><tr><th scope="col">Area</th><th scope="col">Japanese site</th><th scope="col">Typical site elsewhere</th></tr></thead>
+<tbody>
+<tr><td>Whose index matters</td><td>Google's, which also supplies Yahoo! JAPAN's web results</td><td>Google's, plus engines such as Bing that crawl and index separately</td></tr>
+<tr><td>Language of the report</td><td>The Japanese interface shows labels such as 検出 - インデックス未登録, which must be matched to the English help page</td><td>English labels match the help pages directly</td></tr>
+<tr><td>URL duplicates</td><td>Full-width and half-width characters and kana or kanji spellings can create extra URLs</td><td>Mainly upper and lower case</td></tr>
+<tr><td>Encoding</td><td>Legacy Japanese encodings can survive in older systems and garble crawled text</td><td>ASCII-only text is encoded the same way in UTF-8, so a mismatch is less visible</td></tr>
+<tr><td>Price variants</td><td>Tax-inclusive display (総額表示) for consumers; any tax-exclusive trade view is a variant to canonicalise</td><td>Depends on each country's price display rules</td></tr>
+</tbody></table></div>
+<p>For contrast, Bing runs its own index. Its webmaster team says it fetches a submitted sitemap and revisits it at least once a day, and recommends IndexNow to notify Bing and participating search engines when individual URLs are added, updated or removed. None of that changes what Google's Page indexing report shows.</p>
+
+<h2>Where did the Page indexing report come from?</h2>
+<p>Google introduced a new Search Console in January 2018, describing an updated Index Coverage report that "gives you insight into the indexing of URLs from your website". A new URL Inspection tool followed in June 2018, and Google wrote about Index Coverage data improvements in January 2021. Today the report is called the Page indexing report. The idea behind it has not changed: Search Console shows what Google decided about each known URL and why, and leaves the judgement about whether that decision is a problem to the site owner.</p>
+
+<h2>A worked example: triaging an illustrative parts catalogue</h2>
+<p>Take an illustrative bicycle parts maker with a Japanese catalogue site. All figures here are example figures, not data from any real site. The report shows 2,400 known URLs, of which 600 are indexed and 1,800 are not:</p>
+<div class="tablewrap"><table>
+<caption>Illustrative Page indexing breakdown for a parts catalogue (example figures)</caption>
+<thead><tr><th scope="col">Reason</th><th scope="col">URLs (example)</th><th scope="col">Verdict</th></tr></thead>
+<tbody>
+<tr><td>Alternate page with proper canonical tag</td><td>880</td><td>Normal: sort and tax-display variants with correct canonicals</td></tr>
+<tr><td>Page with redirect</td><td>500</td><td>Normal: old smartphone URLs redirected after a redesign</td></tr>
+<tr><td>Crawled - currently not indexed</td><td>250</td><td>Review: one near-empty page per colour of each part</td></tr>
+<tr><td>Discovered - currently not indexed</td><td>120</td><td>Review: filter combinations, many with no results</td></tr>
+<tr><td>Soft 404</td><td>38</td><td>Fix: empty category pages returning 200</td></tr>
+<tr><td>Server error (5xx)</td><td>12</td><td>Fix: a bot protection rule challenging crawlers</td></tr>
+</tbody></table></div>
+<p>The team leaves the first two groups alone. For the 250 colour pages, it merges colours into one page per part with a colour selector and redirects the old URLs, so each remaining page has a real description. For the filter URLs, it returns 404 for empty combinations and disallows the sort parameter. The empty categories now return 404, and the protection rule is changed to allow requests verified as Googlebot by reverse DNS. Then it clicks Validate fix for Soft 404 and Server error, and checks the Crawl Stats host status over the following weeks. The point of the exercise is that fewer than a quarter of the non-indexed URLs needed work, and the largest groups were the site doing what it was told.</p>
+
+<h2>How do you work through the report, step by step?</h2>
+<ol class="steps">
+<li id="step-1"><strong>Filter to submitted pages.</strong> Use the sitemap filter so you start with URLs you asked Google to index.</li>
+<li id="step-2"><strong>Sort reasons into intended and unintended.</strong> Alternates, redirects, deliberate noindex, removed 404s and private 401 or 403 pages are usually intended.</li>
+<li id="step-3"><strong>Fix server and access errors first.</strong> Check Crawl Stats host status, firewalls and bot protection, verifying Googlebot by DNS or Google's IP range files.</li>
+<li id="step-4"><strong>Resolve duplicates.</strong> Compare declared and Google-selected canonicals in URL Inspection and make redirects, canonical tags and sitemaps agree.</li>
+<li id="step-5"><strong>Review crawled but not indexed pages that matter.</strong> Check the crawled HTML, the encoding and the content's value, then merge or improve.</li>
+<li id="step-6"><strong>Reduce wasted crawling.</strong> Control filter and sort parameters, return 404 for empty combinations and remove junk URLs from sitemaps.</li>
+<li id="step-7"><strong>Validate and wait.</strong> Click Validate fix once per issue, allow up to about two weeks, and request indexing only for a few key URLs.</li>
+</ol>
+<p>The same checks appear in condensed form in the <a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a>.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>What does Crawled - currently not indexed mean?</summary><p>Google fetched the page but did not add it to its index. The Japanese label is クロール済み - インデックス未登録. Google says this is common and not necessarily a problem, because it does not index every page. For pages that matter, inspect the URL, rule out duplicates and blocks, improve the content, then request indexing once.</p></details><details><summary>What is the difference between Crawled and Discovered - currently not indexed?</summary><p>Crawled means Google fetched the page and chose not to index it. Discovered (検出 - インデックス未登録) means Google knows the URL but has not crawled it yet, usually because crawling was expected to overload the site, so the last crawl date is empty. Check server health, duplicate URLs and filter parameters.</p></details><details><summary>Should every page on my site be indexed?</summary><p>No. Google's help page says not to expect every URL to be indexed; only canonical pages need to be. Alternates with a correct canonical, redirected old URLs, deliberate noindex pages, removed 404 pages and private login pages are normally not indexed. Google also suggests that sites under 500 pages probably don't need the report.</p></details><details><summary>How long does Validate fix take?</summary><p>Google says validation typically takes up to about two weeks, and sometimes longer. Click Validate fix (修正を検証) once, after fixing every known instance, and do not click again until it passes or fails. Validation covers only URLs known to have that issue. Filtering by a sitemap of key pages can make it quicker.</p></details><details><summary>Will requesting indexing several times help?</summary><p>No. Google says requesting a recrawl multiple times for the same URL won't get it crawled any faster. Request indexing needs an owner or full user of the property and has a quota for individual URLs. Google says crawling can take from a few days to a few weeks, and a request does not guarantee inclusion.</p></details><details><summary>Why does Google choose a different canonical than the one I set?</summary><p>A redirect and rel=canonical are strong signals and a sitemap listing is weak, so mixed signals weaken your choice. Google also prefers HTTPS unless there are problems. If your declared canonical is not similar to the page, Google will not choose it. Compare the declared and Google-selected canonical in URL Inspection and align your signals.</p></details><details><summary>Is a 404 in the Page indexing report a problem?</summary><p>Not necessarily. Google says 404 responses are not a problem when a page was removed with no replacement, and recommends fixing only the 404s you link to yourself or list in a sitemap. If the page moved, use a 301 redirect. The report shows 404 errors only for errors seen in the past month.</p></details><details><summary>Can a page blocked by robots.txt still be indexed?</summary><p>Yes. Google says a robots.txt block does not guarantee the page won't be indexed through other means, and such URLs can appear as Indexed, though blocked by robots.txt, usually with a limited snippet. To keep the page out, remove the robots.txt block and use noindex, because Google must be able to crawl the page to see noindex.</p></details><details><summary>Does a page need to be indexed to appear in AI Overviews or AI Mode?</summary><p>Yes. Google's AI features page says a page must be indexed and eligible to be shown in Google Search with a snippet, and that indexing and serving are not guaranteed. AI Mode has been available in Japanese since 9 September 2025, and Yahoo! JAPAN's web results use Google's search technology, so an unindexed page misses all three.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>Page indexing report (reasons, validation states, 1,000-row example lists, 90-day issue lifetime), Search Console Help. <a href="https://support.google.com/webmasters/answer/7440203?hl=en" rel="noopener">https://support.google.com/webmasters/answer/7440203?hl=en</a> (checked 31 December 2026)</li><li>ページ インデックス登録レポート (Japanese labels: クロール済み - インデックス未登録, 検出 - インデックス未登録 and others), Search Console ヘルプ. <a href="https://support.google.com/webmasters/answer/7440203?hl=ja" rel="noopener">https://support.google.com/webmasters/answer/7440203?hl=ja</a> (checked 31 December 2026)</li><li>URL Inspection tool (indexed view, live test and what it does not check), Search Console Help. <a href="https://support.google.com/webmasters/answer/12482179?hl=en" rel="noopener">https://support.google.com/webmasters/answer/12482179?hl=en</a> (checked 31 December 2026)</li><li>URL 検査ツール (Japanese labels: 公開 URL をテスト, インデックス登録をリクエスト), Search Console ヘルプ. <a href="https://support.google.com/webmasters/answer/12482179?hl=ja" rel="noopener">https://support.google.com/webmasters/answer/12482179?hl=ja</a> (checked 31 December 2026)</li><li>Crawl Stats report (host status over 90 days: robots.txt fetching, DNS resolution, server connectivity), Search Console Help. <a href="https://support.google.com/webmasters/answer/9679690?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9679690?hl=en</a> (checked 31 December 2026)</li><li>クロールの統計情報レポート (Japanese labels: ホストのステータス, サーバー接続), Search Console ヘルプ. <a href="https://support.google.com/webmasters/answer/9679690?hl=ja" rel="noopener">https://support.google.com/webmasters/answer/9679690?hl=ja</a> (checked 31 December 2026)</li><li>In-depth guide to how Google Search works (indexing isn&#x27;t guaranteed; updated 18 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/fundamentals/how-search-works" rel="noopener">https://developers.google.com/search/docs/fundamentals/how-search-works</a> (checked 31 December 2026)</li><li>Large site owner&#x27;s guide to managing your crawl budget (updated 22 July 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget</a> (checked 31 December 2026)</li><li>Ask Google to recrawl your URLs (quota; a few days to a few weeks; updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl</a> (checked 31 December 2026)</li><li>How to specify a canonical with rel=&quot;canonical&quot; and other methods (signal strength; updated 10 July 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls</a> (checked 31 December 2026)</li><li>Fix canonicalization issues (common causes; clusters kept up to two weeks; updated 21 August 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting</a> (checked 31 December 2026)</li><li>How HTTP status codes affect Google&#x27;s crawlers (soft 404, 4xx, 5xx; updated 4 February 2026), Google Crawling Infrastructure documentation. <a href="https://developers.google.com/crawling/docs/troubleshooting/http-status-codes" rel="noopener">https://developers.google.com/crawling/docs/troubleshooting/http-status-codes</a> (checked 31 December 2026)</li><li>Verify requests from Google crawlers and fetchers (reverse DNS and IP range files; updated 23 November 2026), Google Crawling Infrastructure documentation. <a href="https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests" rel="noopener">https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests</a> (checked 31 December 2026)</li><li>Block search indexing with noindex (must not be blocked by robots.txt; updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/block-indexing</a> (checked 31 December 2026)</li><li>Understand JavaScript SEO basics (noindex in original HTML may skip rendering; updated 4 March 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics</a> (checked 31 December 2026)</li><li>Managing crawling of faceted navigation URLs (updated 18 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation</a> (checked 31 December 2026)</li><li>URL structure best practices for Google Search (Japanese words in URLs, percent encoding, case sensitivity; updated 21 October 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/url-structure" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/url-structure</a> (checked 31 December 2026)</li><li>Creating helpful, reliable, people-first content (self-assessment questions; updated 5 October 2026), Google Search Central. <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" rel="noopener">https://developers.google.com/search/docs/fundamentals/creating-helpful-content</a> (checked 31 December 2026)</li><li>AI features and your website (a page must be indexed and eligible to be shown with a snippet; updated 2 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/ai-features" rel="noopener">https://developers.google.com/search/docs/appearance/ai-features</a> (checked 31 December 2026)</li><li>AI モードの日本語での提供開始 (9 September 2025), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/" rel="noopener">https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN への検索技術と検索連動型広告配信システムの提供について (27 July 2010), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/" rel="noopener">https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN press release on adopting Google search and search-ad technology, 27 July 2010 (PDF), LY Corporation (archive of Yahoo Japan Corporation). <a href="https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf" rel="noopener">https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf</a> (checked 31 December 2026)</li><li>Declaring character encodings in HTML (always use UTF-8; HTTP header takes precedence), W3C Internationalization. <a href="https://www.w3.org/International/questions/qa-html-encoding-declarations" rel="noopener">https://www.w3.org/International/questions/qa-html-encoding-declarations</a> (checked 31 December 2026)</li><li>Encoding Standard (UTF-8 for new formats; legacy multi-byte Japanese encodings EUC-JP, ISO-2022-JP, Shift_JIS; last updated 21 December 2026), WHATWG. <a href="https://encoding.spec.whatwg.org/" rel="noopener">https://encoding.spec.whatwg.org/</a> (checked 31 December 2026)</li><li>Keeping content discoverable with sitemaps in AI powered search (IndexNow; sitemaps revisited at least once a day; 31 July 2025), Bing Webmaster Blog. <a href="https://blogs.bing.com/webmaster/2025/7/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search/" rel="noopener">https://blogs.bing.com/webmaster/2025/7/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search/</a> (checked 31 December 2026)</li><li>No.6902「総額表示」の義務付け (tax-inclusive price display to consumers; 令和8年4月1日現在法令等), National Tax Agency (国税庁). <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm</a> (checked 31 December 2026)</li><li>Introducing the new Search Console (January 2018; updated Index Coverage report), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2018/01/introducing-new-search-console" rel="noopener">https://developers.google.com/search/blog/2018/01/introducing-new-search-console</a> (checked 31 December 2026)</li><li>New URL inspection tool and more in Search Console (June 2018), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2018/06/new-url-inspection-tool-more-in-search" rel="noopener">https://developers.google.com/search/blog/2018/06/new-url-inspection-tool-more-in-search</a> (checked 31 December 2026)</li><li>Index Coverage data improvements (January 2021), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2021/01/index-coverage-data-improvements" rel="noopener">https://developers.google.com/search/blog/2021/01/index-coverage-data-improvements</a> (checked 31 December 2026)</li></ol>
+<p class="note">All sources are official: Search Console Help in English and Japanese, Google Search Central and crawling documentation, the Google Search Central Blog, the Google Japan Blog, LY Corporation, the W3C, the WHATWG, the Bing Webmaster Blog and Japan's National Tax Agency. Japanese interface labels are copied from Google's Japanese help pages and may change. The parts catalogue is an illustrative example with invented figures. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/seo-japan/technical-seo-japan/"><b>Technical SEO for Japanese websites</b><span>Crawling, indexing, encoding, Japanese URLs, page speed and structured data.</span></a><a href="/seo-japan/google-search-console/"><b>Search Console for Japanese sites</b><span>Setting up Search Console and reading its reports for a Japanese website.</span></a><a href="/seo-japan/seo-traffic-drop/"><b>Recovering from an organic traffic drop</b><span>How to find out why organic visits fell, and what to fix first.</span></a><a href="/seo-japan/seo-audit-checklist/"><b>SEO audit checklist for Japan</b><span>A section-by-section check of a Japanese website&#x27;s organic search health.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/seo-japan/">SEO in Japan</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit</a></li><li><a href="/seo-japan/seo-traffic-drop/">Traffic drop</a></li><li><a href="/seo-japan/seo-traffic-drop/real-drop-or-tracking/">Real drop or tracking?</a></li><li><a href="/seo-japan/site-migration-seo/">Site migrations</a></li><li><a href="/seo-japan/seo-agency-japan/">Hiring SEO help</a></li><li><a href="/seo-japan/international-seo-japan/">Foreign brands</a></li><li><a href="/seo-japan/japanese-seo-writing/">Writing in Japanese</a></li><li><a href="/seo-japan/google-search-console/">Search Console</a></li><li><a href="/seo-japan/ai-content-seo/">AI-written content</a></li><li><a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan: the complete guide for international businesses</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li><li><a href="/free-tools/seo-ai-audit/">Free SEO + AI audit tool</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>

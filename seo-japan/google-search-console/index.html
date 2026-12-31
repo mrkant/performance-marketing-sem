@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Search Console for Japanese sites | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Set up Google Search Console for a Japanese site: Domain or URL-prefix property, verification, users, each main report with its Japanese name, and data limits.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/seo-japan/google-search-console/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Google Search Console for Japanese sites | shashikant.jp">
+<meta property="og:description" content="Set up Google Search Console for a Japanese site: Domain or URL-prefix property, verification, users, each main report with its Japanese name, and data limits.">
+<meta property="og:url" content="https://shashikant.jp/seo-japan/google-search-console/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEO in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta name="twitter:title" content="Google Search Console for Japanese sites | shashikant.jp">
+<meta name="twitter:description" content="Set up Google Search Console for a Japanese site: Domain or URL-prefix property, verification, users, each main report with its Japanese name, and data limits.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+pre{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0;overflow-x:auto;max-width:100%;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+pre code{font:inherit}
+:not(pre)>code{overflow-wrap:anywhere}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/seo-japan/google-search-console/#webpage",
+   "url": "https://shashikant.jp/seo-japan/google-search-console/",
+   "name": "Google Search Console for Japanese sites | shashikant.jp",
+   "description": "Set up Google Search Console for a Japanese site: Domain or URL-prefix property, verification, users, each main report with its Japanese name, and data limits.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/seo-japan/google-search-console/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/seo-japan/google-search-console/#article",
+   "headline": "Google Search Console for Japanese websites",
+   "description": "Set up Google Search Console for a Japanese site: Domain or URL-prefix property, verification, users, each main report with its Japanese name, and data limits.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/seo-japan/og-seo-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/seo-japan/google-search-console/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/seo-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Google Search Console"
+    },
+    {
+     "@type": "Thing",
+     "name": "Search engine optimization"
+    },
+    {
+     "@type": "Thing",
+     "name": "Web analytics"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "Google Search Console Japan, サーチコンソール 使い方, Search Console 設定 ドメイン プロパティ, 検索パフォーマンス レポート 見方, Search Console branded queries filter",
+   "citation": [
+    "https://support.google.com/webmasters/answer/9128668?hl=en",
+    "https://support.google.com/webmasters/answer/34592?hl=en",
+    "https://support.google.com/webmasters/answer/34592?hl=ja",
+    "https://support.google.com/webmasters/answer/9008080?hl=en",
+    "https://support.google.com/webmasters/answer/7687615?hl=en",
+    "https://support.google.com/webmasters/answer/7687615?hl=ja",
+    "https://support.google.com/webmasters/answer/9133276?hl=en",
+    "https://support.google.com/webmasters/answer/9133276?hl=ja",
+    "https://support.google.com/webmasters/answer/7576553?hl=en",
+    "https://support.google.com/webmasters/answer/7576553?hl=ja",
+    "https://support.google.com/webmasters/answer/17011259?hl=en",
+    "https://support.google.com/webmasters/answer/17011165?hl=en",
+    "https://support.google.com/webmasters/answer/17010961?hl=en",
+    "https://support.google.com/webmasters/answer/96568?hl=en",
+    "https://support.google.com/webmasters/answer/16530728?hl=en",
+    "https://support.google.com/webmasters/answer/16308503",
+    "https://support.google.com/webmasters/answer/16308503?hl=ja",
+    "https://support.google.com/webmasters/answer/16984139?hl=en",
+    "https://support.google.com/webmasters/answer/16984139?hl=ja",
+    "https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/",
+    "https://support.google.com/webmasters/answer/9216516?hl=en",
+    "https://support.google.com/webmasters/answer/10083653?hl=en",
+    "https://support.google.com/webmasters/answer/12918484?hl=en",
+    "https://support.google.com/webmasters/answer/12917675?hl=en",
+    "https://developers.google.com/webmaster-tools/v1/how-tos/all-your-data",
+    "https://developers.google.com/webmaster-tools/limits",
+    "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+    "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console",
+    "https://support.google.com/analytics/answer/10737381?hl=en",
+    "https://support.google.com/webmasters/answer/7440203?hl=en",
+    "https://support.google.com/webmasters/answer/7440203?hl=ja",
+    "https://support.google.com/webmasters/answer/9012289?hl=en",
+    "https://support.google.com/webmasters/answer/9012289?hl=ja",
+    "https://support.google.com/webmasters/answer/7451001?hl=en",
+    "https://support.google.com/webmasters/answer/6062598?hl=en",
+    "https://support.google.com/webmasters/answer/9679690?hl=en",
+    "https://support.google.com/webmasters/answer/11396518?hl=en",
+    "https://support.google.com/webmasters/answer/9049606?hl=en",
+    "https://support.google.com/webmasters/answer/9205520?hl=en",
+    "https://support.google.com/webmasters/answer/9044175?hl=en",
+    "https://support.google.com/webmasters/answer/9044101?hl=en",
+    "https://support.google.com/webmasters/answer/9689846?hl=en",
+    "https://github.com/google/re2/wiki/Syntax",
+    "https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/",
+    "https://blogs.bing.com/webmaster/2019/9/Import-sites-from-Search-Console-to-Bing-Webmaster-Tools/",
+    "https://developers.google.com/search/blog/2015/05/announcing-google-search-console-new",
+    "https://developers.google.com/search/blog/2018/01/introducing-new-search-console",
+    "https://developers.google.com/search/blog/2018/09/the-new-search-console-is-graduating",
+    "https://developers.google.com/search/blog/2019/09/goodbye-old-search-console",
+    "https://developers.google.com/search/blog/2023/02/bulk-data-export",
+    "https://developers.google.com/search/blog/2025/06/search-console-insights",
+    "https://developers.google.com/search/blog/2025/11/custom-chart-annotations"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/seo-japan/google-search-console/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "SEO in Japan",
+     "item": "https://shashikant.jp/seo-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Search Console",
+     "item": "https://shashikant.jp/seo-japan/google-search-console/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/seo-japan/google-search-console/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Should a Japanese site use a Domain property or a URL-prefix property?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use a Domain property as the main record, because it covers every subdomain and both http and https. It can be verified only by a DNS record, except for some Google-hosted sites. Add URL-prefix properties for sections such as a /ja/ folder, since Domain properties cannot be limited by path."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does a Domain property for example.com include example.co.jp?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Search Console Help says the public suffix is part of the property name, so a Domain property for example.com does not include other suffixes. A company with example.com and example.co.jp needs a property for each. Internationalized domain names, including Japanese-script domains, are supported."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are the Search Console reports called in Japanese?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Search Console Help in Japanese uses names such as 検索パフォーマンス for the Performance report, ページのインデックス登録 for Page indexing, URL 検査ツール for URL Inspection, サイトマップ, 手動による対策, セキュリティの問題, リンク and 分析情報レポート for Insights. It keeps the English name Core Web Vitals. Labels in the product can differ slightly from the help pages."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why don't the query rows add up to the total clicks?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tables show a maximum of 1,000 rows, and Google omits rare queries to protect privacy while still including them in chart totals unless a query filter is applied. The chart is also aggregated by property, while the Pages table is aggregated by page. Report the chart total, not a sum of rows."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use regular expressions for Japanese queries in Search Console?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Google says Search Console uses the RE2 syntax, matches part of the text by default and is not case-sensitive unless you start with (?-i). RE2 lists Unicode script classes such as Katakana and Han, and does not support lookahead. Filters are otherwise exact, so each script and character width needs its own condition."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the branded queries filter available for every property?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google says it is not available for sub-properties, such as a property for a folder, or for sites with a low number of impressions. It has data from 11 March 2025 and works for all search types. Some queries may be classified wrongly, and the classification does not affect ranking."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does Search Console keep data?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Search Console keeps data for the last 16 months. To keep a longer history, Google suggests the Search Analytics API or bulk data export. The bulk export runs daily to BigQuery, excludes anonymised queries and does not backfill earlier dates, so start it early if you need long trends."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why do Search Console days not match Google Analytics days in Japan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Search Console labels daily data by Pacific Time, while Google Analytics uses the property's own time zone. A Search Console date starts in the late afternoon in Japan, so searches made in a Japanese morning fall on the previous Search Console date. Compare weeks or months rather than single days."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Search Console include clicks from Yahoo! JAPAN?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Do not assume so. Yahoo! JAPAN's web results have used Google's search technology since the agreement announced on 27 July 2010, but Search Console defines a click as a click from Google Search results, and its documentation does not say Yahoo! JAPAN's results pages are included."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens if the agency that verified Search Console leaves?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If all verified owners lose access, all users lose access to the property. Make at least two people in the business verified owners. When a provider leaves, remove its access and delete its verification tokens, because Google says a removed owner can re-verify while a token remains on the site."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/seo-japan/google-search-console/#howto",
+   "name": "Set up Google Search Console for a Japanese website",
+   "description": "Create and verify properties, add owners and users, submit sitemaps and connect analytics so the business owns its search data.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Find who controls DNS",
+     "text": "Confirm who can add a TXT record for each domain, including any .jp or .co.jp domain.",
+     "url": "https://shashikant.jp/seo-japan/google-search-console/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Add a Domain property",
+     "text": "Verify it with a DNS record at the domain name provider and leave the record in place.",
+     "url": "https://shashikant.jp/seo-japan/google-search-console/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Add URL-prefix properties",
+     "text": "Create one for the Japanese folder or subdomain and verify it with a second method.",
+     "url": "https://shashikant.jp/seo-japan/google-search-console/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Add a second verified owner",
+     "text": "Make a second person in the business a verified owner, then add others as users at the lowest level they need.",
+     "url": "https://shashikant.jp/seo-japan/google-search-console/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Submit sitemaps",
+     "text": "Submit each sitemap in the Sitemaps report and check that it shows Success.",
+     "url": "https://shashikant.jp/seo-japan/google-search-console/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Link Google Analytics 4",
+     "text": "Link the matching web data stream and publish the Search Console report collection.",
+     "url": "https://shashikant.jp/seo-japan/google-search-console/#step-6"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 7,
+     "name": "Plan for long history",
+     "text": "Start the bulk data export or an API copy early, because Search Console keeps 16 months and the export does not backfill.",
+     "url": "https://shashikant.jp/seo-japan/google-search-console/#step-7"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item" data-current=""><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/seo-japan/seo-traffic-drop/">Recover a traffic drop</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/japan-ecommerce/retail-media-japan/">Amazon and Rakuten ads</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/seo-japan/">SEO in Japan</a><a class="sk-hubbar__link" href="/seo-japan/">Start here</a><a class="sk-hubbar__link" href="/seo-japan/japanese-keyword-research-seo/">Keywords</a><a class="sk-hubbar__link" href="/seo-japan/technical-seo-japan/">Technical</a><a class="sk-hubbar__link" href="/seo-japan/hreflang-japan/">hreflang</a><a class="sk-hubbar__link" href="/seo-japan/ecommerce-seo-japan/">E-commerce</a><a class="sk-hubbar__link" href="/seo-japan/seo-audit-checklist/">Audit</a><a class="sk-hubbar__link" href="/seo-japan/seo-traffic-drop/">Traffic drops</a><a class="sk-hubbar__link" href="/seo-japan/site-migration-seo/">Migrations</a><a class="sk-hubbar__link" href="/seo-japan/seo-agency-japan/">Hiring help</a><a class="sk-hubbar__link" href="/seo-japan/international-seo-japan/">Foreign brands</a><a class="sk-hubbar__link" href="/seo-japan/japanese-seo-writing/">Writing</a><a class="sk-hubbar__link" href="/seo-japan/google-search-console/" aria-current="page">Search Console</a><a class="sk-hubbar__link" href="/seo-japan/crawled-currently-not-indexed/">Not indexed</a><a class="sk-hubbar__link" href="/seo-japan/ai-content-seo/">AI content</a><a class="sk-hubbar__link" href="/marketing-intelligence/pages/seo-in-japan.html">Complete guide</a><a class="sk-hubbar__link" href="/marketing-costs-japan/seo-cost-japan/">Costs</a><a class="sk-hubbar__link" href="/free-tools/seo-ai-audit/">Free audit tool</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/seo-japan/">SEO in Japan</a></li><li aria-current="page">Search Console</li></ol></nav>
+<article>
+<h1>Google Search Console for Japanese websites</h1>
+<p class="standfirst">How to set up Search Console so the business owns it, what each report answers, what the reports are called in the Japanese interface, and the limits that decide how far you can trust each number.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 23 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">For a Japanese website, start with a Domain property verified by a DNS record, add a URL-prefix property for any Japanese folder on a global site, and keep at least two verified owners inside the business. Then use the Performance report for searches and clicks, Page indexing and URL Inspection for indexing, and remember the limits: Pacific Time days, 1,000-row tables and 16 months of data.</p>
+<ul><li>A <strong>Domain property</strong> covers every subdomain and both http and https, and can be verified <strong>only by a DNS record</strong>, except for some Google-hosted sites.</li><li>Report tables show at most <strong>1,000 rows</strong>; the API exposes up to <strong>50,000 rows a day per search type</strong>, and Search Console keeps <strong>16 months</strong> of data.</li><li>The branded queries filter has data from <strong>11 March 2025</strong>, and is not available for sub-properties or sites with few impressions.</li><li>Daily figures follow <strong>Pacific Time</strong>, and collected data is usually available in <strong>2 to 3 days</strong>.</li></ul>
+</section>
+
+<h2>What is Search Console, and what can it tell a Japanese website?</h2>
+<p>Search Console is Google's free service for checking how a site appears in Google Search: which searches show it, which pages Google has indexed, and what problems Google has found. Search Console Help describes it as a tool that helps you "monitor, maintain, and troubleshoot" a site's presence in Google Search results. It is not a ranking tool, and Google states that you do not have to sign up for it to be included in search results.</p>
+<p>Three boundaries are worth fixing in your mind before you open a single report.</p>
+<ul>
+<li><strong>It reports Google only.</strong> Clicks are defined as clicks "from Google Search results". Yahoo! JAPAN's web results have used Google's search technology since the agreement announced on 27 July 2010, but Search Console's documentation does not say that clicks on Yahoo! JAPAN's own results pages are included, so do not assume they are. Bing has its own tool.</li>
+<li><strong>It stops at the click.</strong> Google's guide to using Search Console with Google Analytics says the source of truth for search performance "will always be Search Console", while Analytics is the source of truth for what people do on the site. Search Console tells you nothing about leads or sales.</li>
+<li><strong>Most reports are samples.</strong> Search Console Help says most reports cover "a representative sample of URLs". The Page indexing report and the Video pages report are the exceptions, giving complete totals with example lists of up to 1,000 URLs.</li>
+</ul>
+<p>This guide covers setting up a property, the reports and what each one answers, and the limits on the data. For the reasons listed in the Page indexing report, see <a href="/seo-japan/crawled-currently-not-indexed/">why pages are not indexed</a>. For gaps between Search Console and analytics, see <a href="/seo-japan/seo-traffic-drop/real-drop-or-tracking/">real drop or tracking problem</a>. For a fall in clicks, see <a href="/seo-japan/seo-traffic-drop/">recovering from an organic traffic drop</a>.</p>
+
+<h2>Domain property or URL-prefix property: which should a Japanese site use?</h2>
+<p>Use a Domain property as the main record for the whole domain, and add URL-prefix properties for sections you want to read or share separately. Search Console calls each thing you track a property, and a website property comes in two types.</p>
+<div class="tablewrap"><table>
+<caption>The two website property types, as Search Console Help defines them</caption>
+<thead><tr><th scope="col">Point</th><th scope="col">Domain property (ドメイン プロパティ)</th><th scope="col">URL-prefix property (URL プレフィックス プロパティ)</th></tr></thead>
+<tbody>
+<tr><td>What it covers</td><td>All subdomains and protocols, for example www and non-www, http and https</td><td>Only URLs that begin with the exact prefix, including the protocol</td></tr>
+<tr><td>How you define it</td><td>The root domain, with no protocol and no path</td><td>The full prefix with protocol and final slash, which can include a path such as /ja/</td></tr>
+<tr><td>Verification</td><td>DNS record only, unless the site is a Google product such as Blogger or Google Sites</td><td>Several methods, including an HTML file, an HTML tag, Google Analytics and Google Tag Manager</td></tr>
+<tr><td>Good for</td><td>The full picture of a domain, including forgotten subdomains</td><td>A language folder, one subdomain, or a section an outside team works on</td></tr>
+</tbody></table></div>
+<p>Three details from Search Console Help matter for sites aimed at Japan:</p>
+<ul class="check">
+<li><strong>A path needs its own property.</strong> Domain properties cannot be limited by path. A global site with Japanese pages under <code>https://www.example.com/ja/</code> should add a URL-prefix property for that folder, so the Japan team sees Japanese pages without filtering every report.</li>
+<li><strong>Country domains are separate.</strong> The public suffix is part of the name, so a Domain property for <code>example.com</code> does not include <code>example.co.jp</code> or <code>example.jp</code>. Each needs its own property.</li>
+<li><strong>Japanese domain names work.</strong> Google says internationalized domain names are supported, which covers a 日本語ドメイン (Japanese-script domain name) as well as the Latin example Google gives.</li>
+</ul>
+<p>An account can hold up to 1,000 properties. Search Console also has platform properties for creators' accounts or channels on Instagram, TikTok, X and YouTube, which Google says are rolling out gradually; they are outside the scope of this guide. Google adds that data usually appears within a few days and that collection starts once anyone adds the property, even before it is verified. Another Search Console Help page warns that it can take up to a week to generate data for a newly created site.</p>
+<h3>Do the property types change the reports you see?</h3>
+<p>Yes, for a few settings reports. The robots.txt report is available only for domain-level properties, meaning a Domain property or a URL-prefix property with no path. The Crawl Stats report is limited to root-level properties in the same way. The HTTPS report works for Domain properties and HTTPS URL-prefix properties. A <code>/ja/</code> folder property therefore shows search and indexing data but not crawl statistics; read those in the Domain property.</p>
+
+<h2>How do you verify ownership, and how do you keep it?</h2>
+<p>You prove that you control the site by placing a token that Search Console can check, and you stay verified only while that token remains. Google says verification "lasts as long as Search Console can confirm the presence and validity of your verification token", and that permissions expire after a grace period if the check fails.</p>
+<div class="tablewrap"><table>
+<caption>Verification methods and where each fits</caption>
+<thead><tr><th scope="col">Method</th><th scope="col">Property types</th><th scope="col">What to watch</th></tr></thead>
+<tbody>
+<tr><td>DNS record (TXT or CNAME) at the domain name provider</td><td>The only method for Domain properties; also works for URL-prefix</td><td>Google says it can take up to two or three days for a provider to start serving a new record; keep the record after success</td></tr>
+<tr><td>HTML file upload</td><td>URL-prefix only</td><td>Must be public at the stated address; Search Console does not follow redirects when looking for it</td></tr>
+<tr><td>HTML tag in the homepage head</td><td>URL-prefix only</td><td>A theme or template change can delete it</td></tr>
+<tr><td>Google Analytics</td><td>URL-prefix only</td><td>Same Google account for both, with edit rights on the Analytics account</td></tr>
+<tr><td>Google Tag Manager</td><td>URL-prefix only</td><td>Needs Publish or Admin permission on the container</td></tr>
+</tbody></table></div>
+<p>In Japan the DNS step often sits with whoever registered the domain: the IT department, the web production company (制作会社) or a hosting reseller. Find out who controls DNS before launch day, because a request to add a TXT record can take longer to route than the record takes to publish. Google also notes that verifying a URL-prefix property by DNS verifies the matching Domain property automatically.</p>
+<ul class="check">
+<li><strong>Add a second method.</strong> Google lets you add several methods to one property as a backup, so a deleted tag does not lock everyone out.</li>
+<li><strong>Do not overwrite other owners' tokens.</strong> Google says several people can verify the same property, and warns against overwriting another owner's token.</li>
+<li><strong>Keep owners inside the business.</strong> "If all verified owners lose access to a property, all users will lose access", in Google's words. Two verified owners employed by the business is a sensible minimum.</li>
+</ul>
+
+<h2>Who should have access, and how do you manage users?</h2>
+<p>Give your own staff ownership and give everyone else the lowest level their work needs. Search Console has owners (verified or delegated), full users, restricted users and associates, managed under Settings, then Users and permissions (設定 &gt; ユーザーと権限 in the Japanese interface). A property can have up to 100 non-owners; delegated owners can be added until verified and delegated owners together reach 500, and there is no maximum for verified owners. Only an owner, or an owner of a parent property, can add or remove users.</p>
+<p>The detail that causes most trouble when a provider leaves is the token. Google says a removed owner can re-verify "as long as a user's verification token remains". The Japanese help page names two screens that help here: 所有権の履歴 (ownership history) and 未使用の所有権トークン (unused ownership tokens). Check both whenever a provider joins or leaves. A full comparison of permission levels, with what to give an agency or auditor, is in <a href="/seo-japan/seo-agency-japan/">hiring an SEO company in Japan</a>, and the wider ownership question in <a href="/agency-governance-japan/">agency governance in Japan</a>.</p>
+
+<h2>Which reports does Search Console have, and what does each answer?</h2>
+<p>Each report answers one kind of question, so start from the question rather than from the menu. The table uses Google's English names from "Reports at a glance" and the Japanese names from the Japanese version of the same help page. Labels in the product can differ slightly from the help pages; for example, the Japanese help uses both ページのインデックス登録レポート and ページ インデックス登録レポート for the same report.</p>
+<div class="tablewrap"><table>
+<caption>Main Search Console reports with their Japanese names (from Search Console Help, English and Japanese)</caption>
+<thead><tr><th scope="col">Report or tool</th><th scope="col">Japanese name</th><th scope="col">The question it answers</th></tr></thead>
+<tbody>
+<tr><td>Performance (Search results)</td><td>検索パフォーマンス (検索結果)</td><td>Which searches, pages, countries and devices bring impressions and clicks?</td></tr>
+<tr><td>Performance (Discover, News)</td><td>Discover, ニュース</td><td>Does the site get traffic from Discover or Google News? Shown only with enough traffic</td></tr>
+<tr><td>Insights</td><td>分析情報レポート</td><td>What is trending up or down, in a simpler view?</td></tr>
+<tr><td>Generative AI performance (Search)</td><td>生成 AI パフォーマンス レポート（検索）</td><td>How often do links to the site appear and get clicked in AI Overviews (AI による概要) and AI Mode (AI モード)?</td></tr>
+<tr><td>URL Inspection</td><td>URL 検査ツール</td><td>What does Google hold for this one URL, and can it fetch the live page?</td></tr>
+<tr><td>Page indexing</td><td>ページのインデックス登録</td><td>How many known URLs are indexed, and why are the others not?</td></tr>
+<tr><td>Video indexing</td><td>動画のインデックス登録</td><td>Which videos are eligible for video features?</td></tr>
+<tr><td>Sitemaps</td><td>サイトマップ</td><td>Did Google read the submitted sitemaps without errors?</td></tr>
+<tr><td>Removals</td><td>削除</td><td>Is a URL temporarily hidden, or a snippet cleared?</td></tr>
+<tr><td>Core Web Vitals</td><td>Core Web Vitals</td><td>Which groups of pages are slow or unstable for real users?</td></tr>
+<tr><td>Rich result status reports</td><td>リッチリザルトのステータス</td><td>Can Google process the structured data on the pages?</td></tr>
+<tr><td>Manual actions</td><td>手動による対策</td><td>Has a person at Google taken action against the site?</td></tr>
+<tr><td>Security issues</td><td>セキュリティの問題</td><td>Has Google found hacking, malware or deceptive content?</td></tr>
+<tr><td>Links</td><td>リンク</td><td>Which sites and pages link here, with what link text?</td></tr>
+<tr><td>Settings: Crawl stats, robots.txt, Bulk data export, Change of address, Associations</td><td>クロールの統計情報, robots.txt レポート, 一括データ エクスポート, アドレス変更, 関連付け</td><td>How Google crawls, whether robots.txt is read, exporting data, domain moves and links to other Google services</td></tr>
+</tbody></table></div>
+<p>The Japanese help page keeps the English name "Core Web Vitals" rather than translating it, so a Japanese colleague may search for either. Knowing both sets of names saves time when an English-speaking head office and a Japanese team discuss the same chart.</p>
+
+<h2>How do you read the Performance report?</h2>
+<p>Read it as four metrics cut by six dimensions, with one rule about aggregation that explains most confusing totals. Google defines the metrics this way:</p>
+<dl class="defs">
+<dt>Clicks (クリック数)</dt><dd>The number of times a user clicked your site from Google Search results.</dd>
+<dt>Impressions (インプレッション数)</dt><dd>How many times your site appeared in search results.</dd>
+<dt>CTR (クリック率)</dt><dd>Clicks divided by impressions.</dd>
+<dt>Average position (平均掲載順位)</dt><dd>In the chart, the topmost result from the whole site; in the table, the position of the URL or group in that row.</dd>
+</dl>
+<p>The dimension tabs are Queries, Pages, Countries, Devices, Search appearance and Dates (クエリ, ページ, 国, デバイス, 検索での見え方, 日付). The search types are Web: text-based, Web: multimodal (image-based searches such as Google Lens and Circle to Search), Image, Video and News. You cannot remove the search type or date filters, so every view is tied to a search type and a date range. The default view is the past three months, and the newest data is preliminary, drawn as a dotted line.</p>
+<h3>Why don't the table rows add up to the chart?</h3>
+<p>Because the chart is always aggregated by property, while the table switches to aggregation by page when you look at Pages or Search appearance. If two of your pages appear for one search, the chart counts one impression and the Pages table counts two. Add the omission of anonymised queries, which Google hides to protect privacy but includes in chart totals unless a query filter is applied, and the difference can be large on a small site. Google also credits most data to the canonical URL rather than to duplicates, and the Pages dimension shows the final URL after redirects.</p>
+<p class="note">News in this report means the News tab and news results view in Google Search. The separate Google News report covers news.google.com and the Google News app, and does not include the News tab.</p>
+
+<h2>How do filters and regular expressions work with Japanese queries?</h2>
+<p>Query and page filters are not case-sensitive "but otherwise exact", so a filter matches the characters you type and nothing more. In Japanese that means each script, and each width of character, needs its own condition. Search Console Help does not say that it treats a full-width ＡＢＣ and a half-width ABC as the same, so test both before you rely on one.</p>
+<p>For several forms at once, use a custom filter with a regular expression. Google says Search Console uses the RE2 syntax, matches part of the text by default, and is not case-sensitive unless you start the expression with <code>(?-i)</code>. The RE2 syntax page lists Unicode script classes, including Han, Hiragana and Katakana, and marks lookahead as not supported. Three short patterns for an invented kitchenware brand, Hoshidori:</p>
+<pre><code>hoshidori|ホシドリ|ほしどり|星鳥
+\p{Katakana}{3,}
+^(なぜ|どうして|どうやって)</code></pre>
+<p>The first catches the brand in Latin letters, katakana, hiragana and kanji. The second finds queries with three or more katakana characters in a row, a quick way to see loanword searches such as product types. The third finds queries that begin with a question word. The patterns are illustrations; check each against a few known queries before you trust it, and see the <a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research guide</a> for how spelling variants behave in search.</p>
+<h3>How do comparisons work?</h3>
+<p>You can compare two values of one dimension, such as two date ranges, two countries or two devices, and the table adds a Difference column. Google allows only one comparison at a time, and a new one replaces the old. Rows that are too rare in one group show as "~". Sorting by the Difference column is the fastest way to find the queries or pages behind a change.</p>
+<h3>What about the AI-powered configuration tool?</h3>
+<p>Google's help describes an experimental tool that builds filters from a typed request. It is visible to a small percentage of users, works only for Search results, and is limited to 20 requests per user per day. Google warns that it "may generate filters that don't match your request", so check the filters it applies.</p>
+
+<h2>How does the branded queries filter work, and can you trust it for a Japanese brand?</h2>
+<p>The branded queries filter splits Performance data into searches that include your brand and searches that do not. Google says branded queries include your brand name, domain, or brand-specific products or services, including common misspellings. The filter has data from 11 March 2025, when it was first introduced, and works for all search types. It is not available for sub-properties, such as a property for a <code>/blog/</code> folder, or for sites with a low number of impressions. Google says some queries may be classified wrongly and that the classification does not affect ranking.</p>
+<p>That has three consequences for a site aimed at Japan:</p>
+<ol class="steps">
+<li><strong>Read brand data in the Domain property.</strong> A <code>/ja/</code> URL-prefix property is a sub-property, so it will not show the filter. Use the Domain property with a page filter for the Japanese folder instead.</li>
+<li><strong>Check how your brand's scripts are classified.</strong> Search Console Help does not say how it handles a brand written in katakana, hiragana and Latin letters. Open the branded view, sort by impressions and confirm that each written form you know of appears there.</li>
+<li><strong>Keep your own regex as a cross-check.</strong> A brand pattern like the one above gives a second count you control, and it works for dates before 11 March 2025.</li>
+</ol>
+<p>Brand and non-brand clicks are worth separating because someone who types a company name usually already knows where they want to go. Tracking the two separately shows whether growth comes from new searchers or from people who already know the name.</p>
+
+<h2>What do the Insights and Generative AI reports add?</h2>
+<p>The Insights report (分析情報レポート) is a simpler view of the same search data. It shows top and trending pages and queries, top countries, branded and non-branded traffic, and traffic from Image, Video, News and Discover. For properties with a lot of query data it groups similar queries and names each group after its best-performing query, and it orders trends by the change in clicks, not the percentage change. It replaces the earlier standalone Search Console Insights, and Google says it is being introduced gradually.</p>
+<p>The Generative AI performance report covers clicks and impressions from AI Overviews and AI Mode in Google Search. Google says that as of 31 August 2026 it had been rolled out to all properties worldwide. It has Pages, Countries, Dates and Devices dimensions, dates in Pacific Time, and excludes Search Labs experiments and the Gemini app. It may not appear when a property has too few impressions in these features. Google's AI Mode has been available in Japanese since September 2025, so a Japanese site can have data here. Reading AI visibility beyond Google is covered in <a href="/ai-search/measure-ai-search-visibility/">measuring AI search visibility</a>.</p>
+
+<h2>What are the data limits, and how do you work around them?</h2>
+<p>Search Console is precise about clicks it records but limited in how much detail it shows and keeps. Know these limits before you report a number to anyone.</p>
+<div class="tablewrap"><table>
+<caption>Documented data limits in Search Console</caption>
+<thead><tr><th scope="col">Limit</th><th scope="col">What Google says</th><th scope="col">Way round it</th></tr></thead>
+<tbody>
+<tr><td>Table rows</td><td>Tables show a maximum of 1,000 rows</td><td>Filter to smaller sections, or use the API</td></tr>
+<tr><td>History</td><td>Data for the last 16 months</td><td>Store your own copy through the API or bulk data export</td></tr>
+<tr><td>Freshness</td><td>Collected data should be available in 2 to 3 days; newest data is preliminary</td><td>Leave the last few days out of comparisons</td></tr>
+<tr><td>Time zone</td><td>Daily data follows Pacific Time</td><td>Compare weeks or months, not single days</td></tr>
+<tr><td>Privacy</td><td>Rare queries omitted; only top data rows stored</td><td>Report chart totals, not sums of query rows</td></tr>
+<tr><td>Exports</td><td>Values shown as "~" or "-" become zeros in downloads</td><td>Treat exported zeros with care</td></tr>
+<tr><td>API</td><td>Up to 50,000 rows of data per day per search type; grouping by page and query can drop some data</td><td>Query by date without page and query for accurate totals</td></tr>
+<tr><td>Bulk data export</td><td>Daily export to BigQuery, without anonymised queries; no backfill; first export up to 48 hours after setup</td><td>Set it up early; use the API for earlier dates</td></tr>
+</tbody></table></div>
+<p>Japan's time difference makes the time zone point sharper than in the Americas. A Search Console date starts at midnight in California, which is late afternoon in Japan. Searches made in Japan in the morning and early afternoon are therefore counted on the previous Search Console date, while a Google Analytics property set to Japan time counts them on the date they happened. Never compare single days between the two tools.</p>
+<p>Two more limits apply outside the Performance report. The URL Inspection API allows 2,000 queries a day per site, and the Search Analytics API 1,200 queries per minute per site. The bulk export needs a Google Cloud project with billing turned on, and storage and queries are billed through Google Cloud. When you link Search Console to Google Analytics 4, you need the Editor role in Analytics and verified ownership in Search Console, one web data stream links to one Search Console property, data arrives 48 hours after Search Console collects it, and the report collection is unpublished until you publish it.</p>
+<h3>How do you keep a record of what changed?</h3>
+<p>Use annotations. You can add up to 200 custom annotations per property, each up to 120 characters, and Google deletes annotations older than 500 days. Owners and full users can add and delete them; restricted users can only view them. Because annotations are shared with every user, keep personal details out of them. For changes older than 500 days, keep your own change log.</p>
+
+<h2>Which reports deal with indexing and crawling?</h2>
+<p>Five tools cover whether Google can find, fetch and store your pages. Each points to a deeper guide rather than repeating it here.</p>
+<ul class="check">
+<li><strong>Page indexing.</strong> Shows the status of all URLs Google knows in the property, split into indexed (登録済み) and not indexed (未登録), with a reason for each. Google says: "Don't expect every URL on your site to be indexed." After a fix, 修正を検証 (Validate fix) starts a check that typically takes up to about two weeks. The reasons are explained in <a href="/seo-japan/crawled-currently-not-indexed/">why pages are not indexed</a>.</li>
+<li><strong>URL Inspection.</strong> Shows the most recently indexed version of one URL, including the Google-selected canonical (Google が選択した正規 URL). 公開 URL をテスト (Test live URL) only confirms that Google can access the page, and インデックス登録をリクエスト (Request indexing) has a daily limit and no guarantee.</li>
+<li><strong>Sitemaps.</strong> Only owners can submit. Each sitemap can hold up to 50,000 URLs and 50 MB uncompressed, and the report lists up to 1,000 submissions. Deleting a sitemap from the report does not stop Google using it.</li>
+<li><strong>robots.txt report.</strong> Shows robots.txt files for the top 20 hosts over the last 30 days, and lets you request a recrawl after a fix.</li>
+<li><strong>Crawl Stats.</strong> Shows crawl requests, responses and host status over the past 90 days. Google says it is aimed at advanced users and that sites with fewer than a thousand pages usually do not need it.</li>
+</ul>
+<p>How crawling, canonicals and status codes work is covered in <a href="/seo-japan/technical-seo-japan/">technical SEO for Japanese websites</a>.</p>
+
+<h2>What do Manual actions, Security issues and Removals tell you?</h2>
+<p>These three are the reports you hope stay empty. <strong>Manual actions</strong> lists actions taken by a person at Google, with the affected URL patterns; you fix every affected page, then request a review, and Google says most reviews take several days or weeks. <strong>Security issues</strong> covers hacked content, malware and unwanted software, and social engineering. <strong>Removals</strong> hides a URL temporarily, for about six months, or clears a snippet until the page is indexed again; for a permanent removal the page also needs a 404 or 410 status, a password or a noindex rule. Google says it gives notice of a manual action in the report and in the Search Console message centre, which is a good reason to make sure the business, not only an agency, receives those messages.</p>
+
+<h2>How do you set up Search Console for a new Japanese site, step by step?</h2>
+<p>This order is our own, built from the help pages above. It suits a Japanese company site or the Japanese section of a global site.</p>
+<ol class="steps">
+<li><strong>Find who controls DNS.</strong> Confirm who can add a TXT record for each domain, including any .jp or .co.jp domain.</li>
+<li><strong>Add a Domain property.</strong> Verify it with the DNS record and leave the record in place.</li>
+<li><strong>Add URL-prefix properties where useful.</strong> One for the Japanese folder or subdomain, verified with a second method.</li>
+<li><strong>Add a second verified owner from the business.</strong> Then add others as users at the lowest level their work needs.</li>
+<li><strong>Submit sitemaps.</strong> Check that each shows Success in the Sitemaps report.</li>
+<li><strong>Link Google Analytics 4.</strong> Link the data stream to the property that matches it, and publish the Search Console report collection.</li>
+<li><strong>Start the bulk data export if you need long history.</strong> It does not backfill, so earlier is better.</li>
+<li><strong>Write the first annotation.</strong> Record the launch date, then annotate every release that changes templates, titles or URLs.</li>
+</ol>
+
+<h2>What should a monthly Search Console routine look like?</h2>
+<p>A short, fixed routine catches most problems early. This is a reading habit, not an audit; the full audit is in the <a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a>.</p>
+<ul class="check">
+<li><strong>Overview page.</strong> Any manual action, security issue or new message.</li>
+<li><strong>Performance, last 28 days against the previous 28.</strong> Filter to Japan, sort by the Difference column, and note the top movers by clicks.</li>
+<li><strong>Brand and non-brand.</strong> Is non-brand growing, or is all growth from people who already know the name?</li>
+<li><strong>Page indexing.</strong> Has the indexed count for important page types changed? Are there new reasons on pages that should be indexed?</li>
+<li><strong>Core Web Vitals.</strong> Any new Poor groups on mobile?</li>
+<li><strong>Generative AI report.</strong> Which pages appear in AI features, and does that list match the pages you want cited?</li>
+<li><strong>Users and tokens.</strong> Once a quarter, review Users and permissions and unused ownership tokens.</li>
+</ul>
+
+<div class="card"><h3>Worked example: a B2B software firm's Japanese folder (illustrative figures)</h3>
+<p>A B2B software firm runs <code>www.example.com</code> with Japanese pages under <code>/ja/</code>. Its head office owns a URL-prefix property for <code>https://www.example.com/</code>, verified by an HTML tag that a redesign removed. The tag disappeared, the grace period passed, and the Japan team lost access.</p>
+<p>The fix took three steps. First, IT added a DNS record and created a Domain property, which also showed a forgotten <code>support.example.com</code> subdomain with its own search traffic. Second, the Japan marketing lead became a second verified owner, and a URL-prefix property for <code>/ja/</code> gave the Japan team a clean view. Third, the team found that the branded filter was missing in the <code>/ja/</code> property and learned it is not offered for sub-properties, so it read brand data in the Domain property with a page filter for <code>/ja/</code>.</p>
+<p>In the first month, for example, the Domain property showed about 4,000 clicks to <code>/ja/</code> pages, of which about 2,600 were branded. Exporting the query table gave only a few hundred rows whose clicks added up to well under 4,000, because anonymised queries are not in the rows. The team reported the chart total and the brand split, and kept the exported rows for keyword work only.</p></div>
+
+<h2>How is using Search Console in Japan different from elsewhere?</h2>
+<div class="tablewrap"><table>
+<caption>Search Console in Japan compared with a typical English-language market</caption>
+<thead><tr><th scope="col">Area</th><th scope="col">Japan</th><th scope="col">Elsewhere</th></tr></thead>
+<tbody>
+<tr><td>Coverage</td><td>Google only; Yahoo! JAPAN results use Google's technology, but their clicks are not documented as included</td><td>Google only; other engines need their own tools</td></tr>
+<tr><td>Query filters</td><td>One brand or product can appear in kanji, hiragana, katakana, Latin letters and two character widths</td><td>Usually one script plus case and misspellings</td></tr>
+<tr><td>Day boundaries</td><td>A Pacific Time date runs from late afternoon to late afternoon in Japan</td><td>Smaller gap for audiences in the Americas</td></tr>
+<tr><td>Who holds DNS</td><td>Often a production company or hosting reseller</td><td>Often in-house IT or the registrar account</td></tr>
+<tr><td>Report names</td><td>Japanese interface names, with some English kept (Core Web Vitals, Discover)</td><td>English names</td></tr>
+</tbody></table></div>
+<p>Bing deserves its own line. Bing Webmaster Tools can import verified sites and their sitemaps from Google Search Console, and imported sites are verified automatically; Bing's blog says it can take up to 48 hours to see traffic data for newly verified sites. For a Japanese site that already uses Search Console, this is a quick way to cover a second engine.</p>
+
+<h2>How did Search Console develop?</h2>
+<p>The tool began as Google Webmaster Tools. In May 2015 Google announced "Google Search Console - the new Webmaster Tools", the rename that gave the tool its current name. A rebuilt Search Console was introduced in January 2018, left beta in September 2018, and in September 2019 Google published "Saying goodbye to the old Search Console". Bulk data export to BigQuery arrived in February 2023. In 2025 the branded queries filter's data began on 11 March, Google announced a new Insights report in June and custom chart annotations in November. By 31 August 2026 the Generative AI performance report had reached all properties. Over the same years the questions changed: from "is my site indexed?" towards "which searches, pages and AI features bring people here, and can I keep the data long enough to see a trend?"</p>
+
+<h2>Which mistakes do teams make most often with Search Console?</h2>
+<ul class="check">
+<li><strong>Only an agency is a verified owner.</strong> If that relationship ends badly, the business can lose its own data.</li>
+<li><strong>Relying on one HTML tag.</strong> A redesign removes it and verification lapses after the grace period.</li>
+<li><strong>Adding up query rows.</strong> Anonymised queries and the 1,000-row limit make the sum lower than the real total.</li>
+<li><strong>Comparing single days with analytics.</strong> Pacific Time dates and Japan time dates do not line up.</li>
+<li><strong>Expecting the brand filter on a folder property.</strong> It is not available for sub-properties.</li>
+<li><strong>Losing history.</strong> After 16 months the data is gone unless you exported it.</li>
+<li><strong>Treating Request indexing as a fix.</strong> It asks Google to look again; it does not guarantee indexing.</li>
+<li><strong>Reading Search Console as the whole market.</strong> It covers Google Search only, and stops at the click.</li>
+</ul>
+<p>For how organic search fits with paid search and AI search in Japan as a whole, the overview <a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan</a> is a good companion to this guide.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>Should a Japanese site use a Domain property or a URL-prefix property?</summary><p>Use a Domain property as the main record, because it covers every subdomain and both http and https. It can be verified only by a DNS record, except for some Google-hosted sites. Add URL-prefix properties for sections such as a /ja/ folder, since Domain properties cannot be limited by path.</p></details><details><summary>Does a Domain property for example.com include example.co.jp?</summary><p>No. Search Console Help says the public suffix is part of the property name, so a Domain property for example.com does not include other suffixes. A company with example.com and example.co.jp needs a property for each. Internationalized domain names, including Japanese-script domains, are supported.</p></details><details><summary>What are the Search Console reports called in Japanese?</summary><p>Search Console Help in Japanese uses names such as 検索パフォーマンス for the Performance report, ページのインデックス登録 for Page indexing, URL 検査ツール for URL Inspection, サイトマップ, 手動による対策, セキュリティの問題, リンク and 分析情報レポート for Insights. It keeps the English name Core Web Vitals. Labels in the product can differ slightly from the help pages.</p></details><details><summary>Why don&#x27;t the query rows add up to the total clicks?</summary><p>Tables show a maximum of 1,000 rows, and Google omits rare queries to protect privacy while still including them in chart totals unless a query filter is applied. The chart is also aggregated by property, while the Pages table is aggregated by page. Report the chart total, not a sum of rows.</p></details><details><summary>Can I use regular expressions for Japanese queries in Search Console?</summary><p>Yes. Google says Search Console uses the RE2 syntax, matches part of the text by default and is not case-sensitive unless you start with (?-i). RE2 lists Unicode script classes such as Katakana and Han, and does not support lookahead. Filters are otherwise exact, so each script and character width needs its own condition.</p></details><details><summary>Is the branded queries filter available for every property?</summary><p>No. Google says it is not available for sub-properties, such as a property for a folder, or for sites with a low number of impressions. It has data from 11 March 2025 and works for all search types. Some queries may be classified wrongly, and the classification does not affect ranking.</p></details><details><summary>How long does Search Console keep data?</summary><p>Search Console keeps data for the last 16 months. To keep a longer history, Google suggests the Search Analytics API or bulk data export. The bulk export runs daily to BigQuery, excludes anonymised queries and does not backfill earlier dates, so start it early if you need long trends.</p></details><details><summary>Why do Search Console days not match Google Analytics days in Japan?</summary><p>Search Console labels daily data by Pacific Time, while Google Analytics uses the property's own time zone. A Search Console date starts in the late afternoon in Japan, so searches made in a Japanese morning fall on the previous Search Console date. Compare weeks or months rather than single days.</p></details><details><summary>Does Search Console include clicks from Yahoo! JAPAN?</summary><p>Do not assume so. Yahoo! JAPAN's web results have used Google's search technology since the agreement announced on 27 July 2010, but Search Console defines a click as a click from Google Search results, and its documentation does not say Yahoo! JAPAN's results pages are included.</p></details><details><summary>What happens if the agency that verified Search Console leaves?</summary><p>If all verified owners lose access, all users lose access to the property. Make at least two people in the business verified owners. When a provider leaves, remove its access and delete its verification tokens, because Google says a removed owner can re-verify while a token remains on the site.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>About Search Console (free service; you don&#x27;t have to sign up to be included in Google Search), Search Console Help. <a href="https://support.google.com/webmasters/answer/9128668?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9128668?hl=en</a> (checked 31 December 2026)</li><li>Add a website or platform property to Search Console (Domain and URL-prefix properties; up to 1,000 properties per account; internationalized domain names), Search Console Help. <a href="https://support.google.com/webmasters/answer/34592?hl=en" rel="noopener">https://support.google.com/webmasters/answer/34592?hl=en</a> (checked 31 December 2026)</li><li>ウェブサイト プロパティを追加する (ドメイン プロパティ, URL プレフィックス プロパティ, プラットフォーム プロパティ), Search Console ヘルプ. <a href="https://support.google.com/webmasters/answer/34592?hl=ja" rel="noopener">https://support.google.com/webmasters/answer/34592?hl=ja</a> (checked 31 December 2026)</li><li>Verify your site ownership (methods, DNS record timing, keeping tokens in place), Search Console Help. <a href="https://support.google.com/webmasters/answer/9008080?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9008080?hl=en</a> (checked 31 December 2026)</li><li>Managing owners, users, and permissions (100 non-owners; owners up to 500), Search Console Help. <a href="https://support.google.com/webmasters/answer/7687615?hl=en" rel="noopener">https://support.google.com/webmasters/answer/7687615?hl=en</a> (checked 31 December 2026)</li><li>所有者、ユーザー、権限の管理 (ユーザーと権限, 所有権の履歴, 未使用の所有権トークン), Search Console ヘルプ. <a href="https://support.google.com/webmasters/answer/7687615?hl=ja" rel="noopener">https://support.google.com/webmasters/answer/7687615?hl=ja</a> (checked 31 December 2026)</li><li>Reports at a glance, Search Console Help. <a href="https://support.google.com/webmasters/answer/9133276?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9133276?hl=en</a> (checked 31 December 2026)</li><li>レポートの概要 (Japanese names of reports and settings), Search Console ヘルプ. <a href="https://support.google.com/webmasters/answer/9133276?hl=ja" rel="noopener">https://support.google.com/webmasters/answer/9133276?hl=ja</a> (checked 31 December 2026)</li><li>Performance report (Search results): overview and basic setup (search types, aggregation, default three months), Search Console Help. <a href="https://support.google.com/webmasters/answer/7576553?hl=en" rel="noopener">https://support.google.com/webmasters/answer/7576553?hl=en</a> (checked 31 December 2026)</li><li>検索パフォーマンス レポート（検索結果）: 概要と基本設定 (クリック数, インプレッション数, 平均掲載順位), Search Console ヘルプ. <a href="https://support.google.com/webmasters/answer/7576553?hl=ja" rel="noopener">https://support.google.com/webmasters/answer/7576553?hl=ja</a> (checked 31 December 2026)</li><li>Performance report: anonymized queries, Search Console Help. <a href="https://support.google.com/webmasters/answer/17011259?hl=en" rel="noopener">https://support.google.com/webmasters/answer/17011259?hl=en</a> (checked 31 December 2026)</li><li>Performance report (Search results): advanced filtering and comparison (RE2 syntax; one comparison at a time; AI configuration limited to 20 requests a day), Search Console Help. <a href="https://support.google.com/webmasters/answer/17011165?hl=en" rel="noopener">https://support.google.com/webmasters/answer/17011165?hl=en</a> (checked 31 December 2026)</li><li>Performance report (Search results): common tasks and use cases (branded queries filter data from 11 March 2025), Search Console Help. <a href="https://support.google.com/webmasters/answer/17010961?hl=en" rel="noopener">https://support.google.com/webmasters/answer/17010961?hl=en</a> (checked 31 December 2026)</li><li>About Search Console data (2-3 day delay, California time, 1,000-row tables, sampled reports), Search Console Help. <a href="https://support.google.com/webmasters/answer/96568?hl=en" rel="noopener">https://support.google.com/webmasters/answer/96568?hl=en</a> (checked 31 December 2026)</li><li>Search Console annotations (200 per property, 120 characters, deleted after 500 days), Search Console Help. <a href="https://support.google.com/webmasters/answer/16530728?hl=en" rel="noopener">https://support.google.com/webmasters/answer/16530728?hl=en</a> (checked 31 December 2026)</li><li>Insights report (query groups; impression share for groups with at least 100 impressions; gradual rollout), Search Console Help. <a href="https://support.google.com/webmasters/answer/16308503" rel="noopener">https://support.google.com/webmasters/answer/16308503</a> (checked 31 December 2026)</li><li>分析情報レポート, Search Console ヘルプ. <a href="https://support.google.com/webmasters/answer/16308503?hl=ja" rel="noopener">https://support.google.com/webmasters/answer/16308503?hl=ja</a> (checked 31 December 2026)</li><li>Generative AI performance report (Search): AI Overviews and AI Mode; rolled out to all properties worldwide as of 31 August 2026, Search Console Help. <a href="https://support.google.com/webmasters/answer/16984139?hl=en" rel="noopener">https://support.google.com/webmasters/answer/16984139?hl=en</a> (checked 31 December 2026)</li><li>生成 AI パフォーマンス レポート（検索）, Search Console ヘルプ. <a href="https://support.google.com/webmasters/answer/16984139?hl=ja" rel="noopener">https://support.google.com/webmasters/answer/16984139?hl=ja</a> (checked 31 December 2026)</li><li>AI モードの日本語での提供開始 (9 September 2025), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/" rel="noopener">https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/</a> (checked 31 December 2026)</li><li>Performance report (Discover): minimum impressions, Pacific Time, 1,000-row table, Search Console Help. <a href="https://support.google.com/webmasters/answer/9216516?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9216516?hl=en</a> (checked 31 December 2026)</li><li>Performance report (Google News): news.google.com and the Google News app, not the News tab in Search, Search Console Help. <a href="https://support.google.com/webmasters/answer/10083653?hl=en" rel="noopener">https://support.google.com/webmasters/answer/10083653?hl=en</a> (checked 31 December 2026)</li><li>About bulk data export of Search Console data to BigQuery (anonymized queries excluded), Search Console Help. <a href="https://support.google.com/webmasters/answer/12918484?hl=en" rel="noopener">https://support.google.com/webmasters/answer/12918484?hl=en</a> (checked 31 December 2026)</li><li>Start a new bulk data export (no backfill; first export up to 48 hours after setup), Search Console Help. <a href="https://support.google.com/webmasters/answer/12917675?hl=en" rel="noopener">https://support.google.com/webmasters/answer/12917675?hl=en</a> (checked 31 December 2026)</li><li>Getting all your data: Search Analytics exposes a maximum of 50K rows per day per search type (last updated 28 August 2025), Google for Developers, Search Console API. <a href="https://developers.google.com/webmaster-tools/v1/how-tos/all-your-data" rel="noopener">https://developers.google.com/webmaster-tools/v1/how-tos/all-your-data</a> (checked 31 December 2026)</li><li>Search Console API usage limits (URL Inspection 2,000 queries a day per site; last updated 28 August 2025), Google for Developers, Search Console API. <a href="https://developers.google.com/webmaster-tools/limits" rel="noopener">https://developers.google.com/webmaster-tools/limits</a> (checked 31 December 2026)</li><li>Debugging drops in Google Search traffic (Last 16 months; API or bulk export for longer history; last updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops" rel="noopener">https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops</a> (checked 31 December 2026)</li><li>Using Search Console and Google Analytics data for SEO (sources of truth; last updated 7 January 2026), Google Search Central. <a href="https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console" rel="noopener">https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console</a> (checked 31 December 2026)</li><li>Connect Search Console to Google Analytics (Editor role, verified owner, one data stream to one property, 16 months, 48 hours), Google Analytics Help. <a href="https://support.google.com/analytics/answer/10737381?hl=en" rel="noopener">https://support.google.com/analytics/answer/10737381?hl=en</a> (checked 31 December 2026)</li><li>Page indexing report (all known URLs; 1,000 example rows; validation typically up to about two weeks), Search Console Help. <a href="https://support.google.com/webmasters/answer/7440203?hl=en" rel="noopener">https://support.google.com/webmasters/answer/7440203?hl=en</a> (checked 31 December 2026)</li><li>ページ インデックス登録レポート (登録済み, 未登録, 修正を検証), Search Console ヘルプ. <a href="https://support.google.com/webmasters/answer/7440203?hl=ja" rel="noopener">https://support.google.com/webmasters/answer/7440203?hl=ja</a> (checked 31 December 2026)</li><li>URL Inspection tool (indexed version, live test, daily limit on indexing requests), Search Console Help. <a href="https://support.google.com/webmasters/answer/9012289?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9012289?hl=en</a> (checked 31 December 2026)</li><li>URL 検査ツール (公開 URL をテスト, インデックス登録をリクエスト), Search Console ヘルプ. <a href="https://support.google.com/webmasters/answer/9012289?hl=ja" rel="noopener">https://support.google.com/webmasters/answer/9012289?hl=ja</a> (checked 31 December 2026)</li><li>Sitemaps report (owners submit; 50,000 URLs and 50 MB per sitemap; report shows up to 1,000 submissions), Search Console Help. <a href="https://support.google.com/webmasters/answer/7451001?hl=en" rel="noopener">https://support.google.com/webmasters/answer/7451001?hl=en</a> (checked 31 December 2026)</li><li>robots.txt report (top 20 hosts, last 30 days, domain-level properties only), Search Console Help. <a href="https://support.google.com/webmasters/answer/6062598?hl=en" rel="noopener">https://support.google.com/webmasters/answer/6062598?hl=en</a> (checked 31 December 2026)</li><li>Crawl Stats report (root-level properties; host status over the past 90 days; aimed at advanced users), Search Console Help. <a href="https://support.google.com/webmasters/answer/9679690?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9679690?hl=en</a> (checked 31 December 2026)</li><li>HTTPS report (Domain properties and HTTPS URL-prefix properties only), Search Console Help. <a href="https://support.google.com/webmasters/answer/11396518?hl=en" rel="noopener">https://support.google.com/webmasters/answer/11396518?hl=en</a> (checked 31 December 2026)</li><li>Links report (sample of links; tables limited to 1,000 rows; exports up to 100,000 rows), Search Console Help. <a href="https://support.google.com/webmasters/answer/9049606?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9049606?hl=en</a> (checked 31 December 2026)</li><li>Core Web Vitals report (field data from CrUX; 28-day validation), Search Console Help. <a href="https://support.google.com/webmasters/answer/9205520?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9205520?hl=en</a> (checked 31 December 2026)</li><li>Manual actions report (most reconsideration reviews take several days or weeks), Search Console Help. <a href="https://support.google.com/webmasters/answer/9044175?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9044175?hl=en</a> (checked 31 December 2026)</li><li>Security issues report (hacked content, malware and unwanted software, social engineering), Search Console Help. <a href="https://support.google.com/webmasters/answer/9044101?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9044101?hl=en</a> (checked 31 December 2026)</li><li>Removals and SafeSearch reports tool (temporary removal lasts about six months), Search Console Help. <a href="https://support.google.com/webmasters/answer/9689846?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9689846?hl=en</a> (checked 31 December 2026)</li><li>RE2 regular expression syntax (Unicode script classes such as Han, Hiragana, Katakana; lookahead not supported), Google RE2 project wiki (GitHub). <a href="https://github.com/google/re2/wiki/Syntax" rel="noopener">https://github.com/google/re2/wiki/Syntax</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN への検索技術と検索連動型広告配信システムの提供について (27 July 2010), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/" rel="noopener">https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/</a> (checked 31 December 2026)</li><li>Easily verify your site in Bing Webmaster Tools by importing from Google Search Console (13 September 2019, updated June 2025), Bing Webmaster Blog. <a href="https://blogs.bing.com/webmaster/2019/9/Import-sites-from-Search-Console-to-Bing-Webmaster-Tools/" rel="noopener">https://blogs.bing.com/webmaster/2019/9/Import-sites-from-Search-Console-to-Bing-Webmaster-Tools/</a> (checked 31 December 2026)</li><li>Announcing Google Search Console - the new Webmaster Tools (May 2015), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2015/05/announcing-google-search-console-new" rel="noopener">https://developers.google.com/search/blog/2015/05/announcing-google-search-console-new</a> (checked 31 December 2026)</li><li>Introducing the new Search Console (January 2018), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2018/01/introducing-new-search-console" rel="noopener">https://developers.google.com/search/blog/2018/01/introducing-new-search-console</a> (checked 31 December 2026)</li><li>The new Search Console is graduating out of Beta (September 2018), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2018/09/the-new-search-console-is-graduating" rel="noopener">https://developers.google.com/search/blog/2018/09/the-new-search-console-is-graduating</a> (checked 31 December 2026)</li><li>Saying goodbye to the old Search Console (September 2019), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2019/09/goodbye-old-search-console" rel="noopener">https://developers.google.com/search/blog/2019/09/goodbye-old-search-console</a> (checked 31 December 2026)</li><li>Bulk data export: a new and powerful way to access your Search Console data (February 2023), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2023/02/bulk-data-export" rel="noopener">https://developers.google.com/search/blog/2023/02/bulk-data-export</a> (checked 31 December 2026)</li><li>The new Search Console Insights report is here (June 2025), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2025/06/search-console-insights" rel="noopener">https://developers.google.com/search/blog/2025/06/search-console-insights</a> (checked 31 December 2026)</li><li>Adding context to your Search Console data with custom annotations (November 2025), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2025/11/custom-chart-annotations" rel="noopener">https://developers.google.com/search/blog/2025/11/custom-chart-annotations</a> (checked 31 December 2026)</li></ol>
+<p class="note">All sources are official: Search Console Help in English and Japanese, Google Search Central documentation and blog, Google for Developers (Search Console API), Google Analytics Help, the Google Japan Blog, Google's RE2 project documentation and the Bing Webmaster Blog. History dates are taken from the month in each blog post's address. The setup order, monthly routine, regex patterns and worked example are our own and illustrative; the brand Hoshidori is invented. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/seo-japan/crawled-currently-not-indexed/"><b>Why pages are not indexed, and how to fix it</b><span>The Page indexing report&#x27;s reasons explained, with what to check for each.</span></a><a href="/seo-japan/seo-traffic-drop/real-drop-or-tracking/"><b>Real traffic drop or a tracking problem?</b><span>How to tell a fall in searches from a fall in measurement, before you change anything.</span></a><a href="/seo-japan/seo-traffic-drop/"><b>Recovering from an organic traffic drop</b><span>How to find out why organic visits fell, and what to fix first.</span></a><a href="/seo-japan/seo-agency-japan/"><b>Hiring an SEO company in Japan</b><span>How to choose, brief and contract SEO help, and the warning signs.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/seo-japan/">SEO in Japan</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit</a></li><li><a href="/seo-japan/seo-traffic-drop/">Traffic drop</a></li><li><a href="/seo-japan/seo-traffic-drop/real-drop-or-tracking/">Real drop or tracking?</a></li><li><a href="/seo-japan/site-migration-seo/">Site migrations</a></li><li><a href="/seo-japan/seo-agency-japan/">Hiring SEO help</a></li><li><a href="/seo-japan/international-seo-japan/">Foreign brands</a></li><li><a href="/seo-japan/japanese-seo-writing/">Writing in Japanese</a></li><li><a href="/seo-japan/crawled-currently-not-indexed/">Pages not indexed</a></li><li><a href="/seo-japan/ai-content-seo/">AI-written content</a></li><li><a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan: the complete guide for international businesses</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li><li><a href="/free-tools/seo-ai-audit/">Free SEO + AI audit tool</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>

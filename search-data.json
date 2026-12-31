@@ -4258,5 +4258,105 @@
       "Japan E-commerce",
       "Japan"
     ]
+  },
+  {
+    "id": "page-seo-japan-ai-content-seo",
+    "title": "AI-written content and SEO in Japan",
+    "url": "/seo-japan/ai-content-seo/",
+    "type": "Article",
+    "status": "Live",
+    "description": "What Google says about generative AI content, where scaled content abuse begins, and which Japanese laws apply to AI drafts, with a human review workflow.",
+    "excerpt": "What Google says about generative AI content, where scaled content abuse begins, and which Japanese laws apply to AI drafts, with a human review workflow.",
+    "keywords": [
+      "SEO Japan",
+      "Japan"
+    ],
+    "tags": [
+      "SEO Japan"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 5,
+    "contentSummary": "What Google says about generative AI content, where scaled content abuse begins, and which Japanese laws apply to AI drafts, with a human review workflow. · What does Google say about AI-written content? · What is scaled content abuse, and where is the line? · How do \"helpful content\" and Who, How and Why apply to AI-assisted pages? · Do you have to say that AI was used? · What does fact-checking an AI draft involve for a Japanese page? · Which Japanese advertising laws apply to what an AI draft says? · Can AI-written text infringe copyright in Japan, and who owns it? · How do you run an AI-assisted page through human review? · A worked example: a kitchenware brand's plan for 120 pages (illustrative) · How is this different in Japan and outside Japan? · How did the rules on automated content develop? · Which mistakes are most common with AI-written pages? · Frequently asked questions · Sources",
+    "language": "en",
+    "topics": [
+      "SEO Japan",
+      "Japan"
+    ]
+  },
+  {
+    "id": "page-seo-japan-crawled-currently-not-indexed",
+    "title": "Why pages are not indexed, and how to fix it",
+    "url": "/seo-japan/crawled-currently-not-indexed/",
+    "type": "Article",
+    "status": "Live",
+    "description": "Every reason in Search Console's Page indexing report, in English and Japanese, what Google says each one means, how to fix it, and when not indexing is normal.",
+    "excerpt": "Every reason in Search Console's Page indexing report, in English and Japanese, what Google says each one means, how to fix it, and when not indexing is normal.",
+    "keywords": [
+      "SEO Japan",
+      "Japan"
+    ],
+    "tags": [
+      "SEO Japan"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 5,
+    "contentSummary": "Every reason in Search Console's Page indexing report, in English and Japanese, what Google says each one means, how to fix it, and when not indexing is normal. · What does \"not indexed\" mean in Search Console? · Which reasons can the Page indexing report show? · What does \"Crawled - currently not indexed\" mean, and how do you fix it? · What does \"Discovered - currently not indexed\" mean? · Why does Google choose a different canonical page? · What do the blocking and error reasons need? · How do you check a single URL? · How does \"Validate fix\" work? · When is not indexing normal? · Why does indexing matter for AI answers in Japan? · How is this different in Japan and elsewhere? · Where did the Page indexing report come from? · A worked example: triaging an illustrative parts catalogue · How do you work through the report, step by step?",
+    "language": "en",
+    "topics": [
+      "SEO Japan",
+      "Japan"
+    ]
+  },
+  {
+    "id": "page-seo-japan-google-search-console",
+    "title": "Google Search Console for Japanese websites",
+    "url": "/seo-japan/google-search-console/",
+    "type": "Article",
+    "status": "Live",
+    "description": "Set up Google Search Console for a Japanese site: Domain or URL-prefix property, verification, users, each main report with its Japanese name, and data limits.",
+    "excerpt": "Set up Google Search Console for a Japanese site: Domain or URL-prefix property, verification, users, each main report with its Japanese name, and data limits.",
+    "keywords": [
+      "SEO Japan",
+      "Japan"
+    ],
+    "tags": [
+      "SEO Japan"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 5,
+    "contentSummary": "Set up Google Search Console for a Japanese site: Domain or URL-prefix property, verification, users, each main report with its Japanese name, and data limits. · What is Search Console, and what can it tell a Japanese website? · Domain property or URL-prefix property: which should a Japanese site use? · How do you verify ownership, and how do you keep it? · Who should have access, and how do you manage users? · Which reports does Search Console have, and what does each answer? · How do you read the Performance report? · How do filters and regular expressions work with Japanese queries? · How does the branded queries filter work, and can you trust it for a Japanese brand? · What do the Insights and Generative AI reports add? · What are the data limits, and how do you work around them? · Which reports deal with indexing and crawling? · What do Manual actions, Security issues and Removals tell you? · How do you set up Search Console for a new Japanese site, step by step? · What should a monthly Search Console routine look like?",
+    "language": "en",
+    "topics": [
+      "SEO Japan",
+      "Japan"
+    ]
+  },
+  {
+    "id": "page-seo-japan-japanese-seo-writing",
+    "title": "Writing for Japanese readers, not translating: Japanese web copy for people and search",
+    "url": "/seo-japan/japanese-seo-writing/",
+    "type": "Article",
+    "status": "Live",
+    "description": "How to write Japanese web pages that read naturally and work in search: structure, です・ます, kanji and kana, 表記ゆれ, titles, descriptions, units and editors.",
+    "excerpt": "How to write Japanese web pages that read naturally and work in search: structure, です・ます, kanji and kana, 表記ゆれ, titles, descriptions, units and editors.",
+    "keywords": [
+      "SEO Japan",
+      "Japan"
+    ],
+    "tags": [
+      "SEO Japan"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 5,
+    "contentSummary": "How to write Japanese web pages that read naturally and work in search: structure, です・ます, kanji and kana, 表記ゆれ, titles, descriptions, units and editors. · What does writing for Japanese readers, rather than translating, mean? · How do Japanese readers read a web page? · How should a Japanese page be structured? · Should you write in です・ます or だ・である? · How much kanji and how much kana should you use? · What is 表記ゆれ, and how do you control it on a page? · Should numbers and letters be full-width or half-width? · How do you write a Japanese title element? · How do you write a Japanese meta description? · How do you localise examples, units, dates and prices? · Which claims in Japanese copy need extra care? · How should you work with translators and native editors? · A worked example: localising a kettle page for Japan (illustrative) · What should you check before publishing a Japanese page?",
+    "language": "en",
+    "topics": [
+      "SEO Japan",
+      "Japan"
+    ]
   }
 ]
