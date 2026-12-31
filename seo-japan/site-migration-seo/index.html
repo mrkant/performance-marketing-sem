@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEO for site migrations and redesigns | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="How to move or redesign a Japanese website without losing search traffic: redirect maps, 301 and 308, Japanese URLs, Change of Address and the first weeks.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/seo-japan/site-migration-seo/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="SEO for site migrations and redesigns | shashikant.jp">
+<meta property="og:description" content="How to move or redesign a Japanese website without losing search traffic: redirect maps, 301 and 308, Japanese URLs, Change of Address and the first weeks.">
+<meta property="og:url" content="https://shashikant.jp/seo-japan/site-migration-seo/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEO in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta name="twitter:title" content="SEO for site migrations and redesigns | shashikant.jp">
+<meta name="twitter:description" content="How to move or redesign a Japanese website without losing search traffic: redirect maps, 301 and 308, Japanese URLs, Change of Address and the first weeks.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+pre{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0;overflow-x:auto;max-width:100%;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+pre code{font:inherit}
+:not(pre)>code{overflow-wrap:anywhere}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/seo-japan/site-migration-seo/#webpage",
+   "url": "https://shashikant.jp/seo-japan/site-migration-seo/",
+   "name": "SEO for site migrations and redesigns | shashikant.jp",
+   "description": "How to move or redesign a Japanese website without losing search traffic: redirect maps, 301 and 308, Japanese URLs, Change of Address and the first weeks.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/seo-japan/site-migration-seo/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/seo-japan/site-migration-seo/#article",
+   "headline": "SEO for site migrations and redesigns: redirects, launch checks and the first weeks",
+   "description": "How to move or redesign a Japanese website without losing search traffic: redirect maps, 301 and 308, Japanese URLs, Change of Address and the first weeks.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/seo-japan/og-seo-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/seo-japan/site-migration-seo/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/seo-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Website migration"
+    },
+    {
+     "@type": "Thing",
+     "name": "URL redirection"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "site migration SEO, サイト移行 SEO, 301 redirect domain change, ドメイン変更 リダイレクト, website redesign SEO Japan",
+   "citation": [
+    "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+    "https://developers.google.com/search/docs/crawling-indexing/site-move-no-url-changes",
+    "https://support.google.com/webmasters/answer/9370220?hl=en",
+    "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+    "https://developers.google.com/search/docs/crawling-indexing/canonicalization",
+    "https://developers.google.com/search/docs/crawling-indexing/url-structure",
+    "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing",
+    "https://support.google.com/webmasters/answer/7440203?hl=en",
+    "https://support.google.com/webmasters/answer/9012289?hl=en",
+    "https://support.google.com/webmasters/answer/9049606?hl=en",
+    "https://support.google.com/webmasters/answer/7576553?hl=en",
+    "https://blogs.bing.com/webmaster/2020/12/Website-Migration-with-Bing/",
+    "https://blogs.bing.com/webmaster/2013/03/15/bing-wmt-launches-site-move-tool",
+    "https://www.rfc-editor.org/rfc/rfc1945.html",
+    "https://www.rfc-editor.org/rfc/rfc7538.html",
+    "https://www.rfc-editor.org/rfc/rfc9110.html",
+    "https://url.spec.whatwg.org/",
+    "https://encoding.spec.whatwg.org/",
+    "https://jprs.jp/glossary/index.php?ID=0051",
+    "https://jprs.jp/whatsnew/topics/topics_old/030217.html",
+    "https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect",
+    "https://www.no-trouble.caa.go.jp/what/mailorder/advertising.html",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm",
+    "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+    "https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/",
+    "https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/seo-japan/site-migration-seo/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "SEO in Japan",
+     "item": "https://shashikant.jp/seo-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Site migrations",
+     "item": "https://shashikant.jp/seo-japan/site-migration-seo/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/seo-japan/site-migration-seo/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How long should 301 redirects stay in place after a site move?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google's site move guide says to keep redirects generally at least 1 year, and longer is better for users. The Change of Address help asks for at least 180 days, longer if old URLs still get Google Search traffic, and recommends keeping the old domain registered for at least a year. A December 2020 Bing Webmaster Blog post suggests at least one to two years."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do 301 redirects lose PageRank?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google's site move guide states that 301 and other permanent redirects don't cause a loss in PageRank. Rankings can still fluctuate for a while during a move, because Google has to recrawl and reindex every old and new URL, but the redirect itself is not described as costing link value."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need the Change of Address tool for a move from HTTP to HTTPS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google's help says the tool is not needed for HTTP to HTTPS, for a www to non-www switch on the same domain, for path changes within one domain, or for hosting changes without URL changes. Use it only when moving from one domain or subdomain to another, after the redirects are live."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does it take Google to show the new URLs?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google gives no fixed time. Its site move guide says that for a medium-sized website it can take a few weeks or more before Google gradually starts showing the new URLs, and larger sites take longer. Googlebot has to see every old and new URL at least once, and rankings may fluctuate during that period."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I redirect all old pages to the new home page?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google warns that redirecting many old URLs to an irrelevant page, such as the new home page, can confuse users and be treated as a soft 404. Redirect each old URL to its equivalent new page. If a page has no equivalent and is not moving, return a 404 or 410 on the new site."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I use a 301 or a 308 redirect?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Either works for a permanent move. Google treats both HTTP 301 and 308 as strong signals that the target should be canonical. The difference is in HTTP: RFC 7538 says 308 is similar to 301 except that it does not allow changing the request method from POST to GET, which matters for forms and APIs."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many redirect hops will Googlebot follow?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google's site move guide says Googlebot can follow up to 10 hops, but advises redirecting directly to the final destination. If that is not possible, keep chains ideally no more than 3 and fewer than 5. Before a migration, update older redirects from earlier rebuilds so each old URL points straight at its final new URL."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to do anything separate for Yahoo! JAPAN?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yahoo! JAPAN's web search has used Google's search technology since the agreement announced on 27 July 2010, so a migration done correctly for Google is the work that matters for Yahoo! JAPAN's organic results. Bing runs its own index, so verify the new site in Bing Webmaster Tools and submit its sitemap there as well."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should I do with old Japanese URLs encoded in Shift_JIS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The WHATWG URL Standard explains that pages in a legacy encoding percent-encode query characters in that encoding, so older Japanese sites may have Shift_JIS or EUC-JP forms in links and logs. Decode old URLs with the encoding the old site used, add redirect rules for the exact encoded form, and test with that form, not the readable one."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does \"Page with redirect\" mean in Search Console after a move?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is a reason in the Page indexing report. Google defines it as a non-canonical URL that redirects to another page, so the URL itself is not indexed. After a move it is the expected status for old URLs. Check that their targets are indexed on the new property, and look separately for Redirect error and Not found (404)."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/seo-japan/site-migration-seo/#howto",
+   "name": "Migrate a Japanese website without losing search visibility",
+   "description": "Seven launch-day steps, based on Google Search Central's site move guide and the Change of Address tool help, for a move with URL changes.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Freeze content",
+     "text": "Stop publishing on the old site a few hours ahead so the redirect map stays complete.",
+     "url": "https://shashikant.jp/seo-japan/site-migration-seo/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Switch on redirects",
+     "text": "Enable the tested server or platform rules: one 301 or 308 hop from each old URL to its equivalent new URL.",
+     "url": "https://shashikant.jp/seo-japan/site-migration-seo/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Open the new site to crawlers",
+     "text": "Replace the staging robots.txt with the production file and remove every test-only noindex.",
+     "url": "https://shashikant.jp/seo-japan/site-migration-seo/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Test the top URLs",
+     "text": "Request the most valuable old URLs, including encoded Japanese forms and old smartphone URLs, and confirm one hop to a 200 page with a self-referencing canonical.",
+     "url": "https://shashikant.jp/seo-japan/site-migration-seo/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "File the Change of Address request",
+     "text": "Only for a domain or subdomain move, from the old Search Console property, once the redirects pass.",
+     "url": "https://shashikant.jp/seo-japan/site-migration-seo/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Submit the new sitemap",
+     "text": "Submit it in Search Console and Bing Webmaster Tools; remove the old sitemap once Google is using the new one.",
+     "url": "https://shashikant.jp/seo-japan/site-migration-seo/#step-6"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 7,
+     "name": "Update links you control",
+     "text": "Point ads, shopping feeds, social profiles, email templates and printed QR codes at the new URLs.",
+     "url": "https://shashikant.jp/seo-japan/site-migration-seo/#step-7"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item" data-current=""><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/seo-japan/seo-traffic-drop/">Recover a traffic drop</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/seo-japan/">SEO in Japan</a><a class="sk-hubbar__link" href="/seo-japan/">Start here</a><a class="sk-hubbar__link" href="/seo-japan/japanese-keyword-research-seo/">Keywords</a><a class="sk-hubbar__link" href="/seo-japan/technical-seo-japan/">Technical</a><a class="sk-hubbar__link" href="/seo-japan/hreflang-japan/">hreflang</a><a class="sk-hubbar__link" href="/seo-japan/ecommerce-seo-japan/">E-commerce</a><a class="sk-hubbar__link" href="/seo-japan/seo-audit-checklist/">Audit</a><a class="sk-hubbar__link" href="/seo-japan/seo-traffic-drop/">Traffic drops</a><a class="sk-hubbar__link" href="/seo-japan/site-migration-seo/" aria-current="page">Migrations</a><a class="sk-hubbar__link" href="/seo-japan/seo-agency-japan/">Hiring help</a><a class="sk-hubbar__link" href="/seo-japan/international-seo-japan/">Foreign brands</a><a class="sk-hubbar__link" href="/marketing-intelligence/pages/seo-in-japan.html">Complete guide</a><a class="sk-hubbar__link" href="/marketing-costs-japan/seo-cost-japan/">Costs</a><a class="sk-hubbar__link" href="/free-tools/seo-ai-audit/">Free audit tool</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/seo-japan/">SEO in Japan</a></li><li aria-current="page">Site migrations</li></ol></nav>
+<article>
+<h1>SEO for site migrations and redesigns: redirects, launch checks and the first weeks</h1>
+<p class="standfirst">A new domain, a new shop platform or a new design can undo years of search visibility in a weekend. This guide sets out how to plan, launch and check a move, using what Google and Bing publish about site moves rather than rules of thumb.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 29 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">A site migration is any change that moves pages to new URLs or new infrastructure. To keep search traffic, map every old URL to its closest new equivalent, serve server-side permanent redirects (301 or 308) in one hop, update canonicals, hreflang, internal links and sitemaps, use Search Console's Change of Address tool for a domain move, and keep the redirects for at least a year.</p>
+<ul><li>Google says that for a medium-sized site it can take <strong>a few weeks or more</strong> before it gradually starts showing the new URLs, and that 301 and other permanent redirects <strong>don't cause a loss in PageRank</strong>.</li><li>Keep redirects <strong>generally at least 1 year</strong> (Google's site move guide). The Change of Address tool forwards signals for <strong>180 days</strong>.</li><li>Googlebot can follow up to <strong>10 redirect hops</strong>, but Google advises redirecting straight to the final URL, or keeping chains <strong>ideally no more than 3</strong> and fewer than 5.</li><li>Yahoo! JAPAN has used <strong>Google's search technology</strong> since the agreement announced in July 2010, so how Google processes your move shapes results on both.</li></ul>
+</section>
+
+<h2>What counts as a site migration, and why does it put search traffic at risk?</h2>
+<p>A site migration is any change after which a search engine has to learn something new about where your pages live or how they are served. That covers a new domain, a switch from HTTP to HTTPS, a new URL structure, a move to a new CMS or shop platform, a merger of two sites, and a change of hosting or CDN. A redesign belongs here too when it changes templates, navigation or the text on pages, even if every URL stays the same.</p>
+<p>The risk comes from how search works. Google stores what it knows about a page against that page's URL. When the URL changes, Google has to find the old address, follow the redirect, crawl the new address, decide that the new one is now the canonical version and move what it knew across. Google's site move guide says the move happens URL by URL: Googlebot has to see every old and every new URL at least once, and there is no fixed timetable for how often it crawls each one. Every URL that is missed, redirected to the wrong place or blocked at launch is a page that stops earning visits, and nothing in the results page tells you so.</p>
+<p>A migration is also the moment when many small problems arrive at once: a leftover <code>noindex</code> from the test server, a robots.txt that still blocks everything, internal links that point at the old domain, a sitemap full of redirects. Each is easy to fix alone. Together, on launch day, they are hard to tell apart. Most of this guide is about making the move in a way that lets you see which change caused which effect. The foundations, such as status codes, canonical tags and sitemaps, are explained in the <a href="/seo-japan/technical-seo-japan/">technical SEO guide</a>; this page applies them to a move.</p>
+
+<h2>Which kind of move are you making?</h2>
+<p>The first step is to name the move precisely, because Google documents different procedures for different kinds of change, and the Change of Address tool applies to only some of them.</p>
+<div class="tablewrap"><table>
+<caption>Types of site move and what each one needs (based on Google's site move guides and the Change of Address tool help)</caption>
+<thead><tr><th scope="col">Type of move</th><th scope="col">Do URLs change?</th><th scope="col">Change of Address tool?</th><th scope="col">Main risk</th></tr></thead>
+<tbody>
+<tr><td>New hosting or CDN, same URLs</td><td>No</td><td>No; Google has a separate guide for this</td><td>Googlebot blocked by a firewall, slow DNS switch-over</td></tr>
+<tr><td>HTTP to HTTPS</td><td>Yes (protocol only)</td><td>No; Google detects it</td><td>Mixed signals if both versions stay live without redirects</td></tr>
+<tr><td>www to non-www (or back) on the same domain</td><td>Yes (host only)</td><td>No; use redirects and canonicals</td><td>Two hosts competing for the same pages</td></tr>
+<tr><td>New paths on the same domain (new CMS, new structure)</td><td>Yes</td><td>No; use redirects and updated sitemaps</td><td>Incomplete redirect map, chains from older rebuilds</td></tr>
+<tr><td>New domain or subdomain (for example .jp to .com)</td><td>Yes</td><td>Yes, filed from the old property</td><td>Lost signals if redirects are partial or removed too early</td></tr>
+<tr><td>Redesign with the same URLs</td><td>No</td><td>No</td><td>Lost text, headings, links or structured data on the new templates</td></tr>
+</tbody></table></div>
+<p>Many real projects combine several rows: a new platform with new paths, a new design and HTTPS, all on one weekend. Google's advice is to change one thing at a time where you can, for example to move the domain first and change the layout later. The Change of Address help makes the same point from the other side: it warns that combining a move with a redesign or a new URL structure can cause traffic loss.</p>
+
+<h2>What does Google say to expect during a move?</h2>
+<p>Google expects some temporary movement in rankings and says so plainly. Its site move guide says you may see ranking fluctuations while Google recrawls and reindexes the site, and that for a medium-sized website "it can take a few weeks or more" before Google gradually starts showing the new URLs. Larger sites take longer. Google does not publish a fixed recovery time, and this page does not suggest one either.</p>
+<p>Three further statements in Google's guide are useful for setting expectations inside a company:</p>
+<ul class="check">
+<li><strong>Redirects do not cost link value.</strong> The guide says "301 and other permanent redirects don't cause a loss in PageRank." The worry that a redirect leaks part of a page's strength is not supported by Google's current documentation.</li>
+<li><strong>Google crawls more after a move.</strong> Because crawls of old URLs are redirected to the new site, Google temporarily crawls the new site more heavily. The guide asks you to make sure the new server can handle that extra traffic.</li>
+<li><strong>Old URLs fade on their own.</strong> Google's redirects page explains that after a redirect, one URL becomes canonical and the other an "alternate name". Old URLs can keep appearing for a while after a domain move, and they fade over time without action from you.</li>
+</ul>
+<p>Put those three points into the project plan before launch. A short dip followed by a recovery is the pattern Google describes; a fall that keeps going after the redirects are in place is a sign that something specific is broken. If you need to diagnose a fall that has already happened, use the <a href="/seo-japan/seo-traffic-drop/">guide to recovering from an organic traffic drop</a>.</p>
+
+<h2>How do you plan a move so that each change can be traced?</h2>
+<p>Plan the move so that, after launch, any change in traffic can be tied to one cause. Google's general advice points the same way: split the move into smaller steps where practical, change one thing at a time, and move during a quieter period for your business. Google also says you can test with one section of the site that changes rarely, while noting that moving one section does not fully represent moving the whole site.</p>
+<p>Timing has a Japanese dimension. Choose a window away from your own busiest weeks, which for many Japanese businesses include year-end and new-year trading and the run of national holidays in spring. The Cabinet Office lists the 2027 holidays, including 29 April and 3 to 5 May, so a shop that sells heavily during that period would plan its launch for well before or after it. A December 2020 post on the Bing Webmaster Blog gives the same advice in seasonal terms: start a migration at the end of the high season, so the new site has time to be crawled and indexed before the next one.</p>
+<p>A short written plan should answer these questions before any code is written:</p>
+<ul class="check">
+<li>Which of the move types in the table above are we making, and can any be split into a later phase?</li>
+<li>Who owns the redirect map, who approves it, and who can change server rules on launch day?</li>
+<li>Which URLs bring the most organic visits and links today? Those are tested first and watched most closely.</li>
+<li>What is the rollback plan if the new site fails badly in its first hours?</li>
+<li>Who has owner access to Search Console for every old and new property, and to Bing Webmaster Tools?</li>
+<li>Which baseline numbers will we compare against afterwards, and where are they saved?</li>
+</ul>
+<p>Save the baseline before launch: an export of the Performance report by page and by query, a crawl of the old site with status codes, titles and canonicals, and the list of pages with the most external links. These exports let you compare like with like later, when memories of "how it used to be" are unreliable. If budget is part of the plan, the costs of a rebuild are discussed in <a href="/marketing-costs-japan/website-landing-page-cost-japan/">website and landing page costs in Japan</a>.</p>
+
+<h2>How do you build the redirect map?</h2>
+<p>The redirect map is a list that pairs every old URL with the new URL that should replace it, plus the URLs that will deliberately disappear. It is the single most important document in a migration. Google's guide suggests several places to find old URLs, and it is worth using all of them, because each one misses something:</p>
+<ol>
+<li><strong>Current sitemaps.</strong> They list the URLs you meant to publish, but often not old ones that still receive visits.</li>
+<li><strong>Server logs and analytics.</strong> They show URLs that people and crawlers actually request. Google suggests looking at recent logs while allowing for seasonality, so a page that is busy only in summer is not missed in a winter export.</li>
+<li><strong>Search Console's Links report.</strong> Its external links tables show your top linked pages. The help page notes that it shows a sample, that tables hold up to 1,000 rows, and that larger exports are available. Pages with many links from other sites deserve exact one-to-one redirects.</li>
+<li><strong>The CMS or shop platform.</strong> Product, category and article lists from the database catch pages nobody links to.</li>
+<li><strong>Files and assets.</strong> Google reminds you to include images, videos, JavaScript and CSS. PDF catalogues and spec sheets, common on Japanese B2B sites, are easy to forget.</li>
+</ol>
+<p>Then apply a few plain rules to each row:</p>
+<ul class="check">
+<li><strong>One old page, one equivalent new page.</strong> Redirect to the page that answers the same need. Merging several old pages into one new page is fine when the new page covers them all.</li>
+<li><strong>No mass redirects to the home page.</strong> Google warns that sending many old URLs to an irrelevant page, such as the new home page, can confuse users and be treated as a soft 404.</li>
+<li><strong>Return 404 or 410 for content that is not moving.</strong> Google's guide says deleted or merged content that is not moving should return a 404 or 410 on the new site, rather than a redirect to something unrelated.</li>
+<li><strong>Use rules for simple patterns.</strong> For a simple domain change where every path stays the same, Google notes that a wildcard server-side redirect can be enough without a full URL list.</li>
+</ul>
+<p>A redirect map can be a plain spreadsheet. The illustrative extract below is for a bicycle parts maker; the columns matter more than the tool:</p>
+<pre><code>old_url,new_url,status,reason,priority
+https://example.jp/item.php?id=210,https://example.com/ja/products/brake-pad-210/,301,same product,high
+https://example.jp/sp/item.php?id=210,https://example.com/ja/products/brake-pad-210/,301,old smartphone URL,high
+https://example.jp/catalog/2019.pdf,https://example.com/ja/catalog/,301,catalogue replaced,medium
+https://example.jp/campaign/old-sale/,,410,campaign ended,low</code></pre>
+<p>Keep the map under version control and treat changes to it like changes to code. It will be needed again: when someone later asks why a page lost visits, the map shows where it went.</p>
+
+<h2>How should Japanese URLs be handled in the redirect map?</h2>
+<p>Japanese URLs need extra care, because the same visible address can be written in several byte forms, and a redirect rule matches bytes, not what the reader sees. Google's URL guidance says that characters outside the ASCII range should be percent encoded, and that words in your audience's language are fine in URLs, with a Japanese example. Browsers show the readable form; servers receive the encoded one.</p>
+<p>The trap on older Japanese sites is the character encoding behind the percent codes. Paths in modern browsers are encoded as UTF-8. Query strings are different: the WHATWG URL Standard explains that when a page uses a legacy encoding, characters in the query are percent-encoded using the page's own encoding, and it adds that using UTF-8 everywhere solves the problem. Shift_JIS and EUC-JP are both listed as legacy encodings in the WHATWG Encoding Standard. So an old shop search page built in Shift_JIS may have collected links and log entries in a form that a new UTF-8 site never produces. Take the word 包丁 (kitchen knife) in a search parameter:</p>
+<div class="tablewrap"><table>
+<caption>The same word, 包丁, percent-encoded in three encodings (computed for this page)</caption>
+<thead><tr><th scope="col">Encoding</th><th scope="col">Percent-encoded form</th><th scope="col">Where you may meet it</th></tr></thead>
+<tbody>
+<tr><td>UTF-8</td><td><code>%E5%8C%85%E4%B8%81</code></td><td>Modern sites and the new platform</td></tr>
+<tr><td>Shift_JIS</td><td><code>%95%EF%92%9A</code></td><td>Older Japanese sites and their logs</td></tr>
+<tr><td>EUC-JP</td><td><code>%CA%F1%C3%FA</code></td><td>Some older Unix-based Japanese sites</td></tr>
+</tbody></table></div>
+<p>When you build the map from logs, decode each old URL using the encoding the old site actually used, then write the redirect rule against the exact form that arrives at the server. Test a sample by requesting the encoded form directly, not by typing the readable form into a browser, which will encode it as UTF-8 and hide the problem.</p>
+<p>Three more Japanese details belong in the same check:</p>
+<ul class="check">
+<li><strong>Width and script variants.</strong> Full-width ＡＢＣ and half-width ABC are different characters, and so are hiragana, katakana and kanji spellings of the same word. Google treats URLs as case sensitive, and different characters likewise make different URLs. Decide one form for each new URL and redirect the variants you find in logs.</li>
+<li><strong>Japanese domain names.</strong> A domain written in Japanese is converted to an ASCII form with the prefix <code>xn--</code> (Punycode), as JPRS explains in its glossary. An illustrative name such as ほうちょう.jp becomes <code>xn--p8ja4fwesc.jp</code>. Logs and tools may show either form; treat both as the same host when you build the map.</li>
+<li><strong>Old smartphone URLs.</strong> Some older Japanese sites still use separate smartphone paths such as <code>/sp/</code> or an <code>m.</code> host. Google's mobile guidance says the desktop URL is always the canonical for such pairs, and warns that if many desktop URLs redirect to the same mobile page, those pages can drop out of the index. When you move to a responsive design, redirect each old mobile URL to its own equivalent page.</li>
+</ul>
+<p>The choice between Japanese, romaji or English slugs for the new site is covered in the <a href="/seo-japan/technical-seo-japan/">technical SEO guide</a>. A migration is the one time that choice is cheap to change, so decide it before the map is final.</p>
+
+<h2>Which redirect type should you use?</h2>
+<p>Use a server-side permanent redirect, 301 or 308, for every URL that has moved for good. Google's redirects page sorts the options by how strongly they tell Google which URL should be canonical:</p>
+<div class="tablewrap"><table>
+<caption>Redirect types and how Google treats them (Google Search Central, "Redirects and Google Search")</caption>
+<thead><tr><th scope="col">Redirect</th><th scope="col">Kind</th><th scope="col">How Google treats it</th></tr></thead>
+<tbody>
+<tr><td>HTTP 301, HTTP 308</td><td>Permanent</td><td>Strong signal that the target should be canonical</td></tr>
+<tr><td>meta refresh or HTTP refresh of 0 seconds</td><td>Permanent</td><td>Treated as permanent; use only where server-side redirects are impossible</td></tr>
+<tr><td>JavaScript <code>location</code></td><td>Permanent</td><td>Seen only if rendering succeeds; a last resort</td></tr>
+<tr><td>Crypto redirect (a visible link to the new page)</td><td>Permanent</td><td>Weak; not to be relied on unless there is no other choice</td></tr>
+<tr><td>HTTP 302, 303, 307</td><td>Temporary</td><td>Weak signal; the source URL can stay in results</td></tr>
+<tr><td>meta refresh or HTTP refresh of more than 0 seconds</td><td>Temporary</td><td>Treated as temporary</td></tr>
+</tbody></table></div>
+<p>Between 301 and 308 the difference is in HTTP itself, not in Google's treatment. RFC 7538, published in April 2015, describes 308 as similar to 301 "except that it does not allow changing the request method from POST to GET". That matters for form endpoints and APIs; for ordinary pages, either works for a permanent move.</p>
+<p>Chains need attention on any site that has been rebuilt before. Google's site move guide says Googlebot can follow up to 10 hops, but advises redirecting to the final destination directly, and where that is impossible keeping chains "ideally no more than 3 and fewer than 5". Before launch, update every existing redirect from earlier rebuilds so that it points straight at the new final URL. A Japanese site that moved from Shift_JIS pages to a CMS in one decade and to a new platform in the next can easily carry two or three hops per old URL if nobody flattens them.</p>
+<p>Avoid the temporary 302 for a permanent move. Check which status code your redirect plug-in or platform setting actually sends, because a temporary redirect lets the old URL stay in results, which is the opposite of what a migration needs.</p>
+
+<h2>What should the new site have ready before launch?</h2>
+<p>The new site should be complete, tested and consistent before the first redirect goes live. Google's guide lists the preparation, and in practice it falls into three groups.</p>
+<h3>Signals on the new pages</h3>
+<ul class="check">
+<li><strong>Self-referencing canonicals.</strong> Each new URL should carry a <code>rel="canonical"</code> pointing to itself. Google's canonicalization page explains that it weighs several signals, including HTTPS, redirects and presence in a sitemap, and that a declared canonical is a hint, not a command. A move works best when all of them agree.</li>
+<li><strong>Updated hreflang.</strong> If the site has language versions, every annotation must point at the new URLs. Details are in the <a href="/seo-japan/hreflang-japan/">hreflang guide</a>.</li>
+<li><strong>Updated internal links.</strong> Menus, footers, breadcrumbs and links inside body text should point at new URLs directly, not at old URLs that redirect.</li>
+<li><strong>A sitemap of new URLs.</strong> List only new canonical URLs that return 200.</li>
+</ul>
+<h3>Search Console and account housekeeping</h3>
+<ul class="check">
+<li>Verify every old and new property, including all variants such as www and non-www and HTTP and HTTPS, and make sure verification files, tokens and meta tags survive on the new templates.</li>
+<li>If you disavowed links on the old site, upload the file again in the new site's property, as Google's guide recommends.</li>
+<li>If the new domain was bought from someone else, check it for manual actions and for leftover URL removal requests before you move into it.</li>
+<li>Set up analytics on both sites so that the fall on one and the rise on the other can both be seen.</li>
+</ul>
+<h3>Launch switches</h3>
+<ul class="check">
+<li>Write the production robots.txt in advance if the test site blocks crawling, and keep a list of every <code>noindex</code> that exists only for the test period.</li>
+<li>Confirm the server has capacity for the extra crawling Google says follows a move, and tell your hosting provider if the site is large.</li>
+<li>Prepare the redirect rules on the server or platform, tested on a staging copy, ready to switch on.</li>
+</ul>
+<p>For an online shop, add the pages Japanese law expects. The Consumer Affairs Agency's guide to mail-order advertising under 特定商取引法 (the Act on Specified Commercial Transactions) lists items such as the sale price, shipping fees, payment and delivery timing, return conditions, and the seller's name, address and telephone number. New templates sometimes drop the page that carries these details, often titled 特定商取引法に基づく表記. Prices must also stay tax-inclusive: the National Tax Agency's guidance on 総額表示 (total price display) under Article 63 of the Consumption Tax Act requires prices shown to consumers in advance to include consumption tax, with formats such as 11,000円（税込）. A price component on a new platform that defaults to tax-exclusive display is a migration defect, not a design choice. The wider rules are in the <a href="/japan-ecommerce/ecommerce-law-japan/">e-commerce compliance guide</a>.</p>
+
+<h2>What about a redesign that keeps the same URLs?</h2>
+<p>A redesign that keeps every URL avoids redirects, but it can still change what search engines read on each page. The job is to make sure the new templates carry the same, or better, content and signals. Crawl a sample of important pages on the old site and on the staging copy of the new one, and compare them field by field:</p>
+<ul class="check">
+<li><strong>Title and main heading.</strong> New templates often replace a descriptive Japanese title with a generic one, such as the brand name alone.</li>
+<li><strong>Body text.</strong> Product descriptions, specification tables and explanatory text that sat in a tab or accordion should still be in the HTML.</li>
+<li><strong>Internal links.</strong> A new mega-menu or a slimmer footer can remove the only links to deep category pages.</li>
+<li><strong>Structured data and canonicals.</strong> Check that markup moved across and still matches the visible page, and that canonicals did not switch to a single default URL.</li>
+<li><strong>Mobile parity.</strong> Google indexes the mobile version, so content hidden or removed on the phone layout counts as removed.</li>
+<li><strong>Directives.</strong> Confirm no template-level <code>noindex</code> or robots.txt rule came across from staging.</li>
+</ul>
+<p>Measurement also changes in a redesign: tags can be dropped, consent banners replaced and page titles renamed in reports. Before reading a post-launch fall as lost rankings, check it with the guide to telling <a href="/seo-japan/seo-traffic-drop/real-drop-or-tracking/">a real drop from a tracking problem</a>.</p>
+
+<h2>What about changing hosting or adding a CDN only?</h2>
+<p>When only the infrastructure changes and every URL stays the same, Google treats it as a separate kind of move with a shorter procedure. Its hosting guide says to copy the site to the new host and test it, ideally on an access-restricted staging host blocked with <code>noindex</code>; to check that firewalls or denial-of-service protection do not block Googlebot from the DNS or the servers; and to keep verification files and tags working.</p>
+<p>Two practical details stand out. First, lower the DNS time-to-live before the switch: Google suggests a conservative low value, such as a few hours, set at least a week before the move, so that cached DNS records expire quickly. Second, keep the old servers running until their logs show traffic falling to zero, and only then shut them down. Google also says a short drop in crawl rate right after the switch is normal, with crawling rising over the following few days. A CDN with aggressive bot protection is a common cause of trouble here, so test Googlebot's access through the URL Inspection tool's "Test live URL" option after the switch.</p>
+
+<h2>When and how do you use the Change of Address tool?</h2>
+<p>Use Search Console's Change of Address tool only when the site moves from one domain or subdomain to another, and only after the redirects are live. The help page says it is not needed for HTTP to HTTPS, for a www to non-www switch on the same domain, for path changes within one domain, or for hosting changes with no URL change.</p>
+<p>The conditions are specific:</p>
+<ul class="check">
+<li>You must be an owner of both the old and the new property, using the same Google account.</li>
+<li>Put a 301 redirect on the old home page to the new home page, and ideally 301s for the old site's canonical pages. The tool checks ownership and a few redirects before it accepts the request.</li>
+<li>The tool works at domain level and does not move subdomains below the domain you name, including www. Each subdomain property is moved separately, and Google asks you to include every old variant you use or have used.</li>
+<li>Do not chain moves: a site moved from A to B with the tool cannot immediately be moved on to C. If several sites are merging into one, move them one at a time and let traffic settle in between.</li>
+</ul>
+<p>Once filed, Google says it forwards signals and prefers the new site when choosing canonical pages for 180 days. It does not remove the old site from its index, and an old URL can still appear if it has no equivalent on the new site. After 180 days, if the old site is still present and crawlable, Google treats it as an unrelated site. A move can be cancelled within those 180 days, which means removing the old redirects, adding redirects back from the new site and pressing "Cancel Move" in the tool. That route exists, but a well-tested launch makes it unnecessary.</p>
+
+<h2>What about Bing and Yahoo! JAPAN?</h2>
+<p>For Yahoo! JAPAN there is one main point: its web search has used Google's search technology since the agreement Google Japan and Yahoo Japan announced on 27 July 2010, so the work that matters for Yahoo! JAPAN's organic results is the work Google documents. A correct migration for Google is a correct migration for both of the largest search brands in Japan.</p>
+<p>Bing runs its own index and needs its own steps. Verify the new site in Bing Webmaster Tools and submit its sitemap there too. Bing announced a Site Move tool on its Webmaster Blog in March 2013, describing moves within a site and to another verified site, at domain, subdomain and directory level, and noting that the tool does not replace 301 redirects. The December 2020 post on Bing's blog recommends announcing the move through that tool and keeping old-domain redirects live "for at least 1 to 2 years, preferably longer". Both posts are older, so check that the tool still appears in your Bing Webmaster Tools account before you plan around it. The redirects themselves are what every search engine relies on.</p>
+
+<h2>How do you run launch day?</h2>
+<p>Run launch day as an ordered checklist, with one person reading the steps and another confirming each one. Google's guide gives the core sequence: switch on the redirects, confirm canonicals point to the new URLs, remove migration-only <code>noindex</code> rules, test the redirects, file the Change of Address request where it applies, and submit the new sitemap.</p>
+<ol class="steps">
+<li id="step-1"><strong>Freeze content.</strong> Stop publishing on the old site a few hours ahead, so the redirect map stays complete.</li>
+<li id="step-2"><strong>Switch on redirects.</strong> Enable the server or platform rules from the tested map.</li>
+<li id="step-3"><strong>Open the new site to crawlers.</strong> Replace the staging robots.txt with the production file and remove every test-only <code>noindex</code> on the list you prepared.</li>
+<li id="step-4"><strong>Test the top URLs.</strong> Request the most valuable old URLs, including encoded Japanese forms and old smartphone URLs, and confirm one 301 or 308 hop to a 200 page with a self-referencing canonical. Use URL Inspection on a sample; Google says it has daily limits per property, so save it for the pages that matter most.</li>
+<li id="step-5"><strong>File the Change of Address request.</strong> Only for a domain or subdomain move, from the old property, once the redirects pass.</li>
+<li id="step-6"><strong>Submit the new sitemap.</strong> Submit it in Search Console and Bing Webmaster Tools. Google says warnings about redirects in the old sitemap can be ignored, and that you can remove the old sitemap once Google is using the new one.</li>
+<li id="step-7"><strong>Update links you control.</strong> Point paid search ads, shopping feeds, social profiles, email templates and QR codes on printed material at the new URLs.</li>
+</ol>
+<p>Then contact the sites that send you the most referral visits through links to old URLs and ask them to update the links. Google's guide suggests prioritising by inbound traffic. Redirects carry those links, but a direct link is faster for the reader.</p>
+
+<h2>What should you watch in the first weeks?</h2>
+<p>Watch whether old URLs are leaving the index and new URLs are joining it, and look for errors that should not be there. Google's guide describes the expected pattern: indexing of old URLs falls while indexing of new URLs rises, and new URLs start to earn impressions and clicks. These are the places to look:</p>
+<dl class="defs">
+<dt>Page indexing report, old property</dt>
+<dd>Old URLs should move into the "Page with redirect" reason, which Google defines as a non-canonical URL that redirects to another page. "Redirect error" points to a chain that is too long, a loop, an over-long URL or a bad URL in the chain. Rising "Not found (404)" counts for pages that should have moved point to gaps in the map.</dd>
+<dt>Page indexing report, new property</dt>
+<dd>Look for "Soft 404", "URL marked 'noindex'" and "URL blocked by robots.txt" on pages that should be indexed. After you fix an issue, Google says validation typically takes up to about two weeks.</dd>
+<dt>Performance report</dt>
+<dd>Compare clicks and impressions by page against the baseline you exported. Look at the old and new properties side by side, because the move shifts numbers from one to the other.</dd>
+<dt>Server logs</dt>
+<dd>Check that Googlebot requests old URLs and receives redirects, and that new URLs return 200. The Bing post suggests checking logs daily for at least three months after launch.</dd>
+<dt>Analytics</dt>
+<dd>Expect visits to the old site to fall and visits to the new site to rise. If total organic visits fall but Search Console clicks hold steady, suspect measurement before rankings.</dd>
+</dl>
+<p>Keep a dated change log for these weeks. Every fix, every redirect added, every template change, with the time it went live. When the numbers move, the log turns guesswork into a check.</p>
+
+<h2>How long should redirects stay, and when can the old domain go?</h2>
+<p>Keep redirects for as long as you can, and for at least a year. Google's site move guide says to keep them "generally at least 1 year", and adds that from a user's point of view keeping them indefinitely helps, although redirects add a little delay, so update links where you can. The Change of Address help gives a shorter floor for that tool: keep redirects for at least 180 days, and longer if old URLs still receive Google Search traffic. It also recommends keeping the old domain registered for at least a year. Bing's 2020 post asks for at least one to two years.</p>
+<p>Read these as minimums, not deadlines. Redirects cost little to keep, while removing them can break links in old articles, printed catalogues and bookmarks for years. Keep the old domain registered too: if it lapses, someone else can register it, and every old link then points at a site you do not control.</p>
+
+<h2>Worked example: a bicycle parts maker merging its Japanese domain into a global site</h2>
+<p>Take an illustrative bicycle parts maker. Its Japanese site runs on its own <code>.jp</code> domain with about 1,200 URLs (an example figure), including old <code>/sp/</code> smartphone pages, a Shift_JIS product search and a set of PDF catalogues. Its global site runs on a <code>.com</code> domain in English. Head office wants one site, with Japanese pages under <code>/ja/</code>.</p>
+<ol>
+<li><strong>Split the work.</strong> The team first moves the Japanese site to the new domain with the same templates and the same page structure, and only redesigns the Japanese pages in a second phase three months later. That keeps any traffic change attributable to one cause at a time.</li>
+<li><strong>Build the map.</strong> Old URLs come from the sitemap, a year of server logs, the Links report export and the product database. Each product, category and article gets a one-to-one target under <code>/ja/</code>. Old <code>/sp/</code> URLs map to the same targets as their desktop pairs. Retired campaign pages return 410.</li>
+<li><strong>Handle the encodings.</strong> Search URLs found in the logs are decoded as Shift_JIS and redirected to the new UTF-8 search results or the matching category page, tested with the encoded forms.</li>
+<li><strong>Connect the languages.</strong> English and Japanese product pages get hreflang annotations pointing at each other's new URLs, so each audience sees its own version.</li>
+<li><strong>Launch and file.</strong> On a quiet weekday, the team switches on the redirects, tests the top 100 URLs (an example figure), files the Change of Address request from the old <code>.jp</code> property and submits the new <code>/ja/</code> sitemap in Search Console and Bing Webmaster Tools.</li>
+<li><strong>Watch and keep.</strong> The team checks the Page indexing reports and logs daily for the first weeks, fixes gaps in the map as 404s appear, keeps the redirects indefinitely and keeps the <code>.jp</code> domain registered.</li>
+</ol>
+<p>The strategic question of whether a Japanese site should live on its own domain or inside a global one is outside this guide; it is covered in the guide to <a href="/seo-japan/international-seo-japan/">SEO for foreign brands entering Japan</a>.</p>
+
+<h2>What changes when you move to a hosted shop platform?</h2>
+<p>A hosted platform decides parts of the migration for you, so read its redirect rules before you design the URL structure. Shopify's help page, for example, sets out two rules that shape a migration. Redirects there work "only from broken URLs", meaning an old path that still loads a page will not redirect, and a standard store can hold up to 100,000 URL redirects, imported from a CSV file if needed. Other platforms, Japanese and international, have their own rules, limits and fixed URL patterns. Check the platform's official documentation for three things before you sign: whether redirects are permanent, how many you can create, and whether you can match the exact old URLs, including query strings and encoded Japanese characters.</p>
+<p>Shops that also sell on Amazon.co.jp, Rakuten Ichiba or Yahoo! Shopping should remember that marketplace listings live on the marketplace's domain, not yours. A migration of your own store does not move them, but your own links to them, and their links back to your brand site, may need updating. Store-specific SEO, such as category structure and out-of-stock pages, is covered in the <a href="/seo-japan/ecommerce-seo-japan/">e-commerce SEO guide</a>.</p>
+
+<h2>What are the most common migration mistakes?</h2>
+<div class="tablewrap"><table>
+<caption>Common migration mistakes, how they show up and the fix</caption>
+<thead><tr><th scope="col">Mistake</th><th scope="col">How it shows up</th><th scope="col">Fix</th></tr></thead>
+<tbody>
+<tr><td>Staging robots.txt or noindex left on</td><td>New URLs blocked or excluded in the Page indexing report</td><td>Swap in the production file; remove test-only noindex from the prepared list</td></tr>
+<tr><td>Everything redirected to the home page</td><td>Soft 404s; old pages lose their place with no replacement</td><td>Map each page to its equivalent, or return 404 or 410</td></tr>
+<tr><td>302 used instead of 301 or 308</td><td>Old URLs stay in results</td><td>Change to a permanent server-side redirect</td></tr>
+<tr><td>Redirect chains from earlier rebuilds</td><td>"Redirect error" or slow pages</td><td>Point every old URL straight at the final URL</td></tr>
+<tr><td>Encoded Japanese URLs missed</td><td>404s for old search and category URLs in logs</td><td>Decode with the old encoding and add rules for the exact form</td></tr>
+<tr><td>Internal links still point at old URLs</td><td>Every click and crawl passes through a redirect</td><td>Update templates and body links to new URLs</td></tr>
+<tr><td>Redirects or old domain dropped too soon</td><td>Old links break; the domain may be registered by someone else</td><td>Keep redirects at least a year and the domain registered</td></tr>
+<tr><td>Legal and price details lost on new templates</td><td>Missing seller information page or tax-exclusive prices</td><td>Check 特定商取引法 details and 総額表示 before launch</td></tr>
+</tbody></table></div>
+<p>The <a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a> is a good tool for a full check about a month after launch, once the first wave of recrawling has passed.</p>
+
+<h2>How is a migration different in Japan and outside Japan?</h2>
+<p>The method is the same everywhere, because it rests on HTTP and on how search engines process redirects. What differs is the detail that a Japanese site carries with it:</p>
+<div class="tablewrap"><table>
+<caption>Site migration in Japan compared with elsewhere</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">Japan</th><th scope="col">Elsewhere (for contrast)</th></tr></thead>
+<tbody>
+<tr><td>Search engines to inform</td><td>Google, whose technology also powers Yahoo! JAPAN's web results, plus Bing</td><td>Varies by country; Google and Bing are the common pair, with local engines in some markets</td></tr>
+<tr><td>URL encodings</td><td>Older sites may carry Shift_JIS or EUC-JP query strings alongside UTF-8</td><td>Other languages have legacy encodings too; the WHATWG URL Standard's own example uses windows-1252</td></tr>
+<tr><td>URL variants</td><td>Full-width and half-width characters; hiragana, katakana and kanji spellings</td><td>Mostly upper and lower case and accented letters</td></tr>
+<tr><td>Old mobile URLs</td><td>Some older sites still carry separate <code>/sp/</code> or <code>m.</code> pages</td><td>The same separate-URL pattern exists; Google recommends responsive web design</td></tr>
+<tr><td>Shop pages required by law</td><td>特定商取引法 seller details and tax-inclusive 総額表示 prices</td><td>Each country has its own consumer and price display rules</td></tr>
+<tr><td>Quiet periods</td><td>Plan around year-end, new year and the spring holiday run (29 April and 3 to 5 May in 2027)</td><td>Plan around local peaks such as year-end sales seasons</td></tr>
+</tbody></table></div>
+
+<h2>A short history of redirects and site moves</h2>
+<p>Redirects are older than search engine optimisation as a trade. RFC 1945, the HTTP/1.0 specification published in May 1996, already defined 301 Moved Permanently and 302 Moved Temporarily, and noted that some user agents wrongly changed a redirected POST into a GET. That old ambiguity is why the 308 Permanent Redirect code arrived in RFC 7538 in April 2015, as a permanent redirect that keeps the request method. RFC 9110, HTTP Semantics, published in June 2022, now includes 308 and obsoletes RFC 7538.</p>
+<p>Japanese domain names have their own milestone. JPRS reported on 17 February 2003 that the prefix for Punycode, the ASCII form of internationalised domain names, had been set to <code>xn--</code>. On the encoding side, the WHATWG Encoding Standard now requires UTF-8 for new formats and keeps Shift_JIS, EUC-JP and ISO-2022-JP as legacy encodings, which is why their traces still appear in the logs of older Japanese sites.</p>
+<p>Search engines added tools for moves over time. Bing announced its Site Move tool in March 2013. Google's Search Console offers the Change of Address tool with its 180-day forwarding window, and Google's own guidance has settled on a short list of firm statements: use permanent server-side redirects, keep them for at least a year, avoid chains, and expect a period of fluctuation. In Japan, the July 2010 agreement under which Yahoo! JAPAN adopted Google's search technology means that Google's documentation is, in practice, the reference for most Japanese site moves. For the wider picture of organic search in the country, see the <a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan overview</a>.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>How long should 301 redirects stay in place after a site move?</summary><p>Google's site move guide says to keep redirects generally at least 1 year, and longer is better for users. The Change of Address help asks for at least 180 days, longer if old URLs still get Google Search traffic, and recommends keeping the old domain registered for at least a year. A December 2020 Bing Webmaster Blog post suggests at least one to two years.</p></details><details><summary>Do 301 redirects lose PageRank?</summary><p>No. Google's site move guide states that 301 and other permanent redirects don't cause a loss in PageRank. Rankings can still fluctuate for a while during a move, because Google has to recrawl and reindex every old and new URL, but the redirect itself is not described as costing link value.</p></details><details><summary>Do I need the Change of Address tool for a move from HTTP to HTTPS?</summary><p>No. Google's help says the tool is not needed for HTTP to HTTPS, for a www to non-www switch on the same domain, for path changes within one domain, or for hosting changes without URL changes. Use it only when moving from one domain or subdomain to another, after the redirects are live.</p></details><details><summary>How long does it take Google to show the new URLs?</summary><p>Google gives no fixed time. Its site move guide says that for a medium-sized website it can take a few weeks or more before Google gradually starts showing the new URLs, and larger sites take longer. Googlebot has to see every old and new URL at least once, and rankings may fluctuate during that period.</p></details><details><summary>Can I redirect all old pages to the new home page?</summary><p>No. Google warns that redirecting many old URLs to an irrelevant page, such as the new home page, can confuse users and be treated as a soft 404. Redirect each old URL to its equivalent new page. If a page has no equivalent and is not moving, return a 404 or 410 on the new site.</p></details><details><summary>Should I use a 301 or a 308 redirect?</summary><p>Either works for a permanent move. Google treats both HTTP 301 and 308 as strong signals that the target should be canonical. The difference is in HTTP: RFC 7538 says 308 is similar to 301 except that it does not allow changing the request method from POST to GET, which matters for forms and APIs.</p></details><details><summary>How many redirect hops will Googlebot follow?</summary><p>Google's site move guide says Googlebot can follow up to 10 hops, but advises redirecting directly to the final destination. If that is not possible, keep chains ideally no more than 3 and fewer than 5. Before a migration, update older redirects from earlier rebuilds so each old URL points straight at its final new URL.</p></details><details><summary>Do I need to do anything separate for Yahoo! JAPAN?</summary><p>Yahoo! JAPAN's web search has used Google's search technology since the agreement announced on 27 July 2010, so a migration done correctly for Google is the work that matters for Yahoo! JAPAN's organic results. Bing runs its own index, so verify the new site in Bing Webmaster Tools and submit its sitemap there as well.</p></details><details><summary>What should I do with old Japanese URLs encoded in Shift_JIS?</summary><p>The WHATWG URL Standard explains that pages in a legacy encoding percent-encode query characters in that encoding, so older Japanese sites may have Shift_JIS or EUC-JP forms in links and logs. Decode old URLs with the encoding the old site used, add redirect rules for the exact encoded form, and test with that form, not the readable one.</p></details><details><summary>What does &quot;Page with redirect&quot; mean in Search Console after a move?</summary><p>It is a reason in the Page indexing report. Google defines it as a non-canonical URL that redirects to another page, so the URL itself is not indexed. After a move it is the expected status for old URLs. Check that their targets are indexed on the new property, and look separately for Redirect error and Not found (404).</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>How to move a site (site moves with URL changes; last updated 20 August 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes</a> (checked 31 December 2026)</li><li>Changing your hosting (site moves with no URL changes; last updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-no-url-changes" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/site-move-no-url-changes</a> (checked 31 December 2026)</li><li>Change of Address tool (180 days of signal forwarding; requirements and cancelling), Search Console Help. <a href="https://support.google.com/webmasters/answer/9370220?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9370220?hl=en</a> (checked 31 December 2026)</li><li>Redirects and Google Search (redirect types and how Google treats them; last updated 16 November 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/301-redirects" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/301-redirects</a> (checked 31 December 2026)</li><li>What is canonicalization (last updated 20 August 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/canonicalization" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/canonicalization</a> (checked 31 December 2026)</li><li>URL structure best practices for Google Search (percent encoding, case sensitivity; last updated 21 October 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/url-structure" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/url-structure</a> (checked 31 December 2026)</li><li>Mobile site and mobile-first indexing best practices (separate URLs; last updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing</a> (checked 31 December 2026)</li><li>Page indexing report (Page with redirect, Redirect error, Soft 404; validation up to about two weeks), Search Console Help. <a href="https://support.google.com/webmasters/answer/7440203?hl=en" rel="noopener">https://support.google.com/webmasters/answer/7440203?hl=en</a> (checked 31 December 2026)</li><li>URL Inspection tool (Test live URL; daily limits; no guarantee of indexing), Search Console Help. <a href="https://support.google.com/webmasters/answer/9012289?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9012289?hl=en</a> (checked 31 December 2026)</li><li>Links report (a sample of links; tables of up to 1,000 rows), Search Console Help. <a href="https://support.google.com/webmasters/answer/9049606?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9049606?hl=en</a> (checked 31 December 2026)</li><li>Performance report (Search results): dimensions incl. Pages, Queries and Devices, Search Console Help. <a href="https://support.google.com/webmasters/answer/7576553?hl=en" rel="noopener">https://support.google.com/webmasters/answer/7576553?hl=en</a> (checked 31 December 2026)</li><li>Website Migration with Bing (17 December 2020), Bing Webmaster Blog. <a href="https://blogs.bing.com/webmaster/2020/12/Website-Migration-with-Bing/" rel="noopener">https://blogs.bing.com/webmaster/2020/12/Website-Migration-with-Bing/</a> (checked 31 December 2026)</li><li>Bing Webmaster Tools launches Site Move tool (March 2013), Bing Webmaster Blog. <a href="https://blogs.bing.com/webmaster/2013/03/15/bing-wmt-launches-site-move-tool" rel="noopener">https://blogs.bing.com/webmaster/2013/03/15/bing-wmt-launches-site-move-tool</a> (checked 31 December 2026)</li><li>RFC 1945 Hypertext Transfer Protocol -- HTTP/1.0 (301 and 302; May 1996), IETF / RFC Editor. <a href="https://www.rfc-editor.org/rfc/rfc1945.html" rel="noopener">https://www.rfc-editor.org/rfc/rfc1945.html</a> (checked 31 December 2026)</li><li>RFC 7538 The HTTP Status Code 308 (Permanent Redirect) (April 2015), IETF / RFC Editor. <a href="https://www.rfc-editor.org/rfc/rfc7538.html" rel="noopener">https://www.rfc-editor.org/rfc/rfc7538.html</a> (checked 31 December 2026)</li><li>RFC 9110 HTTP Semantics (June 2022; obsoletes RFC 7538), IETF / RFC Editor. <a href="https://www.rfc-editor.org/rfc/rfc9110.html" rel="noopener">https://www.rfc-editor.org/rfc/rfc9110.html</a> (checked 31 December 2026)</li><li>URL Standard (query percent-encoded with a legacy document encoding; last updated 8 December 2026), WHATWG. <a href="https://url.spec.whatwg.org/" rel="noopener">https://url.spec.whatwg.org/</a> (checked 31 December 2026)</li><li>Encoding Standard (UTF-8 required for new formats; EUC-JP, ISO-2022-JP and Shift_JIS as legacy encodings; last updated 21 December 2026), WHATWG. <a href="https://encoding.spec.whatwg.org/" rel="noopener">https://encoding.spec.whatwg.org/</a> (checked 31 December 2026)</li><li>JPRS用語辞典: Punycode (ASCII-compatible encoding with the xn-- prefix; RFC 3492), JPRS (日本レジストリサービス). <a href="https://jprs.jp/glossary/index.php?ID=0051" rel="noopener">https://jprs.jp/glossary/index.php?ID=0051</a> (checked 31 December 2026)</li><li>Punycode の prefix が xn-- に決定 (17 February 2003), JPRS (日本レジストリサービス). <a href="https://jprs.jp/whatsnew/topics/topics_old/030217.html" rel="noopener">https://jprs.jp/whatsnew/topics/topics_old/030217.html</a> (checked 31 December 2026)</li><li>URL redirects (redirect only from broken URLs; up to 100,000 redirects for a standard store), Shopify Help Center. <a href="https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect" rel="noopener">https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect</a> (checked 31 December 2026)</li><li>通信販売広告について (items required in mail-order advertising, including online shops), Consumer Affairs Agency, 特定商取引法ガイド. <a href="https://www.no-trouble.caa.go.jp/what/mailorder/advertising.html" rel="noopener">https://www.no-trouble.caa.go.jp/what/mailorder/advertising.html</a> (checked 31 December 2026)</li><li>No.6902 「総額表示」の義務付け (消費税法 Article 63; 令和8年4月1日現在法令等), National Tax Agency (国税庁). <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm</a> (checked 31 December 2026)</li><li>国民の祝日について (2027 holiday list), Cabinet Office (内閣府). <a href="https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html" rel="noopener">https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN への検索技術と検索連動型広告配信システムの提供について (27 July 2010), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/" rel="noopener">https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN press release on adopting Google search and search-ad technology, 27 July 2010 (PDF), LY Corporation (archive of Yahoo Japan Corporation). <a href="https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf" rel="noopener">https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf</a> (checked 31 December 2026)</li></ol>
+<p class="note">All sources are official or primary: Google Search Central, Search Console Help, the Bing Webmaster Blog, IETF RFCs, WHATWG standards, JPRS, Shopify's own help centre (for that platform only), the Consumer Affairs Agency, the National Tax Agency, the Cabinet Office and LY Corporation. The Bing posts date from 2013 and 2020. The bicycle parts maker and the redirect map are illustrative examples with invented figures; the percent-encoded forms were computed for this page. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/seo-japan/seo-traffic-drop/"><b>Recovering from an organic traffic drop</b><span>How to find out why organic visits fell, and what to fix first.</span></a><a href="/seo-japan/technical-seo-japan/"><b>Technical SEO for Japanese websites</b><span>Crawling, indexing, encoding, Japanese URLs, page speed and structured data.</span></a><a href="/seo-japan/seo-audit-checklist/"><b>SEO audit checklist for Japan</b><span>A section-by-section check of a Japanese website&#x27;s organic search health.</span></a><a href="/marketing-costs-japan/website-landing-page-cost-japan/"><b>Website and landing page costs in Japan</b><span>What building or rebuilding a website costs in Japan.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/seo-japan/">SEO in Japan</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit</a></li><li><a href="/seo-japan/seo-traffic-drop/">Traffic drop</a></li><li><a href="/seo-japan/seo-traffic-drop/real-drop-or-tracking/">Real drop or tracking?</a></li><li><a href="/seo-japan/seo-agency-japan/">Hiring SEO help</a></li><li><a href="/seo-japan/international-seo-japan/">Foreign brands</a></li><li><a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan: the complete guide for international businesses</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li><li><a href="/free-tools/seo-ai-audit/">Free SEO + AI audit tool</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>
