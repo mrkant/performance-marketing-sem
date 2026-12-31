@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Listing ads not working? Causes and checks | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Search ads in Japan spending but not selling, or not showing? A symptom-by-symptom guide to the causes and where to check each in Google Ads and LINEヤフー広告.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/paid-search-japan/listing-ads-not-working/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Listing ads not working? Causes and checks | shashikant.jp">
+<meta property="og:description" content="Search ads in Japan spending but not selling, or not showing? A symptom-by-symptom guide to the causes and where to check each in Google Ads and LINEヤフー広告.">
+<meta property="og:url" content="https://shashikant.jp/paid-search-japan/listing-ads-not-working/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/paid-search-japan/og-paid-search-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Paid search in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/paid-search-japan/og-paid-search-japan.png">
+<meta name="twitter:title" content="Listing ads not working? Causes and checks | shashikant.jp">
+<meta name="twitter:description" content="Search ads in Japan spending but not selling, or not showing? A symptom-by-symptom guide to the causes and where to check each in Google Ads and LINEヤフー広告.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+pre{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0;overflow-x:auto;max-width:100%;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+pre code{font:inherit}
+:not(pre)>code{overflow-wrap:anywhere}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/paid-search-japan/listing-ads-not-working/#webpage",
+   "url": "https://shashikant.jp/paid-search-japan/listing-ads-not-working/",
+   "name": "Listing ads not working? Causes and checks | shashikant.jp",
+   "description": "Search ads in Japan spending but not selling, or not showing? A symptom-by-symptom guide to the causes and where to check each in Google Ads and LINEヤフー広告.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/paid-search-japan/listing-ads-not-working/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/paid-search-japan/listing-ads-not-working/#article",
+   "headline": "Why is my listing advertising (リスティング広告) not working? Common causes and how to check each one",
+   "description": "Search ads in Japan spending but not selling, or not showing? A symptom-by-symptom guide to the causes and where to check each in Google Ads and LINEヤフー広告.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/paid-search-japan/og-paid-search-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/paid-search-japan/listing-ads-not-working/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/paid-search-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Search advertising"
+    },
+    {
+     "@type": "Thing",
+     "name": "Advertising diagnostics"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "listing ads not working, リスティング広告 効果が出ない, リスティング広告 表示されない, Google Ads no conversions Japan, LINEヤフー広告 検索広告 改善",
+   "citation": [
+    "https://support.google.com/google-ads/answer/1722131?hl=en",
+    "https://support.google.com/google-ads/answer/9789379?hl=en",
+    "https://support.google.com/google-ads/answer/9789379?hl=ja",
+    "https://support.google.com/google-ads/answer/1722120",
+    "https://support.google.com/google-ads/answer/2453978?hl=en",
+    "https://support.google.com/google-ads/answer/2616014?hl=en",
+    "https://support.google.com/google-ads/answer/13186366",
+    "https://support.google.com/google-ads/answer/1704363",
+    "https://support.google.com/google-ads/answer/148778?hl=en",
+    "https://support.google.com/google-ads/answer/7103314?hl=en",
+    "https://support.google.com/google-ads/answer/6385220?hl=en",
+    "https://support.google.com/google-ads/answer/6167118?hl=en",
+    "https://support.google.com/google-ads/answer/2579754?hl=en",
+    "https://support.google.com/google-ads/answer/7478529?hl=en",
+    "https://support.google.com/google-ads/answer/2453972?hl=en",
+    "https://support.google.com/adspolicy/answer/16428019?hl=en",
+    "https://www.mof.go.jp/tax_policy/summary/consumption/sougakuhyoji_gaiyou.htm",
+    "https://support.google.com/google-ads/answer/9549009?hl=en",
+    "https://support.google.com/google-ads/answer/6239119?hl=en",
+    "https://support.google.com/google-ads/answer/10000067?hl=en",
+    "https://support.google.com/google-ads/answer/12674892?hl=en",
+    "https://support.google.com/google-ads/answer/10370710?hl=en",
+    "https://support.google.com/google-ads/answer/13020501?hl=en",
+    "https://support.google.com/google-ads/answer/6263057?hl=en",
+    "https://support.google.com/google-ads/answer/6268632?hl=en",
+    "https://support.google.com/trends/answer/4365533?hl=en",
+    "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+    "https://www.lycbiz.com/jp/column/ly-ads/marketing/what-is-ads-display/",
+    "https://www.lycbiz.com/jp/column/ly-ads/marketing/search-ads-exam/",
+    "https://www.lycbiz.com/jp/column/ly-ads/marketing/what-is-keyword-match-type/",
+    "https://www.lycbiz.com/jp/column/ly-ads/searchads/technique/autobidtype",
+    "https://www.lycbiz.com/jp/news/ly-ads/20261208/",
+    "https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/",
+    "https://www.lycbiz.com/jp/news/20260218/"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/paid-search-japan/listing-ads-not-working/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Paid search in Japan",
+     "item": "https://shashikant.jp/paid-search-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Ads not working?",
+     "item": "https://shashikant.jp/paid-search-japan/listing-ads-not-working/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/paid-search-japan/listing-ads-not-working/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why is my listing advertising not producing results?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually one of five reasons: the ads are not shown, they are shown too rarely, they attract the wrong searches, the right visitors arrive but the page or offer does not convert, or tracking is broken so sales go uncounted. Name the symptom, check measurement first, then use status columns and reports to confirm the cause."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why are my Google ads not showing at all?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Check the status of every level, because a paused, pending, ended or disapproved level stops everything below it. Then check billing for a declined payment, keywords marked Low search volume, and targeting that is too narrow. Use the Ad Preview and Diagnosis tool rather than searching for your own ad repeatedly."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does ad review take in Japan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google says most ads are reviewed within one business day. LY Corporation says review of LINEヤフー広告 search ads generally takes about 3 business days and covers the title, description, keywords and landing page. A new ad that runs on Google but not on Yahoo! JAPAN may simply still be under review."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does a low Quality Score stop my ads?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not directly. Google says Quality Score is a diagnostic tool on a scale from 1 to 10 and is not an input in the ad auction. Its three components, expected clickthrough rate, ad relevance and landing page experience, show which part is weak. A keyword can be marked Rarely shown due to low Quality Score."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why do I get clicks but no conversions?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "First check whether the searches are relevant in the search terms report. If many are not, match types and missing negative keywords are the usual cause. If the searches are right, the problem is after the click: a broken or slow page, a page that does not match the ad, prices or shipping that surprise buyers, or a better offer elsewhere."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does Google Ads show fewer conversions than my shop received?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google's standard Conversions column dates each conversion to the click, and conversions can be reported up to 90 days after the click, so recent days look weaker. Consent choices also lead to modelled figures. If the gap appeared on a specific date, a tag was probably removed or changed on the website."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long should I wait after changing the bid strategy?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google says the Learning status never lasts more than 7 days, but performance can take one to two conversion cycles to settle. It suggests judging results over two conversion cycles or two weeks, whichever is longer. Changing the strategy again inside that window restarts the learning."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many conversions does automated bidding need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google says Target CPA can start without conversion history and suggests evaluating over the last 30 days with at least 30 conversions. LY Corporation recommends its target cost per conversion at 30 or more conversions in 30 days and its target return on ad spend at 50 or more, starting with maximise clicks below those levels."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why did my search ads stop working suddenly?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Look for what changed: change history in the ad account, website releases such as a new checkout, the holiday calendar, and new competitors in auction insights. On a prepaid LINEヤフー広告 account, also check the balance, because ads stop when it runs short. Compare with the same weeks a year earlier."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/paid-search-japan/listing-ads-not-working/#howto",
+   "name": "Diagnose search ads that are not working in Japan",
+   "description": "A step-by-step order for finding why listing ads in Google Ads or LINEヤフー広告 are not producing results.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Write down the symptom in numbers",
+     "text": "Record spend, impressions, clicks and conversions for the last 30 days and for a period when results were fine.",
+     "url": "https://shashikant.jp/paid-search-japan/listing-ads-not-working/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Compare platform conversions with real orders",
+     "text": "Count orders or leads in your own system for the same dates; a gap means a measurement problem to fix first.",
+     "url": "https://shashikant.jp/paid-search-japan/listing-ads-not-working/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Read the status of every level",
+     "text": "Check account, campaign, ad group, ad and keyword statuses on each platform, because a paused or disapproved level hides everything below it.",
+     "url": "https://shashikant.jp/paid-search-japan/listing-ads-not-working/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Check delivery",
+     "text": "Read impression share and the shares lost to budget and to rank to see whether money or competitiveness is short.",
+     "url": "https://shashikant.jp/paid-search-japan/listing-ads-not-working/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Read the search terms",
+     "text": "Sort by cost and mark each search as relevant or not.",
+     "url": "https://shashikant.jp/paid-search-japan/listing-ads-not-working/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Walk the buyer's path",
+     "text": "Search, click, read the page on a phone and try to buy or enquire, noting where you hesitate.",
+     "url": "https://shashikant.jp/paid-search-japan/listing-ads-not-working/#step-6"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 7,
+     "name": "Look at what changed",
+     "text": "Review change history, site releases, the calendar and competitors in the weeks before results moved.",
+     "url": "https://shashikant.jp/paid-search-japan/listing-ads-not-working/#step-7"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item" data-current=""><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/seo-japan/seo-traffic-drop/">Recover a traffic drop</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/japan-ecommerce/retail-media-japan/">Amazon and Rakuten ads</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/paid-search-japan/">Paid search in Japan</a><a class="sk-hubbar__link" href="/paid-search-japan/">Start here</a><a class="sk-hubbar__link" href="/paid-search-japan/cpc-japan/">Click costs</a><a class="sk-hubbar__link" href="/paid-search-japan/google-ads-japan/">Google Ads</a><a class="sk-hubbar__link" href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告</a><a class="sk-hubbar__link" href="/paid-search-japan/japanese-keyword-research-ppc/">Keywords</a><a class="sk-hubbar__link" href="/paid-search-japan/google-shopping-ads-japan/">Shopping ads</a><a class="sk-hubbar__link" href="/paid-search-japan/brand-keyword-bidding/">Brand keywords</a><a class="sk-hubbar__link" href="/paid-search-japan/google-ads-audit-checklist/">Audit</a><a class="sk-hubbar__link" href="/paid-search-japan/wasted-ad-spend/">Wasted spend</a><a class="sk-hubbar__link" href="/paid-search-japan/ppc-agency-report/">Agency report</a><a class="sk-hubbar__link" href="/paid-search-japan/google-ads-account-structure-japan/">Structure</a><a class="sk-hubbar__link" href="/paid-search-japan/b2b-search-ads-japan/">B2B</a><a class="sk-hubbar__link" href="/paid-search-japan/ecommerce-search-ads-japan/">E-commerce</a><a class="sk-hubbar__link" href="/paid-search-japan/listing-ads-not-working/" aria-current="page">Not working?</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li aria-current="page">Ads not working?</li></ol></nav>
+<article>
+<h1>Why is my listing advertising (リスティング広告) not working? Common causes and how to check each one</h1>
+<p class="standfirst">"Our listing ads are not working" can mean five different problems, each with its own cause and its own report. This guide starts from the symptom you see, points to the screen that confirms the cause, and says what to leave alone while you check.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 24 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">Listing ads usually fail for one of five reasons: they are not being shown, they are shown too rarely, they draw the wrong clicks, the clicks land on a page or offer that does not convert, or the tracking is wrong so sales exist but go uncounted. Name the symptom first, check measurement before anything else, then use the platform's status columns and reports to confirm the cause.</p>
+<ul><li>Google says most ads are reviewed within <strong>one business day</strong>; LY Corporation says review of LINEヤフー広告 search ads generally takes <strong>about 3 business days</strong>.</li><li>Google's Quality Score runs from <strong>1 to 10</strong> and is a diagnostic tool: Google says it is <strong>not an input in the ad auction</strong>.</li><li>A Smart Bidding <strong>Learning</strong> status never lasts more than <strong>7 days</strong>, but Google suggests judging results over two conversion cycles or two weeks, whichever is longer.</li><li>Google's standard Conversions column records each conversion on the <strong>date of the click</strong>, so the most recent days always look weaker than they will later.</li></ul>
+</section>
+
+<h2>What does "not working" actually mean for search ads?</h2>
+<p>It means one of five things, and the first job is to decide which. リスティング広告 (listing ads, the usual Japanese name for paid search ads) can fail at any point between a search and a sale, and each point leaves a different fingerprint in the numbers. Owners often describe all five the same way, as 効果が出ない (no results), and then fix the wrong thing: raising the budget of a campaign whose ads were never approved, or rewriting ads when the order confirmation page lost its tag.</p>
+<p>Read the table below from left to right. Find the row whose numbers look like yours, then go to the section it points to. If two rows fit, start with the one higher up, because a problem near the top of the chain hides everything below it.</p>
+<div class="tablewrap"><table>
+<caption>Five symptoms of search ads that are "not working", and where to start</caption>
+<thead><tr><th scope="col">Symptom</th><th scope="col">What the numbers look like</th><th scope="col">Usual causes</th><th scope="col">First place to look</th></tr></thead>
+<tbody>
+<tr><td>1. Not showing</td><td>Zero or almost zero impressions</td><td>Something paused or not approved, billing, keywords nobody searches, targeting too narrow</td><td>Status columns at every level; billing summary</td></tr>
+<tr><td>2. Showing rarely</td><td>Impressions, but far fewer than the market should offer</td><td>Budget too small, Ad Rank too low, bid limits</td><td>Impression share columns; auction insights</td></tr>
+<tr><td>3. Wrong clicks</td><td>Clicks and spend, few conversions, many unrelated searches</td><td>Loose match types, missing negatives, wrong locations</td><td>Search terms report; locations report</td></tr>
+<tr><td>4. Right clicks, no sale</td><td>Relevant searches, visitors arrive, nobody buys or enquires</td><td>Landing page, price, offer, trust, mobile problems</td><td>The page itself on a phone; your offer next to competitors'</td></tr>
+<tr><td>5. Sales not counted</td><td>The platform shows few conversions, but the business sees orders</td><td>Broken or duplicated tag, consent, conversion delay</td><td>Conversion actions list; back-end orders by day</td></tr>
+</tbody></table></div>
+<p>A sixth pattern sits across all five: an account that worked and then stopped. That one is mostly a question of what changed, and it has its own section further down.</p>
+
+<h2>In what order should you check a search account that is not performing?</h2>
+<p>Check measurement first, delivery second, traffic quality third and conversion fourth, because each layer depends on the one before. The order below also puts the cheapest, most reversible checks first.</p>
+<ol class="steps">
+<li id="step-1"><strong>Write down the symptom in numbers.</strong> Spend, impressions, clicks and conversions for the last 30 days, and the same for the period when things were fine, if there was one. "Not working" becomes something like "clicks are steady, conversions fell from about twenty a week to three".</li>
+<li id="step-2"><strong>Compare platform conversions with real orders or leads.</strong> Count orders or enquiries in your own system for the same dates. If the business saw sales the platform did not, the problem is measurement (symptom 5), and nothing else can be judged until it is fixed.</li>
+<li id="step-3"><strong>Read the status of every level.</strong> Account, campaign, ad group, ad and keyword, on each platform. A paused or disapproved level hides everything below it.</li>
+<li id="step-4"><strong>Check delivery.</strong> Impression share and the share lost to budget and to rank tell you whether you are short of money or short of competitiveness.</li>
+<li id="step-5"><strong>Read the search terms.</strong> Sort by cost and decide, line by line, whether each search could have become a customer.</li>
+<li id="step-6"><strong>Walk the path a buyer takes.</strong> Search, click, read the page on a phone, try to buy or enquire. Note every point where you hesitate.</li>
+<li id="step-7"><strong>Look at what changed.</strong> Change history, site releases, the calendar and competitors' activity in the weeks before results moved.</li>
+</ol>
+<p>Our <a href="/paid-search-japan/google-ads-audit-checklist/">paid search audit checklist</a> is the full, section-by-section version of this. This page is the short diagnostic route for when something is visibly wrong and you need to find out what.</p>
+
+<h2>Why are my ads getting no impressions at all?</h2>
+<p>Almost always because something above the ad is switched off, waiting for review, blocked by billing, or tied to keywords that nobody searches. Zero impressions is the easiest symptom to diagnose, because the platforms label most of its causes directly.</p>
+<h3>Statuses at every level</h3>
+<p>Both platforms stack settings in levels: account, campaign, ad group, then ads and keywords. LY Corporation's own column on ads that do not appear makes the point plainly: if a higher level is turned off, ads do not show even when the lower levels are on. Google's campaign status page describes the same logic in its own labels. A campaign is "Not eligible" when it has no active ad groups, "Pending" when it is scheduled to start on a future date, and "Ended" when it is past its end date. An end date set for a short promotion and then forgotten is an easy way for a campaign to go silent without anyone noticing.</p>
+<p>On the Ads page, Google uses these review labels, shown here with the names in the Japanese interface:</p>
+<dl class="defs">
+<dt>Under review (審査中)</dt>
+<dd>The ad is still being checked. Google says most ads are reviewed within one business day, and suggests checking the status if review runs past two full business days.</dd>
+<dt>Eligible (有効)</dt>
+<dd>The ad complies with policy and can show to all audiences.</dd>
+<dt>Eligible (limited) (有効（制限付き）)</dt>
+<dd>The ad can run, but not in all situations, because of a policy restriction such as trademark use.</dd>
+<dt>Disapproved (不承認)</dt>
+<dd>The ad cannot run because its content or its destination breaks a policy. It receives no impressions.</dd>
+<dt>Not eligible (無効)</dt>
+<dd>The ad is not serving because its campaign or ad group is paused, removed, ended, pending or incomplete.</dd>
+</dl>
+<p>Hover over a status to see the reason, or add the "Policy details" column to the ads table. Google says that column explains why a disapproved ad is not eligible. After you fix the ad, or appeal if you believe the decision is wrong, the ad goes back into review.</p>
+<p>On LINEヤフー広告 検索広告 (the search ads of LINEヤフー広告, formerly Yahoo!広告), LY Corporation says review generally takes about 3 business days and covers the title, description, keywords and the landing page. Rejected items show statuses such as 掲載不可 (not allowed to run) or 掲載停止 (stopped). The 審査状況詳細 (review details) screen shows the reason, and you request a re-review from there after editing. Plan launches around this: a campaign built on a Friday afternoon may not run on LINEヤフー広告 until the middle of the following week.</p>
+<h3>Billing and account problems</h3>
+<p>Google's help page on account issues lists three that stop every campaign at once: a suspended account, an account budget whose total has been reached (for advertisers on monthly invoicing), and a declined payment or unpaid balance. The last one is checked under Billing, in the Summary or Transactions pages. On LINEヤフー広告, LY Corporation states that ads stop being shown when the account balance runs short, and points to card payment errors such as an expired card or a reached limit. It also describes an automatic deposit feature, 自動入金 (月定額一括入金), that tops up within a monthly limit so ads do not stop. On a prepaid account, a balance that runs out over a holiday weekend can turn a normal campaign into a sudden zero.</p>
+<h3>Keywords that nobody searches</h3>
+<p>Google gives a keyword the status "Low search volume" when it has very little or no search history. Such a keyword is kept out of the auction and cannot trigger ads until searches for it rise; Google notes that this has nothing to do with bids or ad quality, so raising the bid will not help. In Japan this often happens when an advertiser writes keywords in the spelling it uses internally rather than the one buyers type: a katakana product term when buyers search in kanji, or an English model name buyers never enter. Our <a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research guide</a> explains how to find the spellings people really use.</p>
+<p>Google also pauses keywords automatically: its keyword status page says a keyword is paused with the note "Keyword paused due to low activity" when it has had no impressions in the past 13 months. If an old account suddenly has fewer active keywords than you remember, check for that note.</p>
+<h3>Targeting that is too narrow</h3>
+<p>Every restriction multiplies the others. Exact match keywords only, one prefecture, weekday office hours, mobile only: each is reasonable on its own, and together they can leave a campaign with almost no auctions to enter. LY Corporation lists narrow match types and over-tight time and device targeting among the reasons ads do not appear. Loosen one setting at a time and watch impressions.</p>
+<h3>How to check without making it worse</h3>
+<p>Do not search for your own ad again and again on Google or Yahoo! JAPAN. Google warns that if you repeatedly look for your own ad without clicking it, you might stop seeing it entirely, and LY Corporation gives the same warning: repeated views without a click can mark you as a user who is not interested. Both platforms offer a preview tool instead. Google says its Ad Preview and Diagnosis tool shows whether and why an ad might not show, and avoids accumulating ad impressions. LY Corporation describes its 広告プレビューツール as previewing the results page without generating impressions.</p>
+
+<h2>Why are my ads shown only some of the time?</h2>
+<p>Because either the budget runs out before the day's searches do, or the ads lose too many auctions on Ad Rank. Google's impression share columns separate the two, and the fix for each is different.</p>
+<dl class="defs">
+<dt>Search impression share</dt>
+<dd>The impressions you received divided by the estimated number you were eligible to receive.</dd>
+<dt>Search lost IS (budget)</dt>
+<dd>The percentage of time your ads were not shown because of insufficient budget. Google says this is available at campaign level only.</dd>
+<dt>Search lost IS (rank)</dt>
+<dd>The percentage of time your ads were not shown because of poor Ad Rank in the auction.</dd>
+</dl>
+<p>Google says all impression share metrics are updated within one to two days, so do not read yesterday's figure as final. If most of the loss is to budget, a campaign status of "Eligible (limited)" usually appears too; Google's page on that status suggests applying its recommended budget or raising the budget to a level you are comfortable with. Before you do, check whether the campaign is profitable at its current cost per result. More budget for a campaign that loses money only loses it faster. Our guide on <a href="/paid-search-japan/cpc-japan/search-ads-budget-japan/">setting a starting budget</a> shows how to size a budget from your own margins.</p>
+<p>If most of the loss is to rank, look at the keyword statuses. "Below first page bid estimate" means the keyword is active but not showing on the first page of results, which Google links to Ad Rank. "Rarely shown due to low Quality Score" points at quality rather than price.</p>
+<h3>What Quality Score can and cannot tell you</h3>
+<p>Google's Quality Score is shown per keyword on a scale from 1 to 10, built from three components: expected clickthrough rate, ad relevance and landing page experience. Each component is rated "Above average", "Average" or "Below average", compared with other advertisers whose ads showed for the exact same search over the last 90 days. Google calls it a diagnostic tool and says it is not an input in the ad auction. Use it to find which of the three parts is weak, not as a target in itself. A dash instead of a number means there were not enough searches matching the keyword exactly to score it.</p>
+<p>In Japanese accounts, a "Below average" ad relevance can trace back to ads written in English and translated, which miss the words the searcher typed. A "Below average" landing page experience can mean a Japanese ad sending people to an English page, or a page that is slow and awkward on a phone.</p>
+<h3>Are competitors pushing you out?</h3>
+<p>The auction insights report shows, for Search campaigns, which other advertisers appeared in the same auctions and how often: their impression share, the overlap rate, how often their ad sat above yours, and your outranking share. Google notes that the report shows no insights when your impression share is below 10%, and that items appear only above a minimum activity level. A new name with a rising overlap rate in the weeks your results fell is a strong clue. What you cannot see is anyone's bids, budgets or targets.</p>
+
+<h2>Why do I get clicks but no sales or enquiries?</h2>
+<p>Either the clicks come from the wrong searches, or the right people arrive and something on the page or in the offer stops them. Separate the two before changing anything: open the search terms report and mark each search that spent money as relevant or not.</p>
+<h3>If many of the searches are wrong</h3>
+<p>Broad matching is the usual cause. Google describes broad match as showing ads on searches "related to your keyword", phrase match on searches that "include the meaning" of it, and exact match on searches with "the same meaning or same intent". LINEヤフー広告 uses 完全一致 (exact), フレーズ一致 (phrase) and インテントマッチ (intent match), the last being the former 部分一致 (broad match), renamed on 16 July 2024 with no change in function. Wider matching finds new demand and also pays for searches by job seekers, students and people wanting something free.</p>
+<p>The cure is negative keywords built from the search terms you actually see, plus location and network settings that fit where you sell. Our page on <a href="/paid-search-japan/wasted-ad-spend/">wasted spend in Japanese search accounts</a> covers each of these leaks, the Japanese qualifiers to watch for, and a method for putting a yen figure on them, so they are not repeated here. One point matters for diagnosis: Google states that negative keywords do not match close variants, so a negative in one Japanese spelling leaves the others open.</p>
+<h3>If the searches are right but nobody buys</h3>
+<p>Then the problem is after the click, and the platform reports cannot show it directly. Walk through these in order.</p>
+<ul>
+<li><strong>Does the page load and work?</strong> Google's "Destination not working" policy covers pages that return errors such as 404 or 500, sit behind a login, loop through redirects or take too long. Ads pointing there are disapproved. A page that loads for Google's crawler but breaks for real visitors, such as a form that will not submit on one phone browser, keeps charging for clicks.</li>
+<li><strong>Is it the page the ad promised?</strong> An ad for a specific product should land on that product, not the home page. A Japanese ad should land on a Japanese page.</li>
+<li><strong>Is the price shown the way Japanese buyers expect?</strong> Japan's Ministry of Finance explains that tax-inclusive price display (総額表示) for consumers has applied since April 2004 and covers prices in internet advertising and web pages. A price that grows at checkout, or shipping revealed only at the last step, loses buyers.</li>
+<li><strong>Is the offer competitive?</strong> Search the same product on Amazon.co.jp, Rakuten Ichiba and Yahoo! Shopping. If the same item is cheaper or arrives sooner there, many searchers will read your ad and then buy elsewhere. That is not a fault in the ad account.</li>
+<li><strong>Is the business trustworthy at a glance?</strong> Company details, return conditions and contact routes that Japanese buyers look for. For online stores some of this is a legal duty; our <a href="/marketing-costs-japan/marketing-rules-japan/">marketing rules page</a> summarises the laws.</li>
+<li><strong>Is the next step easy?</strong> Count the fields in the enquiry form, test it on a phone, and check that the confirmation arrives.</li>
+</ul>
+
+<h2>Is the tracking broken, or are sales really missing?</h2>
+<p>Check this before anything else whenever results drop sharply, because a broken tag looks exactly like a campaign that stopped selling. The test is simple: put the platform's conversions for each day next to the orders or leads in your own system for the same days. If they moved together until a certain date and then parted, the tag or the site changed on that date.</p>
+<p>Four features of how platforms count conversions explain most mismatches that are not faults:</p>
+<ul>
+<li><strong>Click date, not sale date.</strong> Google says the standard Conversions column reports conversions on the date the ad was clicked. A click last week that turns into an order this week appears in last week's figures. Columns marked "(by conv. time)" show conversions on the day they happened instead.</li>
+<li><strong>Late conversions.</strong> Google says conversions can be reported up to 90 days after the click, depending on the conversion window, so recent performance can look weaker than it will turn out. The "Days to conversion" segment shows how long your customers usually take. For complete data, Google suggests a date range ending at least 30 days ago.</li>
+<li><strong>Consent.</strong> Google's consent mode passes visitors' consent choices to Google. In its basic form tags wait for the consent banner; in its advanced form they send cookieless pings while consent is denied. Google says it models conversions in both cases, in different ways, so platform figures are partly estimates.</li>
+<li><strong>Tag changes on LINEヤフー広告.</strong> From 15 December 2026, LY Corporation says search ads can use its common measurement tag and conversion API, and some conversion goal names changed, for example 購入/販売 became 商品購入. Older tags keep working, so a report built on old names may look as if a goal disappeared.</li>
+</ul>
+<p>Real faults look different: a conversion count that drops to zero overnight, a count that doubles with no rise in orders, or a value per order that no longer matches your prices. In Google Ads, the conversion action list shows tag status labels such as "Inactive", "Unverified" or "Needs attention". Fix the tag, then place a test order or enquiry and check it is counted once. If Smart Bidding learned from the broken days, Google's data exclusions let you tell it to ignore that period. Google advises against using them frequently or for long periods, and says to cover at least 90% of the clicks with issues and to include the days whose conversions could still be affected by the delay.</p>
+<p>When you report results to others, say which column and which date basis you used. Our guide to <a href="/paid-search-japan/ppc-agency-report/">reading an agency report</a> explains why last month's conversion numbers keep changing after the month ends.</p>
+
+<h2>Why did results suddenly get worse?</h2>
+<p>Something changed: inside the account, on the website, in the market or in the calendar. Work through the four in that order, because the first two are under your control and leave records.</p>
+<h3>Changes inside the account</h3>
+<p>Open the change history and read the days before the drop: a new bid strategy, a budget change, new or removed keywords, an edited conversion action, a recommendation that was applied. The audit checklist linked above explains how to read change history on both platforms.</p>
+<p>Bid strategy changes deserve particular care. Google shows a "Learning" status after major changes such as a new or reactivated strategy, campaigns or keywords added to or removed from it, or a significant change in conversion goals; budget and target changes do not trigger it. Google says Learning never lasts more than 7 days, that performance can take one to two conversion cycles to settle, and that results should be judged over two conversion cycles or two weeks, whichever is longer. Changing the strategy again inside that window restarts the clock.</p>
+<p>Two other bid strategy statuses point straight to a cause. "Limited" means one of four constraints: few eligible searches (inventory), bid limits that stop the strategy bidding freely, a budget that is too tight, or a limited bid strategy. "Misconfigured" means the conversion actions the strategy relies on are missing or switched off; Google's campaign status page adds that "Eligible (Misconfigured)" often means the campaign has recorded no biddable conversions in the last 28 days.</p>
+<h3>Targets set tighter than history</h3>
+<p>A target cost per acquisition well below what the account has achieved does not make each sale cheaper. Google's Target CPA page warns that a target set too low may cause the strategy to forgo clicks that could have converted, leading to fewer conversions overall. If impressions and clicks fell right after someone tightened a target, the target is the first suspect.</p>
+<h3>Changes on the website</h3>
+<p>A redesign, a new checkout, a moved product page or a new consent banner can each break the path from click to sale. Match the date of the drop against the site's release dates before blaming the ads.</p>
+<h3>The market and the calendar</h3>
+<p>Demand in Japan moves with the calendar. In 2027 the Cabinet Office lists 昭和の日 on 29 April and 憲法記念日, みどりの日 and こどもの日 on 3, 4 and 5 May, the holidays around what is commonly called Golden Week, and 敬老の日 on 20 September and 秋分の日 on 23 September. Many businesses also close over the New Year period. B2B enquiries often fall when offices are closed; some consumer categories rise. Compare with the same weeks a year earlier, not with the previous week.</p>
+<p>Google Trends shows whether interest in a topic rose or fell. Google explains that Trends uses a sample of searches, normalised and scaled from 0 to 100, so it shows relative interest, not the number of searches. It is still enough to see whether the whole market dropped or only your share of it. If the market held steady and your impressions fell, look at auction insights for a new competitor.</p>
+
+<h2>Is the bidding strategy the problem?</h2>
+<p>Sometimes, especially in small accounts that switched to an automated strategy before they had enough conversions to feed it. Each platform publishes its own yardsticks.</p>
+<div class="tablewrap"><table>
+<caption>Data yardsticks for automated bidding, as each platform states them</caption>
+<thead><tr><th scope="col">Platform and strategy</th><th scope="col">What the platform says</th></tr></thead>
+<tbody>
+<tr><td>Google Ads, Target CPA</td><td>Can start with no conversion history; for evaluation, measure the last 30 days with at least 30 conversions.</td></tr>
+<tr><td>LINEヤフー広告, コンバージョン単価の目標値 (target cost per conversion)</td><td>Recommended at 30 or more conversions in 30 days.</td></tr>
+<tr><td>LINEヤフー広告, 広告費用対効果の目標値 (target return on ad spend)</td><td>Recommended at 50 or more conversions in 30 days.</td></tr>
+<tr><td>LINEヤフー広告, below those levels</td><td>LY Corporation suggests first using クリック数の最大化 (maximise clicks) to gain conversions, then changing strategy.</td></tr>
+</tbody></table></div>
+<p>An account with a handful of conversions a month that runs a value-based target is asking the system to learn from noise. Either simplify the goal, merge campaigns so each strategy sees more data, or use a simpler strategy until volume grows. Our page on <a href="/paid-search-japan/google-ads-account-structure-japan/">account structure for a Japan search launch</a> shows how to group campaigns so that data is not spread too thin.</p>
+
+<h2>When is search simply the wrong tool?</h2>
+<p>When too few people search for what you sell, or when the people who search are buying somewhere your ads cannot help. Search ads capture demand that already exists. A new product category that Japanese buyers do not yet know by name will produce few searches however well the account is built, and the honest diagnosis is that awareness has to come first, from other channels.</p>
+<p>Two other cases look like failure and are really a mismatch of expectations. B2B purchases with long approval cycles show few conversions in the first months because the deals close later and offline; our guide to <a href="/paid-search-japan/b2b-search-ads-japan/">search ads for B2B companies in Japan</a> covers how to measure pipeline instead of form fills. And price-led consumer products often sell mainly on marketplaces, where buyers search inside Amazon or Rakuten instead of on Google; see <a href="/paid-search-japan/ecommerce-search-ads-japan/">search ads for e-commerce brands in Japan</a>. If a campaign's sales are uncertain rather than absent, the incrementality calculator linked at the end of this page helps you compare a period or region with ads against one without.</p>
+
+<div class="card"><h3>A worked diagnosis (illustrative figures, not benchmarks)</h3>
+<p>A bicycle parts maker selling online in Japan says its search ads "stopped working" in May. Over the four weeks before, Google Ads recorded about 40 orders; over the four weeks after, 12. Clicks fell only slightly.</p>
+<ol>
+<li><strong>Measurement:</strong> the shop's own order system shows 35 orders from visitors arriving through paid search in the later period. The sales did not vanish; the count did. Change history shows nothing in the ad account, but the site released a new checkout on the day the count fell. The purchase tag had been left off the new confirmation page.</li>
+<li><strong>Fix:</strong> the tag is restored, a test order is counted once, and the broken days are marked as a data exclusion so Smart Bidding ignores them.</li>
+<li><strong>Second look:</strong> with tracking right, the order count is a little lower than in April. Comparing the same weeks a year earlier shows a similar dip around the early May holidays, so no further change is made.</li>
+</ol>
+<p>Had the team raised bids or rewritten ads first, it would have spent several weeks and some budget on a problem that sat on the website.</p></div>
+
+<h2>What is different when diagnosing LINEヤフー広告 検索広告?</h2>
+<p>The logic is the same; the labels, timings and a few mechanics differ. Ads appear on Yahoo! JAPAN search results. Google announced on 27 July 2010 that it would supply Yahoo! JAPAN with search technology and the back end of its search ad system, while each company keeps its advertisers and ad data separate, so the two platforms are still separate accounts with separate auctions. Since 1 April 2026 the product formerly called Yahoo!広告 検索広告 is named LINEヤフー広告 検索広告, and LY Corporation says no migration was needed.</p>
+<ul>
+<li><strong>Review takes longer.</strong> About 3 business days, according to LY Corporation, against Google's usual one business day. A new ad that shows on Google but not on Yahoo! JAPAN may simply still be in review.</li>
+<li><strong>Balance matters on prepaid accounts.</strong> Ads stop when the balance runs short; set up automatic deposit or an alert.</li>
+<li><strong>Ad rank works the same way in outline.</strong> LY Corporation says position is decided by auction rank, which is set by the bid and ad quality.</li>
+<li><strong>Match type names differ.</strong> インテントマッチ is the former 部分一致; look for it when searches drift.</li>
+<li><strong>Superlatives are checked.</strong> LY Corporation's review column says claims such as No.1 need a third-party source, the research organisation and the survey year shown in the ad, with data from within the past year. A rejected claim can stop a new set of ads from ever running.</li>
+</ul>
+<p>Our <a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 検索広告 guide</a> explains the platform in full.</p>
+
+<h2>How does this compare with search advertising outside Japan?</h2>
+<div class="tablewrap"><table>
+<caption>Diagnosing search ads: Japan compared with other markets</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">In Japan</th><th scope="col">In most other markets</th></tr></thead>
+<tbody>
+<tr><td>Platforms to check</td><td>Google Ads and LINEヤフー広告 検索広告, each with its own statuses and review</td><td>Mainly Google Ads, sometimes Microsoft Advertising or a local engine</td></tr>
+<tr><td>"No impressions" from spelling</td><td>Keywords in a script buyers do not use (katakana, kanji, hiragana or roman letters)</td><td>Mostly misspellings and singular or plural forms</td></tr>
+<tr><td>Review delays</td><td>About 3 business days on LINEヤフー広告; around one business day on Google</td><td>Google's timing applies; other platforms vary</td></tr>
+<tr><td>Price display</td><td>Tax-inclusive prices for consumers, including in online ads and pages</td><td>Depends on local rules; some markets show prices before sales tax</td></tr>
+<tr><td>Competition from marketplaces</td><td>Amazon, Rakuten and Yahoo! Shopping often win the purchase after a Google search</td><td>Varies by country and category</td></tr>
+<tr><td>Calendar effects</td><td>One national calendar, holidays clustered in late April to early May, New Year closures</td><td>Regional holidays and several time zones in large countries</td></tr>
+</tbody></table></div>
+
+<h2>What should you avoid while you diagnose?</h2>
+<ul>
+<li><strong>Changing several things at once.</strong> If you change bids, ads and the landing page in the same week, you will not know which change mattered.</li>
+<li><strong>Judging the last few days.</strong> Conversions arrive late and are dated to the click, so the newest days always look worst.</li>
+<li><strong>Pausing everything.</strong> Pausing resets what automated bidding has learned and leaves no data to diagnose with. Pause one clearly broken part instead.</li>
+<li><strong>Searching for your own ads.</strong> Use the preview tools.</li>
+<li><strong>Chasing Quality Score or optimisation scores as goals.</strong> They are pointers to a weak spot, not measures of profit.</li>
+<li><strong>Blaming the platform first.</strong> Most of the causes on this page sit in the account settings, the tag or the website, which are all yours to fix.</li>
+</ul>
+
+<h2>A quick diagnostic checklist</h2>
+<ul class="check">
+<li>Platform conversions compared with real orders or leads, day by day</li>
+<li>Status read at account, campaign, ad group, ad and keyword level on both platforms</li>
+<li>Billing summary and prepaid balance checked</li>
+<li>Ads in review, disapproved or limited listed, with the reason from the Policy details column or 審査状況詳細</li>
+<li>Keywords with Low search volume or paused for low activity identified</li>
+<li>Search lost IS (budget) and Search lost IS (rank) read per campaign</li>
+<li>Search terms report sorted by cost and labelled relevant or not</li>
+<li>Landing pages tested on a phone, with a test order or enquiry</li>
+<li>Price and offer compared with marketplaces</li>
+<li>Change history, site releases and the holiday calendar checked for the days before the drop</li>
+<li>Bid strategy status (Learning, Limited, Misconfigured) noted, and targets compared with history</li>
+</ul>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>Why is my listing advertising not producing results?</summary><p>Usually one of five reasons: the ads are not shown, they are shown too rarely, they attract the wrong searches, the right visitors arrive but the page or offer does not convert, or tracking is broken so sales go uncounted. Name the symptom, check measurement first, then use status columns and reports to confirm the cause.</p></details><details><summary>Why are my Google ads not showing at all?</summary><p>Check the status of every level, because a paused, pending, ended or disapproved level stops everything below it. Then check billing for a declined payment, keywords marked Low search volume, and targeting that is too narrow. Use the Ad Preview and Diagnosis tool rather than searching for your own ad repeatedly.</p></details><details><summary>How long does ad review take in Japan?</summary><p>Google says most ads are reviewed within one business day. LY Corporation says review of LINEヤフー広告 search ads generally takes about 3 business days and covers the title, description, keywords and landing page. A new ad that runs on Google but not on Yahoo! JAPAN may simply still be under review.</p></details><details><summary>Does a low Quality Score stop my ads?</summary><p>Not directly. Google says Quality Score is a diagnostic tool on a scale from 1 to 10 and is not an input in the ad auction. Its three components, expected clickthrough rate, ad relevance and landing page experience, show which part is weak. A keyword can be marked Rarely shown due to low Quality Score.</p></details><details><summary>Why do I get clicks but no conversions?</summary><p>First check whether the searches are relevant in the search terms report. If many are not, match types and missing negative keywords are the usual cause. If the searches are right, the problem is after the click: a broken or slow page, a page that does not match the ad, prices or shipping that surprise buyers, or a better offer elsewhere.</p></details><details><summary>Why does Google Ads show fewer conversions than my shop received?</summary><p>Google's standard Conversions column dates each conversion to the click, and conversions can be reported up to 90 days after the click, so recent days look weaker. Consent choices also lead to modelled figures. If the gap appeared on a specific date, a tag was probably removed or changed on the website.</p></details><details><summary>How long should I wait after changing the bid strategy?</summary><p>Google says the Learning status never lasts more than 7 days, but performance can take one to two conversion cycles to settle. It suggests judging results over two conversion cycles or two weeks, whichever is longer. Changing the strategy again inside that window restarts the learning.</p></details><details><summary>How many conversions does automated bidding need?</summary><p>Google says Target CPA can start without conversion history and suggests evaluating over the last 30 days with at least 30 conversions. LY Corporation recommends its target cost per conversion at 30 or more conversions in 30 days and its target return on ad spend at 50 or more, starting with maximise clicks below those levels.</p></details><details><summary>Why did my search ads stop working suddenly?</summary><p>Look for what changed: change history in the ad account, website releases such as a new checkout, the holiday calendar, and new competitors in auction insights. On a prepaid LINEヤフー広告 account, also check the balance, because ads stop when it runs short. Compare with the same weeks a year earlier.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>About campaign statuses (Eligible (limited), Not eligible, Pending, Ended; Misconfigured), Google Ads Help. <a href="https://support.google.com/google-ads/answer/1722131?hl=en" rel="noopener">https://support.google.com/google-ads/answer/1722131?hl=en</a> (checked 31 December 2026)</li><li>Check the status of an ad (Under review, Eligible, Eligible (limited), Disapproved, Not eligible; Policy details column), Google Ads Help. <a href="https://support.google.com/google-ads/answer/9789379?hl=en" rel="noopener">https://support.google.com/google-ads/answer/9789379?hl=en</a> (checked 31 December 2026)</li><li>広告のステータスを確認する (審査中, 有効, 有効（制限付き）, 不承認, 無効), Google 広告 ヘルプ. <a href="https://support.google.com/google-ads/answer/9789379?hl=ja" rel="noopener">https://support.google.com/google-ads/answer/9789379?hl=ja</a> (checked 31 December 2026)</li><li>About the ad review process (most ads reviewed within one business day), Google Ads Help. <a href="https://support.google.com/google-ads/answer/1722120" rel="noopener">https://support.google.com/google-ads/answer/1722120</a> (checked 31 December 2026)</li><li>About keyword status (Below first page bid estimate, Low search volume, Rarely shown due to low Quality Score, paused after 13 months without impressions), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2453978?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2453978?hl=en</a> (checked 31 December 2026)</li><li>Low search volume: definition, Google Ads Help. <a href="https://support.google.com/google-ads/answer/2616014?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2616014?hl=en</a> (checked 31 December 2026)</li><li>About Google Ads not running due to account issues (suspension, account budget, declined payments), Google Ads Help. <a href="https://support.google.com/google-ads/answer/13186366" rel="noopener">https://support.google.com/google-ads/answer/13186366</a> (checked 31 December 2026)</li><li>Find your ad on Google (repeated searches without clicking can stop your ad showing to you), Google Ads Help. <a href="https://support.google.com/google-ads/answer/1704363" rel="noopener">https://support.google.com/google-ads/answer/1704363</a> (checked 31 December 2026)</li><li>About the Ad Preview and Diagnosis tool (avoids accumulating ad impressions), Google Ads Help. <a href="https://support.google.com/google-ads/answer/148778?hl=en" rel="noopener">https://support.google.com/google-ads/answer/148778?hl=en</a> (checked 31 December 2026)</li><li>Get impression share data (Search lost IS (budget), Search lost IS (rank), updated within 1-2 days), Google Ads Help. <a href="https://support.google.com/google-ads/answer/7103314?hl=en" rel="noopener">https://support.google.com/google-ads/answer/7103314?hl=en</a> (checked 31 December 2026)</li><li>Fix the Limited by budget status, Google Ads Help. <a href="https://support.google.com/google-ads/answer/6385220?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6385220?hl=en</a> (checked 31 December 2026)</li><li>About Quality Score for Search campaigns (1-10 diagnostic, three components, not an input in the auction), Google Ads Help. <a href="https://support.google.com/google-ads/answer/6167118?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6167118?hl=en</a> (checked 31 December 2026)</li><li>Use auction insights to compare performance (not shown below 10% impression share), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2579754?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2579754?hl=en</a> (checked 31 December 2026)</li><li>About keyword matching options, Google Ads Help. <a href="https://support.google.com/google-ads/answer/7478529?hl=en" rel="noopener">https://support.google.com/google-ads/answer/7478529?hl=en</a> (checked 31 December 2026)</li><li>About negative keywords (they do not match close variants), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2453972?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2453972?hl=en</a> (checked 31 December 2026)</li><li>Destination not working (policy), Google Advertising Policies Help. <a href="https://support.google.com/adspolicy/answer/16428019?hl=en" rel="noopener">https://support.google.com/adspolicy/answer/16428019?hl=en</a> (checked 31 December 2026)</li><li>総額表示の概要 (tax-inclusive price display to consumers from April 2004, including internet advertising), Ministry of Finance (財務省). <a href="https://www.mof.go.jp/tax_policy/summary/consumption/sougakuhyoji_gaiyou.htm" rel="noopener">https://www.mof.go.jp/tax_policy/summary/consumption/sougakuhyoji_gaiyou.htm</a> (checked 31 December 2026)</li><li>Understand conversions by time with new columns (Conversions counted on the click date), Google Ads Help. <a href="https://support.google.com/google-ads/answer/9549009?hl=en" rel="noopener">https://support.google.com/google-ads/answer/9549009?hl=en</a> (checked 31 December 2026)</li><li>Find out how long it takes for your customers to convert (Days to conversion; reports up to 90 days after the click), Google Ads Help. <a href="https://support.google.com/google-ads/answer/6239119?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6239119?hl=en</a> (checked 31 December 2026)</li><li>About consent mode, Google Ads Help. <a href="https://support.google.com/google-ads/answer/10000067?hl=en" rel="noopener">https://support.google.com/google-ads/answer/10000067?hl=en</a> (checked 31 December 2026)</li><li>Troubleshoot your conversion tracking status (tag status labels Inactive, Unverified, Needs Attention), Google Ads Help. <a href="https://support.google.com/google-ads/answer/12674892?hl=en" rel="noopener">https://support.google.com/google-ads/answer/12674892?hl=en</a> (checked 31 December 2026)</li><li>About data exclusions (conversion data outages and Smart Bidding), Google Ads Help. <a href="https://support.google.com/google-ads/answer/10370710?hl=en" rel="noopener">https://support.google.com/google-ads/answer/10370710?hl=en</a> (checked 31 December 2026)</li><li>About Smart Bidding learning status and evaluating performance, Google Ads Help. <a href="https://support.google.com/google-ads/answer/13020501?hl=en" rel="noopener">https://support.google.com/google-ads/answer/13020501?hl=en</a> (checked 31 December 2026)</li><li>About bid strategy statuses (Learning, Limited, Misconfigured), Google Ads Help. <a href="https://support.google.com/google-ads/answer/6263057?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6263057?hl=en</a> (checked 31 December 2026)</li><li>About Target CPA bidding, Google Ads Help. <a href="https://support.google.com/google-ads/answer/6268632?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6268632?hl=en</a> (checked 31 December 2026)</li><li>FAQ about Google Trends data (sample, scaled 0 to 100), Google Trends Help. <a href="https://support.google.com/trends/answer/4365533?hl=en" rel="noopener">https://support.google.com/trends/answer/4365533?hl=en</a> (checked 31 December 2026)</li><li>国民の祝日について (2027 holiday list), Cabinet Office (内閣府). <a href="https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html" rel="noopener">https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html</a> (checked 31 December 2026)</li><li>リスティング広告が表示されない原因と対策 (published 11 January 2023), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/marketing/what-is-ads-display/" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/marketing/what-is-ads-display/</a> (checked 31 December 2026)</li><li>検索広告の審査とは (usually about 3 business days; No.1 claims need evidence; 4 September 2023), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/marketing/search-ads-exam/" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/marketing/search-ads-exam/</a> (checked 31 December 2026)</li><li>キーワードのマッチタイプとは (完全一致, フレーズ一致, インテントマッチ; updated 13 August 2024), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/marketing/what-is-keyword-match-type/" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/marketing/what-is-keyword-match-type/</a> (checked 31 December 2026)</li><li>自動入札の種類 (six automatic bidding strategies), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/searchads/technique/autobidtype" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/searchads/technique/autobidtype</a> (checked 31 December 2026)</li><li>検索広告でコンバージョンAPIと共通の計測タグに対応 (from 15 December 2026), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/ly-ads/20261208/" rel="noopener">https://www.lycbiz.com/jp/news/ly-ads/20261208/</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN への検索技術と検索連動型広告配信システムの提供について (27 July 2010), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/" rel="noopener">https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/</a> (checked 31 December 2026)</li><li>LINEヤフー広告 統合のお知らせ (Yahoo!広告 検索広告 renamed LINEヤフー広告 検索広告, released 1 April 2026), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/20260218/" rel="noopener">https://www.lycbiz.com/jp/news/20260218/</a> (checked 31 December 2026)</li></ol>
+<p class="note">All sources are official: Google Ads Help, Google Advertising Policies Help, Google Trends Help, the Google Japan Blog, LINEヤフー for Business pages and columns, the Cabinet Office (内閣府) and the Ministry of Finance (財務省). No third-party benchmarks are used, and every figure in the worked diagnosis is illustrative. Interface labels can change; if a name differs in your account, search the platform's help centre for it. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/paid-search-japan/wasted-ad-spend/"><b>Wasted spend in Japanese search accounts</b><span>The common leaks, how to find them in your own data and what to fix first.</span></a><a href="/paid-search-japan/google-ads-audit-checklist/"><b>Paid search audit checklist for Japan accounts</b><span>A section-by-section check of a Google Ads or LINEヤフー広告 account.</span></a><a href="/paid-search-japan/cpc-japan/search-ads-budget-japan/"><b>How to set a starting budget for search ads in Japan</b><span>A method for the first test budget, from your own margins and click costs.</span></a><a href="/free-tools/marketing-incrementality/"><b>Free incrementality calculator</b><span>Check how many sales an ad really added compared with a holdout.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/paid-search-japan/google-ads-account-structure-japan/">Account structure</a></li><li><a href="/paid-search-japan/b2b-search-ads-japan/">B2B search ads</a></li><li><a href="/paid-search-japan/ecommerce-search-ads-japan/">E-commerce search ads</a></li><li><a href="/paid-search-japan/cpc-japan/search-ads-budget-japan/">Starting budget</a></li><li><a href="/paid-search-japan/">Paid search in Japan: the complete guide</a></li><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research for search ads</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/paid-search-japan/brand-keyword-bidding/">Brand keyword bidding</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Paid search audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>

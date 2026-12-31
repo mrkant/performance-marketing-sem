@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Ads account structure for Japan | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="How to structure a first Japanese search account in Google Ads and LINEヤフー広告: campaigns, ad groups, limits, Japan settings, naming, budgets and AI Max.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Google Ads account structure for Japan | shashikant.jp">
+<meta property="og:description" content="How to structure a first Japanese search account in Google Ads and LINEヤフー広告: campaigns, ad groups, limits, Japan settings, naming, budgets and AI Max.">
+<meta property="og:url" content="https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/paid-search-japan/og-paid-search-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Paid search in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/paid-search-japan/og-paid-search-japan.png">
+<meta name="twitter:title" content="Google Ads account structure for Japan | shashikant.jp">
+<meta name="twitter:description" content="How to structure a first Japanese search account in Google Ads and LINEヤフー広告: campaigns, ad groups, limits, Japan settings, naming, budgets and AI Max.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+pre{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0;overflow-x:auto;max-width:100%;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+pre code{font:inherit}
+:not(pre)>code{overflow-wrap:anywhere}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/#webpage",
+   "url": "https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/",
+   "name": "Google Ads account structure for Japan | shashikant.jp",
+   "description": "How to structure a first Japanese search account in Google Ads and LINEヤフー広告: campaigns, ad groups, limits, Japan settings, naming, budgets and AI Max.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/#article",
+   "headline": "Account structure for a Japan search launch: campaigns, ad groups and naming",
+   "description": "How to structure a first Japanese search account in Google Ads and LINEヤフー広告: campaigns, ad groups, limits, Japan settings, naming, budgets and AI Max.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/paid-search-japan/og-paid-search-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/paid-search-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Search advertising account structure"
+    },
+    {
+     "@type": "Thing",
+     "name": "Google Ads"
+    },
+    {
+     "@type": "Thing",
+     "name": "LINEヤフー広告"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "Google Ads account structure Japan, アカウント構成 リスティング広告, キャンペーン 広告グループ 分け方, LINEヤフー広告 アカウント構成, search campaign naming convention",
+   "citation": [
+    "https://support.google.com/google-ads/answer/14752782?hl=en",
+    "https://support.google.com/google-ads/answer/6372655?hl=en",
+    "https://support.google.com/google-ads/answer/6167145?hl=en",
+    "https://support.google.com/google-ads/answer/6372658?hl=en",
+    "https://developers.google.com/google-ads/api/docs/best-practices/system-limits",
+    "https://support.google.com/google-ads/answer/9842104?hl=en",
+    "https://support.google.com/google-ads/answer/6372656?hl=en",
+    "https://support.google.com/google-ads/answer/1722038?hl=en",
+    "https://support.google.com/google-ads/answer/1722078?hl=en",
+    "https://support.google.com/google-ads/answer/1722047?hl=en",
+    "https://support.google.com/google-ads/answer/7684791?hl=en",
+    "https://support.google.com/google-ads/answer/7478529?hl=en",
+    "https://support.google.com/google-ads/answer/9342105?hl=ja",
+    "https://support.google.com/google-ads/answer/2453972?hl=en",
+    "https://support.google.com/google-ads/answer/6385083?hl=en",
+    "https://support.google.com/google-ads/answer/10487241?hl=en",
+    "https://support.google.com/google-ads/answer/11239164",
+    "https://support.google.com/google-ads/answer/6268632?hl=en",
+    "https://support.google.com/google-ads/answer/13020501?hl=en",
+    "https://support.google.com/google-ads/answer/9143218?hl=en",
+    "https://support.google.com/google-ads/answer/15910187?hl=en",
+    "https://support.google.com/google-ads/answer/15910187?hl=ja",
+    "https://support.google.com/google-ads/answer/15913066?hl=en",
+    "https://support.google.com/google-ads/answer/10724817?hl=en",
+    "https://support.google.com/adspolicy/answer/6118?hl=en",
+    "https://support.google.com/google-ads/editor/answer/2484521?hl=en",
+    "https://support.google.com/google-ads/answer/2375370?hl=ja",
+    "https://www.lycbiz.com/jp/column/ly-ads/marketing/points-of-acct-structure-search-ads/",
+    "https://www.lycbiz.com/jp/news/yahoo-ads/20231031",
+    "https://www.lycbiz.com/jp/column/ly-ads/searchads/technique/autobidtype",
+    "https://www.lycbiz.com/jp/column/ly-ads/marketing/what-is-keyword-match-type/",
+    "https://www.lycbiz.com/jp/column/ly-ads/marketing/search-ads-exam/",
+    "https://www.lycbiz.com/jp/news/20260218/",
+    "https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/",
+    "https://www.lycorp.co.jp/ja/news/release/000846/",
+    "https://blog.google/technology/ads/new-advertising-brands/",
+    "https://learn.microsoft.com/en-us/advertising/guides/google-ads-import?view=bingads-13"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Paid search in Japan",
+     "item": "https://shashikant.jp/paid-search-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Account structure",
+     "item": "https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How many campaigns should a new Japanese search account have?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually three or four: a brand campaign, one or two generic category campaigns and, if wanted, a small test campaign. Google's rule of thumb is that keywords sharing a budget or target belong in one campaign, so add another campaign only when a budget, target, location or business objective really differs."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I split campaigns by device or match type?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not at launch. Google's account set-up guidance says splitting campaigns or ad groups by match type, geography or device is not required for automated bidding to work, and its structure guide recommends bringing match types together and removing device segmentation, because each split divides the conversion data."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I change the time zone or currency of a Google Ads account later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google says the time zone and currency are permanently set when the account is created. To change either, you must open a new account, and the old history does not come with it. Ad schedules and time-based reports follow the account time zone, so choose Japan time and yen at sign-up."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I still need to set Japanese as the campaign language in Google Ads?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not for Search campaigns. Google's help says that from September 2026 the campaign-level language setting is removed for Search campaigns and ads match on the language of the ads, with ads in the searcher's language prioritised. Write Japanese ads for Japanese searches. Performance Max still uses language settings for its non-Search channels."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should hiragana, katakana and kanji spellings go in separate ad groups?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually not. Spellings of the same idea belong in one ad group because one landing page and one set of ads answer them all. Google's Japanese help treats spelling variation such as 振り込み and 振込 as close variants. Negatives are different: they do not match close variants, so add negatives in every spelling."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are the main Google Ads limits for campaigns and ad groups?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google publishes 10,000 campaigns per account, 20,000 ad groups per campaign, 20,000 targeting items such as keywords per ad group, 3 enabled responsive search ads per ad group and 10,000 negative keywords per campaign. A first Japanese account uses a tiny fraction of these; conversion data is the real constraint."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does AI Max affect account structure?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "AI Max is a set of features inside Search campaigns, not a new campaign type. Search term matching is switched at ad group level; text customization, final URL expansion and brand exclusions are set per campaign. Google says it won't be effective if campaigns are limited by budget, and search term matching does not work with manual CPC."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a LINEヤフー広告 account structured the same way as Google Ads?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The levels are the same: account, campaign, ad group, keywords and ads. It is a separate account with its own match types, review and bidding. LINEヤフー広告 recommends 30 conversions in 30 days per campaign for a target cost per conversion and 50 for a target return on ad spend, which favours few campaigns."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How should I divide my budget between brand and generic campaigns?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Give each its own budget. Brand campaigns are limited by how many people search your name, so they need little; generic campaigns carry most of the spend; a test campaign gets a fixed, modest amount. For a Google daily budget, divide the monthly amount by 30.4, the figure Google uses for its monthly cap."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I use a shared budget for all my campaigns?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not for brand and generic together, because cheap brand clicks and costly generic clicks should not compete for the same money. Google says shared budgets work only for Search, Shopping, Display and Video campaigns, not Performance Max, and recommends them with portfolio bid strategies for campaigns with similar goals."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/#howto",
+   "name": "Build a first Japanese search account structure",
+   "description": "Lay out a Google Ads or LINEヤフー広告 search account for a Japan launch, from account settings to ad groups and names.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Create the account with the right fixed settings",
+     "text": "Choose the Japan time zone and Japanese yen when you open the Google Ads account, because both are permanent.",
+     "url": "https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Decide the campaigns",
+     "text": "Create a brand campaign, one or two generic campaigns and, if wanted, a small test campaign. Split only where budget, target, location or objective differs.",
+     "url": "https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Build themed ad groups",
+     "text": "Group keywords that share a landing page and a message. Keep all spellings and match types of one idea in the same ad group.",
+     "url": "https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Set location, networks and schedules",
+     "text": "Choose Presence or Presence or interest on purpose, decide on search partners, and set any ad schedule in the account time zone.",
+     "url": "https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Name everything with one pattern",
+     "text": "Use the same naming pattern on Google and LINEヤフー広告: market, platform, intent, theme and bidding.",
+     "url": "https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Give each campaign its own budget and goal",
+     "text": "Size budgets by purpose, divide monthly amounts by 30.4 for Google daily budgets, and use account-default conversion goals unless a campaign has another job.",
+     "url": "https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/#step-6"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 7,
+     "name": "Rebuild the layout in LINEヤフー広告",
+     "text": "Mirror the campaigns and names, rework keywords and ads for its match types and rules, and allow about three business days for review.",
+     "url": "https://shashikant.jp/paid-search-japan/google-ads-account-structure-japan/#step-7"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item" data-current=""><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/seo-japan/seo-traffic-drop/">Recover a traffic drop</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/japan-ecommerce/retail-media-japan/">Amazon and Rakuten ads</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/paid-search-japan/">Paid search in Japan</a><a class="sk-hubbar__link" href="/paid-search-japan/">Start here</a><a class="sk-hubbar__link" href="/paid-search-japan/cpc-japan/">Click costs</a><a class="sk-hubbar__link" href="/paid-search-japan/google-ads-japan/">Google Ads</a><a class="sk-hubbar__link" href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告</a><a class="sk-hubbar__link" href="/paid-search-japan/japanese-keyword-research-ppc/">Keywords</a><a class="sk-hubbar__link" href="/paid-search-japan/google-shopping-ads-japan/">Shopping ads</a><a class="sk-hubbar__link" href="/paid-search-japan/brand-keyword-bidding/">Brand keywords</a><a class="sk-hubbar__link" href="/paid-search-japan/google-ads-audit-checklist/">Audit</a><a class="sk-hubbar__link" href="/paid-search-japan/wasted-ad-spend/">Wasted spend</a><a class="sk-hubbar__link" href="/paid-search-japan/ppc-agency-report/">Agency report</a><a class="sk-hubbar__link" href="/paid-search-japan/google-ads-account-structure-japan/" aria-current="page">Structure</a><a class="sk-hubbar__link" href="/paid-search-japan/b2b-search-ads-japan/">B2B</a><a class="sk-hubbar__link" href="/paid-search-japan/ecommerce-search-ads-japan/">E-commerce</a><a class="sk-hubbar__link" href="/paid-search-japan/listing-ads-not-working/">Not working?</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li aria-current="page">Account structure</li></ol></nav>
+<article>
+<h1>Account structure for a Japan search launch: campaigns, ad groups and naming</h1>
+<p class="standfirst">The shape of a new search account decides how fast it learns. This guide shows how to lay out a first Japanese account in Google Ads and LINEヤフー広告, level by level, before the first yen is spent.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 23 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">Start a Japanese search account with few campaigns: one for your brand, one or two for generic category searches and, if you want, a small test campaign. Google's own rule of thumb is that keywords sharing a budget or target belong in one campaign, and keywords sharing a landing page or creative theme belong in one ad group. Build the same layout separately in LINEヤフー広告.</p>
+<ul><li>Google Ads allows <strong>10,000 campaigns</strong> per account and <strong>20,000 ad groups</strong> per campaign. A launch never comes near these limits; data, not space, is the constraint.</li><li>An account's <strong>time zone and currency</strong> are set permanently when the account is created. Choose Japan time and yen on purpose.</li><li>Google's help says that from <strong>September 2026</strong> the campaign-level language setting is removed for Search campaigns, and ads match on the language of the ads themselves.</li><li>LINEヤフー広告's automatic bidding guide recommends <strong>30 conversions in 30 days</strong> per campaign for a target cost per conversion, and <strong>50</strong> for a target return on ad spend.</li></ul>
+</section>
+
+<h2>What does account structure mean in a search ad account?</h2>
+<p>Account structure is the way campaigns, ad groups, keywords and ads are arranged inside one advertising account, and it decides where each setting, budget and result lives. Both Google Ads and LINEヤフー広告 検索広告 (LINE Yahoo search ads, the former Yahoo!広告) use the same nesting: an account holds campaigns, a campaign holds ad groups, and an ad group holds keywords and the ads that answer them. Japanese marketers call the arrangement アカウント構成 (account configuration) or アカウント構造 (account structure).</p>
+<p>The layout matters because each level carries different decisions. If two groups of keywords need different budgets but sit in the same campaign, you cannot give them different budgets. If two very different products share one ad group, one set of ads has to speak to both and one landing page has to serve both. Structure is therefore not tidiness for its own sake. It is the set of switches you will be able to use later.</p>
+<div class="tablewrap"><table>
+<caption>What is decided at each level (Google Ads and LINEヤフー広告 検索広告)</caption>
+<thead><tr><th scope="col">Level</th><th scope="col">Google Ads</th><th scope="col">LINEヤフー広告 検索広告</th></tr></thead>
+<tbody>
+<tr><td>Account (アカウント)</td><td>Access, payment method and billing, time zone and currency, conversion actions and account-default goals</td><td>Company and contact details and payment method; LY's column says each ad type has its own account, so search and display use separate accounts</td></tr>
+<tr><td>Campaign (キャンペーン)</td><td>Budget, bid strategy, networks, locations, ad schedule, campaign-level negatives, AI Max text and URL settings</td><td>Campaign type, daily budget (日予算), schedule, region (配信地域), day and time, device, manual or automatic bidding, negative keywords (対象外キーワード)</td></tr>
+<tr><td>Ad group (広告グループ)</td><td>Keywords, responsive search ads, ad group bids if used, AI Max search term matching switch</td><td>Keywords, ads and the ad group bid, with optional keyword-level bids</td></tr>
+<tr><td>Keyword and ad</td><td>Match type per keyword; up to 15 headlines and 4 descriptions per responsive search ad</td><td>Match type per keyword (完全一致, フレーズ一致, インテントマッチ); ads in the same ad group answer its keywords</td></tr>
+</tbody></table></div>
+<p class="note">The LINEヤフー広告 column was published on 24 August 2021 and uses the old name 部分一致 for the broad match type now called インテントマッチ. The level descriptions are summarised from the official pages listed under Sources.</p>
+
+<h2>Why is structure hardest to fix after launch?</h2>
+<p>Structure is cheap to change before launch and expensive afterwards, because history and learning are tied to the containers you create. Google's ad group help warns that reorganising an account after many campaigns and ad groups exist can mean losing accumulated performance data. Its Smart Bidding help adds that adding or removing campaigns, ad groups or keywords from a bid strategy puts the strategy into a Learning status, which Google says "never lasts more than 7 days", while performance typically takes one to two conversion cycles to settle. Every rebuild therefore costs time as well as data.</p>
+<p>Two account settings cannot be changed at all. Google says an account's time zone and its currency are "permanently set" when the account is created, and that the only way to change either is to open a new account, which does not bring the old history with it. For a Japan launch, that means choosing the Japan time zone and Japanese yen at sign-up, unless there is a firm reason to report in another zone or currency. Reports that are split by hour or day follow the account time zone, and Google states that ad schedules are set in the account's time zone too, so a schedule built for Tokyo office hours in a London-time account will run at the wrong hours.</p>
+
+<h2>What are the limits at each level?</h2>
+<p>The published limits are generous, and a first Japanese account will use a tiny fraction of them. They are worth knowing mainly so that nobody designs a structure around imaginary constraints.</p>
+<div class="tablewrap"><table>
+<caption>Selected Google Ads limits relevant to account structure (as published by Google, checked 31 December 2026)</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">Limit</th></tr></thead>
+<tbody>
+<tr><td>Campaigns per account (active and paused)</td><td>10,000</td></tr>
+<tr><td>Ad groups per campaign</td><td>20,000</td></tr>
+<tr><td>Ad group targeting items (such as keywords) per ad group</td><td>20,000</td></tr>
+<tr><td>Enabled responsive search ads per ad group</td><td>3</td></tr>
+<tr><td>Negative keywords per campaign</td><td>10,000</td></tr>
+<tr><td>Keywords per negative keyword list</td><td>5,000</td></tr>
+<tr><td>Shared budgets per account</td><td>11,000</td></tr>
+<tr><td>Performance Max campaigns per account</td><td>100</td></tr>
+<tr><td>Brand lists per campaign</td><td>10</td></tr>
+<tr><td>Location targets per campaign</td><td>10,500 (10,000 individual and 500 proximity)</td></tr>
+<tr><td>Ad schedules per day per campaign</td><td>6</td></tr>
+<tr><td>Campaign or ad group name length (Google Ads API)</td><td>256 characters</td></tr>
+<tr><td>Labels applied to one campaign, ad group or other entity (Google Ads API)</td><td>50</td></tr>
+</tbody></table></div>
+<p>For LINEヤフー広告 we did not find a published table of object limits on the official pages we checked, so none is given here. One related rule is documented: since 16 November 2023 search ad account names and several other names can be up to 128 characters, counting full-width and half-width characters together. If you need a specific limit, check the help pages inside the ad management screen.</p>
+<p class="note">Google's limits page shows no date. Limits change from time to time, so check the current page before you rely on one.</p>
+
+<h2>How should campaigns be split for a Japan launch?</h2>
+<p>Split campaigns only where you need a different budget, a different target, different locations or a different business objective. Google's guide to account structure gives a short rule of thumb: keywords that share a budget or target belong in the same campaign, and keywords that share a landing page or creative theme belong in the same ad group. Its account set-up guidance adds that each campaign should generally have one objective, and that splitting campaigns or ad groups by match type, geography or device is not required for automated bidding to work.</p>
+<p>For most advertisers entering Japan, that leads to three or four campaigns.</p>
+<dl class="defs">
+<dt>Brand (指名, searches for your own name)</dt>
+<dd>Every common written form of your company and product names: the Latin spelling, the katakana form and the usual misspellings. Brand searches behave very differently from category searches, so they need their own budget and their own target. Whether brand ads add sales you would not otherwise get is a separate question, covered in our guide to <a href="/paid-search-japan/brand-keyword-bidding/">brand keyword bidding</a>.</dd>
+<dt>Generic or category (一般, non-brand searches)</dt>
+<dd>Searches for what you sell, such as a product type or a problem it solves. This is where new customers come from and where most of the budget usually goes. One campaign is enough at first; a second makes sense only when two product lines need clearly different targets, for example very different margins.</dd>
+<dt>Competitor (競合, other companies' names), optional</dt>
+<dd>Searches for rival brands. Google's trademark policy does not restrict the use of trademarks as keywords, but it can restrict their use in ad text, including by a direct competitor, when the trademark owner has filed a complaint. Keep these keywords in their own campaign so their cost and results never blur the generic campaign's figures, and start it only once the core campaigns are measured.</dd>
+<dt>Test</dt>
+<dd>A small, capped budget for new keyword ideas or for broad match with automated bidding. Keeping it separate stops an experiment from taking money away from keywords that already work.</dd>
+</dl>
+<p>What you should not split by, at least at launch, is device, match type or a long list of prefectures with the same offer. Each split divides an already small amount of conversion data into smaller piles. If a later analysis shows that, for example, one region needs a different target because delivery costs differ, that is a business reason and a separate campaign then makes sense.</p>
+
+<h2>How should ad groups be built for Japanese keywords?</h2>
+<p>Build one ad group per theme, where a theme is a set of searches that one landing page and one set of ads can answer well. Google's ad group help suggests that following the structure of your website, one ad group per product category or page, is a common starting point, and LINEヤフー広告's account structure column gives the same advice in its own words: ads that send people to the same landing page URL are best kept in one ad group, with one appeal (訴求) per ad group.</p>
+<p>Japanese spelling changes how this works in practice. One product can be searched in kanji, hiragana, katakana, romaji or English, and as one word or several. Our <a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research guide</a> covers the spellings in depth; for structure, three rules follow from it.</p>
+<ul>
+<li><strong>Keep spellings of the same idea in the same ad group.</strong> Google's Japanese help lists spelling variation such as 振り込み and 振込 among its close variants, so the auction may already treat them as one. Splitting the spellings into separate ad groups divides the data without giving you a different ad or page to show.</li>
+<li><strong>Do not split by match type.</strong> Google's structure guide recommends moving all match types of a theme into one ad group, and explains that duplicating a keyword across match types splits the data Smart Bidding has to work with.</li>
+<li><strong>Add negatives in every spelling.</strong> Google states that negative keywords do not match close variants, so a negative written in kanji will not reliably block the katakana form. Keep shared negative lists in one place and apply them to the campaigns that need them.</li>
+</ul>
+<p>Each ad group then needs ads written for its theme. Google allows up to 15 headlines and 4 descriptions in one responsive search ad and counts every Japanese character as two against the 30-character headline limit, so a headline holds about 15 Japanese characters. Google recommends at least two responsive search ads with Good or Excellent Ad Strength per ad group, and its limits page allows three enabled responsive search ads per ad group. Writing to those limits is covered on our <a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a> page.</p>
+
+<h2>Which campaign settings matter most in Japan?</h2>
+<p>Location, language, time zone and networks are the settings that most often go wrong in Japanese accounts, because their defaults were designed for global use.</p>
+<h3>Location</h3>
+<p>Google offers two options. "Presence or interest", the default and recommended setting, reaches people who are in or regularly in your chosen locations and also people who have shown interest in them. "Presence" reaches only people likely to be in, or regularly in, those locations. A shop that delivers only within Japan may prefer Presence, so that people abroad who are reading about Japan do not click ads for a service they cannot use. Exclusions use presence by default. In LINEヤフー広告 the delivery region (配信地域) is set per campaign.</p>
+<h3>Language</h3>
+<p>Google's language targeting help says that from September 2026 the campaign-level language setting is removed for Search campaigns, that Search ads match automatically on the language of the ads, and that ads matching the language of the search term are prioritised. No action is required by advertisers. For structure, the consequence is simple: write Japanese ads for Japanese searches. If you also want to reach English speakers living in Japan, give them separate ad groups or a separate campaign with English ads and English keywords. Performance Max still applies language settings to its non-Search channels such as YouTube, Display, Discover and Gmail.</p>
+<h3>Time zone and ad schedule</h3>
+<p>As noted above, the account time zone is permanent and ad schedules follow it. Google allows up to six ad schedules per day for each campaign. If your business can answer calls only during Japanese office hours, a call-focused campaign may need a schedule; an online shop often runs all day and lets automated bidding adjust.</p>
+<h3>Networks</h3>
+<p>Google says search partners are included by default when you create a Search Network campaign, and that you can untick "Include Google search partners" in the campaign's network settings. Decide this on purpose, compare results with and without partners once you have data, and keep the choice consistent within campaigns you plan to compare.</p>
+<h3>Tax and billing</h3>
+<p>Google states that 10% Japanese consumption tax is added for accounts with a business address in Japan. That does not change the structure, but it changes the budget each campaign really costs, so write budgets in the plan both before and after tax.</p>
+
+<h2>How should you name campaigns and ad groups?</h2>
+<p>Use one naming pattern for both platforms, decided before launch, so that anyone can read a report without opening the account. Names are not seen by searchers, but they appear in every report, export and invoice reconciliation, and Google's API allows campaign and ad group names of up to 256 characters, so there is room to be descriptive.</p>
+<p>A practical pattern puts the most general element first and the most specific last. The example below is illustrative, not a platform standard.</p>
+<pre><code>Pattern:   Market | Platform | Intent | Theme | Bidding
+Campaign:  JP | GADS | Brand | All brand terms | tCPA
+Campaign:  JP | GADS | Generic | Knives | tCPA
+Campaign:  JP | LYADS | Generic | Knives | MaxConv
+Ad group:  Knives | Santoku 三徳包丁
+Ad group:  Knives | Gyuto 牛刀
+</code></pre>
+<p>A few habits make names survive over time:</p>
+<ul>
+<li>Write the fixed parts in English or romaji and add the Japanese theme word at the end, so colleagues who do not read Japanese can still sort and filter, and Japanese readers can still check the theme at a glance.</li>
+<li>Never encode something in the name that can change silently, such as a daily budget amount. A name that says ¥5,000 when the budget is ¥8,000 is worse than no number at all.</li>
+<li>Use labels for things that cut across campaigns, such as a season or a promotion. Google's API allows up to 50 labels on one campaign, ad group or other entity.</li>
+<li>Keep the same intent words (Brand, Generic, Competitor, Test) on Google and LINEヤフー広告, so the two platforms can be compared line by line in a monthly report. Our guide to <a href="/paid-search-japan/ppc-agency-report/">reading an agency report</a> explains why brand and non-brand must be reported separately.</li>
+</ul>
+<p>For building many ad groups at once, Google describes Google Ads Editor as a free, downloadable application that works offline and offers bulk editing; changes are posted back to the account when you are ready.</p>
+
+<h2>How should the budget be divided between campaigns?</h2>
+<p>Budgets live at campaign level, so the structure is also your budget plan. Give each campaign its own budget, sized to its purpose: brand campaigns are limited by how many people search for your name, so they need a small budget; generic campaigns carry most of the spend; a test campaign gets a fixed, modest amount. How to size the total from your own margins and click costs is explained in <a href="/paid-search-japan/cpc-japan/search-ads-budget-japan/">how to set a starting budget for search ads in Japan</a>.</p>
+<p>Two Google mechanics affect how the split behaves. First, a daily budget is an average: Google says most campaigns can spend up to twice the average daily budget on a single day, but not more than 30.4 times the average daily budget in a month. Second, a shared budget is a single average daily budget used by several campaigns, which lets unspent money move to campaigns that are capped. Google says shared budgets are available only for Search, Shopping, Display and Video campaigns, not Performance Max, and calls it best practice to use them together with portfolio bid strategies for campaigns with similar goals. A shared budget is useful for, say, two generic campaigns with the same target; it is a poor fit for brand plus generic, because cheap brand clicks and costly generic clicks should not compete for the same money.</p>
+<div class="card"><h3>A worked example (illustrative figures, not benchmarks)</h3>
+<p>A foreign kitchenware brand plans ¥300,000 a month, before consumption tax, for Google search in Japan. It splits the money by purpose: ¥30,000 for brand, ¥220,000 for generic and ¥50,000 for testing. To turn each monthly figure into a daily budget it divides by 30.4, the figure Google uses for the monthly cap.</p>
+<ul>
+<li>Brand: ¥30,000 ÷ 30.4 ≈ ¥990 a day</li>
+<li>Generic: ¥220,000 ÷ 30.4 ≈ ¥7,240 a day</li>
+<li>Test: ¥50,000 ÷ 30.4 ≈ ¥1,640 a day</li>
+</ul>
+<p>With 10% consumption tax added, the monthly total the finance team should expect is about ¥330,000. If the brand campaign never spends its ¥990 because few people search for the name yet, that is information, not a problem: it tells the brand how small its existing demand in Japan is.</p></div>
+
+<h2>How do automated bidding and AI Max change account structure?</h2>
+<p>Automation pushes structure towards fewer, larger campaigns, because bidding systems learn from conversions and each extra split leaves each part with fewer of them. Google's structure guide says that a single target lets its AI find the most conversions for that target, that segmenting traffic makes Smart Bidding optimise for several targets separately, and that Smart Bidding already takes device into account. Google's keyword matching help puts it bluntly: "It's critical to use Smart Bidding with broad match."</p>
+<p>The data needs give a practical test for any proposed split. Google's Target CPA help recommends measuring performance over the last 30 days with at least 30 conversions. LINEヤフー広告's guide to its automatic bidding strategies recommends, at campaign level over the previous 30 days, 30 or more conversions for a target cost per conversion (コンバージョン単価の目標値) and 50 or more for a target return on ad spend (広告費用対効果の目標値), and suggests starting with maximise clicks (クリック数の最大化) when a campaign has fewer. If a new Japanese campaign cannot plausibly reach those numbers, merging it with a neighbour usually helps more than giving it a target of its own. Google also allows targets per ad group but says this is not recommended because it can restrict Smart Bidding.</p>
+<h3>Where AI Max fits</h3>
+<p>AI Max for Search, called 検索キャンペーン向け AI 最大化設定 in Google's Japanese help, is not a new campaign type but a set of features switched on inside a Search campaign. Google lists search term matching, text customization and final URL expansion as its features. The level of each control matters for structure:</p>
+<div class="tablewrap"><table>
+<caption>Where AI Max controls sit, according to Google Ads Help</caption>
+<thead><tr><th scope="col">Control</th><th scope="col">Level</th></tr></thead>
+<tbody>
+<tr><td>Search term matching (検索語句とのマッチング)</td><td>Ad group, on by default when AI Max is on</td></tr>
+<tr><td>Text customization and final URL expansion</td><td>Campaign</td></tr>
+<tr><td>Brand inclusions</td><td>Campaign and ad group</td></tr>
+<tr><td>Brand exclusions and URL exclusions</td><td>Campaign</td></tr>
+<tr><td>Locations of interest and URL inclusions</td><td>Ad group</td></tr>
+</tbody></table></div>
+<p>Three of Google's statements bear directly on how you build the account. AI Max "won't be effective if campaigns are limited by budget". Search term matching does not work with manual CPC bidding, and Google recommends conversion or conversion value bidding with AI Max. And with AI Max on, broad keywords are no longer treated like exact match keywords for prioritisation, so Google suggests adding exact match copies of keywords whose priority you want to keep. Because brand exclusions sit at campaign level, keeping brand and generic in separate campaigns is what makes it possible to stop AI Max matching brand searches in the generic campaign.</p>
+<h3>Search and Performance Max side by side</h3>
+<p>If you later add Performance Max, Google says Search campaigns containing an exact match keyword identical to the search are prioritised over Performance Max, while Performance Max search themes have the same priority as phrase and broad match keywords; when priority is equal, the ad with the higher Ad Rank serves. Exact match keywords for your most important searches are therefore part of the structure, not a leftover habit. What the automated campaign types change, and how to test them, is covered in <a href="/marketing-costs-japan/ai-max-performance-max-ai-mode-japan/">AI Max, Performance Max and ads in AI Mode</a>.</p>
+<h3>Conversion goals belong to the structure too</h3>
+<p>Google's help on campaign-specific goals says account-default goals should apply to most campaigns and that using them everywhere lets campaigns learn from one another; a campaign-specific goal overrides them where one campaign needs a different definition of success. In a Japan launch, agree the account-default goal first (an order, or a qualified enquiry), and use a campaign-specific goal only where a campaign truly has another job.</p>
+
+<h2>How is a LINEヤフー広告 account structured differently?</h2>
+<p>A LINEヤフー広告 検索広告 account is a separate purchase with its own structure. Yahoo! JAPAN has used Google's search technology since the agreement announced on 27 July 2010, but both companies said advertisers and bids are handled separately, so a Google account does not place ads on Yahoo! JAPAN. The product was renamed from Yahoo!広告 to LINEヤフー広告 on 1 April 2026; existing accounts continued.</p>
+<p>The hierarchy is the same, and LINEヤフー広告's own structure column recommends a familiar approach: divide campaigns broadly by product or theme or by the purpose of the ads, divide ad groups by user need with one appeal per ad group, keep ads that share a landing page in one ad group, and avoid splitting campaigns and ad groups so finely that machine learning struggles. For chain businesses with one landing page, it advises against a campaign or ad group per store.</p>
+<p>Three practical differences shape the build:</p>
+<ul>
+<li><strong>Match types have different names and rules.</strong> The types are 完全一致 (exact), フレーズ一致 (phrase) and インテントマッチ (the broad type). Our <a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 検索広告 guide</a> explains how each behaves.</li>
+<li><strong>Review takes time.</strong> LY Corporation's column says ad review usually takes about three business days. Build the account early enough that every ad group is approved before the launch date.</li>
+<li><strong>Bidding data is counted per campaign.</strong> LINEヤフー広告 measures its recommended conversion thresholds for automatic bidding per campaign over the previous 30 days, so every extra campaign makes those thresholds harder to reach.</li>
+</ul>
+<p>Mirror the campaign layout and names you used on Google where the logic is the same, but do not copy blindly: keyword lists, negatives and ad text all need checking against LINEヤフー広告's own rules. Our comparison of <a href="/marketing-costs-japan/google-ads-vs-line-yahoo-ads-japan/">Google Ads and LINEヤフー広告</a> explains how to test both without paying twice for one customer.</p>
+
+<h2>What does a complete starter structure look like?</h2>
+<p>The example below shows a first Google account for the same illustrative kitchenware brand selling knives and frying pans through its own Japanese online shop. The brand name, keywords and ad groups are invented for teaching; your own list should come from keyword research and from the pages your site actually has.</p>
+<div class="tablewrap"><table>
+<caption>Illustrative starter structure for a foreign kitchenware brand (example only)</caption>
+<thead><tr><th scope="col">Campaign</th><th scope="col">Ad group</th><th scope="col">Example keywords</th><th scope="col">Landing page</th></tr></thead>
+<tbody>
+<tr><td>JP | GADS | Brand</td><td>Brand names</td><td>The brand in Latin letters and in katakana, plus common misspellings</td><td>Home page</td></tr>
+<tr><td rowspan="3">JP | GADS | Generic | Knives</td><td>Santoku 三徳包丁</td><td>三徳包丁, 三徳 包丁 おすすめ</td><td>Santoku category page</td></tr>
+<tr><td>Gyuto 牛刀</td><td>牛刀, 牛刀 包丁</td><td>Chef's knife category page</td></tr>
+<tr><td>Petty ペティナイフ</td><td>ペティナイフ, ペティ ナイフ</td><td>Small knife category page</td></tr>
+<tr><td>JP | GADS | Generic | Pans</td><td>Iron pans 鉄フライパン</td><td>鉄フライパン, 鉄 フライパン</td><td>Iron pan category page</td></tr>
+<tr><td>JP | GADS | Test</td><td>Broad ideas</td><td>Broad match ideas such as 包丁 プレゼント (knife as a gift)</td><td>Gift guide page</td></tr>
+</tbody></table></div>
+<p>Knives and pans get separate generic campaigns here only because, in this example, the brand earns very different margins on them and wants different targets. If the margins were similar, one generic campaign with four ad groups would be the simpler and better choice. The shared negative list (for example, searches for repair services or second-hand goods, if the brand sells neither) would apply to all three non-brand campaigns.</p>
+
+<h2>How is account structure handled in Japan compared with other markets?</h2>
+<p>The building blocks are the same everywhere, because Google Ads is one product worldwide. Four things make Japan different in practice.</p>
+<ul>
+<li><strong>Two separate search auctions.</strong> Because Yahoo! JAPAN search ads are sold through LINEヤフー広告, a full Japanese search presence means two accounts, built and measured separately. Where advertisers outside Japan add Microsoft Advertising as a second search platform, Microsoft's documentation says they can import their Google Ads campaigns and run the same ads on Bing. A LINEヤフー広告 account, by contrast, has to be built in its own interface and reviewed under its own rules.</li>
+<li><strong>Several scripts for one keyword.</strong> Elsewhere, spelling variation is mostly plurals and typos. In Japan, one idea can appear in four writing systems, which is why ad groups should be built around ideas, not spellings.</li>
+<li><strong>Fewer characters per ad.</strong> Double-width counting halves the number of characters available, so the theme of each ad group has to be narrow enough to explain in about 15 characters per headline.</li>
+<li><strong>Account ownership.</strong> When an agency opens the account in its own name, the history built inside the structure stays with the agency if you change supplier. Our page on <a href="/agency-governance-japan/">agency governance in Japan</a> explains how to keep ownership.</li>
+</ul>
+
+<h2>How has thinking about account structure changed?</h2>
+<p>Google's announcement of 27 June 2018 says it launched AdWords "nearly 18 years ago", that is, around 2000, and that AdWords was becoming Google Ads. For much of that period, control came from structure: advertisers who wanted a specific ad for a specific search built many small ad groups, sometimes one keyword each, and set bids by hand. As automated bidding and broader matching took over more of those decisions, Google's own advice moved the other way. Its current structure guide asks advertisers to move single-keyword ad groups into themed ad groups, bring match types together, remove device segmentation and segment campaigns by business objective instead.</p>
+<p>In Japan the same shift happened on two platforms. Yahoo! JAPAN adopted Google's search technology after the 2010 agreement while keeping its advertising business separate; LINE Yahoo Corporation began on 1 October 2023; and the search ad product took the LINEヤフー広告 name on 1 April 2026. LY's own structure column, published in 2021, already warned against splitting too finely for machine learning. The practical lesson for a 2026 launch is the same on both platforms: structure for the decisions you will really make, and let the data accumulate in as few places as those decisions allow.</p>
+
+<h2>Which structure mistakes are most common?</h2>
+<ul class="check">
+<li>Account opened in the wrong time zone or currency, which can only be fixed with a new account.</li>
+<li>Brand and generic keywords in one campaign, so the cheap brand clicks hide the true cost of new customers.</li>
+<li>One ad group per keyword or per spelling, leaving every ad group with too little data.</li>
+<li>The same keyword in several match types in different ad groups, splitting data and competing with itself.</li>
+<li>Negatives written in one script only, letting the other spellings through.</li>
+<li>Campaigns split by device or by many prefectures with no business reason.</li>
+<li>Japanese and English ads mixed in one ad group, now that Search campaigns match on ad language.</li>
+<li>Names that cannot be understood without opening the account, or that differ between Google and LINEヤフー広告.</li>
+<li>A test campaign that shares a budget with the proven campaigns and quietly takes their money.</li>
+</ul>
+<p>If the account already exists and you want to check it rather than design it, use our <a href="/paid-search-japan/google-ads-audit-checklist/">paid search audit checklist</a>; to find where an existing structure is leaking money, see <a href="/paid-search-japan/wasted-ad-spend/">wasted spend in Japanese search accounts</a>. Advertisers selling online or to businesses will find the next steps in <a href="/paid-search-japan/ecommerce-search-ads-japan/">search ads for e-commerce brands</a> and <a href="/paid-search-japan/b2b-search-ads-japan/">search ads for B2B companies</a>.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>How many campaigns should a new Japanese search account have?</summary><p>Usually three or four: a brand campaign, one or two generic category campaigns and, if wanted, a small test campaign. Google's rule of thumb is that keywords sharing a budget or target belong in one campaign, so add another campaign only when a budget, target, location or business objective really differs.</p></details><details><summary>Should I split campaigns by device or match type?</summary><p>Not at launch. Google's account set-up guidance says splitting campaigns or ad groups by match type, geography or device is not required for automated bidding to work, and its structure guide recommends bringing match types together and removing device segmentation, because each split divides the conversion data.</p></details><details><summary>Can I change the time zone or currency of a Google Ads account later?</summary><p>No. Google says the time zone and currency are permanently set when the account is created. To change either, you must open a new account, and the old history does not come with it. Ad schedules and time-based reports follow the account time zone, so choose Japan time and yen at sign-up.</p></details><details><summary>Do I still need to set Japanese as the campaign language in Google Ads?</summary><p>Not for Search campaigns. Google's help says that from September 2026 the campaign-level language setting is removed for Search campaigns and ads match on the language of the ads, with ads in the searcher's language prioritised. Write Japanese ads for Japanese searches. Performance Max still uses language settings for its non-Search channels.</p></details><details><summary>Should hiragana, katakana and kanji spellings go in separate ad groups?</summary><p>Usually not. Spellings of the same idea belong in one ad group because one landing page and one set of ads answer them all. Google's Japanese help treats spelling variation such as 振り込み and 振込 as close variants. Negatives are different: they do not match close variants, so add negatives in every spelling.</p></details><details><summary>What are the main Google Ads limits for campaigns and ad groups?</summary><p>Google publishes 10,000 campaigns per account, 20,000 ad groups per campaign, 20,000 targeting items such as keywords per ad group, 3 enabled responsive search ads per ad group and 10,000 negative keywords per campaign. A first Japanese account uses a tiny fraction of these; conversion data is the real constraint.</p></details><details><summary>How does AI Max affect account structure?</summary><p>AI Max is a set of features inside Search campaigns, not a new campaign type. Search term matching is switched at ad group level; text customization, final URL expansion and brand exclusions are set per campaign. Google says it won't be effective if campaigns are limited by budget, and search term matching does not work with manual CPC.</p></details><details><summary>Is a LINEヤフー広告 account structured the same way as Google Ads?</summary><p>The levels are the same: account, campaign, ad group, keywords and ads. It is a separate account with its own match types, review and bidding. LINEヤフー広告 recommends 30 conversions in 30 days per campaign for a target cost per conversion and 50 for a target return on ad spend, which favours few campaigns.</p></details><details><summary>How should I divide my budget between brand and generic campaigns?</summary><p>Give each its own budget. Brand campaigns are limited by how many people search your name, so they need little; generic campaigns carry most of the spend; a test campaign gets a fixed, modest amount. For a Google daily budget, divide the monthly amount by 30.4, the figure Google uses for its monthly cap.</p></details><details><summary>Should I use a shared budget for all my campaigns?</summary><p>Not for brand and generic together, because cheap brand clicks and costly generic clicks should not compete for the same money. Google says shared budgets work only for Search, Shopping, Display and Video campaigns, not Performance Max, and recommends them with portfolio bid strategies for campaigns with similar goals.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>The ABCs of account structure (budget or target decides the campaign; landing page or creative theme decides the ad group), Google Ads Help. <a href="https://support.google.com/google-ads/answer/14752782?hl=en" rel="noopener">https://support.google.com/google-ads/answer/14752782?hl=en</a> (checked 31 December 2026)</li><li>Organize your account with ad groups (account, campaign and ad group levels), Google Ads Help. <a href="https://support.google.com/google-ads/answer/6372655?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6372655?hl=en</a> (checked 31 December 2026)</li><li>Account setup best practices (one objective per campaign; no need to split by match type, geography or device), Google Ads Help. <a href="https://support.google.com/google-ads/answer/6167145?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6167145?hl=en</a> (checked 31 December 2026)</li><li>About account limits (10,000 negative keywords per campaign), Google Ads Help. <a href="https://support.google.com/google-ads/answer/6372658?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6372658?hl=en</a> (checked 31 December 2026)</li><li>Google Ads API system limits (campaign and ad group names up to 256 characters; 50 labels per entity; last updated 30 December 2026), Google for Developers. <a href="https://developers.google.com/google-ads/api/docs/best-practices/system-limits" rel="noopener">https://developers.google.com/google-ads/api/docs/best-practices/system-limits</a> (checked 31 December 2026)</li><li>About your language, number format, time zone, and currency settings (time zone and currency are permanent), Google Ads Help. <a href="https://support.google.com/google-ads/answer/9842104?hl=en" rel="noopener">https://support.google.com/google-ads/answer/9842104?hl=en</a> (checked 31 December 2026)</li><li>Set up an ad schedule (account time zone; up to 6 ad schedules per day per campaign), Google Ads Help. <a href="https://support.google.com/google-ads/answer/6372656?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6372656?hl=en</a> (checked 31 December 2026)</li><li>About advanced location options (Presence or interest; Presence), Google Ads Help. <a href="https://support.google.com/google-ads/answer/1722038?hl=en" rel="noopener">https://support.google.com/google-ads/answer/1722038?hl=en</a> (checked 31 December 2026)</li><li>About language targeting (campaign-level language setting removed for Search campaigns from September 2026), Google Ads Help. <a href="https://support.google.com/google-ads/answer/1722078?hl=en" rel="noopener">https://support.google.com/google-ads/answer/1722078?hl=en</a> (checked 31 December 2026)</li><li>About the Google Search Network (search partners are included by default), Google Ads Help. <a href="https://support.google.com/google-ads/answer/1722047?hl=en" rel="noopener">https://support.google.com/google-ads/answer/1722047?hl=en</a> (checked 31 December 2026)</li><li>About responsive search ads (asset counts and character limits), Google Ads Help. <a href="https://support.google.com/google-ads/answer/7684791?hl=en" rel="noopener">https://support.google.com/google-ads/answer/7684791?hl=en</a> (checked 31 December 2026)</li><li>About keyword matching options, Google Ads Help. <a href="https://support.google.com/google-ads/answer/7478529?hl=en" rel="noopener">https://support.google.com/google-ads/answer/7478529?hl=en</a> (checked 31 December 2026)</li><li>類似パターンについて (Japanese examples: 振り込み / 振込), Google 広告 ヘルプ. <a href="https://support.google.com/google-ads/answer/9342105?hl=ja" rel="noopener">https://support.google.com/google-ads/answer/9342105?hl=ja</a> (checked 31 December 2026)</li><li>About negative keywords (they do not match close variants), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2453972?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2453972?hl=en</a> (checked 31 December 2026)</li><li>About average daily budgets (up to 2x a day, 30.4x a month), Google Ads Help. <a href="https://support.google.com/google-ads/answer/6385083?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6385083?hl=en</a> (checked 31 December 2026)</li><li>About shared budgets (Search, Shopping, Display and Video campaigns only), Google Ads Help. <a href="https://support.google.com/google-ads/answer/10487241?hl=en" rel="noopener">https://support.google.com/google-ads/answer/10487241?hl=en</a> (checked 31 December 2026)</li><li>Link shared budgets to portfolio bid strategies, Google Ads Help. <a href="https://support.google.com/google-ads/answer/11239164" rel="noopener">https://support.google.com/google-ads/answer/11239164</a> (checked 31 December 2026)</li><li>About Target CPA bidding, Google Ads Help. <a href="https://support.google.com/google-ads/answer/6268632?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6268632?hl=en</a> (checked 31 December 2026)</li><li>About Smart Bidding learning status and evaluating performance, Google Ads Help. <a href="https://support.google.com/google-ads/answer/13020501?hl=en" rel="noopener">https://support.google.com/google-ads/answer/13020501?hl=en</a> (checked 31 December 2026)</li><li>About campaign-specific conversion goals (account-default goals should fit most campaigns), Google Ads Help. <a href="https://support.google.com/google-ads/answer/9143218?hl=en" rel="noopener">https://support.google.com/google-ads/answer/9143218?hl=en</a> (checked 31 December 2026)</li><li>How AI Max for Search campaigns works (features and the level of each control), Google Ads Help. <a href="https://support.google.com/google-ads/answer/15910187?hl=en" rel="noopener">https://support.google.com/google-ads/answer/15910187?hl=en</a> (checked 31 December 2026)</li><li>検索キャンペーン向け AI 最大化設定の仕組み (Japanese names of the AI Max features), Google 広告 ヘルプ. <a href="https://support.google.com/google-ads/answer/15910187?hl=ja" rel="noopener">https://support.google.com/google-ads/answer/15910187?hl=ja</a> (checked 31 December 2026)</li><li>Frequently asked questions about AI Max for Search campaigns (search term matching does not work with manual CPC), Google Ads Help. <a href="https://support.google.com/google-ads/answer/15913066?hl=en" rel="noopener">https://support.google.com/google-ads/answer/15913066?hl=en</a> (checked 31 December 2026)</li><li>About Performance Max campaigns (exact match Search keywords are prioritised over Performance Max), Google Ads Help. <a href="https://support.google.com/google-ads/answer/10724817?hl=en" rel="noopener">https://support.google.com/google-ads/answer/10724817?hl=en</a> (checked 31 December 2026)</li><li>Trademarks policy (trademarks as keywords are not restricted; use in ad text can be), Google Advertising Policies Help. <a href="https://support.google.com/adspolicy/answer/6118?hl=en" rel="noopener">https://support.google.com/adspolicy/answer/6118?hl=en</a> (checked 31 December 2026)</li><li>About Google Ads Editor (free, downloadable, offline bulk editing), Google Ads Editor Help. <a href="https://support.google.com/google-ads/editor/answer/2484521?hl=en" rel="noopener">https://support.google.com/google-ads/editor/answer/2484521?hl=en</a> (checked 31 December 2026)</li><li>日本の消費税について (Japanese consumption tax on Google Ads, statements issued by Google合同会社), Google 広告 ヘルプ. <a href="https://support.google.com/google-ads/answer/2375370?hl=ja" rel="noopener">https://support.google.com/google-ads/answer/2375370?hl=ja</a> (checked 31 December 2026)</li><li>リスティング広告のアカウント構成はどう考える？ 基礎と作成手順を紹介 (published 24 August 2021), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/marketing/points-of-acct-structure-search-ads/" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/marketing/points-of-acct-structure-search-ads/</a> (checked 31 December 2026)</li><li>Name length limit raised to 128 full-width and half-width characters, incl. search ad account names (implemented 16 November 2023), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/yahoo-ads/20231031" rel="noopener">https://www.lycbiz.com/jp/news/yahoo-ads/20231031</a> (checked 31 December 2026)</li><li>自動入札の種類 (six automatic bidding strategies), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/searchads/technique/autobidtype" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/searchads/technique/autobidtype</a> (checked 31 December 2026)</li><li>キーワードのマッチタイプとは (完全一致, フレーズ一致, インテントマッチ; updated 13 August 2024), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/marketing/what-is-keyword-match-type/" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/marketing/what-is-keyword-match-type/</a> (checked 31 December 2026)</li><li>検索広告の審査とは (usually about 3 business days; No.1 claims need evidence; 4 September 2023), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/marketing/search-ads-exam/" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/marketing/search-ads-exam/</a> (checked 31 December 2026)</li><li>LINEヤフー広告 統合のお知らせ (Yahoo!広告 検索広告 renamed LINEヤフー広告 検索広告, released 1 April 2026), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/20260218/" rel="noopener">https://www.lycbiz.com/jp/news/20260218/</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN への検索技術と検索連動型広告配信システムの提供について (27 July 2010), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/" rel="noopener">https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/</a> (checked 31 December 2026)</li><li>LINEヤフー株式会社 始動 (1 October 2023), LY Corporation. <a href="https://www.lycorp.co.jp/ja/news/release/000846/" rel="noopener">https://www.lycorp.co.jp/ja/news/release/000846/</a> (checked 31 December 2026)</li><li>Introducing simpler brands and solutions for advertisers and publishers (AdWords becomes Google Ads, 27 June 2018), Google Blog (The Keyword). <a href="https://blog.google/technology/ads/new-advertising-brands/" rel="noopener">https://blog.google/technology/ads/new-advertising-brands/</a> (checked 31 December 2026)</li><li>Google Ads Import (last updated 26 June 2025), Microsoft Learn, Microsoft Advertising API documentation. <a href="https://learn.microsoft.com/en-us/advertising/guides/google-ads-import?view=bingads-13" rel="noopener">https://learn.microsoft.com/en-us/advertising/guides/google-ads-import?view=bingads-13</a> (checked 31 December 2026)</li></ol>
+<p class="note">All sources are official pages of Google, LY Corporation (LINEヤフー for Business) and Microsoft, opened and checked on 31 December 2026. Most Google help pages show no publication date; limits and features change, so check the current page. The account structures, names and budgets in the examples are illustrative, not recommendations for a specific business. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/paid-search-japan/google-ads-audit-checklist/"><b>Paid search audit checklist for Japan accounts</b><span>A section-by-section check of a Google Ads or LINEヤフー広告 account.</span></a><a href="/marketing-costs-japan/ai-max-performance-max-ai-mode-japan/"><b>AI Max, Performance Max and ads in AI Mode</b><span>What the automated campaign types change, and the controls to ask about.</span></a><a href="/paid-search-japan/cpc-japan/search-ads-budget-japan/"><b>How to set a starting budget for search ads in Japan</b><span>A method for the first test budget, from your own margins and click costs.</span></a><a href="/paid-search-japan/japanese-keyword-research-ppc/"><b>Japanese keyword research for search ads</b><span>Kana, kanji and romaji spellings, close variants and negatives.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/paid-search-japan/b2b-search-ads-japan/">B2B search ads</a></li><li><a href="/paid-search-japan/ecommerce-search-ads-japan/">E-commerce search ads</a></li><li><a href="/paid-search-japan/cpc-japan/search-ads-budget-japan/">Starting budget</a></li><li><a href="/paid-search-japan/listing-ads-not-working/">Ads not working?</a></li><li><a href="/paid-search-japan/">Paid search in Japan: the complete guide</a></li><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research for search ads</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/paid-search-japan/brand-keyword-bidding/">Brand keyword bidding</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Paid search audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>
