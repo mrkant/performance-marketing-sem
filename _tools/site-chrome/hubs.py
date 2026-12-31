@@ -7,6 +7,12 @@ HUBS = {
    ("Keywords", "/paid-search-japan/japanese-keyword-research-ppc/"), ("Shopping ads", "/paid-search-japan/google-shopping-ads-japan/"),
    ("Brand keywords", "/paid-search-japan/brand-keyword-bidding/"), ("Audit", "/paid-search-japan/google-ads-audit-checklist/"),
    ("Wasted spend", "/paid-search-japan/wasted-ad-spend/"), ("Agency report", "/paid-search-japan/ppc-agency-report/")]},
+ "/seo-japan/": {"name": "SEO in Japan", "group": "search", "links": [
+   ("Start here", "/seo-japan/"), ("Keywords", "/seo-japan/japanese-keyword-research-seo/"),
+   ("Technical", "/seo-japan/technical-seo-japan/"), ("hreflang", "/seo-japan/hreflang-japan/"),
+   ("E-commerce", "/seo-japan/ecommerce-seo-japan/"), ("Audit", "/seo-japan/seo-audit-checklist/"),
+   ("Complete guide", "/marketing-intelligence/pages/seo-in-japan.html"), ("Costs", "/marketing-costs-japan/seo-cost-japan/"),
+   ("Free audit tool", "/free-tools/seo-ai-audit/")]},
  "/influencer-marketing-japan/": {"name": "Influencer marketing in Japan", "group": "media", "links": [
    ("Start here", "/influencer-marketing-japan/"), ("Basics", "/influencer-marketing-japan/what-is-influencer-marketing/"),
    ("Media kits", "/influencer-marketing-japan/how-to-read-a-media-kit/"), ("Red flags", "/influencer-marketing-japan/media-kit-red-flags/"),

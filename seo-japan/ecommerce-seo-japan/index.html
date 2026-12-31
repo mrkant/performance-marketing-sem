@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-commerce SEO in Japan for your own store | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="How to make an own online store selling in Japan findable on Google: site structure, URLs, filters, product structured data, stock changes, 総額表示 and 特商法.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/seo-japan/ecommerce-seo-japan/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="E-commerce SEO in Japan for your own store | shashikant.jp">
+<meta property="og:description" content="How to make an own online store selling in Japan findable on Google: site structure, URLs, filters, product structured data, stock changes, 総額表示 and 特商法.">
+<meta property="og:url" content="https://shashikant.jp/seo-japan/ecommerce-seo-japan/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEO in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta name="twitter:title" content="E-commerce SEO in Japan for your own store | shashikant.jp">
+<meta name="twitter:description" content="How to make an own online store selling in Japan findable on Google: site structure, URLs, filters, product structured data, stock changes, 総額表示 and 特商法.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/#webpage",
+   "url": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/",
+   "name": "E-commerce SEO in Japan for your own store | shashikant.jp",
+   "description": "How to make an own online store selling in Japan findable on Google: site structure, URLs, filters, product structured data, stock changes, 総額表示 and 特商法.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/#article",
+   "headline": "E-commerce SEO in Japan: category pages, product pages, filters and stock for your own online store",
+   "description": "How to make an own online store selling in Japan findable on Google: site structure, URLs, filters, product structured data, stock changes, 総額表示 and 特商法.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/seo-japan/og-seo-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/seo-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Search engine optimisation"
+    },
+    {
+     "@type": "Thing",
+     "name": "Electronic commerce"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "ecommerce SEO Japan, ECサイト SEO, 商品ページ 構造化データ, faceted navigation SEO, 総額表示 ECサイト",
+   "citation": [
+    "https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure",
+    "https://developers.google.com/search/docs/specialty/ecommerce/designing-a-url-structure-for-ecommerce-sites",
+    "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading?hl=en",
+    "https://developers.google.com/crawling/docs/faceted-navigation",
+    "https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google",
+    "https://developers.google.com/search/docs/specialty/ecommerce/where-ecommerce-data-can-appear-on-google?hl=en",
+    "https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-reviews",
+    "https://developers.google.com/search/docs/appearance/structured-data/product",
+    "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing",
+    "https://developers.google.com/search/docs/appearance/structured-data/product-snippet",
+    "https://developers.google.com/search/docs/appearance/structured-data/product-variants",
+    "https://developers.google.com/search/docs/appearance/structured-data/review-snippet",
+    "https://developers.google.com/search/docs/crawling-indexing/pause-online-business",
+    "https://developers.google.com/crawling/docs/troubleshooting/http-status-codes",
+    "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+    "https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors",
+    "https://developers.google.com/search/docs/crawling-indexing/canonicalization",
+    "https://developers.google.com/search/docs/essentials/spam-policies",
+    "https://developers.google.com/search/docs/appearance/google-images",
+    "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+    "https://support.google.com/merchants/answer/13889434?hl=en-AU",
+    "https://support.google.com/merchants/answer/160637",
+    "https://support.google.com/merchants/answer/6324461?hl=en",
+    "https://developers.google.com/shopping-content/guides/sunset",
+    "https://developers.google.com/search/blog/2010/11/rich-snippets-for-shopping-sites",
+    "https://developers.google.com/search/blog/2022/09/merchant-listings",
+    "https://developers.google.com/search/blog/2024/02/product-variants",
+    "https://blog.google/intl/ja-jp/products/explore-get-answers/2011_05_google/",
+    "https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/",
+    "https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf",
+    "https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm",
+    "https://www.no-trouble.caa.go.jp/what/mailorder/advertising.html",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/double_price/"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "SEO in Japan",
+     "item": "https://shashikant.jp/seo-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "E-commerce SEO",
+     "item": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can Google find products that are only reachable through my site search?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Often not. Google says Googlebot generally does not submit searches, so products reachable only through a site search box may be missed. Link every product you want indexed from a category page, and where that is not possible, list it in a sitemap or a Merchant Center feed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should page 2 of a category point its canonical tag to page 1?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google advises against using the first page as the canonical page for a paginated sequence. Give each page its own URL, such as ?page=2, link the pages in sequence with normal links, and let each page have its own canonical URL. Google no longer uses rel=next and rel=prev."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How should filtered pages be handled?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Decide whether they should appear in search. If not, Google suggests blocking the filter parameters in robots.txt or using URL fragments. If some should rank, use & as the separator, keep filters in a fixed order and return a 404 at the same URL for combinations with no results."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which structured data should a product page on my own store use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Merchant listing structured data: a Product with an Offer that has a price greater than zero and a currency such as JPY, plus name and image. Google recommends adding GTIN, availability, shipping and return information, and putting the markup in the initial HTML rather than generating it with JavaScript."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should I do with a product that is sold out?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If it will come back, keep the page live and mark it out of stock on the page and in structured data. Google advises against using the Removals tool for out-of-stock products, because shoppers would not know why the product disappeared."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I redirect discontinued products to my home page?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google treats redirects of nonexistent URLs to an unrelated page, such as the home page, as soft 404s. Redirect with a 301 only when an equivalent replacement exists; if there is none, return a 404 or 410, which Google treats the same way."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is copying the manufacturer's description a penalty risk?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google says some duplicate content is normal and not a spam policy violation, but it shows only one page from a group of duplicates. Its spam policies target pages that copy content without adding value. Keep the specifications and add your own guidance on use, sizing and comparisons."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do prices on a Japanese online store have to include consumption tax?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Under 消費税法 Article 63, as explained by the National Tax Agency, a business showing prices to consumers in advance must show the tax-inclusive price, for example 11,000円（税込） at the 10% standard rate. Use the same tax-inclusive price on the page, in structured data and in the feed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are free listings in Google Shopping usable for a store selling in Japan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google's pages point that way. Merchant Center marks Japan as a country where the Shopping tab is available to users, and its free listings page lists Japan among countries where delivery settings are mandatory. Free listings are usually on by default, but Google does not guarantee products will be shown."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a store ask customers for reviews in exchange for a reward?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Be careful. The Consumer Affairs Agency says stealth marketing has breached 景品表示法 since 1 October 2023, and advertising includes posts a business asks a third party to make. The business is the regulated party, so rewarded reviews that hide their advertising nature create legal risk."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/#howto",
+   "name": "Set up e-commerce SEO for an online store selling in Japan",
+   "description": "Build a crawlable category structure, clean URLs, product data and Japanese legal pages for an own online store.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Map buyer words to a category tree",
+     "text": "List the Japanese terms buyers use and turn them into categories and subcategories.",
+     "url": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Fix URLs and links",
+     "text": "Give every category, product and variant a stable URL, link every product from a category page and submit a sitemap.",
+     "url": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Decide on filters",
+     "text": "Choose the few filtered pages worth indexing and block or clean up the rest.",
+     "url": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Write product names and descriptions",
+     "text": "Use generic name, brand, model number and deciding specifications, and add original text around supplied specifications.",
+     "url": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Add structured data and a feed",
+     "text": "Mark up buyable pages as merchant listings in the initial HTML and connect a Merchant Center feed with tax-inclusive prices.",
+     "url": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Complete the Japanese legal pages",
+     "text": "Publish the 特定商取引法に基づく表記 page, show tax-inclusive prices and check sale price comparisons.",
+     "url": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/#step-6"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 7,
+     "name": "Set stock rules",
+     "text": "Agree how sold-out, discontinued and removed products are handled so the right status code is used every time.",
+     "url": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/#step-7"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 8,
+     "name": "Monitor in Search Console",
+     "text": "Check page indexing and the Merchant listings report, then review the site periodically.",
+     "url": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/#step-8"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item" data-current=""><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/seo-japan/">SEO in Japan</a><a class="sk-hubbar__link" href="/seo-japan/">Start here</a><a class="sk-hubbar__link" href="/seo-japan/japanese-keyword-research-seo/">Keywords</a><a class="sk-hubbar__link" href="/seo-japan/technical-seo-japan/">Technical</a><a class="sk-hubbar__link" href="/seo-japan/hreflang-japan/">hreflang</a><a class="sk-hubbar__link" href="/seo-japan/ecommerce-seo-japan/" aria-current="page">E-commerce</a><a class="sk-hubbar__link" href="/seo-japan/seo-audit-checklist/">Audit</a><a class="sk-hubbar__link" href="/marketing-intelligence/pages/seo-in-japan.html">Complete guide</a><a class="sk-hubbar__link" href="/marketing-costs-japan/seo-cost-japan/">Costs</a><a class="sk-hubbar__link" href="/free-tools/seo-ai-audit/">Free audit tool</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/seo-japan/">SEO in Japan</a></li><li aria-current="page">E-commerce SEO</li></ol></nav>
+<article>
+<h1>E-commerce SEO in Japan: category pages, product pages, filters and stock for your own online store</h1>
+<p class="standfirst">A guide for brands that sell from their own website in Japan, on Shopify or any other cart. It follows Google's own e-commerce documentation step by step and adds the Japanese rules that shape every product page.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 23 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">E-commerce SEO for an own store in Japan means making every category and product page easy for Google to reach, understand and show. Link all products through a clear category tree, give each page and variant a stable URL, keep filters from creating endless crawlable URLs, add Product structured data, share a Merchant Center feed, handle stock changes with the right status codes, and show tax-inclusive prices.</p>
+<ul><li>Google says crawlers generally do not use a site's search box, so link to <strong>every product you want indexed</strong> from category pages, or list it in a sitemap or Merchant Center feed.</li><li>Google ignores <strong>URL fragments (#)</strong> for indexing, so page numbers and variants need real URLs such as <strong>?page=2</strong> or <strong>?color=green</strong>.</li><li>For a sold-out product, Google advises keeping the page and marking it <strong>out of stock</strong>; for a removed product with no replacement, return <strong>404 or 410</strong>.</li><li>Japanese law requires <strong>tax-inclusive prices</strong> (総額表示, 消費税法 Article 63) and a seller information page under <strong>特定商取引法</strong>.</li></ul>
+</section>
+
+<h2>What is e-commerce SEO for an own online store in Japan?</h2>
+<p>E-commerce SEO is the work of making an online store's category and product pages appear in organic search results when people look for what the store sells. For an own store (自社ECサイト, a direct-to-consumer site on Shopify or another cart system), Google is the main engine to plan for, because Yahoo! JAPAN's web search has used Google's search technology since the agreement the two companies announced on 27 July 2010. The same pages, the same structured data and the same technical choices therefore serve both search boxes.</p>
+<p>An own store faces a different task from a shop inside Amazon.co.jp or Rakuten Ichiba. On a marketplace the platform owns the page template and its own internal search decides the order of products. On your own site you control the whole page and the whole site structure, and Google decides whether your pages appear next to marketplaces, price comparison sites and other brands. That is why this page focuses on structure, URLs, product data and stock handling. Marketplace ranking is a separate subject, covered in our guide to <a href="/japan-ecommerce/amazon-seo-japan/">marketplace search ranking on Amazon and Rakuten</a>.</p>
+<p>Google publishes a dedicated set of e-commerce guides in Search Central. They cover where shopping data can appear, how to share product data, site structure, URL design, pagination, reviews and launching a new store, alongside crawling guidance on faceted navigation. This page works through those guides in the order a store owner meets them, and adds what changes in Japan: the Japanese writing system, tax-inclusive price display (総額表示), the seller information page required by the Act on Specified Commercial Transactions (特定商取引法), and the rule against undisclosed advertising in reviews.</p>
+
+<h2>How did e-commerce search develop, in Japan and abroad?</h2>
+<p>Shopping data in Google results grew in steps, and most steps reached Japan through the same global documentation. A short timeline helps explain why today's advice looks the way it does.</p>
+<ul>
+<li><strong>2010:</strong> Google's Search Central Blog published "Rich snippets for shopping sites" in November 2010, one of the early posts on marking up product pages. In July of the same year Yahoo! JAPAN announced it would adopt Google's search technology, which is why Japanese organic search is largely a Google question today.</li>
+<li><strong>Pagination markup:</strong> stores used rel="next" and rel="prev" links for years. Google's current pagination guide says Google no longer uses these tags, although other search engines may.</li>
+<li><strong>2022:</strong> a Search Central Blog post in September 2022 announced a new Merchant Listings report in Search Console and wider eligibility for pages with Product structured data.</li>
+<li><strong>2024:</strong> Google added structured data support for product variants, announced on the Search Central Blog in February 2024.</li>
+<li><strong>2025 to 2026:</strong> Google launched AI Mode in Japanese on 9 September 2025, and Merchant Center's free listings page now lists Gemini among the places products can appear. For developers, the Content API for Shopping reached its sunset on 18 August 2026, and Google tells developers to move integrations to the Merchant API.</li>
+</ul>
+<p>Outside Japan the Google side of the story is the same, because the documentation is global. What differs is the mix of search engines, which varies by country and should be checked in local data. In Japan, with Yahoo! JAPAN built on Google's technology, a store that gets Google right has covered most of its organic search work. How AI answers pick sources is a separate subject from the product data work on this page.</p>
+
+<h2>How should an online store's site structure look?</h2>
+<p>An online store should form a clear tree: menus link to category pages, category pages link to subcategories, and subcategories link to every product. Google's site structure guide describes exactly this hierarchy and explains why it matters. Google uses the links between pages to understand which content is most important, and it can infer a page's relative importance from how many links it takes to reach it and how many links point to it.</p>
+<p>Three practical rules follow from Google's guide.</p>
+<ul class="check">
+<li><strong>Link every product you want indexed.</strong> Google says Googlebot generally does not submit searches, so products reachable only through your site search box may never be found. Where linking every product is not possible, list them in a sitemap or a Merchant Center feed.</li>
+<li><strong>Use real links.</strong> Navigation should use <code>&lt;a href&gt;</code> elements. Google's guide says not to use JavaScript events on other HTML elements for navigation.</li>
+<li><strong>Use internal links to show priority.</strong> Google says it relies on the links between pages more than on URL structure, and that more internal links to a page generally signal that it is more important within the site. Linking a best-selling product from the home page, articles or newsletters is the example Google gives.</li>
+</ul>
+<p>A sitemap is the safety net. Google's sitemap guide sets a limit of 50,000 URLs or 50MB uncompressed per sitemap file, requires UTF-8 encoding and fully qualified absolute URLs, and says Google uses the <code>lastmod</code> value only if it is consistently and verifiably accurate. Google also says it ignores the <code>priority</code> and <code>changefreq</code> values, so there is no point tuning them. For crawling and indexing in general, see our <a href="/seo-japan/technical-seo-japan/">technical SEO guide for Japanese websites</a>.</p>
+
+<h2>What does a good category structure look like? A kitchenware example</h2>
+<p>The clearest way to plan a category tree is to start from the words Japanese buyers use and the way they narrow a choice. The example below is illustrative: an imaginary kitchenware brand selling in Japan, with a Japanese site and an English site.</p>
+<div class="tablewrap"><table>
+<caption>Illustrative category tree for a kitchenware store (example only)</caption>
+<thead><tr><th scope="col">Level</th><th scope="col">Japanese site label</th><th scope="col">English site label</th><th scope="col">Example URL path</th></tr></thead>
+<tbody>
+<tr><td>Category</td><td>鍋・フライパン</td><td>Pots and pans</td><td>/ja/pots-pans/</td></tr>
+<tr><td>Subcategory</td><td>フライパン</td><td>Frying pans</td><td>/ja/pots-pans/frying-pans/</td></tr>
+<tr><td>Subcategory</td><td>片手鍋・両手鍋</td><td>Saucepans and casseroles</td><td>/ja/pots-pans/saucepans/</td></tr>
+<tr><td>Subcategory</td><td>土鍋</td><td>Clay pots (donabe)</td><td>/ja/pots-pans/donabe/</td></tr>
+<tr><td>Category</td><td>包丁・まな板</td><td>Knives and boards</td><td>/ja/knives-boards/</td></tr>
+<tr><td>Subcategory</td><td>三徳包丁</td><td>Santoku knives</td><td>/ja/knives-boards/santoku/</td></tr>
+<tr><td>Product</td><td>ステンレス片手鍋 18cm IH対応</td><td>Stainless saucepan 18 cm, induction-ready</td><td>/ja/products/stainless-saucepan-18cm/</td></tr>
+</tbody></table></div>
+<p>Several choices in this example are worth explaining. Category names use the plain words shoppers say, such as フライパン and 土鍋, not internal product line names. The size (18cm) and IH対応 (works on induction hobs) appear in the product name because buyers compare on them. Size, material and induction compatibility are better handled as filters on the subcategory page than as separate categories, which leads to the faceted navigation question below. The English site mirrors the tree under /en/, and each language version should point to the other with hreflang, as explained in our guide to <a href="/seo-japan/hreflang-japan/">multilingual sites and hreflang for Japan</a>. The slugs here use English words for readability; Japanese characters in URLs are possible, and the trade-offs are covered in the technical SEO guide.</p>
+
+<h2>How should e-commerce URLs be designed?</h2>
+<p>Each distinct page should have one stable, descriptive URL, and the same content should not be reachable through many different URLs. Google's URL guide for e-commerce sites names three problems poor URLs cause: content can be missed, duplicate content can be crawled repeatedly, and changing values such as timestamps can create what looks like an endless number of pages. Google also notes that if you use an e-commerce platform, the platform has probably handled much of this already, so check its defaults before rebuilding anything.</p>
+<ul>
+<li><strong>Fragments are ignored.</strong> Google says it does not use fragment identifiers in indexing, so <code>/t-shirt#black</code> and <code>/t-shirt#white</code> count as one page.</li>
+<li><strong>Use key=value parameters.</strong> Google recommends <code>?page=2</code> and <code>?color=green</code> rather than bare values, and one value list (<code>?type=candy,sweet</code>) rather than repeating a parameter.</li>
+<li><strong>Do not link to temporary parameters.</strong> Session IDs, tracking codes and values such as "nearby" or the current time should not appear in internal links.</li>
+<li><strong>Prefer descriptive words.</strong> Google's example prefers a path describing the product to a bare number.</li>
+<li><strong>Give variants their own URLs.</strong> Each size or colour combination should be reachable at its own URL, either as a path segment or a query parameter. When variants use optional parameters, the URL without the parameter should be the canonical URL.</li>
+<li><strong>Be consistent.</strong> Use the same URL form in internal links, sitemaps and canonical tags, and put a self-referencing canonical tag on every indexable page.</li>
+<li><strong>Handle empty categories.</strong> Google suggests a noindex robots meta tag for an empty category, or a 404 status if the site removes empty categories automatically.</li>
+</ul>
+<p>For stores that sell in more than one currency, Google's merchant listing documentation asks for a distinct URL per currency.</p>
+
+<h2>How should category pages and product pages differ?</h2>
+<p>Category pages answer broad shopping searches such as "フライパン IH対応", while product pages answer searches for one item, often with a brand or model number. Plan them as two kinds of page with different jobs.</p>
+<p>A category page should list the products in that group with crawlable links, show the filters buyers need, and carry a short, original introduction that helps a shopper choose: what separates one type of pan from another, which sizes suit which household, what to check for induction hobs. That text is for people first. It should be specific to the category and written by someone who knows the products, not a block of repeated keywords.</p>
+<p>A product page should focus on a single product or its variants. Google's merchant listing documentation says only pages where a shopper can buy the product are eligible for merchant listing experiences, and that pages should focus on one product, not on a category or listing. The page should show the name, images, the tax-inclusive price, stock status, delivery cost and timing, return terms and the specifications buyers compare.</p>
+
+<h2>How do you handle pagination, "load more" and infinite scroll?</h2>
+<p>Give every page of a long category its own URL and link the pages to each other with normal links. Google's pagination guide explains that its crawlers generally follow links in the href attribute of <code>&lt;a&gt;</code> elements and do not click buttons or trigger JavaScript that needs a user action. Products that appear only after pressing "load more" or scrolling may therefore never be found unless they are also reachable through crawlable links, a sitemap or a Merchant Center feed.</p>
+<ol class="steps">
+<li id="pg-1"><strong>Use unique URLs.</strong> Page 2 should live at a URL such as <code>?page=2</code>, never behind a # fragment.</li>
+<li id="pg-2"><strong>Link pages in sequence.</strong> Each page should link to the next with <code>&lt;a href&gt;</code>.</li>
+<li id="pg-3"><strong>Do not canonicalise page 2 to page 1.</strong> Google advises against using the first page as the canonical page for the whole sequence; each page should have its own canonical URL.</li>
+<li id="pg-4"><strong>Keep sorted copies out of the index.</strong> Re-sorted versions of the same list, such as <code>?order=price</code>, can be kept out with a noindex robots meta tag or discouraged from crawling with robots.txt.</li>
+</ol>
+<p>Pages in a paginated sequence can share titles and descriptions, Google says, because it tries to recognise the sequence. You do not need to invent a new title for page 7 of the frying pan category.</p>
+
+<h2>How do you stop filters wasting crawling?</h2>
+<p>Decide first whether filtered pages should appear in search at all, then either block their crawling or make their URLs clean. Google's guide on faceted navigation explains that filter parameters combine with each other, so the number of possible URLs grows very fast. That causes overcrawling, because Google cannot tell whether a new filtered URL is useful until it fetches it, and slower discovery of new products, because crawling time is spent on useless combinations.</p>
+<p><strong>Option 1: prevent crawling.</strong> If you do not need filtered URLs in search, Google suggests disallowing the filter parameters in robots.txt, so crawlers reach the product pages and one unfiltered listing page, or putting filters after a # fragment, which Google says has no effect on crawling. A rel="canonical" from filtered to unfiltered pages and rel="nofollow" on filter links are mentioned as weaker options that Google says are generally less effective in the long term.</p>
+<p><strong>Option 2: make filtered URLs clean.</strong> If some filtered pages deserve to rank, for example a 26cm IH対応 frying pan page with real demand, Google asks you to use <code>&amp;</code> as the parameter separator, keep path-based filters in a fixed order without duplicates, and return HTTP 404 at the same URL when a combination has no results, rather than redirecting to a shared "not found" page.</p>
+<p>Many stores combine the two: a few chosen filter pages are given clean links and their own content, and every other combination is blocked. The decision should come from buyer demand, which you can check with our <a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research guide</a>, not from the number of filters the cart system can generate.</p>
+
+<h2>How should product names handle Japanese model numbers and spelling variants?</h2>
+<p>Write product names the way Japanese buyers search: the generic name, the brand, the model number (型番) and the deciding specification. Japanese allows one product to be written several ways, because hiragana, katakana, kanji and the Latin alphabet are mixed. Google's Japan blog explained in May 2011 how its synonym system learns from web data that one reading can mean different words, using しょうぶ, which can be 勝負 (a contest) or 菖蒲 (iris) depending on the other words in the search. The same post noted that loanwords have several katakana readings, such as ベクトル, ベクタ and ベクター for "vector".</p>
+<ul class="check">
+<li><strong>Model numbers:</strong> show the model number exactly as the manufacturer prints it, in a consistent character width. Japanese text often mixes full-width (全角) and half-width (半角) letters and digits, so pick one form for your catalogue and keep it in the title, specification table and structured data.</li>
+<li><strong>Script variants:</strong> if buyers use both a katakana and a kanji form, such as フライパン alongside a brand term in Latin letters, use the main form in the name and let the other appear naturally in the description or specifications. Do not stuff lists of variants into the title.</li>
+<li><strong>Japanese codes:</strong> Merchant Center accepts JAN codes as GTINs and describes them as 8 or 13 digit numbers. Google's merchant listing documentation recommends including the most specific GTIN that applies.</li>
+<li><strong>Units:</strong> sizes in centimetres and capacities in litres or millilitres are what Japanese buyers compare, so write them in the name where they decide the choice.</li>
+</ul>
+
+<h2>What should you do with manufacturer-supplied descriptions?</h2>
+<p>Use the manufacturer's facts, but write your own description around them. When many stores publish the same supplied text, Google sees many near-identical pages and has to pick one to show. Google's canonicalization page says some duplicate content on a site is normal and is not a violation of its spam policies, and that Google picks the page it judges most complete and useful from a group of duplicates. A copied description is therefore less a penalty risk than a reason your page is not the one chosen.</p>
+<p>Google's spam policies draw the line at pages that add nothing. The scraping policy covers republishing content from other sites without adding original content or value, and the thin affiliation policy describes pages where product descriptions and reviews are copied directly from the original merchant without added value. An own store selling its own products is in a stronger position than a reseller here, because it can explain use, care, sizing and comparisons that no one else can.</p>
+<p>A practical approach for each product: keep the manufacturer's specifications as a table, then add your own paragraphs on who the product suits, how it compares with the next model, and answers to the questions your customer service team hears most often.</p>
+
+<h2>Which structured data should a product page use?</h2>
+<p>A page where shoppers can buy should use merchant listing structured data: a <code>Product</code> with an <code>Offer</code>. Google separates two classes. Product snippets are for pages where people cannot buy directly, such as editorial reviews. Merchant listings are for pages where customers can buy from you, and support more detail, such as shipping and return information. Google adds that meeting the merchant listing requirements can also make a page eligible for product snippets.</p>
+<dl class="defs">
+<dt>Required for merchant listings</dt>
+<dd><code>name</code>, <code>image</code> and <code>offers</code> with a price greater than zero and a <code>priceCurrency</code> such as JPY. Google requires an <code>Offer</code>, not an <code>AggregateOffer</code>, because the merchant has to be the seller.</dd>
+<dt>Recommended</dt>
+<dd><code>gtin</code> (for example a JAN code), <code>availability</code>, <code>itemCondition</code>, <code>brand</code>, <code>sku</code>, <code>shippingDetails</code> and <code>hasMerchantReturnPolicy</code>. Google recommends a store-wide shipping and return policy under <code>Organization</code> markup.</dd>
+<dt>Availability values</dt>
+<dd>Google's list includes <code>InStock</code>, <code>OutOfStock</code>, <code>Discontinued</code>, <code>BackOrder</code>, <code>PreOrder</code>, <code>SoldOut</code> and others. Use one value that matches the page.</dd>
+<dt>Variants</dt>
+<dd>Use <code>ProductGroup</code> with <code>hasVariant</code>, <code>productGroupID</code> and <code>variesBy</code>. Google says each variant needs a unique ID and must be preselectable through its own URL that shows the right image, price and availability.</dd>
+</dl>
+<p>A short illustrative example for the saucepan above (example figures, not a real product):</p>
+<pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "ステンレス片手鍋 18cm IH対応",
+  "image": "https://www.example.jp/img/saucepan-18.jpg",
+  "sku": "KP-180",
+  "brand": { "@type": "Brand", "name": "Example Kitchen" },
+  "offers": {
+    "@type": "Offer",
+    "price": 4950,
+    "priceCurrency": "JPY",
+    "availability": "https://schema.org/InStock"
+  }
+}
+&lt;/script&gt;</code></pre>
+<p>The price in the markup is the tax-inclusive price that the page shows. Google recommends putting Product structured data in the initial HTML and warns that markup generated by JavaScript can make Shopping crawls less frequent and less reliable. Search Console has a Merchant listings report for buyable pages and a Product snippets report for non-merchant pages, so you can check errors after launch.</p>
+
+<h2>Should you also share product data through Merchant Center?</h2>
+<p>Yes. Google recommends doing both: structured data on product pages and a product feed in Merchant Center. Google's guide on sharing product data says a feed gives more confidence that Google knows all your products, gives control over update timing and can carry data not shown on the site.</p>
+<div class="tablewrap"><table>
+<caption>What each method supports, as described by Google</caption>
+<thead><tr><th scope="col">Experience</th><th scope="col">Structured data on the page</th><th scope="col">Merchant Center</th></tr></thead>
+<tbody>
+<tr><td>Product rich results in Search</td><td>Used to display them</td><td>May be used</td></tr>
+<tr><td>Product annotations in Google Images</td><td>Used</td><td>Images in Merchant Center are used</td></tr>
+<tr><td>Shopping tab</td><td>Can help in some cases, such as verification</td><td>Required</td></tr>
+<tr><td>Google Lens image results</td><td>Image properties used where available</td><td>Images in Merchant Center are used</td></tr>
+</tbody></table></div>
+<p>Google notes these experiences vary by country and device. For Japan, Merchant Center's currency table marks Japan as a country where the Shopping tab is available to users, and Google's free listings page lists Japan among the countries where delivery settings or shipping costs are mandatory. Free listings are usually on by default, but Google says this does not guarantee products will be shown. Feeds and site data can fall out of step, for example when an item sells out on the site before the feed updates, and Google suggests letting Merchant Center update its copy from the website when it finds a difference. Feed set-up, product titles and paid Shopping campaigns are covered in our guide to <a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads and Merchant Center in Japan</a>.</p>
+
+<h2>What should you do when a product is out of stock or discontinued?</h2>
+<p>Keep a temporarily sold-out product page live and mark it out of stock; remove a permanently discontinued product only when you have decided what replaces it. Google's guidance on pausing an online business says it is better to keep such a page and mark it out of stock, and not to use the Removals tool for out-of-stock products, because people will not know why the product has gone. Structured data should reflect current availability.</p>
+<div class="tablewrap"><table>
+<caption>Stock situations and what Google's documentation supports</caption>
+<thead><tr><th scope="col">Situation</th><th scope="col">What to do</th><th scope="col">Why</th></tr></thead>
+<tbody>
+<tr><td>Sold out, restock expected</td><td>Keep the page, show the status, set <code>availability</code> to OutOfStock or BackOrder</td><td>Google advises keeping and marking such pages</td></tr>
+<tr><td>Discontinued, direct successor exists</td><td>301 redirect to the successor</td><td>Google says to redirect only when an equivalent replacement exists; 301 is a strong signal</td></tr>
+<tr><td>Discontinued, page still useful (manuals, spare parts)</td><td>Keep the page, mark Discontinued, link to current models</td><td>Availability must match the page</td></tr>
+<tr><td>Removed, no replacement</td><td>Return 404 or 410</td><td>Google's troubleshooting guide recommends this for deleted pages</td></tr>
+</tbody></table></div>
+<p>The common mistake is redirecting every removed product to the home page. Google treats redirects of nonexistent URLs to an unrelated page, such as the home page, as soft 404s. Google's status code page explains that indexed URLs returning a 4xx code are removed from the index, and that 404 and 410 are treated the same way as other 4xx codes except 429. A 301 or 308 redirect is a strong signal that the target should be processed, while 302 or 307 is a weak signal. Use a permanent redirect only when you are sure it will not be reverted.</p>
+
+<h2>How must prices be shown on a Japanese online store?</h2>
+<p>Prices shown to consumers in Japan must include consumption tax. The National Tax Agency's page on 総額表示 (total price display), citing 消費税法 Article 63, says a business that shows prices to consumers in advance must show the tax-inclusive price, whatever the medium. Its examples at the 10% standard rate include "11,000円（税込）", "11,000円（税抜価格10,000円）" and "10,000円（税込価格11,000円）". The same page notes that the consumption tax rate on food and beverages will be cut for two years from 1 April 2027 to 31 March 2029, with a special display rule for that period; a store selling food should check the agency's dedicated guidance.</p>
+<p>For search, the practical rule is simple: one tax-inclusive price, used on the page, in structured data and in the Merchant Center feed. Sale prices need care too. The Consumer Affairs Agency's guidance on 二重価格表示 (double price display) under 景品表示法 (the Act against Unjustifiable Premiums and Misleading Representations) says a comparison price at which the same product was sold over a recent, substantial period (最近相当期間) is not likely to mislead, while comparisons with a different product or a vague reference price may.</p>
+
+<h2>What seller information does Japanese law require on the site?</h2>
+<p>A Japanese online store needs a page that lists the seller details required by 特定商取引法, usually titled 特定商取引法に基づく表記 and linked from every page. The Consumer Affairs Agency's guide lists what mail-order advertising must show, including the selling price, the shipping fee, other charges, payment and delivery timing, cancellation and return terms (including any 返品特約), and the business name, address and phone number. A company advertising online must also name the representative or the person responsible for mail-order business. The agency says an online ad and its linked page count as one ad, but the seller details should be easy to reach, for example through a clearly labelled link that appears before the order form.</p>
+<p>This page is not legal advice. It matters for SEO because missing seller details erode trust and can trigger Merchant Center reviews. Our <a href="/japan-ecommerce/ecommerce-law-japan/">e-commerce compliance overview</a> covers the wider rules.</p>
+
+<h2>How should a store handle customer reviews?</h2>
+<p>Show real reviews on the product page, mark up only what visitors can see, and never arrange undisclosed reviews. Google's review snippet guidelines say marked-up review content must be readily available to users from the marked-up page, and that if you use <code>AggregateRating</code>, users should be able to see that rating on the page. Product is a supported review type. Separately, Google says that when a business controls reviews about itself, its pages using LocalBusiness or other Organization markup are not eligible for star ratings; that rule is about reviews of the business, not of the products it sells.</p>
+<p>Japanese law adds a firm limit. The Consumer Affairs Agency says stealth marketing has been a breach of 景品表示法 since 1 October 2023, that advertising includes posts a business asks or instructs a third party to make, and that the party regulated is the business supplying the product. Reviews a store requests or rewards without making the advertising clear can therefore create legal risk. See <a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Japan's stealth marketing rule</a> for details. If the store also publishes its own buying guides, Google's guidance on writing high quality reviews asks for first-hand evidence, comparisons with alternatives and both benefits and drawbacks.</p>
+
+<h2>How do product images help in search?</h2>
+<p>Product images are a search entry point of their own through Google Images and Google Lens. Google's image guidance says Google finds images in the src attribute of <code>&lt;img&gt;</code> elements and does not index CSS background images. It recommends useful alt text without keyword stuffing, short descriptive file names, images placed near related text, image sitemaps and supported formats: BMP, GIF, JPEG, PNG, WebP, SVG and AVIF. For merchant listings, Google prefers pictures that clearly show the product and recommends several aspect ratios: 16x9, 4x3 and 1x1. For a Japanese store, alt text should be in Japanese on the Japanese pages, and file names should be translated when images are localised.</p>
+
+<h2>Own store or marketplace: where should organic effort go?</h2>
+<p>Most brands selling in Japan need both, but for different searches. Marketplaces catch shoppers who start inside Amazon.co.jp, Rakuten Ichiba or Yahoo! Shopping, and their rankings follow platform rules on sales, price, delivery and reviews. An own store competes in Google for brand searches, model number searches, category searches and the informational questions that come before a purchase, where your own guides and specifications can do better than a marketplace listing.</p>
+<ul>
+<li><strong>Own store first</strong> suits brands with a distinct range, content to explain it and the capacity to handle payment, delivery and customer service in Japanese.</li>
+<li><strong>Marketplace first</strong> suits products buyers already search for by generic name, where fast delivery and points matter more than brand story.</li>
+<li><strong>Both</strong> is common: the own store owns brand and model searches and detailed guidance, while marketplaces capture in-platform demand. Keep names, model numbers and prices consistent across channels.</li>
+</ul>
+<p>The <a href="/japan-ecommerce/">Japan E-commerce hub</a> compares the channels, and the overview of <a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan</a> sets organic search alongside paid search.</p>
+
+<h2>How does e-commerce SEO in Japan differ from other countries?</h2>
+<div class="tablewrap"><table>
+<caption>Own-store SEO in Japan compared with many other markets</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">Japan</th><th scope="col">Outside Japan (general contrast)</th></tr></thead>
+<tbody>
+<tr><td>Search engines</td><td>Google, and Yahoo! JAPAN using Google's technology since 2010</td><td>The mix of engines differs by country; check local data</td></tr>
+<tr><td>Product names</td><td>Mixed scripts, full-width and half-width forms, katakana loanword variants, JAN codes</td><td>Usually one script, so fewer spelling variants per product</td></tr>
+<tr><td>Price display</td><td>Tax-inclusive by law (総額表示)</td><td>Tax display rules differ by country</td></tr>
+<tr><td>Seller details</td><td>特定商取引法 page with the named person responsible for mail order</td><td>Rules differ by country</td></tr>
+<tr><td>Reviews</td><td>Undisclosed advertising is a 景品表示法 breach since 1 October 2023</td><td>Rules on paid or undisclosed reviews differ by country</td></tr>
+<tr><td>Merchant Center</td><td>Delivery settings mandatory for free listings; currency JPY</td><td>Requirements vary by country</td></tr>
+</tbody></table></div>
+<p>The Google documentation itself is global, so the technical core is the same everywhere. What changes in Japan is the language work on names and keywords and the legal content every product page carries.</p>
+
+<h2>How do you set up e-commerce SEO for a store in Japan?</h2>
+<ol class="steps">
+<li id="step-1"><strong>Map buyer words to a category tree.</strong> List the Japanese terms buyers use and turn them into categories and subcategories.</li>
+<li id="step-2"><strong>Fix URLs and links.</strong> Give every category, product and variant a stable URL, link every product from a category page and submit a sitemap.</li>
+<li id="step-3"><strong>Decide on filters.</strong> Choose the few filtered pages worth indexing and block or clean up the rest.</li>
+<li id="step-4"><strong>Write product names and descriptions.</strong> Use generic name, brand, model number and deciding specifications, and add original text around supplied specifications.</li>
+<li id="step-5"><strong>Add structured data and a feed.</strong> Mark up buyable pages as merchant listings in the initial HTML and connect a Merchant Center feed with tax-inclusive prices.</li>
+<li id="step-6"><strong>Complete the Japanese legal pages.</strong> Publish 特定商取引法に基づく表記, show tax-inclusive prices and check sale price comparisons.</li>
+<li id="step-7"><strong>Set stock rules.</strong> Agree how sold-out, discontinued and removed products are handled, so the team uses the right status code every time.</li>
+<li id="step-8"><strong>Monitor in Search Console.</strong> Check page indexing and the Merchant listings report, then run a periodic review with our <a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a>.</li>
+</ol>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>Can Google find products that are only reachable through my site search?</summary><p>Often not. Google says Googlebot generally does not submit searches, so products reachable only through a site search box may be missed. Link every product you want indexed from a category page, and where that is not possible, list it in a sitemap or a Merchant Center feed.</p></details><details><summary>Should page 2 of a category point its canonical tag to page 1?</summary><p>No. Google advises against using the first page as the canonical page for a paginated sequence. Give each page its own URL, such as ?page=2, link the pages in sequence with normal links, and let each page have its own canonical URL. Google no longer uses rel=next and rel=prev.</p></details><details><summary>How should filtered pages be handled?</summary><p>Decide whether they should appear in search. If not, Google suggests blocking the filter parameters in robots.txt or using URL fragments. If some should rank, use & as the separator, keep filters in a fixed order and return a 404 at the same URL for combinations with no results.</p></details><details><summary>Which structured data should a product page on my own store use?</summary><p>Merchant listing structured data: a Product with an Offer that has a price greater than zero and a currency such as JPY, plus name and image. Google recommends adding GTIN, availability, shipping and return information, and putting the markup in the initial HTML rather than generating it with JavaScript.</p></details><details><summary>What should I do with a product that is sold out?</summary><p>If it will come back, keep the page live and mark it out of stock on the page and in structured data. Google advises against using the Removals tool for out-of-stock products, because shoppers would not know why the product disappeared.</p></details><details><summary>Can I redirect discontinued products to my home page?</summary><p>No. Google treats redirects of nonexistent URLs to an unrelated page, such as the home page, as soft 404s. Redirect with a 301 only when an equivalent replacement exists; if there is none, return a 404 or 410, which Google treats the same way.</p></details><details><summary>Is copying the manufacturer&#x27;s description a penalty risk?</summary><p>Google says some duplicate content is normal and not a spam policy violation, but it shows only one page from a group of duplicates. Its spam policies target pages that copy content without adding value. Keep the specifications and add your own guidance on use, sizing and comparisons.</p></details><details><summary>Do prices on a Japanese online store have to include consumption tax?</summary><p>Yes. Under 消費税法 Article 63, as explained by the National Tax Agency, a business showing prices to consumers in advance must show the tax-inclusive price, for example 11,000円（税込） at the 10% standard rate. Use the same tax-inclusive price on the page, in structured data and in the feed.</p></details><details><summary>Are free listings in Google Shopping usable for a store selling in Japan?</summary><p>Google's pages point that way. Merchant Center marks Japan as a country where the Shopping tab is available to users, and its free listings page lists Japan among countries where delivery settings are mandatory. Free listings are usually on by default, but Google does not guarantee products will be shown.</p></details><details><summary>Can a store ask customers for reviews in exchange for a reward?</summary><p>Be careful. The Consumer Affairs Agency says stealth marketing has breached 景品表示法 since 1 October 2023, and advertising includes posts a business asks a third party to make. The business is the regulated party, so rewarded reviews that hide their advertising nature create legal risk.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>Help Google understand your ecommerce site structure (last updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure" rel="noopener">https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure</a> (checked 31 December 2026)</li><li>Designing a URL structure for ecommerce sites (last updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/specialty/ecommerce/designing-a-url-structure-for-ecommerce-sites" rel="noopener">https://developers.google.com/search/docs/specialty/ecommerce/designing-a-url-structure-for-ecommerce-sites</a> (checked 31 December 2026)</li><li>Pagination, incremental page loading, and their impact on Google Search (last updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading?hl=en" rel="noopener">https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading?hl=en</a> (checked 31 December 2026)</li><li>Managing crawling of faceted navigation URLs (last updated 18 December 2025), Google Search Central (crawling documentation). <a href="https://developers.google.com/crawling/docs/faceted-navigation" rel="noopener">https://developers.google.com/crawling/docs/faceted-navigation</a> (checked 31 December 2026)</li><li>Share your product data with Google (last updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google" rel="noopener">https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google</a> (checked 31 December 2026)</li><li>Where ecommerce data can appear on Google (last updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/specialty/ecommerce/where-ecommerce-data-can-appear-on-google?hl=en" rel="noopener">https://developers.google.com/search/docs/specialty/ecommerce/where-ecommerce-data-can-appear-on-google?hl=en</a> (checked 31 December 2026)</li><li>Write high quality reviews (last updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-reviews" rel="noopener">https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-reviews</a> (checked 31 December 2026)</li><li>Intro to Product structured data: product snippets and merchant listing experiences (last updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/structured-data/product" rel="noopener">https://developers.google.com/search/docs/appearance/structured-data/product</a> (checked 31 December 2026)</li><li>Merchant listing (Product, Offer) structured data: required and recommended properties, Google Search Central. <a href="https://developers.google.com/search/docs/appearance/structured-data/merchant-listing" rel="noopener">https://developers.google.com/search/docs/appearance/structured-data/merchant-listing</a> (checked 31 December 2026)</li><li>Product snippet structured data; Product snippets and Merchant listings reports (last updated 8 September 2026), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/structured-data/product-snippet" rel="noopener">https://developers.google.com/search/docs/appearance/structured-data/product-snippet</a> (checked 31 December 2026)</li><li>Product variant structured data: ProductGroup and Product (last updated 8 September 2026), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/structured-data/product-variants" rel="noopener">https://developers.google.com/search/docs/appearance/structured-data/product-variants</a> (checked 31 December 2026)</li><li>Review snippet structured data: self-serving reviews and visibility rules (last updated 8 September 2026), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/structured-data/review-snippet" rel="noopener">https://developers.google.com/search/docs/appearance/structured-data/review-snippet</a> (checked 31 December 2026)</li><li>Pausing or disabling a website: out-of-stock products (last updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/pause-online-business" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/pause-online-business</a> (checked 31 December 2026)</li><li>How HTTP status codes affect Google&#x27;s crawlers (last updated 4 February 2026), Google Search Central (crawling documentation). <a href="https://developers.google.com/crawling/docs/troubleshooting/http-status-codes" rel="noopener">https://developers.google.com/crawling/docs/troubleshooting/http-status-codes</a> (checked 31 December 2026)</li><li>Redirects and Google Search (last updated 16 November 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/301-redirects" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/301-redirects</a> (checked 31 December 2026)</li><li>Troubleshoot Google Search crawling errors: soft 404s and removed pages (last updated 7 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors</a> (checked 31 December 2026)</li><li>What is URL canonicalization (last updated 20 August 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/canonicalization" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/canonicalization</a> (checked 31 December 2026)</li><li>Spam policies for Google web search: scraping and thin affiliation (last updated 23 November 2026), Google Search Central. <a href="https://developers.google.com/search/docs/essentials/spam-policies" rel="noopener">https://developers.google.com/search/docs/essentials/spam-policies</a> (checked 31 December 2026)</li><li>Google image SEO best practices (last updated 2 March 2026), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/google-images" rel="noopener">https://developers.google.com/search/docs/appearance/google-images</a> (checked 31 December 2026)</li><li>Build and submit a sitemap (50,000 URLs or 50MB per file; last updated 7 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap</a> (checked 31 December 2026)</li><li>Free listings for products (surfaces; Japan in the mandatory delivery settings list), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/13889434?hl=en-AU" rel="noopener">https://support.google.com/merchants/answer/13889434?hl=en-AU</a> (checked 31 December 2026)</li><li>Supported languages and currencies (Japan: JPY; Shopping tab available to users), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/160637" rel="noopener">https://support.google.com/merchants/answer/160637</a> (checked 31 December 2026)</li><li>GTIN [gtin] attribute (JAN: 8 or 13 digits), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/6324461?hl=en" rel="noopener">https://support.google.com/merchants/answer/6324461?hl=en</a> (checked 31 December 2026)</li><li>Content API for Shopping sunset (18 August 2026; migrate to Merchant API; last updated 7 December 2026), Google for Developers. <a href="https://developers.google.com/shopping-content/guides/sunset" rel="noopener">https://developers.google.com/shopping-content/guides/sunset</a> (checked 31 December 2026)</li><li>Rich snippets for shopping sites (November 2010), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2010/11/rich-snippets-for-shopping-sites" rel="noopener">https://developers.google.com/search/blog/2010/11/rich-snippets-for-shopping-sites</a> (checked 31 December 2026)</li><li>New Search Console Merchant Listings report: expanding eligibility with Product structured data (September 2022), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2022/09/merchant-listings" rel="noopener">https://developers.google.com/search/blog/2022/09/merchant-listings</a> (checked 31 December 2026)</li><li>Adding structured data support for Product Variants (February 2024), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2024/02/product-variants" rel="noopener">https://developers.google.com/search/blog/2024/02/product-variants</a> (checked 31 December 2026)</li><li>Google 検索の日本語処理について (しょうぶ example, 18 May 2011), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/products/explore-get-answers/2011_05_google/" rel="noopener">https://blog.google/intl/ja-jp/products/explore-get-answers/2011_05_google/</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN への検索技術と検索連動型広告配信システムの提供について (27 July 2010), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/" rel="noopener">https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN press release on adopting Google search and search-ad technology, 27 July 2010 (PDF), LY Corporation (archive of Yahoo Japan Corporation). <a href="https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf" rel="noopener">https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf</a> (checked 31 December 2026)</li><li>AI モードの日本語での提供開始 (9 September 2025), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/" rel="noopener">https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/</a> (checked 31 December 2026)</li><li>No.6902 「総額表示」の義務付け (消費税法 Article 63; 令和8年4月1日現在法令等), National Tax Agency (国税庁). <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm</a> (checked 31 December 2026)</li><li>通信販売広告について (items required in mail-order advertising, incl. online), Consumer Affairs Agency, 特定商取引法ガイド. <a href="https://www.no-trouble.caa.go.jp/what/mailorder/advertising.html" rel="noopener">https://www.no-trouble.caa.go.jp/what/mailorder/advertising.html</a> (checked 31 December 2026)</li><li>令和5年10月1日からステルスマーケティングは景品表示法違反となります, Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing</a> (checked 31 December 2026)</li><li>二重価格表示 (comparison prices under 景品表示法), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/double_price/" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/double_price/</a> (checked 31 December 2026)</li></ol>
+<p class="note">All sources are official: Google Search Central, Google Merchant Center Help and Google blog pages, LY Corporation, the National Tax Agency and the Consumer Affairs Agency. The kitchenware category tree, product and price are illustrative examples, not real data. This is an educational resource, not an offer of services or legal advice. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/japan-ecommerce/amazon-seo-japan/"><b>Marketplace search ranking: Amazon and Rakuten</b><span>How products are ordered in Amazon.co.jp and Rakuten Ichiba search, and what a seller controls.</span></a><a href="/paid-search-japan/google-shopping-ads-japan/"><b>Google Shopping ads and Merchant Center in Japan</b><span>Product feeds, tax-inclusive prices, store details and Shopping campaigns.</span></a><a href="/seo-japan/technical-seo-japan/"><b>Technical SEO for Japanese websites</b><span>Crawling, indexing, encoding, Japanese URLs, page speed and structured data.</span></a><a href="/japan-ecommerce/ecommerce-law-japan/"><b>E-commerce compliance in Japan</b><span>The rules an online store has to follow.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/seo-japan/">SEO in Japan</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit</a></li><li><a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan: the complete guide for international businesses</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li><li><a href="/free-tools/seo-ai-audit/">Free SEO + AI audit tool</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>

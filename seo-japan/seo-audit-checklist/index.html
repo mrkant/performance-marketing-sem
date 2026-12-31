@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEO audit checklist for Japanese websites | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="A section-by-section SEO audit for Japanese websites: Search Console, indexing, Japanese titles and text, Core Web Vitals, markup, spam, AI search and law.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/seo-japan/seo-audit-checklist/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="SEO audit checklist for Japanese websites | shashikant.jp">
+<meta property="og:description" content="A section-by-section SEO audit for Japanese websites: Search Console, indexing, Japanese titles and text, Core Web Vitals, markup, spam, AI search and law.">
+<meta property="og:url" content="https://shashikant.jp/seo-japan/seo-audit-checklist/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEO in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta name="twitter:title" content="SEO audit checklist for Japanese websites | shashikant.jp">
+<meta name="twitter:description" content="A section-by-section SEO audit for Japanese websites: Search Console, indexing, Japanese titles and text, Core Web Vitals, markup, spam, AI search and law.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/seo-japan/seo-audit-checklist/#webpage",
+   "url": "https://shashikant.jp/seo-japan/seo-audit-checklist/",
+   "name": "SEO audit checklist for Japanese websites | shashikant.jp",
+   "description": "A section-by-section SEO audit for Japanese websites: Search Console, indexing, Japanese titles and text, Core Web Vitals, markup, spam, AI search and law.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/seo-japan/seo-audit-checklist/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/seo-japan/seo-audit-checklist/#article",
+   "headline": "SEO audit checklist for Japanese websites",
+   "description": "A section-by-section SEO audit for Japanese websites: Search Console, indexing, Japanese titles and text, Core Web Vitals, markup, spam, AI search and law.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/seo-japan/og-seo-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/seo-japan/seo-audit-checklist/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/seo-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "SEO audit"
+    },
+    {
+     "@type": "Thing",
+     "name": "Google Search Console"
+    },
+    {
+     "@type": "Thing",
+     "name": "Japanese language websites"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "SEO audit checklist Japan, SEO 監査 チェックリスト, SEO 診断 項目, サイト診断 Search Console, Japanese website SEO audit",
+   "citation": [
+    "https://developers.google.com/search/docs/essentials/technical",
+    "https://developers.google.com/search/docs/essentials/spam-policies",
+    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+    "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ja",
+    "https://developers.google.com/search/docs/appearance/title-link",
+    "https://developers.google.com/search/docs/appearance/snippet",
+    "https://support.google.com/webmasters/answer/34592?hl=en",
+    "https://support.google.com/webmasters/answer/9008080?hl=en",
+    "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+    "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+    "https://support.google.com/webmasters/answer/7440203?hl=en",
+    "https://support.google.com/webmasters/answer/9012289?hl=en",
+    "https://support.google.com/webmasters/answer/7576553?hl=en-GB",
+    "https://support.google.com/webmasters/answer/17011259?hl=en",
+    "https://support.google.com/webmasters/answer/9044175?hl=en",
+    "https://support.google.com/webmasters/answer/9044101?hl=en",
+    "https://support.google.com/webmasters/answer/9205520?hl=en",
+    "https://web.dev/articles/defining-core-web-vitals-thresholds",
+    "https://developers.google.com/search/docs/appearance/core-web-vitals",
+    "https://developers.google.com/search/docs/appearance/page-experience",
+    "https://developers.google.com/search/mobile-sites/faq",
+    "https://developers.google.com/search/docs/crawling-indexing/url-structure?hl=ja",
+    "https://developers.google.com/search/docs/crawling-indexing/links-crawlable",
+    "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+    "https://developers.google.com/search/docs/appearance/structured-data/search-gallery",
+    "https://developers.google.com/search/docs/appearance/ai-features",
+    "https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/",
+    "https://blog.google/intl/ja-jp/products/explore-get-answers/2011_05_google/",
+    "https://www.w3.org/International/questions/qa-html-encoding-declarations",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/",
+    "https://www.caa.go.jp/notice/entry/039459/",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm",
+    "https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/",
+    "https://www.jftc.go.jp/en/pressreleases/yearly-2010/dec/individual-000002.html",
+    "https://developers.google.com/search/blog/2022/10/search-essentials",
+    "https://developers.google.com/search/blog/2024/02/ssg-gets-a-makeover"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/seo-japan/seo-audit-checklist/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "SEO in Japan",
+     "item": "https://shashikant.jp/seo-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "SEO audit",
+     "item": "https://shashikant.jp/seo-japan/seo-audit-checklist/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/seo-japan/seo-audit-checklist/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What should an SEO audit of a Japanese website check first?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Search Console access and indexing. Confirm the business owns a verified property, then read the Page indexing report for the pages that earn money. Google's technical requirements are that Googlebot isn't blocked, the page returns HTTP 200 and it has indexable content. If those fail, later fixes to titles or content cannot help."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a character limit for Japanese title tags?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not from Google. Google says there is no limit on how long a title element can be, and that title links are truncated in results, typically to fit the device width. Meta descriptions work the same way. Put the most important words first and write natural Japanese rather than cutting to a tool's count."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should every page on my site be indexed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google's Page indexing report help says, \"Don't expect every URL on your site to be indexed.\" The goal is the canonical version of each important page. Duplicates, filter URLs and removed pages can rightly stay out, so check each not-indexed reason and decide whether it is intended or needs a fix."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does robots.txt keep a page out of Google?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google says robots.txt is not a mechanism for keeping a web page out of Google, and a blocked URL can still be indexed if other pages link to it. To keep a page out, Google recommends a noindex rule or password protection. Use robots.txt to manage crawling, not to hide pages."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are good Core Web Vitals scores?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "At the 75th percentile of visits, LCP of 2.5 seconds or less, INP of 200 ms or less and CLS of 0.1 or less are good. Poor means LCP over 4 seconds, INP over 500 ms or CLS over 0.25. Search Console's report uses real visitor data and rates each URL group by its worst metric."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is machine-translated Japanese content against Google's rules?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Translation itself is not. Google's scaled content abuse policy names automated transformations such as translating among examples where many pages are produced with little value to users. A reviewed translation is fine; thousands of unreviewed pages are a risk. Have a fluent reader check money pages for natural phrasing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need special markup to appear in AI Overviews or AI Mode?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google's guide says structured data isn't required for generative AI search and no special files or markup are needed. A page must be indexed and eligible to be shown with a snippet. AI Mode has been available in Japanese since 9 September 2025, and Search Console offers a Generative AI performance report."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do Japanese review rules affect SEO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Under 景品表示法, stealth marketing became a violation on 1 October 2023. It covers content a business asks a third party to post, including review posts, and the business is the one regulated. Undisclosed incentivised reviews are therefore a legal risk, and Google's structured data guidelines also forbid marking up fake reviews."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does a manual action review take?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google says most reconsideration reviews can take several days or weeks, and some link-related requests take longer. Fix the issue on all affected pages first, make sure Googlebot can reach them, then select Request Review in the Manual actions report and describe the problem, the fix and the result."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How often should a Japanese site be audited?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A full audit once a year suits a stable site, with a short monthly look at Search Console for new not-indexed reasons, manual actions, security issues and the Japan click trend. Run a full audit at once after a CMS or domain change, a redesign, a new language version or a sharp drop in clicks."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/seo-japan/seo-audit-checklist/#howto",
+   "name": "Audit a Japanese website for SEO",
+   "description": "Check a Japanese website in order, from Search Console access and indexing to Japanese text, spam risks and measurement, then prioritise the findings.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Agree the scope",
+     "text": "Write down the hostnames or folders in scope, the pages that earn money or leads, recent changes and who can edit the site.",
+     "url": "https://shashikant.jp/seo-japan/seo-audit-checklist/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Confirm Search Console access",
+     "text": "Check the property type, verified owners from the business, a second verification method and processed sitemaps, then export indexing and performance data.",
+     "url": "https://shashikant.jp/seo-japan/seo-audit-checklist/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Check crawling and indexing",
+     "text": "Read the Page indexing report filtered by sitemap, inspect key URLs and confirm robots.txt is not used to hide pages.",
+     "url": "https://shashikant.jp/seo-japan/seo-audit-checklist/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Review titles, content and Japanese",
+     "text": "Check unique titles in the page's language, helpful original content, natural Japanese with one width style and UTF-8 encoding.",
+     "url": "https://shashikant.jp/seo-japan/seo-audit-checklist/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Check links, markup and mobile",
+     "text": "Find orphan pages and generic anchors, validate structured data against the search gallery and read the Core Web Vitals report for mobile.",
+     "url": "https://shashikant.jp/seo-japan/seo-audit-checklist/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Check spam and legal risks",
+     "text": "Read the Manual actions and Security issues reports, review link history, and check reviews and No.1 claims against 景品表示法.",
+     "url": "https://shashikant.jp/seo-japan/seo-audit-checklist/#step-6"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 7,
+     "name": "Prioritise and report",
+     "text": "Score findings by impact and effort, sort them into five groups, assign owners and dates, and re-check after each release.",
+     "url": "https://shashikant.jp/seo-japan/seo-audit-checklist/#step-7"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item" data-current=""><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/seo-japan/">SEO in Japan</a><a class="sk-hubbar__link" href="/seo-japan/">Start here</a><a class="sk-hubbar__link" href="/seo-japan/japanese-keyword-research-seo/">Keywords</a><a class="sk-hubbar__link" href="/seo-japan/technical-seo-japan/">Technical</a><a class="sk-hubbar__link" href="/seo-japan/hreflang-japan/">hreflang</a><a class="sk-hubbar__link" href="/seo-japan/ecommerce-seo-japan/">E-commerce</a><a class="sk-hubbar__link" href="/seo-japan/seo-audit-checklist/" aria-current="page">Audit</a><a class="sk-hubbar__link" href="/marketing-intelligence/pages/seo-in-japan.html">Complete guide</a><a class="sk-hubbar__link" href="/marketing-costs-japan/seo-cost-japan/">Costs</a><a class="sk-hubbar__link" href="/free-tools/seo-ai-audit/">Free audit tool</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/seo-japan/">SEO in Japan</a></li><li aria-current="page">SEO audit</li></ol></nav>
+<article>
+<h1>SEO audit checklist for Japanese websites</h1>
+<p class="standfirst">Fourteen sections to check on a Japanese website, or the Japanese version of a global site, each with why it matters, how to check it and what good looks like. Every check is tied to Google's own documentation or Japanese rules, not to tool scores.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 22 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">An SEO audit of a Japanese website checks, in order, that Google can reach and index the important pages, that titles, content and Japanese text serve real readers, that pages work well on phones, and that nothing breaks Google's spam policies or Japanese advertising law. Base each check on Search Console data and Google's own documentation, then rank the findings by impact and effort.</p>
+<ul><li>Google lists just <strong>three technical requirements</strong>: Googlebot isn't blocked, the page returns <strong>HTTP 200</strong>, and the page has indexable content.</li><li>A page passes Core Web Vitals at the <strong>75th percentile</strong> of visits when LCP is <strong>2.5 seconds or less</strong>, INP <strong>200 ms or less</strong> and CLS <strong>0.1 or less</strong>.</li><li>Google says there is <strong>no limit</strong> on the length of a title element or a meta description; results truncate them to fit the device width.</li><li>Under 景品表示法, <strong>stealth marketing became a violation on 1 October 2023</strong>, and the advertiser, not the person who posts, is the one regulated.</li></ul>
+</section>
+
+<h2>What is an SEO audit, and what should it cover for a Japanese site?</h2>
+<p>An SEO audit is a structured review of whether search engines can find, understand and fairly show a website, and whether the site gives them any reason not to. It is not a ranking report and it is not a list of tool warnings. A good audit answers three questions: can Google reach and index the pages that matter, do those pages deserve to be shown to a Japanese searcher, and is anything on or around the site putting it at risk?</p>
+<p>A Japanese site adds its own layer. Text mixes kanji, hiragana, katakana and Latin letters with no spaces between words. Many sites are translations of an English original. Prices to consumers must be shown including tax. Reviews and rankings on a page can fall under 景品表示法 (the Act against Unjustifiable Premiums and Misleading Representations). And because Yahoo! JAPAN has used Google's search technology since the 2010 agreement, a check against Google's documentation covers most organic search in Japan.</p>
+<p>The checklist below has fourteen sections. Each gives the checks, why they matter, how to check and what good looks like. Work in order: if pages are not indexed, nothing later matters. For the background on organic search in Japan, read the <a href="/seo-japan/">SEO in Japan hub</a> or the <a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan overview</a> first.</p>
+
+<h2>How do you prepare before the audit starts?</h2>
+<p>Write down the scope before opening any tool. One short note is enough:</p>
+<ol>
+<li><strong>Which hostnames and folders are in scope.</strong> For example, <code>www.example.jp</code> only, or the <code>/ja/</code> folder of a global <code>.com</code> site.</li>
+<li><strong>Which pages earn money or leads.</strong> Product categories, service pages, a quote form. These are the pages every later check focuses on.</li>
+<li><strong>What changed recently.</strong> A redesign, a new CMS, a domain move, a new language version. Most sudden drops follow a change.</li>
+<li><strong>Who can change the site.</strong> In-house team, a web agency, a platform such as a hosted shop system. Fixes depend on who can make them.</li>
+</ol>
+<p>Then export the evidence before you start: Search Console's Page indexing and Performance data for the last three months, the XML sitemap, the robots.txt file and a crawl of the site. Evidence taken on one day lets you compare like with like when you re-check later.</p>
+
+<h2>Section 1: Is Search Console set up and owned by the business?</h2>
+<p>Search Console is where Google reports indexing, manual actions, security problems and search performance, so every audit starts by confirming the business has proper access.</p>
+<ul class="check">
+<li><strong>Property type.</strong> Search Console Help explains that a Domain property covers the domain, all subdomains and both http and https, while a URL-prefix property covers only URLs that begin with the exact prefix. A Domain property can be verified only by a DNS record.</li>
+<li><strong>Verified owners.</strong> Google says a verified owner has the highest level of permission. At least one owner should be a person employed by the business, not only an agency.</li>
+<li><strong>Verification that will last.</strong> Google advises keeping the DNS record in place after verification succeeds and adding more than one verification method, because a template change can remove a tag. If all verified owners lose access, all users lose access.</li>
+<li><strong>Sitemaps submitted.</strong> Open the Sitemaps report and check that each sitemap was read without errors.</li>
+</ul>
+<p><strong>Good looks like:</strong> a Domain property with two or more owners from the business, a second verification method, and every sitemap showing as successfully processed.</p>
+
+<h2>Section 2: Can Google crawl and index the pages that matter?</h2>
+<p>Crawl and index problems come first because they stop every other improvement from counting. Google's technical requirements are short: Googlebot isn't blocked, the page works with an HTTP 200 (success) status code, and the page has indexable content.</p>
+<ul class="check">
+<li><strong>Read the Page indexing report.</strong> It groups pages that are not indexed by reason, such as "URL marked 'noindex'", "Soft 404", "Duplicate, Google chose different canonical than user" and "Crawled - currently not indexed". Google says plainly: "Don't expect every URL on your site to be indexed." The aim is the canonical version of each important page.</li>
+<li><strong>Filter by sitemap.</strong> The report can show only submitted pages. A page you submitted that is not indexed deserves more attention than a filter URL you never meant to rank.</li>
+<li><strong>Check robots.txt correctly.</strong> Google says robots.txt "is not a mechanism for keeping a web page out of Google" and that a blocked URL can still be indexed if linked from elsewhere. Use noindex or password protection to keep a page out.</li>
+<li><strong>Inspect key URLs.</strong> The URL Inspection tool shows the indexed version and offers a live test. Google notes the live test does not check canonical selection, quality or manual actions, and that a valid result does not guarantee indexing.</li>
+<li><strong>Check the sitemap itself.</strong> Google limits one sitemap to 50MB uncompressed or 50,000 URLs, requires UTF-8 encoding and asks for absolute URLs. It ignores &lt;priority&gt; and &lt;changefreq&gt;, and uses &lt;lastmod&gt; only when it is consistently accurate.</li>
+</ul>
+<p><strong>Good looks like:</strong> every money page indexed, each not-indexed reason explained as either intended or on a fix list, and a sitemap that lists only canonical pages you want found. The <a href="/seo-japan/technical-seo-japan/">technical SEO guide</a> covers the fixes in depth.</p>
+
+<h2>Section 3: Do Japanese titles, headings and meta descriptions describe each page?</h2>
+<p>Titles and descriptions are the first words a searcher reads, so each page needs its own. Google builds the title link in results mainly from the &lt;title&gt; element, but it can also use the main visible title, headings such as &lt;h1&gt;, og:title, WebSite structured data, prominent text and the anchor text of links pointing to the page.</p>
+<ul class="check">
+<li><strong>Descriptive, distinct titles.</strong> Google asks for "descriptive and concise" titles, warns against keyword stuffing and against the same boilerplate on many pages, and suggests putting the site name at the start or end with a separator.</li>
+<li><strong>Title in the page's own language and script.</strong> Google tries to show a title link that matches the page's main language and writing system. A Japanese page with an English-only title may get different text chosen for it. On translated sites, check every template.</li>
+<li><strong>No invented length rule.</strong> Google says "there's no limit on how long a &lt;title&gt; element can be", and that title links are truncated in results, typically to fit the device width. The same applies to meta descriptions. Put the words that matter first; do not cut useful Japanese to meet a character count from a tool.</li>
+<li><strong>Meta descriptions as summaries.</strong> Google mainly builds snippets from page content and sometimes uses the meta description when it describes the page better. Google recommends unique descriptions and warns against keyword lists.</li>
+<li><strong>Headings that outline the page.</strong> The SEO Starter Guide says heading order does not matter for Google Search and there is no ideal number of headings, but ordered headings help screen readers. Check headings for readers, not for a score.</li>
+<li><strong>No meta keywords effort.</strong> Google states that Search "doesn't use the keywords meta tag". Time spent on it is wasted.</li>
+</ul>
+<p><strong>Good looks like:</strong> no duplicate titles across important pages, each title in natural Japanese that names the page's topic before the brand, and descriptions written as one or two sentences a person would want to read. Keyword choice itself belongs to the <a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research guide</a>.</p>
+
+<h2>Section 4: Is the content helpful, original and trustworthy?</h2>
+<p>Google's guidance asks whether content is made for people first. Its self-assessment questions cover original information or analysis, content that goes beyond the obvious, clear sourcing, evidence of first-hand experience, and whether a reader leaves satisfied.</p>
+<ul class="check">
+<li><strong>Who, how and why.</strong> Google suggests making clear who wrote a page, how it was made, including any use of automation or AI, and why it exists. Check that important pages show an author or responsible company and a date that reflects real updates.</li>
+<li><strong>Search-engine-first warning signs.</strong> Google lists content made mainly to attract search visits, heavy automation across many topics, summaries of other people's work without added value, and changing dates to look fresh. Flag any you find.</li>
+<li><strong>E-E-A-T in context.</strong> Google describes experience, expertise, authoritativeness and trustworthiness, says trust matters most, and states that E-E-A-T itself is not a direct ranking factor. Use it as a lens for content review, not as a score.</li>
+<li><strong>Length is not a target.</strong> The Starter Guide says there is no "magical word count target". Judge whether the page answers the question fully.</li>
+<li><strong>Duplicates.</strong> Google says duplicate content is not a violation of its spam policies, though it can waste crawling. Copying other sites' content is a different matter.</li>
+</ul>
+<p><strong>Good looks like:</strong> each important page has a clear audience, original detail a competitor's page lacks, named sources for facts, and a visible owner.</p>
+
+<h2>Section 5: Is the Japanese itself natural and consistent?</h2>
+<p>Poor Japanese is the most common weakness on sites run from outside Japan, and it is invisible to tools that only parse HTML. Have a fluent reader check the key pages.</p>
+<ul class="check">
+<li><strong>Machine translation without review.</strong> Google's scaled content abuse policy names "automated transformations like synonymizing, translating" among examples where pages are produced at scale with little value to users. A translated page is fine; thousands of unreviewed ones are a risk.</li>
+<li><strong>Spelling variants.</strong> Google has described on its Japan blog how one idea can be written in kanji, kana or Latin letters, and how its systems learn these variants from the web. Your site should still pick one spelling per term for navigation and headings, and use the one your customers use.</li>
+<li><strong>Full-width and half-width characters.</strong> Mixed widths for numbers, Latin letters and brackets (for example "ＡＢＣ１２３" beside "ABC123") look careless and can split internal search and filters. Choose a style guide and apply it. This is an editorial standard, not a Google rule.</li>
+<li><strong>Encoding.</strong> The W3C advises: "You should always use the UTF-8 character encoding", declared with &lt;meta charset="utf-8"&gt; within the first 1024 bytes. Garbled characters (文字化け) in titles or snippets usually trace back to this.</li>
+<li><strong>Japanese words in URLs.</strong> Google's Japanese URL guidance shows Japanese words as an option for Japanese audiences, says non-ASCII characters should be percent-encoded, and recommends hyphens rather than underscores between words.</li>
+</ul>
+<p><strong>Good looks like:</strong> a native reader finds no unnatural phrasing on money pages, one spelling per key term, one width convention and no garbled text anywhere in search results.</p>
+
+<h2>Section 6: Do internal links and site structure lead to every important page?</h2>
+<p>Internal links are how Google discovers pages and how readers move between them. Google can reliably follow links only when they are &lt;a&gt; elements with an href attribute; links made only with onclick handlers or a span may not be followed.</p>
+<ul class="check">
+<li><strong>No orphan pages.</strong> Google advises that "every page you care about should have a link from at least one other page on your site." Compare the sitemap with a crawl to find pages nothing links to.</li>
+<li><strong>Descriptive anchor text.</strong> Google advises against generic link text such as "Click here". On Japanese sites the same habit appears as こちら or 詳しくはこちら; replace it with words that name the destination.</li>
+<li><strong>Depth.</strong> Count how many clicks it takes from the home page to each money page. Pages buried behind several filters or pagination steps are found less often by readers and crawlers alike.</li>
+<li><strong>Breadcrumbs and hubs.</strong> A clear hierarchy, with category hubs linking to their pages and back, helps both navigation and the breadcrumb trail Google may show.</li>
+</ul>
+<p><strong>Good looks like:</strong> every money page reachable through plain HTML links within a few clicks, no orphans, and anchor text that tells the reader where they are going.</p>
+
+<h2>Section 7: Is structured data valid, visible and still useful?</h2>
+<p>Structured data helps Google understand a page and can make it eligible for rich results, but Google says it "does not guarantee that your structured data will show up in search results", even when the markup is correct.</p>
+<ul class="check">
+<li><strong>Format and validity.</strong> Google supports JSON-LD (recommended), Microdata and RDFa. Test key templates with the Rich Results Test and the URL Inspection tool, and read the rich result reports in Search Console.</li>
+<li><strong>Markup matches the page.</strong> Google's guidelines say not to mark up content that is not visible to readers, and not to mark up misleading content such as fake reviews. A violation can bring a structured data manual action, which Google says removes rich result eligibility but does not affect ranking in web search.</li>
+<li><strong>Supported features only.</strong> Check each type you use against Google's current search gallery. The list, last updated on 16 October 2026, includes Article, Breadcrumb, Organization, Product, Review snippet and others; FAQ and HowTo do not appear in it. Markup for unlisted types will not earn a Google rich result, so decide whether it serves any other purpose.</li>
+</ul>
+<p><strong>Good looks like:</strong> no errors on key templates, every marked-up fact visible on the page, and no reliance on rich results Google no longer lists.</p>
+
+<h2>Section 8: Does the site work well on phones, and how fast does it feel?</h2>
+<p>Google uses the mobile version of a site's content for indexing and ranking, so the phone experience is the one that counts. Google recommends responsive design and asks that mobile and desktop versions carry the same main content, the same structured data, equivalent titles and descriptions, and the same robots meta tags. It also warns not to lazy-load primary content only on user interaction.</p>
+<div class="tablewrap"><table>
+<caption>Core Web Vitals thresholds, assessed at the 75th percentile of page visits</caption>
+<thead><tr><th scope="col">Metric</th><th scope="col">What it measures</th><th scope="col">Good</th><th scope="col">Poor</th></tr></thead>
+<tbody>
+<tr><td>Largest Contentful Paint (LCP)</td><td>Loading</td><td>2.5 seconds or less</td><td>Over 4 seconds</td></tr>
+<tr><td>Interaction to Next Paint (INP)</td><td>Responsiveness</td><td>200 ms or less</td><td>Over 500 ms</td></tr>
+<tr><td>Cumulative Layout Shift (CLS)</td><td>Visual stability</td><td>0.1 or less</td><td>Over 0.25</td></tr>
+</tbody></table></div>
+<ul class="check">
+<li><strong>Read the Core Web Vitals report.</strong> It uses real visitor data from the Chrome UX Report, with separate mobile and desktop views. It groups similar URLs, and a group's status is set by its worst metric. Pages without enough data are left out.</li>
+<li><strong>Keep the claim modest.</strong> Google says good Core Web Vitals, with other page experience aspects, align with what its core ranking systems seek to reward, and that there is "no single signal" for page experience. Treat speed as one part of quality, not a magic lever.</li>
+<li><strong>Other page experience questions.</strong> Google asks whether pages are served over HTTPS, display well on mobile, avoid intrusive interstitials and let visitors tell main content from the rest. Large pop-ups for coupons or newsletter sign-ups on Japanese shop pages are worth a look.</li>
+</ul>
+<p><strong>Good looks like:</strong> mobile URL groups for money pages in Good, the same content on phone and desktop, and no full-screen pop-up before the main content.</p>
+
+<h2>Section 9: Are international versions and hreflang set up correctly?</h2>
+<p>For a global brand, the Japanese version must be the one Japanese searchers see. Check that each language version has its own URL, that the Japanese pages carry Japanese titles and main content, and that any hreflang annotations match the setup described in the separate guide to <a href="/seo-japan/hreflang-japan/">multilingual sites and hreflang for Japan</a>, which covers the common errors. In an audit, sample ten Japanese URLs with the URL Inspection tool and compare the user-declared canonical with the Google-selected canonical. If Google has chosen the English page as canonical for a Japanese URL, the Japanese version is being folded into it, and that is a finding for the top of the list.</p>
+<p>Also look at the Performance report filtered to Japan. If most clicks from Japan land on English pages, either the Japanese pages are missing from the index or searchers are not being shown them. Both are worth investigating before any content work on the Japanese folder.</p>
+
+<h2>Section 10: What extra checks does an online shop need?</h2>
+<p>Online stores create many near-identical URLs through filters, sorting and variants, and their pages change as stock changes. Audit them with these questions, and use the <a href="/seo-japan/ecommerce-seo-japan/">e-commerce SEO in Japan guide</a> for the fixes.</p>
+<ul class="check">
+<li><strong>Filter and sort URLs.</strong> Look in the Page indexing report for many "Duplicate without user-selected canonical" pages. They usually come from parameters.</li>
+<li><strong>Parameters and session IDs.</strong> Google's URL guidance asks you to remove parameters that do not change content and to use cookies rather than session IDs in URLs.</li>
+<li><strong>Discontinued products.</strong> Google notes that 404 responses "are not necessarily a problem" when a page is removed with no replacement. Check that sold-out pages are handled by a written rule, not by accident.</li>
+<li><strong>Product markup.</strong> Product appears in Google's search gallery, with options for merchant listings, return policy and shipping policy. Check prices in markup match the page.</li>
+<li><strong>Tax-inclusive prices.</strong> The National Tax Agency explains that businesses showing prices to consumers in advance must show the tax-inclusive price (総額表示), whatever the medium. Check product pages, markup and feeds agree. Japan's wider shop rules are on the <a href="/japan-ecommerce/ecommerce-law-japan/">e-commerce compliance page</a>.</li>
+</ul>
+
+<h2>Section 11: Are there link or spam risks?</h2>
+<p>Spam problems are rare on ordinary business sites, but when they exist they outweigh everything else. Google enforces its spam policies through automated systems and, as needed, human review, and sites that violate them may rank lower or not appear at all.</p>
+<ul class="check">
+<li><strong>Manual actions report.</strong> A green check mark means none. If there is one, it names the type and affected URL patterns. Google says most reconsideration reviews "can take several days or weeks".</li>
+<li><strong>Security issues report.</strong> It covers hacked content, malware and unwanted software, and social engineering. Affected pages can show a warning in results or in the browser.</li>
+<li><strong>Link spam.</strong> Google's examples include buying or selling links that pass ranking credit, excessive link exchanges, automated link building and requiring a link in terms of service. Paid and sponsored links are fine when marked with rel="sponsored" or rel="nofollow". Ask whoever handled outreach what was paid for.</li>
+<li><strong>Doorways and city pages.</strong> Google names "multiple domain names or pages targeted at specific regions or cities that funnel users to one page" as doorway abuse. A page for every prefecture with only the place name changed is the Japanese version of this pattern.</li>
+<li><strong>Hidden text and keyword stuffing.</strong> Look for text hidden with CSS and for blocks listing cities or repeated phrases.</li>
+<li><strong>Reviews and the stealth marketing rule.</strong> The Consumer Affairs Agency says stealth marketing became a violation of 景品表示法 from 1 October 2023. It covers content a business asks a third party to post, including review posts, and it is the business that is regulated. Reviews collected in return for benefits and shown without disclosure are a legal risk as well as a structured data risk. See <a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Japan's stealth marketing rule</a>.</li>
+<li><strong>No.1 and superlative claims.</strong> 景品表示法 prohibits 優良誤認表示, claims that make quality look much better than it is, and the agency can require reasonable evidence for performance claims. The agency published a survey report on No.1 claims on 26 September 2024. Check every No.1 or 日本一 on landing pages against evidence the business holds.</li>
+</ul>
+
+<h2>Section 12: Is the site visible in AI search features?</h2>
+<p>Google's guide to generative AI features says that SEO best practices "continue to be relevant", that structured data "isn't required for generative AI search", and that you do not need new machine-readable files, AI text files or special markup to appear. To be eligible, a page must be indexed and eligible to be shown in Google Search with a snippet. AI Mode has been available in Japanese since 9 September 2025.</p>
+<ul class="check">
+<li><strong>Snippet eligibility.</strong> Check that important pages do not carry nosnippet or a very small max-snippet value by accident. These controls are described in Google's snippet documentation.</li>
+<li><strong>Search Console reports.</strong> Google's guide names a Generative AI performance report and an Insights report for seeing how content performs in AI features. Note what they show for your property.</li>
+<li><strong>Quotable answers.</strong> Pages whose key answer sits in the first sentence after a clear question heading are easier to cite. The <a href="/ai-search/citations/">AI search citations guide</a> explains why some pages are cited, and <a href="/ai-search/measure-ai-search-visibility/">measuring AI search visibility</a> covers tracking beyond Google.</li>
+</ul>
+
+<h2>Section 13: Is organic search measured in a way you can trust?</h2>
+<p>An audit should leave the business able to see whether fixes worked. Search Console's Performance report shows clicks, impressions, CTR and average position, by query, page, country, device, search appearance and date. Its default view is the past three months, and the newest data is marked preliminary.</p>
+<ul class="check">
+<li><strong>Anonymised queries.</strong> Google omits some queries to protect privacy. They are included in chart totals unless a query filter is applied, so query rows never add up to the total.</li>
+<li><strong>Country filter.</strong> For a global site, filter to Japan, and to the Japanese folder, before judging the Japanese version.</li>
+<li><strong>Analytics.</strong> Check that the analytics tag fires on every template and that organic landing pages lead to recorded leads or sales.</li>
+<li><strong>Patience.</strong> The Starter Guide says some changes take effect in hours and others take several months. Record the date of each fix so its effect can be read later.</li>
+</ul>
+<p><strong>Good looks like:</strong> a monthly view of clicks to money pages from Japan, with fix dates marked. For one-page checks between audits, the <a href="/free-tools/seo-ai-audit/">free SEO + AI audit tool</a> runs basic checks in your browser.</p>
+
+<h2>Section 14: What does the audit add up to, in one table?</h2>
+<p>Print this summary and tick it off as you go.</p>
+<div class="tablewrap"><table>
+<caption>One-page SEO audit summary for a Japanese website</caption>
+<thead><tr><th scope="col">Section</th><th scope="col">Key check</th><th scope="col">Where to look</th><th scope="col">Good looks like</th></tr></thead>
+<tbody>
+<tr><td>1 Access</td><td>Owners and verification</td><td>Search Console settings</td><td>Business owns a Domain property</td></tr>
+<tr><td>2 Indexing</td><td>Money pages indexed</td><td>Page indexing, URL Inspection</td><td>Every not-indexed reason explained</td></tr>
+<tr><td>3 Titles</td><td>Unique Japanese titles</td><td>Crawl export</td><td>No duplicates on key pages</td></tr>
+<tr><td>4 Content</td><td>Original, sourced, owned</td><td>Reading key pages</td><td>Clear author and purpose</td></tr>
+<tr><td>5 Japanese</td><td>Natural text, one width style</td><td>Native reader review</td><td>No 文字化け, no raw machine output</td></tr>
+<tr><td>6 Links</td><td>No orphans, plain links</td><td>Crawl vs sitemap</td><td>Descriptive anchors, shallow depth</td></tr>
+<tr><td>7 Structured data</td><td>Valid and visible</td><td>Rich Results Test</td><td>Only supported, truthful markup</td></tr>
+<tr><td>8 Mobile</td><td>Parity and speed</td><td>Core Web Vitals report</td><td>Money pages in Good on mobile</td></tr>
+<tr><td>9 International</td><td>Japanese version indexed</td><td>URL Inspection</td><td>Own canonical per language</td></tr>
+<tr><td>10 Shop</td><td>Filters, stock, prices</td><td>Page indexing, product pages</td><td>Tax-inclusive prices match</td></tr>
+<tr><td>11 Spam and law</td><td>Manual actions, reviews, claims</td><td>Manual actions, Security issues</td><td>None, and claims backed by evidence</td></tr>
+<tr><td>12 AI search</td><td>Snippet eligibility</td><td>Generative AI reports</td><td>Key pages quotable</td></tr>
+<tr><td>13 Measurement</td><td>Japan filter, fix dates</td><td>Performance report</td><td>Monthly trend to money pages</td></tr>
+</tbody></table></div>
+
+<h2>How should you prioritise the findings?</h2>
+<p>Score each finding twice: impact on search visibility or legal risk, and effort to fix. Then sort them into five groups. The groups below are our own working method, not a Google framework.</p>
+<div class="tablewrap"><table>
+<caption>Impact and effort matrix for SEO findings</caption>
+<thead><tr><th scope="col">Group</th><th scope="col">Typical findings</th><th scope="col">What to do</th></tr></thead>
+<tbody>
+<tr><td>Stop the damage</td><td>Manual action, security issue, money pages noindexed or blocked</td><td>Fix this week, whatever the effort</td></tr>
+<tr><td>Quick wins</td><td>Duplicate titles, orphan pages, wrong title language</td><td>Batch into one release</td></tr>
+<tr><td>Projects</td><td>Re-translating key pages, faceted navigation, speed work</td><td>Give an owner and a date</td></tr>
+<tr><td>Backlog</td><td>Minor markup warnings, small pages with thin text</td><td>Review next audit</td></tr>
+<tr><td>Drop</td><td>Meta keywords, tool scores, word-count targets</td><td>Record as not needed</td></tr>
+</tbody></table></div>
+<div class="card"><h3>A worked example (illustrative, not data from a real site)</h3>
+<p>Imagine a bicycle parts maker with an English <code>.com</code> site and a Japanese folder. The audit finds: the Japanese category template carries the English title; 400 filter URLs appear as duplicates without a user-selected canonical; the 特定商取引法 page is linked only from the footer; a past agency bought links on parts directories; and the Japanese product pages show prices without tax. The ranking would be: the bought links (check for a manual action first, then clean up), the tax-exclusive prices (a legal fix), the title template (one change fixes every category), and the filter URLs (a project with the developer). Speed is fine, so it goes to the backlog.</p></div>
+
+<h2>How do you run the audit step by step?</h2>
+<ol class="steps">
+<li>Agree scope, money pages and recent changes in one short note.</li>
+<li>Confirm Search Console ownership and export indexing and performance data.</li>
+<li>Work through indexing, titles, content and Japanese text on the money pages first.</li>
+<li>Check links, structured data, mobile and speed by template, not page by page.</li>
+<li>Check manual actions, security, link history, reviews and claims.</li>
+<li>Score each finding for impact and effort and sort into the five groups.</li>
+<li>Write the report with evidence and owners, then re-check after each release.</li>
+</ol>
+
+<h2>How often should a Japanese site be audited?</h2>
+<p>A full audit once a year suits a stable site, with a short monthly look at Search Console: new not-indexed reasons, manual actions, security issues and the Performance trend for Japan. Run a full audit straight away when you change CMS or domain, redesign templates, add a language version, see a sharp drop in clicks, or take over a site from another team or agency.</p>
+
+<h2>What can an SEO audit not tell you?</h2>
+<p>An audit shows whether a site meets documented requirements and good practice. It cannot promise rankings, because Google does not publish how its systems weigh signals and says meeting its requirements does not guarantee crawling, indexing or serving. It cannot tell you a competitor's traffic, and keyword volumes from third-party tools are estimates. It cannot prove why traffic fell, only show what changed around the same time. And it cannot judge whether your Japanese persuades a buyer: that needs real readers and real sales data. Be cautious of any audit that turns these limits into scores or guarantees.</p>
+
+<h2>How is an SEO audit in Japan different from one elsewhere?</h2>
+<div class="tablewrap"><table>
+<caption>Japan compared with a typical English-language market</caption>
+<thead><tr><th scope="col">Area</th><th scope="col">Japan</th><th scope="col">Elsewhere</th></tr></thead>
+<tbody>
+<tr><td>Search engines</td><td>Yahoo! JAPAN uses Google's search technology, so Google's documentation covers most of the work</td><td>Depends on the market; some need a second engine's webmaster tools</td></tr>
+<tr><td>Text</td><td>Kanji, kana and Latin letters, no word spaces, full- and half-width forms</td><td>Spaces between words, one script, plurals and misspellings</td></tr>
+<tr><td>Translation</td><td>Many sites translated from English; native review essential</td><td>Often written in the market's language from the start</td></tr>
+<tr><td>Prices</td><td>Tax-inclusive display to consumers (総額表示)</td><td>Varies; some markets show prices before sales tax</td></tr>
+<tr><td>Reviews and claims</td><td>Stealth marketing rule since 1 October 2023; No.1 claims watched under 景品表示法</td><td>Consumer protection rules differ by country</td></tr>
+<tr><td>Link text</td><td>Habit of こちら as anchor text</td><td>Habit of "click here"</td></tr>
+</tbody></table></div>
+
+<h2>How did SEO audits develop?</h2>
+<p>Early audits were mostly about keywords on the page and links to it. As Google published more of its own guidance, audits shifted towards measurable checks against that documentation. Some dates help explain today's checklist. In July 2010 Google and Yahoo! JAPAN announced that Yahoo! JAPAN would use Google's search technology, which the Japan Fair Trade Commission reviewed later that year. In October 2022 Google published refreshed guidelines for site owners; the current set is called Google Search Essentials. Google rewrote its SEO Starter Guide in February 2024. Japan's stealth marketing rule took effect on 1 October 2023, and AI Mode arrived in Japanese on 9 September 2025. Each change added a line to the checklist rather than replacing the basics, which still start with whether Google can reach and index your pages.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>What should an SEO audit of a Japanese website check first?</summary><p>Search Console access and indexing. Confirm the business owns a verified property, then read the Page indexing report for the pages that earn money. Google's technical requirements are that Googlebot isn't blocked, the page returns HTTP 200 and it has indexable content. If those fail, later fixes to titles or content cannot help.</p></details><details><summary>Is there a character limit for Japanese title tags?</summary><p>Not from Google. Google says there is no limit on how long a title element can be, and that title links are truncated in results, typically to fit the device width. Meta descriptions work the same way. Put the most important words first and write natural Japanese rather than cutting to a tool's count.</p></details><details><summary>Should every page on my site be indexed?</summary><p>No. Google's Page indexing report help says, "Don't expect every URL on your site to be indexed." The goal is the canonical version of each important page. Duplicates, filter URLs and removed pages can rightly stay out, so check each not-indexed reason and decide whether it is intended or needs a fix.</p></details><details><summary>Does robots.txt keep a page out of Google?</summary><p>No. Google says robots.txt is not a mechanism for keeping a web page out of Google, and a blocked URL can still be indexed if other pages link to it. To keep a page out, Google recommends a noindex rule or password protection. Use robots.txt to manage crawling, not to hide pages.</p></details><details><summary>What are good Core Web Vitals scores?</summary><p>At the 75th percentile of visits, LCP of 2.5 seconds or less, INP of 200 ms or less and CLS of 0.1 or less are good. Poor means LCP over 4 seconds, INP over 500 ms or CLS over 0.25. Search Console's report uses real visitor data and rates each URL group by its worst metric.</p></details><details><summary>Is machine-translated Japanese content against Google&#x27;s rules?</summary><p>Translation itself is not. Google's scaled content abuse policy names automated transformations such as translating among examples where many pages are produced with little value to users. A reviewed translation is fine; thousands of unreviewed pages are a risk. Have a fluent reader check money pages for natural phrasing.</p></details><details><summary>Do I need special markup to appear in AI Overviews or AI Mode?</summary><p>No. Google's guide says structured data isn't required for generative AI search and no special files or markup are needed. A page must be indexed and eligible to be shown with a snippet. AI Mode has been available in Japanese since 9 September 2025, and Search Console offers a Generative AI performance report.</p></details><details><summary>How do Japanese review rules affect SEO?</summary><p>Under 景品表示法, stealth marketing became a violation on 1 October 2023. It covers content a business asks a third party to post, including review posts, and the business is the one regulated. Undisclosed incentivised reviews are therefore a legal risk, and Google's structured data guidelines also forbid marking up fake reviews.</p></details><details><summary>How long does a manual action review take?</summary><p>Google says most reconsideration reviews can take several days or weeks, and some link-related requests take longer. Fix the issue on all affected pages first, make sure Googlebot can reach them, then select Request Review in the Manual actions report and describe the problem, the fix and the result.</p></details><details><summary>How often should a Japanese site be audited?</summary><p>A full audit once a year suits a stable site, with a short monthly look at Search Console for new not-indexed reasons, manual actions, security issues and the Japan click trend. Run a full audit at once after a CMS or domain change, a redesign, a new language version or a sharp drop in clicks.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>Google Search technical requirements (updated 18 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/essentials/technical" rel="noopener">https://developers.google.com/search/docs/essentials/technical</a> (checked 31 December 2026)</li><li>Spam policies for Google web search (updated 23 November 2026), Google Search Central. <a href="https://developers.google.com/search/docs/essentials/spam-policies" rel="noopener">https://developers.google.com/search/docs/essentials/spam-policies</a> (checked 31 December 2026)</li><li>SEO Starter Guide (updated 1 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" rel="noopener">https://developers.google.com/search/docs/fundamentals/seo-starter-guide</a> (checked 31 December 2026)</li><li>有用で信頼性の高い、ユーザーを第一に考えたコンテンツの作成 (Creating helpful, reliable, people-first content; updated 9 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ja" rel="noopener">https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ja</a> (checked 31 December 2026)</li><li>Influencing your title links in search results (updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/title-link" rel="noopener">https://developers.google.com/search/docs/appearance/title-link</a> (checked 31 December 2026)</li><li>Control your snippets in search results (updated 20 April 2026), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/snippet" rel="noopener">https://developers.google.com/search/docs/appearance/snippet</a> (checked 31 December 2026)</li><li>Add a website or platform property to Search Console, Search Console Help. <a href="https://support.google.com/webmasters/answer/34592?hl=en" rel="noopener">https://support.google.com/webmasters/answer/34592?hl=en</a> (checked 31 December 2026)</li><li>Verify your site ownership, Search Console Help. <a href="https://support.google.com/webmasters/answer/9008080?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9008080?hl=en</a> (checked 31 December 2026)</li><li>Build and submit a sitemap (updated 8 July 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap</a> (checked 31 December 2026)</li><li>Robots.txt introduction and guide (updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/robots/intro</a> (checked 31 December 2026)</li><li>Page indexing report, Search Console Help. <a href="https://support.google.com/webmasters/answer/7440203?hl=en" rel="noopener">https://support.google.com/webmasters/answer/7440203?hl=en</a> (checked 31 December 2026)</li><li>URL Inspection tool, Search Console Help. <a href="https://support.google.com/webmasters/answer/9012289?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9012289?hl=en</a> (checked 31 December 2026)</li><li>Performance report (Search results): overview and basic setup, Search Console Help. <a href="https://support.google.com/webmasters/answer/7576553?hl=en-GB" rel="noopener">https://support.google.com/webmasters/answer/7576553?hl=en-GB</a> (checked 31 December 2026)</li><li>Performance report: anonymized queries, Search Console Help. <a href="https://support.google.com/webmasters/answer/17011259?hl=en" rel="noopener">https://support.google.com/webmasters/answer/17011259?hl=en</a> (checked 31 December 2026)</li><li>Manual actions report, Search Console Help. <a href="https://support.google.com/webmasters/answer/9044175?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9044175?hl=en</a> (checked 31 December 2026)</li><li>Security issues report, Search Console Help. <a href="https://support.google.com/webmasters/answer/9044101?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9044101?hl=en</a> (checked 31 December 2026)</li><li>Core Web Vitals report, Search Console Help. <a href="https://support.google.com/webmasters/answer/9205520?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9205520?hl=en</a> (checked 31 December 2026)</li><li>How the Core Web Vitals metrics thresholds were defined (updated 7 May 2025), web.dev (Google). <a href="https://web.dev/articles/defining-core-web-vitals-thresholds" rel="noopener">https://web.dev/articles/defining-core-web-vitals-thresholds</a> (checked 31 December 2026)</li><li>Understanding Core Web Vitals and Google search results (updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/core-web-vitals" rel="noopener">https://developers.google.com/search/docs/appearance/core-web-vitals</a> (checked 31 December 2026)</li><li>Understanding page experience in Google Search results (updated 22 September 2026), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/page-experience" rel="noopener">https://developers.google.com/search/docs/appearance/page-experience</a> (checked 31 December 2026)</li><li>Mobile site and mobile-first indexing best practices (updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/mobile-sites/faq" rel="noopener">https://developers.google.com/search/mobile-sites/faq</a> (checked 31 December 2026)</li><li>Google 検索における URL 構造のベスト プラクティス (URL structure best practices; updated 8 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/url-structure?hl=ja" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/url-structure?hl=ja</a> (checked 31 December 2026)</li><li>Link best practices for Google (updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/links-crawlable</a> (checked 31 December 2026)</li><li>General structured data guidelines (updated 10 July 2026), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/structured-data/sd-policies" rel="noopener">https://developers.google.com/search/docs/appearance/structured-data/sd-policies</a> (checked 31 December 2026)</li><li>Structured data markup that Google Search supports (search gallery; updated 16 October 2026), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/structured-data/search-gallery" rel="noopener">https://developers.google.com/search/docs/appearance/structured-data/search-gallery</a> (checked 31 December 2026)</li><li>Optimizing your website for generative AI features on Google Search (updated 2 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/ai-features" rel="noopener">https://developers.google.com/search/docs/appearance/ai-features</a> (checked 31 December 2026)</li><li>AI モードの日本語での提供開始 (9 September 2025), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/" rel="noopener">https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/</a> (checked 31 December 2026)</li><li>Google 検索の日本語処理について (しょうぶ example, 18 May 2011), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/products/explore-get-answers/2011_05_google/" rel="noopener">https://blog.google/intl/ja-jp/products/explore-get-answers/2011_05_google/</a> (checked 31 December 2026)</li><li>Declaring character encodings in HTML, W3C Internationalization. <a href="https://www.w3.org/International/questions/qa-html-encoding-declarations" rel="noopener">https://www.w3.org/International/questions/qa-html-encoding-declarations</a> (checked 31 December 2026)</li><li>ステルスマーケティングに関する景品表示法 (stealth marketing became a violation from 1 October 2023), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing</a> (checked 31 December 2026)</li><li>表示規制の概要 (優良誤認表示, 有利誤認表示, 不実証広告規制), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/</a> (checked 31 December 2026)</li><li>「No.1表示に関する実態調査報告書」の公表について (26 September 2024), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/notice/entry/039459/" rel="noopener">https://www.caa.go.jp/notice/entry/039459/</a> (checked 31 December 2026)</li><li>No.6902 「総額表示」の義務付け (law as of 1 April 2026), National Tax Agency (国税庁). <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN への検索技術と検索連動型広告配信システムの提供について (27 July 2010), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/" rel="noopener">https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/</a> (checked 31 December 2026)</li><li>Result of the preliminary investigation into the Yahoo! JAPAN and Google tie-up, 2 December 2010, Japan Fair Trade Commission. <a href="https://www.jftc.go.jp/en/pressreleases/yearly-2010/dec/individual-000002.html" rel="noopener">https://www.jftc.go.jp/en/pressreleases/yearly-2010/dec/individual-000002.html</a> (checked 31 December 2026)</li><li>Refreshed guidelines for site owners (October 2022), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2022/10/search-essentials" rel="noopener">https://developers.google.com/search/blog/2022/10/search-essentials</a> (checked 31 December 2026)</li><li>The SEO Starter Guide got a makeover (February 2024), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2024/02/ssg-gets-a-makeover" rel="noopener">https://developers.google.com/search/blog/2024/02/ssg-gets-a-makeover</a> (checked 31 December 2026)</li></ol>
+<p class="note">All sources are official: Google Search Central documentation and blog, Search Console Help, web.dev, the W3C, and Japanese government pages (Consumer Affairs Agency, National Tax Agency, Japan Fair Trade Commission). The prioritisation groups and the worked example are our own and illustrative. This is an educational resource, not an offer of services and not legal advice. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/seo-japan/technical-seo-japan/"><b>Technical SEO for Japanese websites</b><span>Crawling, indexing, encoding, Japanese URLs, page speed and structured data.</span></a><a href="/seo-japan/japanese-keyword-research-seo/"><b>Japanese keyword research for SEO</b><span>Kana, kanji and romaji spellings, search intent and mapping keywords to pages.</span></a><a href="/seo-japan/hreflang-japan/"><b>Multilingual sites and hreflang for Japan</b><span>How to tell Google which page is for Japan, and the common hreflang mistakes.</span></a><a href="/free-tools/seo-ai-audit/"><b>Free SEO + AI audit tool</b><span>Run basic SEO and AI search checks on one page in your browser.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/seo-japan/">SEO in Japan</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan: the complete guide for international businesses</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li><li><a href="/free-tools/seo-ai-audit/">Free SEO + AI audit tool</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>

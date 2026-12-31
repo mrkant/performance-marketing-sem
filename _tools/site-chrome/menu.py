@@ -8,8 +8,8 @@ GROUPS = [
     "links":[("Click costs and budgets","/paid-search-japan/cpc-japan/"),("Google Ads in Japan","/paid-search-japan/google-ads-japan/"),("LINEヤフー広告 search ads","/paid-search-japan/yahoo-japan-search-ads/"),("Japanese keyword research","/paid-search-japan/japanese-keyword-research-ppc/"),("Account audit checklist","/paid-search-japan/google-ads-audit-checklist/"),("Wasted ad spend","/paid-search-japan/wasted-ad-spend/")]},
    {"title":"AI search and GEO","href":"/ai-search/","desc":"How AI answers choose and cite sources",
     "links":[("How AI search engines work","/ai-search/how-ai-search-engines-work/"),("SEO vs GEO vs AEO","/ai-search/seo-vs-geo-aeo-llmo/"),("AI citations explained","/ai-search/citations/"),("Measure AI search visibility","/ai-search/measure-ai-search-visibility/")]},
-   {"title":"SEO in Japan","href":"/marketing-intelligence/pages/seo-in-japan.html","desc":"Organic search for international brands",
-    "links":[("SEO costs in Japan","/marketing-costs-japan/seo-cost-japan/"),("Entity SEO and brand authority","/ai-search/entity-seo-brand-authority/"),("Free SEO + AI audit tool","/free-tools/seo-ai-audit/")]},
+   {"title":"SEO in Japan","href":"/seo-japan/","desc":"Organic search: keywords, technical SEO, audits",
+    "links":[("The complete guide","/marketing-intelligence/pages/seo-in-japan.html"),("Japanese keyword research","/seo-japan/japanese-keyword-research-seo/"),("Technical SEO","/seo-japan/technical-seo-japan/"),("hreflang for Japan","/seo-japan/hreflang-japan/"),("E-commerce SEO","/seo-japan/ecommerce-seo-japan/"),("SEO audit checklist","/seo-japan/seo-audit-checklist/"),("SEO costs in Japan","/marketing-costs-japan/seo-cost-japan/")]},
   ]},
  {"id":"media","label":"Social & media","blurb":"Social, creators and traditional media in Japan.",
   "cols":[

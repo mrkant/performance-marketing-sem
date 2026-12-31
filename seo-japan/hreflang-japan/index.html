@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hreflang for Japan: ja, ja-JP and x-default | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="How to point Japanese searchers to your Japanese pages: hreflang methods, ja vs ja-JP, x-default, return links, canonicals, URL choices and common mistakes.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/seo-japan/hreflang-japan/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="hreflang for Japan: ja, ja-JP and x-default | shashikant.jp">
+<meta property="og:description" content="How to point Japanese searchers to your Japanese pages: hreflang methods, ja vs ja-JP, x-default, return links, canonicals, URL choices and common mistakes.">
+<meta property="og:url" content="https://shashikant.jp/seo-japan/hreflang-japan/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEO in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta name="twitter:title" content="hreflang for Japan: ja, ja-JP and x-default | shashikant.jp">
+<meta name="twitter:description" content="How to point Japanese searchers to your Japanese pages: hreflang methods, ja vs ja-JP, x-default, return links, canonicals, URL choices and common mistakes.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/seo-japan/hreflang-japan/#webpage",
+   "url": "https://shashikant.jp/seo-japan/hreflang-japan/",
+   "name": "hreflang for Japan: ja, ja-JP and x-default | shashikant.jp",
+   "description": "How to point Japanese searchers to your Japanese pages: hreflang methods, ja vs ja-JP, x-default, return links, canonicals, URL choices and common mistakes.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/seo-japan/hreflang-japan/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/seo-japan/hreflang-japan/#article",
+   "headline": "Multilingual sites and hreflang for Japan: tell Google which page is for Japanese readers",
+   "description": "How to point Japanese searchers to your Japanese pages: hreflang methods, ja vs ja-JP, x-default, return links, canonicals, URL choices and common mistakes.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/seo-japan/og-seo-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/seo-japan/hreflang-japan/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/seo-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "hreflang"
+    },
+    {
+     "@type": "Thing",
+     "name": "Multilingual website"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "hreflang Japan, hreflang ja-JP, 多言語サイト SEO, hreflang 設定, multilingual site Japan",
+   "citation": [
+    "https://developers.google.com/search/docs/specialty/international/localized-versions",
+    "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites",
+    "https://developers.google.com/search/docs/specialty/international/locale-adaptive-pages",
+    "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+    "https://developers.google.com/search/docs/essentials/spam-policies",
+    "https://support.google.com/webmasters/answer/12474899?hl=en",
+    "https://support.google.com/webmasters/answer/9012289?hl=en",
+    "https://support.google.com/webmasters/answer/7440203?hl=en",
+    "https://support.google.com/webmasters/answer/7576553?hl=en",
+    "https://developers.google.com/search/blog/2011/12/new-markup-for-multilingual-content",
+    "https://developers.google.com/search/blog/2013/04/x-default-hreflang-for-international-pages",
+    "https://blogs.bing.com/webmaster/December-2025/Does-Duplicate-Content-Hurt-SEO-and-AI-Search-Visibility",
+    "https://blogs.bing.com/japan/2011/3/Web-%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC-%E3%82%A6%E3%82%A7%E3%83%95%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AE%E5%9B%BD%E3%83%BB%E8%A8%80%E8%AA%9E%E3%82%92Bing%E3%81%AB%E4%BC%9D%E3%81%88%E3%82%8B%E6%96%B9%E6%B3%95/",
+    "https://www.w3.org/International/questions/qa-html-language-declarations",
+    "https://www.w3.org/International/questions/qa-choosing-language-tags",
+    "https://www.w3.org/International/questions/qa-lang-why",
+    "https://www.rfc-editor.org/rfc/rfc5646.html",
+    "https://www.loc.gov/standards/iso639-2/php/code_list.php",
+    "https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry",
+    "https://www.iso.org/iso-3166-country-codes.html",
+    "https://jprs.jp/about/jp-dom/spec/",
+    "https://www.mof.go.jp/tax_policy/summary/consumption/210107guideline_sougaku.pdf",
+    "https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/",
+    "https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/seo-japan/hreflang-japan/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "SEO in Japan",
+     "item": "https://shashikant.jp/seo-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "hreflang",
+     "item": "https://shashikant.jp/seo-japan/hreflang-japan/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/seo-japan/hreflang-japan/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Should I use ja or ja-JP in hreflang?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use ja if you have one Japanese version. ja-JP is also valid, but it adds a region, which helps only when you have Japanese versions for different countries. The W3C notes that the region in ja-JP is unlikely to be useful unless you are contrasting Japanese for Japan with Japanese used elsewhere."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is hreflang=\"jp\" valid?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google requires an ISO 639-1 language code, and the code for Japanese is ja; there is no language code jp. A region alone, such as JP, is also not valid in Google's rules. Use ja, or ja-JP if you need the region."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which method should I use: HTML, HTTP header or sitemap?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Any one of them. Google says the three methods are equivalent from its perspective and that using all three brings no benefit and makes maintenance harder. HTML link elements suit most sites, HTTP Link headers suit PDFs, and sitemaps suit large sites."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does every page need to link back?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Google requires bidirectional links: if page X points to page Y, page Y must point back to page X, or the annotations are ignored. Each version should also list itself, use fully qualified URLs, and carry the same set as every other version."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need x-default?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No, it is optional. x-default names the page to show when no listed language or region matches the reader's settings. Google says it works best for language-selector pages and automatically redirecting home pages. On an English and Japanese site it usually points to the English page or a neutral selector."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should the Japanese page's canonical point to the English page?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google says that when you use hreflang, the canonical should be a page in the same language. Pointing the Japanese canonical at the English page tells Google the Japanese page is a duplicate. Make each version its own canonical."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Google use the html lang attribute to detect Japanese?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google says it uses the visible content of a page to determine its language and does not use code-level information such as lang attributes or the URL. Set lang=\"ja\" anyway: the W3C notes browsers use it to choose fonts, and screen readers and translation tools rely on it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I redirect visitors from Japan to the Japanese page automatically?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google advises against automatic redirects based on assumed language. Googlebot's default IP addresses appear to be in the USA and it sends no Accept-Language header, so it may not reach other versions. Use separate URLs, hreflang and visible links that let readers switch."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where is the International Targeting report in Search Console?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It has been deprecated, and country targeting is no longer supported. Google says it continues to support hreflang. Check hreflang indirectly with the URL Inspection tool, the Page indexing report and the Countries and Pages dimensions of the Performance report."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do Japanese prices on the site have to include tax?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For sales to consumers, yes. Ministry of Finance guidance says that from 1 April 2021 businesses selling to consumers must show the tax-inclusive price, web pages included. The same guidance says the rule does not apply where a business sells only to other businesses."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/seo-japan/hreflang-japan/#howto",
+   "name": "Set up hreflang for a Japanese version of a website",
+   "description": "Connect English and Japanese pages so Google shows the right version, using valid codes, return links, canonicals and Search Console checks.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "List the versions",
+     "text": "Write down every page that exists in English and Japanese, with its full HTTPS URL.",
+     "url": "https://shashikant.jp/seo-japan/hreflang-japan/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Choose the codes",
+     "text": "Use ja for one Japanese version and en for English; add a region such as ja-JP only if you have several versions in the same language.",
+     "url": "https://shashikant.jp/seo-japan/hreflang-japan/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Choose one method",
+     "text": "Use HTML link elements, HTTP Link headers for PDFs, or a sitemap. Google treats them as equivalent, so do not run all three.",
+     "url": "https://shashikant.jp/seo-japan/hreflang-japan/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Build identical sets",
+     "text": "On every version, list itself and every other version with full URLs, plus x-default if you use one.",
+     "url": "https://shashikant.jp/seo-japan/hreflang-japan/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Align canonicals and lang",
+     "text": "Make each version its own canonical in its own language and set the html lang attribute to match the text.",
+     "url": "https://shashikant.jp/seo-japan/hreflang-japan/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Remove forced redirects",
+     "text": "Replace automatic redirects by IP or browser language with visible language links.",
+     "url": "https://shashikant.jp/seo-japan/hreflang-japan/#step-6"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 7,
+     "name": "Localise the content",
+     "text": "Translate the main content, show yen prices with the correct tax label, and have a fluent reviewer check search terms.",
+     "url": "https://shashikant.jp/seo-japan/hreflang-japan/#step-7"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 8,
+     "name": "Check in Search Console",
+     "text": "Inspect Japanese URLs, compare declared and Google-selected canonicals, and watch the Countries and Pages dimensions.",
+     "url": "https://shashikant.jp/seo-japan/hreflang-japan/#step-8"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item" data-current=""><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/seo-japan/">SEO in Japan</a><a class="sk-hubbar__link" href="/seo-japan/">Start here</a><a class="sk-hubbar__link" href="/seo-japan/japanese-keyword-research-seo/">Keywords</a><a class="sk-hubbar__link" href="/seo-japan/technical-seo-japan/">Technical</a><a class="sk-hubbar__link" href="/seo-japan/hreflang-japan/" aria-current="page">hreflang</a><a class="sk-hubbar__link" href="/seo-japan/ecommerce-seo-japan/">E-commerce</a><a class="sk-hubbar__link" href="/seo-japan/seo-audit-checklist/">Audit</a><a class="sk-hubbar__link" href="/marketing-intelligence/pages/seo-in-japan.html">Complete guide</a><a class="sk-hubbar__link" href="/marketing-costs-japan/seo-cost-japan/">Costs</a><a class="sk-hubbar__link" href="/free-tools/seo-ai-audit/">Free audit tool</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/seo-japan/">SEO in Japan</a></li><li aria-current="page">hreflang</li></ol></nav>
+<article>
+<h1>Multilingual sites and hreflang for Japan: tell Google which page is for Japanese readers</h1>
+<p class="standfirst">A site with an English and a Japanese version has to tell search engines which page belongs to which reader. This guide explains how hreflang does that, which codes are right for Japan, and where most set-ups quietly break.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 22 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">Use hreflang to tell Google that your English and Japanese pages are versions of each other. Mark the Japanese page with the code ja, or ja-JP if you also have Japanese pages for other countries. Every version must list itself and all the others with full URLs, each canonical must stay in its own language, and an x-default can catch readers who match no version.</p>
+<ul><li>Google treats the three ways to declare hreflang (<strong>HTML link tags, HTTP headers, sitemaps</strong>) as equivalent, so choose one.</li><li>The language code for Japanese is <strong>ja</strong>. "jp" is not a language code, and a region code alone, such as JP, is not valid hreflang.</li><li>Links must be <strong>bidirectional</strong>: if two pages do not point to each other, Google ignores the annotation.</li><li>Google detects a page's language from its <strong>visible content</strong>, not from the html lang attribute or from hreflang.</li></ul>
+</section>
+
+<h2>What does hreflang do, and when does a site for Japan need it?</h2>
+<p>hreflang is an annotation that tells search engines that two or more pages are versions of the same content for different languages or regions. When a site has an English product page and a Japanese one, hreflang lets Google show the Japanese page to someone searching in Japanese and the English page to someone searching in English, instead of guessing. Google says it may find alternate versions on its own, but that explicit signals are usually better.</p>
+<p>You need it when the same page exists in more than one language or regional form. Google's documentation describes three typical cases: the main content stays in one language and only the template (menus, footer) is translated; the content is in one language with small regional differences, such as English for the UK and the US; or the content is fully translated into several languages. A foreign company adding a Japanese section to an English site is the third case. A Japanese company adding an English section for overseas buyers is the same case seen from the other side.</p>
+<p>You do not need it for a site that exists in Japanese only. A single-language site has no alternates to declare, and a stray hreflang tag on such a site does nothing useful. In Japanese, people usually call this work 多言語サイト対応 (multilingual site set-up) or hreflang設定 (hreflang configuration).</p>
+<p>One detail matters for Japan in particular. Yahoo! JAPAN's search results have been powered by Google's search technology since the agreement the two companies announced on 27 July 2010. That is why this guide follows Google's documentation: the way Google handles your language versions shapes the organic results on both services. The wider picture of organic search in Japan is in our <a href="/seo-japan/">SEO in Japan hub</a> and the <a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan overview</a>.</p>
+
+<h2>How does Google decide which language a page is in?</h2>
+<p>Google reads the visible text. Its documentation on multi-regional sites says it uses the visible content of a page to determine its language and does not use code-level language information such as lang attributes or the URL. The localized-versions page adds that Google does not use hreflang or the HTML lang attribute to detect a page's language; it uses algorithms.</p>
+<p>This has a practical consequence for Japanese pages. If the Japanese version of a page keeps an English hero banner, English headings and English product specifications, with only the navigation in Japanese, the page may not read as Japanese at all. Google asks site owners to keep one language for content and navigation on each page and to avoid side-by-side translations on a single page.</p>
+<p>hreflang therefore does not label a page's language. It connects pages that Google has already read and says which audience each one is for.</p>
+<h3>What does Bing say?</h3>
+<p>Bing's guidance has changed over time, and it is worth reading the dates. A Bing Japan blog post of 8 March 2011 described a "content-language" meta tag in the head as the highest-priority way to state a document's language and location, followed by the HTTP content-language header, the html or title lang attribute, the ccTLD, and a reverse IP lookup of the server. A much later Bing Webmaster Blog post, dated 19 December 2025, recommends using hreflang "to define language and regional targeting". Bing has not, on the pages checked for this guide, published a current statement that ranks these signals.</p>
+<p>The W3C, for its part, says you should never use a meta element with http-equiv set to Content-Language. It accepts the HTTP Content-Language header as a way to describe the intended audience of a page. If Bing matters to you, the safe path is hreflang plus a correct html lang attribute, with an HTTP Content-Language header if your server can send one; avoid the meta element.</p>
+
+<h2>Which language and region codes are right for Japan?</h2>
+<p>For most sites, <strong>ja</strong>. Google's rule is that the first part of an hreflang value is an ISO 639-1 language code and the optional second part is an ISO 3166-1 Alpha 2 region code. The ISO 639-1 code for Japanese is ja (the three-letter ISO 639-2 code is jpn). Japan's region code is JP, as in ja-JP, the example the W3C itself uses for Japanese in Japan.</p>
+<div class="tablewrap"><table>
+<caption>hreflang values a Japan-facing site might consider</caption>
+<thead><tr><th scope="col">Value</th><th scope="col">Valid for Google?</th><th scope="col">What it means</th></tr></thead>
+<tbody>
+<tr><td>ja</td><td>Yes</td><td>Japanese, for Japanese readers wherever they are. The right default when you have one Japanese version.</td></tr>
+<tr><td>ja-JP</td><td>Yes</td><td>Japanese for readers in Japan. Useful only if you also have, say, a Japanese page for another country.</td></tr>
+<tr><td>en-JP</td><td>Yes</td><td>English for readers in Japan, for example an English page with yen prices and Japanese delivery terms.</td></tr>
+<tr><td>jp</td><td>No</td><td>Not a language code. The language registry has no "jp" entry; Japanese is ja.</td></tr>
+<tr><td>JP</td><td>No</td><td>A region alone. Google says specifying the region alone is not valid. Because the value is case-insensitive, it is read as the non-existent language "jp".</td></tr>
+<tr><td>ja-Jpan</td><td>Unnecessary</td><td>The IANA registry marks ja with Suppress-Script: Jpan, meaning the script subtag should not normally be added.</td></tr>
+<tr><td>x-default</td><td>Yes (reserved)</td><td>The fallback page for readers whose settings match none of your versions.</td></tr>
+</tbody></table></div>
+<p>The W3C's advice on language tags is to keep them as short as possible and to add a region only when it adds needed information. Its own example says the region subtag in ja-JP is unlikely to be useful unless you are contrasting Japanese for Japan with Japanese used elsewhere. Search engines accept both, so this is a question of clarity rather than of rules: if you have one Japanese version, ja says exactly what you mean.</p>
+<p>Two further points from the standards. First, BCP 47, the IETF standard for language tags (RFC 5646, September 2009), treats tags as case-insensitive, and Google says the same of hreflang values; ja-JP, ja-jp and JA-JP are equal, though the uppercase region follows convention. Second, BCP 47 allows a three-digit UN M.49 region such as es-419 (Spanish for Latin America and the Caribbean), but Google's documentation says codes outside ISO 639-1 and ISO 3166-1 Alpha 2, with es-419 as its example, are not supported. Valid for the standard is not always valid for Google.</p>
+
+<h2>What are the three ways to declare hreflang?</h2>
+<p>HTML link elements in the page head, an HTTP Link header, or entries in an XML sitemap. Google says the three methods are equivalent from its point of view, and that using all three brings no benefit in Search and only makes maintenance harder. Pick the one your system can keep correct.</p>
+<h3>HTML link elements</h3>
+<p>Put a set of link elements in the head of every version, including a link to the page itself. The set must be identical on each version. Google asks that the tags sit inside the head and that you do not combine hreflang with other attributes such as media in one tag. This is the most common method for content management systems that render each page's head from a template.</p>
+<pre><code>&lt;link rel="alternate" hreflang="en" href="https://www.example.com/en/pricing/"&gt;
+&lt;link rel="alternate" hreflang="ja" href="https://www.example.com/ja/pricing/"&gt;
+&lt;link rel="alternate" hreflang="x-default" href="https://www.example.com/en/pricing/"&gt;</code></pre>
+<h3>HTTP Link header</h3>
+<p>Google notes this method is useful for non-HTML files such as PDFs, which have no head. The header lists every variant, the requested file included, with fully qualified URLs in angle brackets, and it must be identical for every version. A Japanese company that publishes product data sheets as PDFs in both languages can connect them this way.</p>
+<pre><code>Link: &lt;https://www.example.com/en/files/datasheet.pdf&gt;; rel="alternate"; hreflang="en",
+      &lt;https://www.example.com/ja/files/datasheet.pdf&gt;; rel="alternate"; hreflang="ja"</code></pre>
+<h3>XML sitemap</h3>
+<p>Each url entry has a loc element and xhtml:link children that list every variant, itself included, using the xhtml namespace (http://www.w3.org/1999/xhtml). A sitemap can only list URLs under the directory where it is hosted, and the general sitemap rules still apply. Sitemaps suit large sites, because the annotations live in one generated file instead of thousands of page heads.</p>
+<pre><code>&lt;url&gt;
+  &lt;loc&gt;https://www.example.com/ja/pricing/&lt;/loc&gt;
+  &lt;xhtml:link rel="alternate" hreflang="ja" href="https://www.example.com/ja/pricing/"/&gt;
+  &lt;xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/pricing/"/&gt;
+&lt;/url&gt;</code></pre>
+<p>Whatever you choose, sitemap mechanics, rendering and crawl rules are covered in <a href="/seo-japan/technical-seo-japan/">technical SEO for Japanese websites</a>; this page stays with the language layer.</p>
+
+<h2>Why must every version link back to itself and to the others?</h2>
+<p>Because Google ignores one-way claims. Its documentation says links must be bidirectional: if page X points to page Y, page Y must point back to page X, and if two pages do not point to each other, the tags are ignored. The reason is protection: without return links, any site could claim to be "the Japanese version" of your page.</p>
+<p>Three rules follow, and each one catches real sites:</p>
+<ul class="check">
+<li><strong>Self-reference.</strong> Each version lists itself as well as the others. The Japanese page's set includes a line for the Japanese page.</li>
+<li><strong>Full URLs.</strong> URLs must be fully qualified with the protocol, such as https://www.example.com/ja/, not //www.example.com/ja/ or /ja/.</li>
+<li><strong>The same set everywhere.</strong> If the English page lists English, Japanese and x-default, the Japanese page lists the same three.</li>
+</ul>
+<p>Alternate URLs may sit on different domains, so a .com English site and a .jp Japanese site can be connected. When a site has many languages and complete pairs become hard to maintain, Google says you can leave some languages out, and suggests prioritising links between new versions and the original or dominant language version. For a two-language English and Japanese site, there is no reason to leave anything out.</p>
+
+<h2>What is x-default, and does a Japan site need it?</h2>
+<p>x-default is a reserved value for the page to show when no listed language or region matches the reader's settings. It needs no language code. Google says it works best on language-selector pages and on home pages that redirect automatically. Google introduced it on its Search Central Blog in April 2013, in a post titled "Introducing x-default hreflang for international landing pages".</p>
+<p>It is optional. For an English and Japanese site, the usual choices are:</p>
+<ul>
+<li>point x-default at the English page, if English is your choice for everyone who is neither a Japanese nor an English reader; or</li>
+<li>point it at a neutral language-selector page, if you have one and it lets people choose freely.</li>
+</ul>
+<p>Do not point x-default at the Japanese page unless Japanese really is the best page for a reader in, say, Brazil with Portuguese settings. And do not use x-default instead of a proper language code for a real version.</p>
+
+<h2>How do hreflang and the canonical tag work together?</h2>
+<p>They answer different questions. The canonical tag says which URL is the preferred one among duplicates; hreflang says which versions in different languages belong together. Google's canonical documentation says that if you use hreflang, you should specify a canonical page in the same language, or the best possible substitute language if none exists. It also says canonical annotations carrying hreflang, lang, media or type attributes are not used for canonicalisation, and that hreflang should be expressed with link rel="alternate".</p>
+<p>The classic mistake is a Japanese page whose canonical points to the English page. That tells Google the Japanese page is a duplicate of the English one, which works against the hreflang set that says it is a separate version for a different audience. Each version should normally be its own canonical.</p>
+<p>Two more points from Google's documentation help here. Translated pages are only treated as duplicates if the main content is left untranslated, so a fully translated Japanese page is not a duplicate of the English page. And for canonicalisation, Google says it prefers URLs that are part of hreflang clusters. If you have same-language duplicates, for example the same Japanese page at example.jp and at example.com/ja/, choose one, make it canonical, and list only that URL in hreflang. Google also asks that you do not list the HTTP version of pages in sitemaps or hreflang annotations when the HTTPS version exists.</p>
+
+<h2>Which URL structure suits a Japanese version?</h2>
+<p>Google describes four options and recommends against only one of them. There is no single right answer; the choice is about cost, control and how clear the target is to readers. Google lists the pros and cons below in its multi-regional guide; the notes in the last column are practical considerations, not ranking claims.</p>
+<div class="tablewrap"><table>
+<caption>URL structures for a Japanese version, with Google's documented pros and cons</caption>
+<thead><tr><th scope="col">Structure</th><th scope="col">Example</th><th scope="col">Google's pros</th><th scope="col">Google's cons</th><th scope="col">Japan notes</th></tr></thead>
+<tbody>
+<tr><td>Country domain (ccTLD)</td><td>example.jp</td><td>Clear geotargeting; easy to separate sites; server location irrelevant</td><td>Expensive; may have limited availability; sometimes strict ccTLD rules; targets one country only</td><td>JPRS requires an address in Japan for a general-use .jp name; co.jp needs a company registered in Japan, including a registered foreign company</td></tr>
+<tr><td>Subdomain on a gTLD</td><td>ja.example.com</td><td>Easy to set up; flexible server location</td><td>Readers may not tell whether "ja" means a language or a country</td><td>Google notes a subdomain name alone does not set the audience; hreflang still does</td></tr>
+<tr><td>Subdirectory on a gTLD</td><td>example.com/ja/</td><td>Easy to set up; low maintenance on one host</td><td>Readers may not see the geotargeting; one server location; harder to separate sites</td><td>Keeps the Japanese pages on the existing domain and host</td></tr>
+<tr><td>URL parameter</td><td>example.com/?lang=ja</td><td>None listed</td><td>Not recommended: hard to segment; target unclear from the URL</td><td>Avoid</td></tr>
+</tbody></table></div>
+<p>Google lists the signals it uses for geotargeting: a ccTLD (with some "vanity" ccTLDs treated as generic), hreflang annotations in tags, headers or sitemaps, server IP location as a signal that is not definitive because of content delivery networks, and other signals such as local addresses and phone numbers, the local language and currency, links from local sites, and Business Profile data where available. It ignores locational meta tags such as geo.position and distribution.</p>
+<p>For a foreign B2B firm that has no Japanese entity, a subdirectory is usually the practical start, because a general-use .jp name needs an address in Japan. A company already registered in Japan can choose co.jp or .jp. Either way, hreflang and the page content do the work of pointing the right reader to the right page. For the wider decisions before launch, see <a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">how to enter the Japanese market</a>.</p>
+
+<h2>Why are automatic redirects by IP or browser language risky?</h2>
+<p>Because the crawler may never see your other versions. Google's page on locale-adaptive pages says Googlebot's default IP addresses appear to be based in the USA, that it also crawls from IP addresses outside the USA, and that it sends requests without setting an Accept-Language header. A site that sends every US-looking visitor without a language preference to the English page can hide the Japanese page from most of Google's crawling.</p>
+<p>Google's guidance is direct. It recommends separate URLs for each language version rather than switching content by cookie or browser setting, advises you to avoid automatically redirecting users based on what you think their language is, and asks for visible links so people can switch language themselves. It also says Google does not vary its crawler's location to discover variations, so every version should be declared explicitly.</p>
+<p>There is a human reason too. A reader's browser language does not always match the page they want: a Japanese buyer may be on an English-language work laptop, and an English speaker living in Japan may want the Japanese page for local details. A redirect decides for them. A small banner that suggests the other language, with a link and a way to dismiss it, respects the reader and leaves the crawler free to reach both versions. If you do redirect a language-neutral home page, the x-default annotation exists for exactly that page.</p>
+
+<h2>What does the html lang attribute do if Google does not use it?</h2>
+<p>A great deal, just not for Google's language detection. The W3C says to always put a language attribute on the html element to declare the default language of the page. Its explanation of why lists several uses: speech synthesisers and Braille translators rely on it; browsers use it to choose fonts; spell checkers and hyphenation depend on it; translation tools use it.</p>
+<p>The font point matters for Japanese. Chinese and Japanese share many ideographs, and the W3C notes that readers expect the shapes to differ in small details from language to language. A Japanese page marked lang="en", or marked lang="zh", can be displayed with glyphs a Japanese reader finds slightly wrong. Setting lang="ja" on the Japanese version, and lang="en" on the English version, costs nothing and avoids that.</p>
+<p>So the rule is simple: html lang describes the language of the text on this page; hreflang describes the relationship between this page and its versions. Use both, and keep them consistent.</p>
+
+<h2>Can you machine-translate the Japanese version?</h2>
+<p>You can use machine translation as a drafting tool, but publishing raw output at scale carries risk. Google's spam policy on scaled content abuse describes generating many pages "for the primary purpose of manipulating search rankings" with little value to users. Its examples include scraping content to generate many pages, including through automated transformations "like synonymizing, translating" or other obfuscation techniques, where little value is provided to users. The policy targets the purpose and the value, not translation as such.</p>
+<p>Bing's December 2025 post makes a related point: localisation creates duplicate content when regional or language pages are nearly identical, and it advises localising with meaningful changes such as terminology, examples, regulations or product details.</p>
+<p>Japanese makes the quality question sharper. The language mixes kanji, hiragana and katakana, writes words without spaces, and borrows many technical terms in katakana. A machine can choose a katakana loanword where Japanese buyers search with a kanji term, or the reverse, and the page will be grammatical but miss the words people use. Full-width and half-width characters (全角・半角) in product names and numbers add another layer of inconsistency. Have a fluent reviewer check the terms buyers search for, which our <a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research guide</a> covers, and adapt examples, units and legal references rather than translating them word for word.</p>
+
+<h2>How should prices and currency appear on the Japanese version?</h2>
+<p>In yen, and, for sales to consumers, tax-inclusive. Google lists local currency among the signals it uses for geotargeting, so a Japanese page that shows only US dollar prices sends a mixed message to readers and search engines.</p>
+<p>Japan's consumption tax law also governs how prices are shown. The Ministry of Finance's guidance of 7 January 2021 explains that, from 1 April 2021, businesses selling to an unspecified, large number of consumers must show the tax-inclusive price (総額表示) when they display prices in advance, on web pages and catalogues included. The guidance gives acceptable forms, at a 10% rate, such as 11,000円, 11,000円（税込）, 11,000円（税抜価格10,000円） and 11,000円（うち消費税額等1,000円）. A tax-exclusive figure may be shown alongside, but not emphasised in a way that misleads consumers.</p>
+<p>The same guidance says the obligation does not apply where a business sells only to other businesses. A B2B software firm selling only to companies is therefore outside the rule, but if it also sells a plan that individuals can buy, prices for that plan fall inside it. Labelling every price 税抜 (excluding tax) or 税込 (including tax) explicitly, whichever applies, means the reader never has to guess. The broader rules for online sellers are in <a href="/japan-ecommerce/ecommerce-law-japan/">e-commerce compliance in Japan</a>, and price display for product listings is covered in <a href="/seo-japan/ecommerce-seo-japan/">e-commerce SEO in Japan</a>.</p>
+
+<h2>Worked example: an English and Japanese site for a B2B software firm</h2>
+<p>Imagine a project-management software company based outside Japan, with no Japanese entity, adding Japanese pages for buyers in Japan. The decisions below are illustrative and the figures are example figures.</p>
+<div class="card">
+<p><strong>Structure.</strong> English stays at example.com/en/, Japanese goes to example.com/ja/. No .jp domain yet, because the company has no address in Japan.</p>
+<p><strong>Codes.</strong> en for the English pages, ja for the Japanese pages, x-default to the English pages. No ja-JP, because there is only one Japanese version.</p>
+<p><strong>Method.</strong> HTML link elements from the page template, plus HTTP Link headers for the two PDF data sheets.</p>
+<p><strong>Content.</strong> The Japanese pricing page shows yen. Example figure: a plan listed at 5,000円 per user per month excluding tax would show as 5,500円（税込） at the 10% rate if individuals can buy it, or with a clear 税抜 label if it is sold only to companies.</p>
+</div>
+<p>The head of the Japanese pricing page would then contain something like this:</p>
+<pre><code>&lt;html lang="ja"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;料金プラン | Example プロジェクト管理ツール&lt;/title&gt;
+  &lt;link rel="canonical" href="https://www.example.com/ja/pricing/"&gt;
+  &lt;link rel="alternate" hreflang="ja" href="https://www.example.com/ja/pricing/"&gt;
+  &lt;link rel="alternate" hreflang="en" href="https://www.example.com/en/pricing/"&gt;
+  &lt;link rel="alternate" hreflang="x-default" href="https://www.example.com/en/pricing/"&gt;
+&lt;/head&gt;</code></pre>
+<p>The English pricing page carries html lang="en", a canonical pointing to its own URL, and exactly the same three alternate lines. Notice what each line does: the canonical keeps each page as its own preferred URL, the two language lines form a pair that point at each other, and x-default catches everyone else. A visible link in the header, labelled 日本語 on the English page and English on the Japanese page, lets readers switch without any redirect.</p>
+<p>Later, if the company opens a Japanese subsidiary and wants English pages with yen prices for international teams in Japan, it could add en-JP pages. Only then would region codes start to earn their place.</p>
+
+<h2>What are the most common hreflang mistakes?</h2>
+<div class="tablewrap"><table>
+<caption>Common hreflang mistakes on Japan-facing sites and how to fix them</caption>
+<thead><tr><th scope="col">Mistake</th><th scope="col">What happens</th><th scope="col">Fix</th></tr></thead>
+<tbody>
+<tr><td>hreflang="jp"</td><td>Not a language code, so the line does not describe Japanese</td><td>Use ja (or ja-JP)</td></tr>
+<tr><td>Region alone, such as hreflang="JP"</td><td>Google says a region alone is not valid</td><td>Add the language: ja-JP or en-JP</td></tr>
+<tr><td>en-UK for British English</td><td>Google says reserved codes such as EU, UN and UK have no effect</td><td>Use en-GB</td></tr>
+<tr><td>No return link</td><td>Google ignores annotations between pages that do not point to each other</td><td>Put the identical set on every version</td></tr>
+<tr><td>No self-reference</td><td>The set is incomplete</td><td>Each page lists itself too</td></tr>
+<tr><td>Relative URLs (/ja/)</td><td>Google asks for fully qualified URLs</td><td>Write https:// and the full host</td></tr>
+<tr><td>Japanese canonical points to English page</td><td>Contradicts the hreflang set</td><td>Canonical in the same language, usually the page itself</td></tr>
+<tr><td>hreflang lists HTTP URLs</td><td>Google asks you not to list HTTP versions</td><td>List the HTTPS URLs</td></tr>
+<tr><td>hreflang combined with media in one tag</td><td>Google advises against it</td><td>Separate tags</td></tr>
+<tr><td>Redirect by IP or browser language</td><td>Googlebot, mostly on US addresses with no Accept-Language, may not reach the Japanese page</td><td>Separate URLs and visible language links</td></tr>
+<tr><td>Japanese page is mostly English</td><td>Google reads visible text, so the page may not be seen as Japanese</td><td>Translate the main content, not only the menus</td></tr>
+</tbody></table></div>
+<p>A recurring audit of these items belongs in any <a href="/seo-japan/seo-audit-checklist/">SEO audit checklist for Japan</a>.</p>
+
+<h2>How do you check hreflang in Search Console today?</h2>
+<p>Indirectly, because the old report is gone. Search Console Help states that the International Targeting report has been deprecated and that country targeting was "determined to have little value for the ecosystem, and is no longer supported". The same page says Google will continue to support hreflang. Older guides that tell you to open the International Targeting report or set a target country no longer apply.</p>
+<p>What you can still do in Search Console:</p>
+<ul>
+<li><strong>URL Inspection.</strong> Inspect the Japanese URL. "View crawled page" shows the HTML and HTTP headers Google fetched, so you can confirm the alternate link lines or Link header were present. The tool also shows the user-declared canonical and the Google-selected canonical. Google notes there is no guarantee it will choose your preferred canonical, and that the live test cannot predict canonical selection.</li>
+<li><strong>Page indexing report.</strong> The status "Duplicate, Google chose different canonical than user" on Japanese URLs is a warning sign that Google sees them as copies of something else, often because they are not really translated or the canonical points elsewhere.</li>
+<li><strong>Performance report.</strong> Use the Countries and Pages dimensions to see which URLs appear for searches from Japan. If the English URL collects most impressions from Japan while a translated page exists, the annotations or the content need attention.</li>
+</ul>
+<p>Google's localized-versions page also names two third-party hreflang tools for generating and testing tags, with the note that Google does not maintain or check them. Treat any tool's output as a hint, and confirm the result in Search Console.</p>
+
+<h2>How is this different in Japan and outside Japan?</h2>
+<p>The mechanics are the same everywhere; the typical situation differs. Most Japan-facing sites need only one Japanese version, while many sites elsewhere need several languages per country.</p>
+<div class="tablewrap"><table>
+<caption>Multilingual set-up: typical Japan case compared with cases outside Japan</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">Japan</th><th scope="col">Outside Japan</th></tr></thead>
+<tbody>
+<tr><td>Languages per market</td><td>Usually one: Japanese, so ja is enough</td><td>Often several; Google's own example is Belgium with de-BE, nl-BE and fr-BE</td></tr>
+<tr><td>Script choices</td><td>Japanese needs no script subtag (ja suppresses Jpan)</td><td>Chinese can need zh-Hans or zh-Hant, or a region such as zh-TW that implies a script</td></tr>
+<tr><td>Search engines</td><td>Yahoo! JAPAN results have been powered by Google's search technology since 2010, so Google's documentation is the main reference</td><td>Google plus other engines whose guidance differs, such as Bing's</td></tr>
+<tr><td>Country domain</td><td>.jp needs an address in Japan; co.jp needs a company registered in Japan</td><td>Each ccTLD has its own rules; Google notes some are strict</td></tr>
+<tr><td>Price display</td><td>Tax-inclusive 総額表示 for sales to consumers since 1 April 2021</td><td>Rules differ by country; check each market</td></tr>
+<tr><td>Font and glyphs</td><td>lang="ja" helps browsers pick Japanese glyph shapes for shared ideographs</td><td>Less visible for Latin-script languages</td></tr>
+</tbody></table></div>
+<h3>A short history</h3>
+<p>The standard for language tags, BCP 47, took its current form in RFC 5646 in September 2009. Google's Search Central Blog archive shows the annotations growing step by step: "New markup for multilingual content" in December 2011, "Multilingual and multinational site annotations in Sitemaps" in May 2012, and x-default in April 2013. On the Bing side, the 2011 Japanese post centred on content-language, while the 2025 post recommends hreflang. Search Console's International Targeting report and its country setting have since been retired, leaving hreflang, content and URL structure as the tools that remain. For how AI answers then choose which page to quote, see <a href="/ai-search/content-for-ai-search/">website content for AI search</a>.</p>
+
+<h2>How do you set up hreflang for a Japanese version, step by step?</h2>
+<ol class="steps">
+<li id="step-1"><strong>List the versions.</strong> Write down every page that exists in English and Japanese, with its full HTTPS URL. Leave out pages that exist in one language only.</li>
+<li id="step-2"><strong>Choose the codes.</strong> Use ja for one Japanese version and en for English. Add a region, such as ja-JP or en-JP, only if you have several versions in the same language.</li>
+<li id="step-3"><strong>Choose one method.</strong> HTML link elements for most sites, HTTP Link headers for PDFs, a sitemap for large catalogues. Do not run all three.</li>
+<li id="step-4"><strong>Build identical sets.</strong> On every version, list itself and every other version with full URLs, plus x-default if you use one.</li>
+<li id="step-5"><strong>Align canonicals and lang.</strong> Make each version its own canonical in its own language, and set html lang="ja" or lang="en" to match the text.</li>
+<li id="step-6"><strong>Remove forced redirects.</strong> Replace automatic redirects by IP or browser language with visible language links.</li>
+<li id="step-7"><strong>Localise the content.</strong> Translate main content, show yen prices with the correct tax label, and have a fluent reviewer check search terms.</li>
+<li id="step-8"><strong>Check in Search Console.</strong> Inspect a sample of Japanese URLs, compare declared and Google-selected canonicals, and watch the Countries and Pages dimensions.</li>
+</ol>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>Should I use ja or ja-JP in hreflang?</summary><p>Use ja if you have one Japanese version. ja-JP is also valid, but it adds a region, which helps only when you have Japanese versions for different countries. The W3C notes that the region in ja-JP is unlikely to be useful unless you are contrasting Japanese for Japan with Japanese used elsewhere.</p></details><details><summary>Is hreflang=&quot;jp&quot; valid?</summary><p>No. Google requires an ISO 639-1 language code, and the code for Japanese is ja; there is no language code jp. A region alone, such as JP, is also not valid in Google's rules. Use ja, or ja-JP if you need the region.</p></details><details><summary>Which method should I use: HTML, HTTP header or sitemap?</summary><p>Any one of them. Google says the three methods are equivalent from its perspective and that using all three brings no benefit and makes maintenance harder. HTML link elements suit most sites, HTTP Link headers suit PDFs, and sitemaps suit large sites.</p></details><details><summary>Does every page need to link back?</summary><p>Yes. Google requires bidirectional links: if page X points to page Y, page Y must point back to page X, or the annotations are ignored. Each version should also list itself, use fully qualified URLs, and carry the same set as every other version.</p></details><details><summary>Do I need x-default?</summary><p>No, it is optional. x-default names the page to show when no listed language or region matches the reader's settings. Google says it works best for language-selector pages and automatically redirecting home pages. On an English and Japanese site it usually points to the English page or a neutral selector.</p></details><details><summary>Should the Japanese page&#x27;s canonical point to the English page?</summary><p>No. Google says that when you use hreflang, the canonical should be a page in the same language. Pointing the Japanese canonical at the English page tells Google the Japanese page is a duplicate. Make each version its own canonical.</p></details><details><summary>Does Google use the html lang attribute to detect Japanese?</summary><p>No. Google says it uses the visible content of a page to determine its language and does not use code-level information such as lang attributes or the URL. Set lang="ja" anyway: the W3C notes browsers use it to choose fonts, and screen readers and translation tools rely on it.</p></details><details><summary>Should I redirect visitors from Japan to the Japanese page automatically?</summary><p>Google advises against automatic redirects based on assumed language. Googlebot's default IP addresses appear to be in the USA and it sends no Accept-Language header, so it may not reach other versions. Use separate URLs, hreflang and visible links that let readers switch.</p></details><details><summary>Where is the International Targeting report in Search Console?</summary><p>It has been deprecated, and country targeting is no longer supported. Google says it continues to support hreflang. Check hreflang indirectly with the URL Inspection tool, the Page indexing report and the Countries and Pages dimensions of the Performance report.</p></details><details><summary>Do Japanese prices on the site have to include tax?</summary><p>For sales to consumers, yes. Ministry of Finance guidance says that from 1 April 2021 businesses selling to consumers must show the tax-inclusive price, web pages included. The same guidance says the rule does not apply where a business sells only to other businesses.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>Tell Google about localized versions of your page (last updated 21 September 2026), Google Search Central. <a href="https://developers.google.com/search/docs/specialty/international/localized-versions" rel="noopener">https://developers.google.com/search/docs/specialty/international/localized-versions</a> (checked 31 December 2026)</li><li>Managing multi-regional and multilingual sites (last updated 7 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites" rel="noopener">https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites</a> (checked 31 December 2026)</li><li>How Google crawls locale-adaptive pages (last updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/specialty/international/locale-adaptive-pages" rel="noopener">https://developers.google.com/search/docs/specialty/international/locale-adaptive-pages</a> (checked 31 December 2026)</li><li>How to specify a canonical URL with rel=&quot;canonical&quot; and other methods (last updated 10 July 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls</a> (checked 31 December 2026)</li><li>Spam policies for Google web search: scaled content abuse (last updated 23 November 2026), Google Search Central. <a href="https://developers.google.com/search/docs/essentials/spam-policies" rel="noopener">https://developers.google.com/search/docs/essentials/spam-policies</a> (checked 31 December 2026)</li><li>The International Targeting report is deprecated, Search Console Help. <a href="https://support.google.com/webmasters/answer/12474899?hl=en" rel="noopener">https://support.google.com/webmasters/answer/12474899?hl=en</a> (checked 31 December 2026)</li><li>URL Inspection tool, Search Console Help. <a href="https://support.google.com/webmasters/answer/9012289?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9012289?hl=en</a> (checked 31 December 2026)</li><li>Page indexing report (status definitions), Search Console Help. <a href="https://support.google.com/webmasters/answer/7440203?hl=en" rel="noopener">https://support.google.com/webmasters/answer/7440203?hl=en</a> (checked 31 December 2026)</li><li>Performance report (Search results): dimensions incl. Countries and Pages, Search Console Help. <a href="https://support.google.com/webmasters/answer/7576553?hl=en" rel="noopener">https://support.google.com/webmasters/answer/7576553?hl=en</a> (checked 31 December 2026)</li><li>New markup for multilingual content (December 2011; archive also lists the May 2012 sitemap annotations post), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2011/12/new-markup-for-multilingual-content" rel="noopener">https://developers.google.com/search/blog/2011/12/new-markup-for-multilingual-content</a> (checked 31 December 2026)</li><li>Introducing &quot;x-default hreflang&quot; for international landing pages (April 2013), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2013/04/x-default-hreflang-for-international-pages" rel="noopener">https://developers.google.com/search/blog/2013/04/x-default-hreflang-for-international-pages</a> (checked 31 December 2026)</li><li>Does duplicate content hurt SEO and AI search visibility? (19 December 2025), Microsoft Bing Webmaster Blog. <a href="https://blogs.bing.com/webmaster/December-2025/Does-Duplicate-Content-Hurt-SEO-and-AI-Search-Visibility" rel="noopener">https://blogs.bing.com/webmaster/December-2025/Does-Duplicate-Content-Hurt-SEO-and-AI-Search-Visibility</a> (checked 31 December 2026)</li><li>ウェブサイトの国・言語をBingに伝える方法 (8 March 2011), Bing Blog Japan. <a href="https://blogs.bing.com/japan/2011/3/Web-%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC-%E3%82%A6%E3%82%A7%E3%83%95%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AE%E5%9B%BD%E3%83%BB%E8%A8%80%E8%AA%9E%E3%82%92Bing%E3%81%AB%E4%BC%9D%E3%81%88%E3%82%8B%E6%96%B9%E6%B3%95/" rel="noopener">https://blogs.bing.com/japan/2011/3/Web-%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC-%E3%82%A6%E3%82%A7%E3%83%95%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AE%E5%9B%BD%E3%83%BB%E8%A8%80%E8%AA%9E%E3%82%92Bing%E3%81%AB%E4%BC%9D%E3%81%88%E3%82%8B%E6%96%B9%E6%B3%95/</a> (checked 31 December 2026)</li><li>Declaring language in HTML, W3C Internationalization. <a href="https://www.w3.org/International/questions/qa-html-language-declarations" rel="noopener">https://www.w3.org/International/questions/qa-html-language-declarations</a> (checked 31 December 2026)</li><li>Choosing a language tag, W3C Internationalization. <a href="https://www.w3.org/International/questions/qa-choosing-language-tags" rel="noopener">https://www.w3.org/International/questions/qa-choosing-language-tags</a> (checked 31 December 2026)</li><li>Why use the language attribute?, W3C Internationalization. <a href="https://www.w3.org/International/questions/qa-lang-why" rel="noopener">https://www.w3.org/International/questions/qa-lang-why</a> (checked 31 December 2026)</li><li>RFC 5646 Tags for Identifying Languages, part of BCP 47 (September 2009), IETF / RFC Editor. <a href="https://www.rfc-editor.org/rfc/rfc5646.html" rel="noopener">https://www.rfc-editor.org/rfc/rfc5646.html</a> (checked 31 December 2026)</li><li>Codes for the representation of names of languages (ISO 639-1 ja, ISO 639-2 jpn), Library of Congress, ISO 639-2 Registration Authority. <a href="https://www.loc.gov/standards/iso639-2/php/code_list.php" rel="noopener">https://www.loc.gov/standards/iso639-2/php/code_list.php</a> (checked 31 December 2026)</li><li>Language subtag registry (File-Date 2026-12-29; ja with Suppress-Script Jpan), IANA. <a href="https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry" rel="noopener">https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry</a> (checked 31 December 2026)</li><li>ISO 3166 country codes (alpha-2 as the general-purpose code; reserved code elements), ISO. <a href="https://www.iso.org/iso-3166-country-codes.html" rel="noopener">https://www.iso.org/iso-3166-country-codes.html</a> (checked 31 December 2026)</li><li>JPドメイン名の種類と対象 (.jp needs an address in Japan; co.jp needs a company registered in Japan), JPRS (日本レジストリサービス). <a href="https://jprs.jp/about/jp-dom/spec/" rel="noopener">https://jprs.jp/about/jp-dom/spec/</a> (checked 31 December 2026)</li><li>事業者が消費者に対して価格を表示する場合の価格表示に関する消費税法の考え方 (7 January 2021, PDF), Ministry of Finance (財務省). <a href="https://www.mof.go.jp/tax_policy/summary/consumption/210107guideline_sougaku.pdf" rel="noopener">https://www.mof.go.jp/tax_policy/summary/consumption/210107guideline_sougaku.pdf</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN への検索技術と検索連動型広告配信システムの提供について (27 July 2010), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/" rel="noopener">https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN press release on adopting Google search and search-ad technology, 27 July 2010 (PDF), LY Corporation (archive of Yahoo Japan Corporation). <a href="https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf" rel="noopener">https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf</a> (checked 31 December 2026)</li></ol>
+<p class="note">Official sources are Google Search Central and Search Console Help pages, Microsoft Bing blog posts (dated, and the 2011 Bing post is historical), W3C, IETF, IANA, ISO and the Library of Congress for language and country codes, JPRS for .jp domains, and Japan's Ministry of Finance for price display. Google says it does not maintain the third-party hreflang tools it mentions, so none is named here. Code samples are original examples using the reserved example.com domain. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/seo-japan/technical-seo-japan/"><b>Technical SEO for Japanese websites</b><span>Crawling, indexing, encoding, Japanese URLs, page speed and structured data.</span></a><a href="/seo-japan/japanese-keyword-research-seo/"><b>Japanese keyword research for SEO</b><span>Kana, kanji and romaji spellings, search intent and mapping keywords to pages.</span></a><a href="/seo-japan/seo-audit-checklist/"><b>SEO audit checklist for Japan</b><span>A section-by-section check of a Japanese website&#x27;s organic search health.</span></a><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html"><b>How to enter the Japanese market</b><span>Entry routes, first steps and what to check before you launch.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/seo-japan/">SEO in Japan</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit</a></li><li><a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan: the complete guide for international businesses</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li><li><a href="/free-tools/seo-ai-audit/">Free SEO + AI audit tool</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>
