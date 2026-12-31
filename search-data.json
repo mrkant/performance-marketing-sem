@@ -201,29 +201,32 @@
   },
   {
     "id": "insights",
-    "title": "Writing",
+    "title": "Writing and Guides on Marketing in Japan",
     "url": "/insights.html",
     "type": "Page",
-    "status": "Coming Soon",
-    "description": "Future writing on SEO, SEM, ecommerce, agency coordination and Japan/APAC execution.",
-    "excerpt": "This section is being expanded with public-safe notes.",
+    "status": "Live",
+    "description": "Every guide on shashikant.jp in one place: paid search, social media, influencer marketing, e-commerce, advertising costs, AI search and agency governance in Japan.",
+    "excerpt": "A map of all guides and free tools, grouped by collection, with a question-first starting table.",
     "keywords": [
       "writing",
       "insights",
-      "SEO",
-      "SEM",
-      "ecommerce",
-      "Japan",
-      "agency coordination"
+      "guides",
+      "paid search Japan",
+      "social media marketing Japan",
+      "influencer marketing Japan",
+      "Japan e-commerce",
+      "advertising costs Japan",
+      "AI search",
+      "agency governance"
     ],
     "tags": [
       "Writing",
-      "Coming Soon"
+      "Guides"
     ],
     "relatedCompanies": [],
     "relatedSkills": [],
-    "priority": 4,
-    "contentSummary": "Future writing on SEO, SEM, ecommerce, agency coordination and Japan/APAC execution. This section is being expanded with public-safe notes.",
+    "priority": 6,
+    "contentSummary": "Every guide on shashikant.jp in one place. · Which guide answers your question? · What is new: paid search, social media and influencer marketing hubs and marketplace search ranking · LINE Ads change · All guides by collection · How these guides are written · Notes in progress · Questions and answers",
     "language": "en"
   },
   {
