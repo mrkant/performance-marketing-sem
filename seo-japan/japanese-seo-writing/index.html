@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japanese SEO writing: write, don&#x27;t translate | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="How to write Japanese web pages that read naturally and work in search: structure, です・ます, kanji and kana, 表記ゆれ, titles, descriptions, units and editors.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/seo-japan/japanese-seo-writing/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Japanese SEO writing: write, don&#x27;t translate | shashikant.jp">
+<meta property="og:description" content="How to write Japanese web pages that read naturally and work in search: structure, です・ます, kanji and kana, 表記ゆれ, titles, descriptions, units and editors.">
+<meta property="og:url" content="https://shashikant.jp/seo-japan/japanese-seo-writing/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEO in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta name="twitter:title" content="Japanese SEO writing: write, don&#x27;t translate | shashikant.jp">
+<meta name="twitter:description" content="How to write Japanese web pages that read naturally and work in search: structure, です・ます, kanji and kana, 表記ゆれ, titles, descriptions, units and editors.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+pre{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0;overflow-x:auto;max-width:100%;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+pre code{font:inherit}
+:not(pre)>code{overflow-wrap:anywhere}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/seo-japan/japanese-seo-writing/#webpage",
+   "url": "https://shashikant.jp/seo-japan/japanese-seo-writing/",
+   "name": "Japanese SEO writing: write, don't translate | shashikant.jp",
+   "description": "How to write Japanese web pages that read naturally and work in search: structure, です・ます, kanji and kana, 表記ゆれ, titles, descriptions, units and editors.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/seo-japan/japanese-seo-writing/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/seo-japan/japanese-seo-writing/#article",
+   "headline": "Writing for Japanese readers, not translating: Japanese web copy for people and search",
+   "description": "How to write Japanese web pages that read naturally and work in search: structure, です・ます, kanji and kana, 表記ゆれ, titles, descriptions, units and editors.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/seo-japan/og-seo-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/seo-japan/japanese-seo-writing/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/seo-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Copywriting"
+    },
+    {
+     "@type": "Thing",
+     "name": "Japanese language"
+    },
+    {
+     "@type": "Thing",
+     "name": "Search engine optimization"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "Japanese SEO writing, 日本語 SEOライティング, 表記ゆれ, です・ます 使い分け, Japanese localisation copy",
+   "citation": [
+    "https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93651301_01.pdf",
+    "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/93651302.html",
+    "https://www.bunka.go.jp/prmagazine/rensai/kotoba/kotoba_010.html",
+    "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2019/03/18/1387017_002.pdf",
+    "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1318532.htm",
+    "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gairai/kunrei.html",
+    "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gairai/honbun06.html",
+    "https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/keigo_tosin.pdf",
+    "https://www2.ninjal.ac.jp/gairaigo/Teian1_4/index.html",
+    "https://www.mext.go.jp/b_menu/activity/detail/2025/20250820_2.html",
+    "https://www.w3.org/TR/jlreq/",
+    "https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-ruby-element",
+    "https://developers.google.com/search/docs/appearance/title-link",
+    "https://developers.google.com/search/docs/appearance/title-link?hl=ja",
+    "https://developers.google.com/search/docs/appearance/snippet",
+    "https://developers.google.com/search/docs/appearance/snippet?hl=ja",
+    "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+    "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites",
+    "https://developers.google.com/search/docs/essentials/spam-policies",
+    "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+    "https://blog.google/intl/ja-jp/products/explore-get-answers/2011_05_google/",
+    "https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/",
+    "https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf",
+    "https://www.meti.go.jp/policy/economy/hyojun/techno_infra/11_gaiyou_tani2.html",
+    "https://www.meti.go.jp/policy/economy/hyojun/techno_infra/51_qanda_tani.html",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/seo-japan/japanese-seo-writing/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "SEO in Japan",
+     "item": "https://shashikant.jp/seo-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Writing in Japanese",
+     "item": "https://shashikant.jp/seo-japan/japanese-seo-writing/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/seo-japan/japanese-seo-writing/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Should Japanese web pages use です・ます or だ・である?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually です・ます for pages that speak to customers, such as product, help and guide pages. Japan's 2022 writing guidance, 公用文作成の考え方, uses the plain style for laws and public notices and the polite style for text addressed to particular people, and asks that one sentence or document keep to one of the two styles. Consistency matters more than which style you choose."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there an official ratio of kanji to kana for web writing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. No official document sets a percentage. The 常用漢字表 lists 2,136 kanji as a guide for everyday writing, and primary schools teach 1,026 of them under the 2017 curriculum. The 2022 government guidance lists words to write in kana, such as こと and とき, and allows kana or readings where that helps the general reader."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Google penalise inconsistent Japanese spelling (表記ゆれ)?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google's documents do not say so. Google has explained that it learns spelling variants from web data, and its helpful content questions ask about spelling or stylistic issues. Its spam policy treats repeating words until they sound unnatural as keyword stuffing. Write one form consistently for readers and mention an important alternative once where it is natural."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long should a Japanese title element be?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google says there is no limit on how long a title element can be, but the title link is truncated in results as needed, typically to fit the device width. So do not cut useful Japanese to meet a tool's character count. Put the words that identify the page first, keep the title descriptive and concise, and add the brand after the topic."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a Japanese page have an English title?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google advises using the same language and writing system as the page's main content, and lists a mismatch as a common reason it writes a different title link. A Latin brand or model name inside a Japanese title is normal Japanese writing. An all-English title template on Japanese pages goes against Google's advice and should be replaced."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should numbers be full-width or half-width on Japanese pages?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Either can be acceptable, but be consistent. The 2022 government guidance sets no fixed rule for numerals in general, asks for one approach within a document, and says half-width numerals are used for data and amounts. On websites half-width also suits prices and model codes that visitors copy into search boxes and forms. This is editorial advice, not a Google rule."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a Japanese product page show sizes in inches or ounces?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only as a reference. Japan's Measurement Act, Article 8, paragraph 1, bars non-legal units in transactions and certification for the quantities it covers. METI's Q&A says a non-legal unit may appear only as a clearly marked reference, for example in parentheses, after the legal unit as the main value, and that net content labels need legal units."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it acceptable to machine-translate pages into Japanese?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "As a draft, with full human review. Google's scaled content abuse policy names automated transformations such as translating among its examples where many pages are made mainly to manipulate rankings. Its generative AI guidance says it is critical to manually fact-check and review AI-generated content, including titles, meta descriptions, structured data and image alt text."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Google use the lang attribute to know a page is Japanese?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google says it uses the visible content of a page to determine its language, not code-level information such as lang attributes or the URL. It also suggests using one language for content and navigation on each page and avoiding side-by-side translations. So write the visible text, title and navigation of a Japanese page in Japanese."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do prices in Japanese copy have to include tax?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Prices shown to consumers in advance must include consumption tax, the National Tax Agency explains, whatever the medium. Its examples include 11,000円（税込） and a form that also shows the tax-exclusive price and tax amount. Check every price in body text, tables and meta descriptions, and make sure it matches the shop and any product feed."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/seo-japan/japanese-seo-writing/#howto",
+   "name": "Write a Japanese web page for readers and search",
+   "description": "Brief a writer, set a style sheet, write answer-first Japanese, localise units and prices, check facts and metadata, then refine from search data.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Write the brief",
+     "text": "State the page's purpose, the reader, the questions to answer, a checked fact list and the writer's freedom to rewrite.",
+     "url": "https://shashikant.jp/seo-japan/japanese-seo-writing/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Set the style sheet",
+     "text": "Fix the politeness style, the term list, okurigana, width rules, punctuation, units and price formats.",
+     "url": "https://shashikant.jp/seo-japan/japanese-seo-writing/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Write answer-first",
+     "text": "Open with a short answer, use question headings and answer each in the first sentence after the heading.",
+     "url": "https://shashikant.jp/seo-japan/japanese-seo-writing/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Localise the details",
+     "text": "Use legal units, tax-inclusive consumer prices, Japanese date order and examples a Japanese reader knows.",
+     "url": "https://shashikant.jp/seo-japan/japanese-seo-writing/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Write the title and description",
+     "text": "Describe the page in natural Japanese, topic before brand, distinct from other pages, in the page's own script.",
+     "url": "https://shashikant.jp/seo-japan/japanese-seo-writing/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Edit and check",
+     "text": "Have a fluent editor check style and a fact checker check facts, claims and metadata before publishing.",
+     "url": "https://shashikant.jp/seo-japan/japanese-seo-writing/#step-6"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 7,
+     "name": "Refine from search data",
+     "text": "Read the page's queries in Search Console and add an important alternative term once where it fits.",
+     "url": "https://shashikant.jp/seo-japan/japanese-seo-writing/#step-7"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item" data-current=""><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/seo-japan/seo-traffic-drop/">Recover a traffic drop</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/japan-ecommerce/retail-media-japan/">Amazon and Rakuten ads</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/seo-japan/">SEO in Japan</a><a class="sk-hubbar__link" href="/seo-japan/">Start here</a><a class="sk-hubbar__link" href="/seo-japan/japanese-keyword-research-seo/">Keywords</a><a class="sk-hubbar__link" href="/seo-japan/technical-seo-japan/">Technical</a><a class="sk-hubbar__link" href="/seo-japan/hreflang-japan/">hreflang</a><a class="sk-hubbar__link" href="/seo-japan/ecommerce-seo-japan/">E-commerce</a><a class="sk-hubbar__link" href="/seo-japan/seo-audit-checklist/">Audit</a><a class="sk-hubbar__link" href="/seo-japan/seo-traffic-drop/">Traffic drops</a><a class="sk-hubbar__link" href="/seo-japan/site-migration-seo/">Migrations</a><a class="sk-hubbar__link" href="/seo-japan/seo-agency-japan/">Hiring help</a><a class="sk-hubbar__link" href="/seo-japan/international-seo-japan/">Foreign brands</a><a class="sk-hubbar__link" href="/seo-japan/japanese-seo-writing/" aria-current="page">Writing</a><a class="sk-hubbar__link" href="/seo-japan/google-search-console/">Search Console</a><a class="sk-hubbar__link" href="/seo-japan/crawled-currently-not-indexed/">Not indexed</a><a class="sk-hubbar__link" href="/seo-japan/ai-content-seo/">AI content</a><a class="sk-hubbar__link" href="/marketing-intelligence/pages/seo-in-japan.html">Complete guide</a><a class="sk-hubbar__link" href="/marketing-costs-japan/seo-cost-japan/">Costs</a><a class="sk-hubbar__link" href="/free-tools/seo-ai-audit/">Free audit tool</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/seo-japan/">SEO in Japan</a></li><li aria-current="page">Writing in Japanese</li></ol></nav>
+<article>
+<h1>Writing for Japanese readers, not translating: Japanese web copy for people and search</h1>
+<p class="standfirst">A translated page tells Japanese readers what the original said. A page written for them answers what they came to ask, in the words, style and units they expect. This guide shows how to get from one to the other.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 24 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">Write Japanese pages from the reader's question, not from the source text. Put the answer first, use headings that summarise each section, keep one politeness style (usually です・ます for customers), choose kanji or kana with the reader in mind, and write each term one way. Titles and descriptions should be natural Japanese that describes the page, and a fluent editor should check facts, units and prices before publishing.</p>
+<ul><li>Google says it uses the <strong>visible content</strong> of a page, not the lang attribute, to decide what language the page is in.</li><li>The 常用漢字表 lists <strong>2,136</strong> kanji as a guide for everyday writing; Japanese primary schools teach <strong>1,026</strong> of them under the 2017 curriculum.</li><li>The government's 2022 writing guidance, 公用文作成の考え方, says not to mix several spellings of the same term in <strong>one document</strong>.</li><li>Google sets <strong>no length limit</strong> for title elements or meta descriptions; it truncates them in results to fit the device width.</li></ul>
+</section>
+
+<h2>What does writing for Japanese readers, rather than translating, mean?</h2>
+<p>It means starting from what a Japanese reader needs to know, then writing Japanese that delivers it, instead of carrying an English page across word by word. Translation (翻訳) keeps the meaning of a source text. Writing for the market keeps the purpose of the page: the question it answers, the decision it helps with and the action it leads to. The words, the order of points, the examples and even the units can change.</p>
+<p>This matters for search because a page competes with pages written in Japanese from the start. Google's guidance on helpful content asks whether a page "provide[s] original information, reporting, research, or analysis" and whether it has "any spelling or stylistic issues". A literal translation can pass the first test and fail the second: the facts are there, but the Japanese reads like a translation, and a reader can tell.</p>
+<p>This guide covers the writing itself: page structure, politeness style, kanji and kana, consistent spelling (表記ゆれ), titles, descriptions, local units and prices, and working with translators and native editors. Choosing which words to target is covered in our <a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research guide</a>, and connecting language versions with hreflang in the <a href="/seo-japan/hreflang-japan/">hreflang guide</a>. For a brand new to Japan, the wider set-up questions are in <a href="/seo-japan/international-seo-japan/">SEO for foreign brands entering Japan</a>.</p>
+
+<h2>How do Japanese readers read a web page?</h2>
+<p>They read a mixed script with no spaces between words, which makes headings, short sentences and visual breaks more important than in English. The W3C's <em>Requirements for Japanese Text Layout</em> (日本語組版処理の要件), a W3C Working Group Note dated 11 August 2020, describes Japanese text as mainly kanji, hiragana and katakana, with Western characters such as Latin letters and European numerals also used. It notes that kanji and kana are normally set "without intervening spacing".</p>
+<p>Three consequences follow for a web writer:</p>
+<ul>
+<li><strong>The script mix does the work of spaces.</strong> Without spaces, the switch between kanji, hiragana and katakana does much of the work of showing where words start and end. A long run of hiragana, or a long block of kanji, is harder to parse. Balancing the scripts is a readability tool, not decoration.</li>
+<li><strong>Line breaks follow rules.</strong> The W3C document explains line-breaking rules (禁則処理), for example that closing brackets, full stops and commas should not start a line. Browsers apply these rules, but text pasted as images or forced line breaks inserted by hand can break them.</li>
+<li><strong>Web text is horizontal.</strong> Japanese can be written vertically (縦組) or horizontally (横組). Web pages are usually horizontal, and the government's writing guidance says that in horizontal writing Arabic numerals (算用数字) are used.</li>
+</ul>
+<p>Search engines face the same lack of spaces. Google's Japan blog explained in a post of 18 May 2011 that Japanese can write one word in several ways and that Google handles such variants with knowledge learned automatically from large amounts of web data (Webなどの大量のデータから自動的に学習した知識). It also showed that a kana word like しょうぶ has several meanings (勝負, 菖蒲, 尚武), and that Google uses the other words in the query to tell them apart. A clear page, with context around each key term, helps both the reader and the search engine.</p>
+
+<h2>How should a Japanese page be structured?</h2>
+<p>Lead with the answer, then give the reasons and details, and make every heading say what its section concludes. Japan's own guidance for public writing makes the same point about headings. The 公用文作成の考え方 (2022) says long documents should use headings to state each point briefly, and that a reader following only the headings should be able to grasp the whole content (見出しを追えば全体の内容がつかめるようにする).</p>
+<p>Google's SEO Starter Guide asks for content that is "easy-to-read and well organized" and suggests breaking long content into paragraphs and sections with headings. It also says heading order does not matter to Google Search and that there is no ideal number of headings. So structure is for the reader; there is no heading formula to satisfy.</p>
+<h3>A structure that works for most informational pages</h3>
+<ol class="steps">
+<li><strong>Answer block.</strong> Two or three sentences that answer the page's main question directly, so a reader who stops here still has the answer.</li>
+<li><strong>Question headings.</strong> Each H2 is a question a reader would ask, written the way they would ask it in Japanese (for example 「IHで使えますか？」 rather than a noun label such as 「対応熱源」).</li>
+<li><strong>First sentence answers.</strong> The sentence straight after each heading gives the short answer; the rest of the section supports it.</li>
+<li><strong>Tables for comparisons.</strong> Specifications, prices and options go in tables with clear column headings rather than long sentences full of numbers.</li>
+<li><strong>Procedures as numbered steps.</strong> Care instructions, sign-up steps and returns work best as short numbered steps.</li>
+<li><strong>Who and when.</strong> State who wrote or checked the page and when it was last updated. Google's helpful content guidance asks whether it is "self-evident to your visitors who authored your content".</li>
+</ol>
+<p>The same structure helps AI search features quote the page accurately. Our guide to <a href="/ai-search/content-for-ai-search/">website content for AI search</a> covers that side in more depth.</p>
+<h3>How long should a Japanese sentence be?</h3>
+<p>Short enough to read in one pass. The 公用文作成の考え方 does not set a limit, but its commentary suggests checking whether a sentence has become hard to read once it reaches about 50 to 60 characters (50～60字ほど). Treat that as a prompt to look again, not a rule. Long Japanese sentences often hide two or three points joined with 〜が、〜ので、〜ため; splitting them usually makes the logic clearer.</p>
+
+<h2>Should you write in です・ます or だ・である?</h2>
+<p>For most customer-facing web pages, use です・ます, and never mix the two styles in one text. Japanese has a polite style, called 敬体 (です・ます体), and a plain style, called 常体 (である体 or だ・である体). The 公用文作成の考え方 says laws, public notices and directives use the plain style, while notifications, requests, enquiries and replies addressed to particular people use the polite style, and that a sentence or document should keep to one of the two (常体と敬体のどちらかで統一する).</p>
+<p>Web pages that address a customer behave like the second group. Product pages, service explanations, help pages and guides usually speak to the reader in です・ます. The plain style fits text that reads as a record or reference, such as a specification table, a glossary entry or a research summary. The choice is the writer's; consistency is what the reader notices.</p>
+<div class="tablewrap"><table>
+<caption>Choosing a style by page type (illustrative editorial guidance)</caption>
+<thead><tr><th scope="col">Page or element</th><th scope="col">Usual style</th><th scope="col">Why</th></tr></thead>
+<tbody>
+<tr><td>Product and category pages</td><td>です・ます</td><td>The page speaks to a shopper deciding whether to buy.</td></tr>
+<tr><td>Help, FAQ and guides</td><td>です・ます</td><td>Instructions addressed to a reader are easier to follow politely.</td></tr>
+<tr><td>Specification tables and labels</td><td>Noun phrases, no verb ending</td><td>Table cells are data, not sentences.</td></tr>
+<tr><td>Research reports and white papers</td><td>だ・である</td><td>Reads as a record of findings rather than a conversation.</td></tr>
+<tr><td>Terms of use and policies</td><td>Follow your legal adviser's wording</td><td>Legal text has its own conventions; do not restyle it for marketing.</td></tr>
+</tbody></table></div>
+<h3>How much keigo does a web page need?</h3>
+<p>Usually less than translators expect. The government's guide to honorifics, 敬語の指針 (文化審議会答申, 2 February 2007), divides keigo into five kinds: 尊敬語 (raising the other person, いらっしゃる type), 謙譲語Ⅰ (showing respect to the person one's action is directed at, 伺う type), 謙譲語Ⅱ or 丁重語 (speaking courteously to the listener or reader, 参る type), 丁寧語 (です・ます) and 美化語 (お酒, お料理 type). It describes itself as a reference rather than a set of rules, says that double honorifics (二重敬語) are generally considered inappropriate, and warns against manuals that impose overly uniform keigo for every situation. On a product page, plain です・ます with occasional 尊敬語 for the customer reads naturally; stacked honorifics do not.</p>
+
+<h2>How much kanji and how much kana should you use?</h2>
+<p>There is no official ratio. Choose kanji or kana word by word, with your reader in mind. The 常用漢字表, issued by Cabinet notice on 30 November 2010, lists 2,136 characters and is described by the Agency for Cultural Affairs as a guide (目安) for kanji use in everyday life. Under the 2017 elementary school curriculum (小学校学習指導要領, 平成29年告示), the table of kanji taught by grade (学年別漢字配当表) contains 1,026 characters, after 20 kanji used in prefecture names were added. These two lists are a useful official reference for what a general reader can be expected to read.</p>
+<p>The 公用文作成の考え方 gives concrete rules that many web writers can borrow. It writes these in kana:</p>
+<ul>
+<li><strong>Formal nouns (形式名詞):</strong> こと, とき, ところ, もの, unless a specific object is meant.</li>
+<li><strong>Auxiliary verbs (補助動詞):</strong> 〜ていく, 〜ていただく, while the full verb keeps its kanji (賞状を頂く).</li>
+<li><strong>Most conjunctions:</strong> さらに, また; and it suggests that public-facing writing may also write 及び, 又は as および, または.</li>
+<li><strong>Some adverbs:</strong> いろいろ, たくさん.</li>
+<li><strong>ある and ない</strong> in phrases such as 問題がある.</li>
+</ul>
+<p>The same guidance says that for writing aimed at the general public, words normally written in kanji may be written in kana or given readings (振り仮名) where that helps the reader. On a web page, readings can be added with the HTML <code>ruby</code> element. The HTML Living Standard's own example annotates 漢字 with its hiragana readings:</p>
+<pre><code>&lt;ruby&gt;漢&lt;rt&gt;かん&lt;/rt&gt;字&lt;rt&gt;じ&lt;/rt&gt;&lt;/ruby&gt;</code></pre>
+<p>Use readings sparingly: for rare place names, technical terms and product names a customer will need to say aloud, not for everyday words.</p>
+<div class="card"><p><strong>A quick test (our editorial method).</strong> Read the paragraph aloud at normal speed. Where you stumble over a run of kanji, consider kana for the grammatical words around it. Where a run of hiragana blurs into one, consider kanji for the content words. Then check that each changed word follows your style sheet, so the fix does not create a new 表記ゆれ.</p></div>
+
+<h2>What is 表記ゆれ, and how do you control it on a page?</h2>
+<p>表記ゆれ (spelling inconsistency) is writing the same word in more than one form, and the fix is a written style sheet applied to every page. The 公用文作成の考え方 states the principle plainly: within one document, the same term should not appear in several forms (一つの文書の中で、同じ用語に幾つもの表記が混在することのないようにする), quotations excepted.</p>
+<div class="tablewrap"><table>
+<caption>Common kinds of 表記ゆれ and how to settle them</caption>
+<thead><tr><th scope="col">Kind</th><th scope="col">Example forms</th><th scope="col">How to decide</th></tr></thead>
+<tbody>
+<tr><td>Okurigana (送り仮名)</td><td>申し込み / 申込み / 申込 (illustrative)</td><td>The national rules are the 送り仮名の付け方 (Cabinet notice of 1973). Pick one form for sentences and, if needed, a shorter one for buttons, and record both.</td></tr>
+<tr><td>Kanji or kana</td><td>頂く / いただく</td><td>Follow the kana rules above: auxiliary uses in kana, full verbs in kanji.</td></tr>
+<tr><td>Long vowel in loanwords</td><td>コンピューター / コンピュータ</td><td>The 外来語の表記 (Cabinet notice of 28 June 1991) writes English -er, -or, -ar endings with 「ー」 in principle but allows it to be dropped by custom. Either is acceptable; choose one.</td></tr>
+<tr><td>Full-width or half-width</td><td>ＩＨ / IH, ５，５００円 / 5,500円 (illustrative)</td><td>See the next section. Decide once for numbers and Latin letters.</td></tr>
+<tr><td>Punctuation</td><td>、 / ，</td><td>The 2022 guidance uses 「、」 and 「。」 in principle and allows 「，」 in horizontal text, but asks for one choice per document.</td></tr>
+<tr><td>Brand and product names</td><td>Latin name / katakana name (illustrative)</td><td>Use the form on your packaging and in your trademark filing for headings; mention the other form once in the text if customers search for it.</td></tr>
+</tbody></table></div>
+<h3>Does Google penalise 表記ゆれ?</h3>
+<p>Google's documents do not say that it does. What they say points both ways. Google's 2011 post explains that its systems learn spelling variants from web data, which suggests you do not need to repeat every form of a word to be found for it. Its spam policy describes keyword stuffing, including "Repeating the same words or phrases so often that it sounds unnatural". And its helpful content questions ask about "spelling or stylistic issues". The safe reading: write one form consistently for the reader, mention an important alternative form once where it is natural, and never pad a page with variant lists.</p>
+<h3>What goes in a Japanese style sheet?</h3>
+<ul class="check">
+<li>Politeness style for each page type, and the keigo level for addressing customers.</li>
+<li>A term list (用語集): each product term, its chosen form, rejected forms and the source-language term it replaces.</li>
+<li>Okurigana choices for verbs you use often (申し込む, 取り扱う, 問い合わせる).</li>
+<li>Width rules for numbers, Latin letters, spaces and brackets.</li>
+<li>Punctuation: 、。 or ，。; how to use 「」, （）, 【】 and ！？.</li>
+<li>Units, date and price formats (see below).</li>
+<li>Words not to use: superlatives without evidence, and terms your legal reviewer has ruled out.</li>
+</ul>
+
+<h2>Should numbers and letters be full-width or half-width?</h2>
+<p>Either can be correct, but choose one rule and apply it everywhere; for figures and amounts, half-width is the official default. Japanese fonts contain full-width (全角) forms of Latin letters and Arabic numerals as well as the ordinary half-width (半角) forms. The 公用文作成の考え方 says that in horizontal writing Arabic numerals are used, that there is no fixed rule on full-width or half-width numerals but the approach should be consistent within a document, and that half-width numerals are used for data and amounts (データや金額等の数値を示す場合には、半角数字を用いる). For Latin letters it asks writers to use full-width and half-width appropriately, and to write European-language text in half-width.</p>
+<p>On a website there is a practical reason to prefer half-width for numbers, prices and model codes: visitors copy them into site search, filters and order forms, and a mixed convention can make the same code appear as two different strings. This is an editorial and usability argument, not a Google rule; the Google documents cited on this page do not describe how width variants are handled. If your shop system or marketplace converts widths automatically, write your source text the same way so pages and feeds agree.</p>
+
+<h2>How do you write a Japanese title element?</h2>
+<p>Describe the page in natural Japanese, put the topic before the brand, and keep each title distinct. Google calls the clickable headline in results a title link (タイトルリンク in its Japanese documentation). It builds the title link mainly from the <code>&lt;title&gt;</code> element, and may also use the main visible title, headings such as <code>&lt;h1&gt;</code>, og:title, other prominent text, anchor text and WebSite structured data.</p>
+<p>Google's advice for title elements, in its own terms:</p>
+<ul>
+<li>Write "descriptive and concise text" and avoid vague labels such as "Home".</li>
+<li>"Avoid keyword stuffing" and "repeated or boilerplate text".</li>
+<li>Brand concisely, with the site name at the start or end, separated by a delimiter such as a hyphen, colon or pipe.</li>
+<li>Use "the same language and writing system" as the page's main content (ページの主要なコンテンツと同じ言語と書記体系). Google lists a title whose language or script does not match the page as a common reason it writes a different title link.</li>
+<li>There is "no limit on how long a &lt;title&gt; element can be", but the title link is truncated "as needed, typically to fit the device width".</li>
+</ul>
+<p>For Japanese sites the language rule is the one most often broken: an English-only title template on Japanese pages, or a title left untranslated by the content system. A Latin brand or model name inside a Japanese title is ordinary Japanese writing; an all-English title on a Japanese page is a mismatch. Because Google sets no length limit, do not cut useful Japanese to fit a character count from a tool. Put the words that identify the page first, so the start survives truncation.</p>
+<div class="tablewrap"><table>
+<caption>Title elements for a kettle product page (illustrative examples, invented brand "Nordkoka")</caption>
+<thead><tr><th scope="col">Version</th><th scope="col">Title element</th><th scope="col">Problem or strength</th></tr></thead>
+<tbody>
+<tr><td>Untranslated template</td><td>Enamel Kettle 1.4L | Nordkoka</td><td>English title on a Japanese page: language and script do not match the content.</td></tr>
+<tr><td>Literal translation</td><td>私たちのエナメルケトルはすべてのコンロで使えます | Nordkoka</td><td>A translated sentence, not a description. "Enamel" is rendered literally instead of with the usual Japanese product word.</td></tr>
+<tr><td>Written for Japan</td><td>ホーローケトル 1.4L IH対応 | Nordkoka</td><td>Product type in a common Japanese word for enamelled cookware (ホーロー), size, the feature buyers check first, then the brand.</td></tr>
+</tbody></table></div>
+<p class="note">Whether ホーロー or 琺瑯 or another form is the right word for your product is a keyword research question: check the results page and Search Console for your own category. Brackets such as 【】 are common in Japanese titles; Google's documentation neither recommends nor forbids them.</p>
+
+<h2>How do you write a Japanese meta description?</h2>
+<p>Write one or two natural sentences, specific to the page, that a searcher would want to read; Google may or may not show them. Google's snippet documentation (スニペットの管理・メタ ディスクリプションについて in Japanese) says snippets are "primarily created from the page content itself", and that Google may use the meta description when it gives users a more accurate description of the page. It warns that identical or similar descriptions on every page are not helpful, that long strings of keywords do not give users a clear idea of the page, and that programmatically generated descriptions can be appropriate on large database-driven sites. Like titles, meta descriptions have no length limit (メタ ディスクリプションの長さに制限はありません) and are truncated to fit the device width.</p>
+<p>Practical points for Japanese:</p>
+<ul>
+<li><strong>Same style as the page.</strong> If the page uses です・ます, so should the description.</li>
+<li><strong>Facts first.</strong> Size, compatibility, price or the question answered, in the first sentence.</li>
+<li><strong>Prices as shown on the page.</strong> If you quote a consumer price, show it tax-inclusive, as explained below.</li>
+<li><strong>Because the snippet usually comes from the page,</strong> the answer sentence under each heading matters more than the meta tag. Write those sentences so they make sense when quoted alone. Google's <code>data-nosnippet</code> attribute can keep a specific part of a page out of snippets.</li>
+</ul>
+<pre><code>&lt;title&gt;ホーローケトル 1.4L IH対応 | Nordkoka&lt;/title&gt;
+&lt;meta name="description" content="IHを含む各種コンロで使えるホーローケトルです。容量1.4L、税込5,500円。対応コンロとお手入れ方法を掲載しています。"&gt;</code></pre>
+<p class="note">Illustrative example with invented product details and price.</p>
+
+<h2>How do you localise examples, units, dates and prices?</h2>
+<p>Replace anything that only makes sense in the source market, and follow Japanese rules where the law sets them. Google lists "the use of local language and currency" and local addresses and phone numbers among the signals of a page's intended audience, so local details serve search as well as readers.</p>
+<h3>Units: the Measurement Act</h3>
+<p>Japan's Measurement Act (計量法) Article 8, paragraph 1, says that units other than the legal units (非法定計量単位) must not be used in transactions or certification (取引又は証明) for the quantities it covers; the Ministry of Economy, Trade and Industry (METI) says this applies to 72 kinds of physical quantity. The law defines a transaction broadly, as a business act aimed at supplying goods or services, whether paid or free. METI's Q&amp;A explains that a non-legal unit may appear as a reference only when the legal unit is the main value and the other is clearly marked as a reference, for example in parentheses, and that net content labels need legal units. In practice: write capacity in litres or millilitres, weight in grams or kilograms and length in millimetres or centimetres, and show inches or ounces, if at all, only as a marked reference after the legal unit. Check the METI pages or a specialist before relying on a reference value for a product specification.</p>
+<h3>Prices: tax-inclusive display</h3>
+<p>The National Tax Agency explains that a business showing prices to consumers in advance must show the price including consumption tax (総額表示), whatever the medium, from in-store displays to flyers and newspaper and TV advertising. Its examples include 「11,000円（税込）」 and 「11,000円（税抜価格10,000円、消費税額等1,000円）」. Web copy that converts a foreign price, or quotes a tax-exclusive figure in a description, needs rewriting. Price questions for online shops are covered in the <a href="/seo-japan/ecommerce-seo-japan/">e-commerce SEO guide</a>.</p>
+<h3>Dates, examples and references</h3>
+<ul>
+<li><strong>Dates.</strong> Write dates year, month, day (2026年12月31日). Official Japanese documents often use era years; the National Tax Agency page cited above is labelled 令和8年4月1日現在, meaning as of 1 April 2026. Use the Western year on marketing pages unless your readers expect the era, and be consistent.</li>
+<li><strong>Examples.</strong> Swap holidays, sports, stores and payment methods from the source market for ones a Japanese reader knows, or remove them. A neutral example is better than a foreign one that needs explaining.</li>
+<li><strong>Loanwords.</strong> A katakana loanword is not automatically clearer than a Japanese word. The 2022 guidance says to use loanwords that are well established, to replace others with Japanese words where that is clearer, and to add an explanation where no good replacement exists. The National Institute for Japanese Language and Linguistics (国立国語研究所) published a collected edition of its proposals for paraphrasing hard-to-understand loanwords on 13 March 2006.</li>
+<li><strong>Romanised names.</strong> If your brand or product has a romanised Japanese name, note that the Council for Cultural Affairs presented a report on revised romaji spelling rules on 20 August 2025, and check the current guidance before fixing a spelling.</li>
+</ul>
+
+<h2>Which claims in Japanese copy need extra care?</h2>
+<p>Any claim about quality, effect or price advantage needs evidence before it is written. The Consumer Affairs Agency explains that the 景品表示法 (Act against Unjustifiable Premiums and Misleading Representations) prohibits representations showing goods as substantially better than they are (優良誤認表示) or terms as substantially more favourable than they are (有利誤認表示). Under the rule on unsubstantiated claims (不実証広告規制), the agency can set a deadline for a business to submit materials giving reasonable grounds for a claim about effect or performance; if it does not, the claim is treated as misleading for the purpose of an order. Since 1 October 2023, advertising that consumers cannot recognise as advertising (stealth marketing) also violates the act, and the regulated party is the business that supplies the product, the advertiser.</p>
+<p>For a writer this means that translating a superlative ("the best", "No.1", "clinically proven") is not a language task. Ask for the evidence, or rewrite the claim as a checkable fact. Our page on <a href="/marketing-costs-japan/marketing-rules-japan/">marketing rules in Japan</a> explains the wider rules, including the stealth marketing rule.</p>
+
+<h2>How should you work with translators and native editors?</h2>
+<p>Give them a brief, a term list and the authority to rewrite, and separate the people who write from the people who check. Three roles are useful to tell apart:</p>
+<dl class="defs">
+<dt>Translator or writer (翻訳者・ライター)</dt>
+<dd>Produces the Japanese text from a brief. For pages that must rank and sell, a writer working from the brief often does better than a translator working from a finished English page.</dd>
+<dt>Native editor (ネイティブチェック)</dt>
+<dd>A fluent reader who checks that the Japanese is natural, the politeness level fits, and the style sheet has been followed.</dd>
+<dt>Proofreader and fact checker (校正・校閲)</dt>
+<dd>校正 checks the text for typos and consistency against the style sheet; 校閲 checks the content itself: facts, figures, units, prices and claims.</dd>
+</dl>
+<p>Machine translation and AI drafting tools can speed up the first draft, but Google's documents set clear limits on publishing their output unchecked. The spam policy on scaled content abuse lists generating many pages through "automated transformations like synonymizing, translating, or other obfuscation techniques" among its examples, where the primary purpose is manipulating rankings. Google's guidance on generative AI content says it is "critical to manually factcheck and review all AI-generated content for accuracy", and that this review also applies to metadata such as title elements, meta descriptions, structured data and image alt text. Our page on <a href="/seo-japan/ai-content-seo/">AI-written content and SEO in Japan</a> sets out a review workflow.</p>
+<h3>A brief that a Japanese writer can work from</h3>
+<ol class="steps">
+<li><strong>Purpose.</strong> What the page must help the reader decide or do.</li>
+<li><strong>Reader.</strong> Who they are, what they already know and which words they use, from your keyword research.</li>
+<li><strong>Questions to answer.</strong> The headings, written as questions in Japanese where possible.</li>
+<li><strong>Facts.</strong> A checked list of specifications, prices including tax, units and dates, with sources.</li>
+<li><strong>Freedom.</strong> A statement that the writer may reorder, cut or add points for Japanese readers, and must flag anything they cannot verify.</li>
+<li><strong>References.</strong> The style sheet, term list and two or three Japanese pages whose tone you want (not to copy).</li>
+</ol>
+
+<h2>A worked example: localising a kettle page for Japan (illustrative)</h2>
+<p>A European kitchenware brand, here called Nordkoka (an invented name), has an English product page for an enamelled kettle. Its Japan team decides to rewrite rather than translate. All product details and figures below are invented for the example.</p>
+<div class="tablewrap"><table>
+<caption>From source page to Japanese page (illustrative)</caption>
+<thead><tr><th scope="col">Element</th><th scope="col">English source</th><th scope="col">Japanese page</th></tr></thead>
+<tbody>
+<tr><td>Opening</td><td>Brand story about a family workshop</td><td>Answer block first: what the kettle is, which hobs it works on, capacity, price. Brand story moves lower.</td></tr>
+<tr><td>Product word</td><td>Enamel kettle</td><td>ホーローケトル, after checking the results page for the category</td></tr>
+<tr><td>Capacity</td><td>US quarts</td><td>Litres, from the maker's own measurement, not a rounded conversion</td></tr>
+<tr><td>Hob types</td><td>"All stovetops"</td><td>A table: ガスコンロ, IH, and any hob it does not suit, because hob compatibility (IH対応) is a question the Japan team expects buyers to ask</td></tr>
+<tr><td>Price</td><td>Dollar price, tax added at checkout</td><td>税込5,500円, matching the shop and feed</td></tr>
+<tr><td>Claims</td><td>"The best kettle you will ever own"</td><td>Removed; replaced with checkable facts such as material and care steps</td></tr>
+<tr><td>Care section</td><td>One paragraph</td><td>Numbered steps in です・ます, with the brand's own Japanese term list applied</td></tr>
+<tr><td>Title and description</td><td>English template</td><td>Japanese title and description as in the examples above</td></tr>
+</tbody></table></div>
+<p>After publishing, the team watches the page's queries in Search Console for a few weeks. If searchers use a form of a term the page does not mention, for example 琺瑯 rather than ホーロー, the writer adds it once where it fits naturally, rather than repeating both forms everywhere. Reading those reports is covered in <a href="/seo-japan/google-search-console/">Search Console for Japanese sites</a>.</p>
+
+<h2>What should you check before publishing a Japanese page?</h2>
+<ul class="check">
+<li>The answer to the main question is in the first few sentences.</li>
+<li>Each heading says what its section concludes; reading only the headings gives the gist.</li>
+<li>One politeness style throughout, with no stacked honorifics.</li>
+<li>Kana and kanji follow the style sheet; rare words have readings or are replaced.</li>
+<li>Each key term is written one way; numbers and Latin letters follow one width rule.</li>
+<li>The title is Japanese, describes this page, and differs from other titles on the site.</li>
+<li>The meta description is specific to the page and in the same style.</li>
+<li>Units are legal units, with any foreign unit only as a marked reference.</li>
+<li>Consumer prices are tax-inclusive, and match the shop and any product feed.</li>
+<li>Every claim of quality, effect or ranking has evidence on file.</li>
+<li>A fluent editor and a fact checker have both signed off, including on metadata.</li>
+</ul>
+<p>For a site-wide review of these points alongside technical checks, use the <a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a>.</p>
+
+<h2>How is writing for Japanese search different from writing in English?</h2>
+<p>The principles are the same; the material is different. Google's documents on titles, snippets and helpful content quoted here do not set separate rules for Japanese, and Yahoo! JAPAN has used Google's search technology since the agreement announced on 27 July 2010, so writing well for Google also covers Yahoo! JAPAN's organic results. The differences are in the language and the rules around it.</p>
+<div class="tablewrap"><table>
+<caption>Japanese and English web writing compared</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">Japanese pages</th><th scope="col">English pages</th></tr></thead>
+<tbody>
+<tr><td>Word boundaries</td><td>No spaces; boundaries come from the script mix</td><td>Spaces between words</td></tr>
+<tr><td>Scripts</td><td>Kanji, hiragana, katakana, Latin letters, two widths</td><td>One alphabet</td></tr>
+<tr><td>Spelling consistency</td><td>Okurigana, kanji or kana, long vowels and width all vary</td><td>Mainly regional spelling (British or American)</td></tr>
+<tr><td>Politeness</td><td>です・ます or だ・である, plus keigo choices</td><td>Tone set by word choice, not grammar</td></tr>
+<tr><td>Public reference guidance</td><td>Cabinet notices on kanji, kana and loanwords, and the 2022 公用文 guidance</td><td>Style usually set by each organisation's own style guide</td></tr>
+<tr><td>Units and prices</td><td>Legal units in transactions; tax-inclusive consumer prices</td><td>Depends on the country</td></tr>
+<tr><td>Title and description</td><td>Same Google rules; script mismatch is a common fault on translated sites</td><td>Same Google rules</td></tr>
+</tbody></table></div>
+
+<h2>How did written Japanese standards and web writing develop?</h2>
+<p>Most of the reference points a Japanese web writer uses come from post-war language policy, updated over decades. The 当用漢字表 of 1946 was followed by a 常用漢字表 in 1981, which was replaced by the current 2,136-character table on 30 November 2010. In 1951 the then National Language Council recommended the 公用文作成の要領, which was circulated to ministries the next year. The rules for okurigana followed in 1973, modern kana usage in 1986 and the writing of loanwords on 28 June 1991.</p>
+<p>The 2000s brought work aimed at readers rather than rules: the National Institute for Japanese Language and Linguistics collected its loanword paraphrasing proposals in 2006, and the 敬語の指針 of 2 February 2007 reorganised keigo into five kinds. On 7 January 2022 the Council for Cultural Affairs presented the 公用文作成の考え方, written to replace the guidance of some 70 years earlier, and on 11 January 2022 the Chief Cabinet Secretary asked ministries to circulate it. In August 2025 a revised romanisation report followed.</p>
+<p>On the search side, Google's Japan blog was explaining Japanese spelling variants by 2011, and Google's current documentation on title links and snippets, last updated in Japanese on 7 December 2026, applies the same rules to Japanese pages as to any other. What has stayed constant is the reader: a page that is clear, consistent and written for its audience in Japanese is easier to read and to understand.</p>
+
+<h2>What mistakes are most common?</h2>
+<ul>
+<li><strong>Translating the page order.</strong> Keeping the source page's story-first structure when Japanese readers want the answer first.</li>
+<li><strong>Mixed styles.</strong> です・ます in the body and plain style in captions or FAQ answers written by someone else.</li>
+<li><strong>Katakana for everything.</strong> Rendering every English term as a loanword, including ones that have a clearer, more searched Japanese word.</li>
+<li><strong>Several spellings of the key term.</strong> Often introduced by different writers over time, or by stuffing variants into one page.</li>
+<li><strong>English templates.</strong> Titles, buttons, alt text or breadcrumbs left in English on Japanese pages.</li>
+<li><strong>Foreign units and tax-exclusive prices</strong> carried over from the source page.</li>
+<li><strong>Unchecked metadata.</strong> Reviewing the body but publishing machine-written titles and descriptions unseen.</li>
+<li><strong>Translated superlatives</strong> with no evidence behind them.</li>
+</ul>
+<p>For the broader picture of organic search in Japan, see our overview of <a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan</a>.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>Should Japanese web pages use です・ます or だ・である?</summary><p>Usually です・ます for pages that speak to customers, such as product, help and guide pages. Japan's 2022 writing guidance, 公用文作成の考え方, uses the plain style for laws and public notices and the polite style for text addressed to particular people, and asks that one sentence or document keep to one of the two styles. Consistency matters more than which style you choose.</p></details><details><summary>Is there an official ratio of kanji to kana for web writing?</summary><p>No. No official document sets a percentage. The 常用漢字表 lists 2,136 kanji as a guide for everyday writing, and primary schools teach 1,026 of them under the 2017 curriculum. The 2022 government guidance lists words to write in kana, such as こと and とき, and allows kana or readings where that helps the general reader.</p></details><details><summary>Does Google penalise inconsistent Japanese spelling (表記ゆれ)?</summary><p>Google's documents do not say so. Google has explained that it learns spelling variants from web data, and its helpful content questions ask about spelling or stylistic issues. Its spam policy treats repeating words until they sound unnatural as keyword stuffing. Write one form consistently for readers and mention an important alternative once where it is natural.</p></details><details><summary>How long should a Japanese title element be?</summary><p>Google says there is no limit on how long a title element can be, but the title link is truncated in results as needed, typically to fit the device width. So do not cut useful Japanese to meet a tool's character count. Put the words that identify the page first, keep the title descriptive and concise, and add the brand after the topic.</p></details><details><summary>Can a Japanese page have an English title?</summary><p>Google advises using the same language and writing system as the page's main content, and lists a mismatch as a common reason it writes a different title link. A Latin brand or model name inside a Japanese title is normal Japanese writing. An all-English title template on Japanese pages goes against Google's advice and should be replaced.</p></details><details><summary>Should numbers be full-width or half-width on Japanese pages?</summary><p>Either can be acceptable, but be consistent. The 2022 government guidance sets no fixed rule for numerals in general, asks for one approach within a document, and says half-width numerals are used for data and amounts. On websites half-width also suits prices and model codes that visitors copy into search boxes and forms. This is editorial advice, not a Google rule.</p></details><details><summary>Can a Japanese product page show sizes in inches or ounces?</summary><p>Only as a reference. Japan's Measurement Act, Article 8, paragraph 1, bars non-legal units in transactions and certification for the quantities it covers. METI's Q&A says a non-legal unit may appear only as a clearly marked reference, for example in parentheses, after the legal unit as the main value, and that net content labels need legal units.</p></details><details><summary>Is it acceptable to machine-translate pages into Japanese?</summary><p>As a draft, with full human review. Google's scaled content abuse policy names automated transformations such as translating among its examples where many pages are made mainly to manipulate rankings. Its generative AI guidance says it is critical to manually fact-check and review AI-generated content, including titles, meta descriptions, structured data and image alt text.</p></details><details><summary>Does Google use the lang attribute to know a page is Japanese?</summary><p>No. Google says it uses the visible content of a page to determine its language, not code-level information such as lang attributes or the URL. It also suggests using one language for content and navigation on each page and avoiding side-by-side translations. So write the visible text, title and navigation of a Japanese page in Japanese.</p></details><details><summary>Do prices in Japanese copy have to include tax?</summary><p>Prices shown to consumers in advance must include consumption tax, the National Tax Agency explains, whatever the medium. Its examples include 11,000円（税込） and a form that also shows the tax-exclusive price and tax amount. Check every price in body text, tables and meta descriptions, and make sure it matches the shop and any product feed.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>公用文作成の考え方（建議）and its 解説 (文化審議会, 7 January 2022, PDF), Agency for Cultural Affairs (文化庁). <a href="https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93651301_01.pdf" rel="noopener">https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93651301_01.pdf</a> (checked 31 December 2026)</li><li>「公用文作成の考え方」の周知について (内閣官房長官 notice of 11 January 2022), Agency for Cultural Affairs (文化庁). <a href="https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/93651302.html" rel="noopener">https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/93651302.html</a> (checked 31 December 2026)</li><li>常用漢字表 (2,136 characters, Cabinet notice of 30 November 2010), Agency for Cultural Affairs (文化庁). <a href="https://www.bunka.go.jp/prmagazine/rensai/kotoba/kotoba_010.html" rel="noopener">https://www.bunka.go.jp/prmagazine/rensai/kotoba/kotoba_010.html</a> (checked 31 December 2026)</li><li>小学校学習指導要領（平成29年告示）解説 国語編 (学年別漢字配当表: 1,026 characters, 20 prefecture-name kanji added), MEXT (文部科学省). <a href="https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2019/03/18/1387017_002.pdf" rel="noopener">https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2019/03/18/1387017_002.pdf</a> (checked 31 December 2026)</li><li>国語施策の経緯 (現代仮名遣い 1986, 外来語の表記 1991), MEXT (文部科学省). <a href="https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1318532.htm" rel="noopener">https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1318532.htm</a> (checked 31 December 2026)</li><li>外来語の表記: 訓令・告示制定文 (内閣告示第2号, 28 June 1991), Agency for Cultural Affairs (文化庁). <a href="https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gairai/kunrei.html" rel="noopener">https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gairai/kunrei.html</a> (checked 31 December 2026)</li><li>外来語の表記 留意事項その2 Ⅲ (長音: コンピューター / コンピュータ), Agency for Cultural Affairs (文化庁). <a href="https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gairai/honbun06.html" rel="noopener">https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/gairai/honbun06.html</a> (checked 31 December 2026)</li><li>敬語の指針 (文化審議会答申, 2 February 2007, PDF), Agency for Cultural Affairs (文化庁). <a href="https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/keigo_tosin.pdf" rel="noopener">https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/keigo_tosin.pdf</a> (checked 31 December 2026)</li><li>「外来語」言い換え提案 第1回～第4回 総集編 (13 March 2006), National Institute for Japanese Language and Linguistics (国立国語研究所). <a href="https://www2.ninjal.ac.jp/gairaigo/Teian1_4/index.html" rel="noopener">https://www2.ninjal.ac.jp/gairaigo/Teian1_4/index.html</a> (checked 31 December 2026)</li><li>改定ローマ字のつづり方 答申 (20 August 2025), MEXT. <a href="https://www.mext.go.jp/b_menu/activity/detail/2025/20250820_2.html" rel="noopener">https://www.mext.go.jp/b_menu/activity/detail/2025/20250820_2.html</a> (checked 31 December 2026)</li><li>Requirements for Japanese Text Layout 日本語組版処理の要件 (W3C Group Note, 11 August 2020), W3C. <a href="https://www.w3.org/TR/jlreq/" rel="noopener">https://www.w3.org/TR/jlreq/</a> (checked 31 December 2026)</li><li>HTML Living Standard: the ruby, rt and rp elements (last updated 21 December 2026), WHATWG. <a href="https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-ruby-element" rel="noopener">https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-ruby-element</a> (checked 31 December 2026)</li><li>Influencing your title links in search results (last updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/title-link" rel="noopener">https://developers.google.com/search/docs/appearance/title-link</a> (checked 31 December 2026)</li><li>Google 検索結果のタイトルリンクの変更 (Japanese version; last updated 7 December 2026), Google 検索セントラル. <a href="https://developers.google.com/search/docs/appearance/title-link?hl=ja" rel="noopener">https://developers.google.com/search/docs/appearance/title-link?hl=ja</a> (checked 31 December 2026)</li><li>Control your snippets in search results (last updated 20 April 2026), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/snippet" rel="noopener">https://developers.google.com/search/docs/appearance/snippet</a> (checked 31 December 2026)</li><li>スニペットの管理・メタ ディスクリプションについて (Japanese version; last updated 7 December 2026), Google 検索セントラル. <a href="https://developers.google.com/search/docs/appearance/snippet?hl=ja" rel="noopener">https://developers.google.com/search/docs/appearance/snippet?hl=ja</a> (checked 31 December 2026)</li><li>Creating helpful, reliable, people-first content (last updated 5 October 2026), Google Search Central. <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" rel="noopener">https://developers.google.com/search/docs/fundamentals/creating-helpful-content</a> (checked 31 December 2026)</li><li>SEO Starter Guide (last updated 1 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" rel="noopener">https://developers.google.com/search/docs/fundamentals/seo-starter-guide</a> (checked 31 December 2026)</li><li>Managing multi-regional and multilingual sites (last updated 7 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites" rel="noopener">https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites</a> (checked 31 December 2026)</li><li>Spam policies for Google web search: scaled content abuse, keyword stuffing (last updated 23 November 2026), Google Search Central. <a href="https://developers.google.com/search/docs/essentials/spam-policies" rel="noopener">https://developers.google.com/search/docs/essentials/spam-policies</a> (checked 31 December 2026)</li><li>Google Search&#x27;s guidance on using generative AI content on your website (last updated 1 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/fundamentals/using-gen-ai-content" rel="noopener">https://developers.google.com/search/docs/fundamentals/using-gen-ai-content</a> (checked 31 December 2026)</li><li>Google 検索の日本語処理について (しょうぶ example, 18 May 2011), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/products/explore-get-answers/2011_05_google/" rel="noopener">https://blog.google/intl/ja-jp/products/explore-get-answers/2011_05_google/</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN への検索技術と検索連動型広告配信システムの提供について (27 July 2010), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/" rel="noopener">https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN press release on adopting Google search and search-ad technology, 27 July 2010 (PDF), LY Corporation (archive of Yahoo Japan Corporation). <a href="https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf" rel="noopener">https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf</a> (checked 31 December 2026)</li><li>取引又は証明における規制 (計量法 Article 8, paragraph 1), Ministry of Economy, Trade and Industry (経済産業省). <a href="https://www.meti.go.jp/policy/economy/hyojun/techno_infra/11_gaiyou_tani2.html" rel="noopener">https://www.meti.go.jp/policy/economy/hyojun/techno_infra/11_gaiyou_tani2.html</a> (checked 31 December 2026)</li><li>取引又は証明／計量単位に関するよくある質問と回答, Ministry of Economy, Trade and Industry (経済産業省). <a href="https://www.meti.go.jp/policy/economy/hyojun/techno_infra/51_qanda_tani.html" rel="noopener">https://www.meti.go.jp/policy/economy/hyojun/techno_infra/51_qanda_tani.html</a> (checked 31 December 2026)</li><li>No.6902 「総額表示」の義務付け (令和8年4月1日現在法令等), National Tax Agency (国税庁). <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm</a> (checked 31 December 2026)</li><li>表示規制の概要 (優良誤認表示, 有利誤認表示, 不実証広告規制), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/</a> (checked 31 December 2026)</li><li>令和5年10月1日からステルスマーケティングは景品表示法違反となります, Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/</a> (checked 31 December 2026)</li></ol>
+<p class="note">Official sources are Google Search Central documentation (English and Japanese versions), the Google Japan Blog, LY Corporation, the Agency for Cultural Affairs (文化庁), MEXT, the National Institute for Japanese Language and Linguistics, METI, the National Tax Agency, the Consumer Affairs Agency, and the W3C and WHATWG specifications. No third-party statistics are used. Style recommendations marked as editorial are our own guidance, not rules from Google or the government. The kettle examples, brand name and prices are invented for illustration. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/seo-japan/japanese-keyword-research-seo/"><b>Japanese keyword research for SEO</b><span>Kana, kanji and romaji spellings, search intent and mapping keywords to pages.</span></a><a href="/seo-japan/international-seo-japan/"><b>SEO for foreign brands entering Japan</b><span>Site set-up, Japanese content and who decides what, for a brand new to Japan.</span></a><a href="/seo-japan/ai-content-seo/"><b>AI-written content and SEO in Japan</b><span>What Google says about AI-generated content, and a safe workflow for Japanese pages.</span></a><a href="/ai-search/content-for-ai-search/"><b>Website content for AI search</b><span>How to write pages that AI answers can quote.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/seo-japan/">SEO in Japan</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit</a></li><li><a href="/seo-japan/seo-traffic-drop/">Traffic drop</a></li><li><a href="/seo-japan/seo-traffic-drop/real-drop-or-tracking/">Real drop or tracking?</a></li><li><a href="/seo-japan/site-migration-seo/">Site migrations</a></li><li><a href="/seo-japan/seo-agency-japan/">Hiring SEO help</a></li><li><a href="/seo-japan/international-seo-japan/">Foreign brands</a></li><li><a href="/seo-japan/google-search-console/">Search Console</a></li><li><a href="/seo-japan/crawled-currently-not-indexed/">Pages not indexed</a></li><li><a href="/seo-japan/ai-content-seo/">AI-written content</a></li><li><a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan: the complete guide for international businesses</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li><li><a href="/free-tools/seo-ai-audit/">Free SEO + AI audit tool</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>
