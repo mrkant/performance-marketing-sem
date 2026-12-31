@@ -42,6 +42,8 @@ def apply(path, url):
         h = re.sub(r"<!-- sk-header:start.*?<!-- sk-header:end -->", lambda _: hb, h, flags=re.S)
     else:
         h, n = re.subn(r'<a class="skip(?:-link)?" href="#[^"]+">Skip to content</a>\s*<header\b.*?</header>', lambda _: hb, h, count=1, flags=re.S)
+        if n != 1:  # header with no skip link in front of it
+            h, n = re.subn(r'(?:<!-- Header -->\s*)?<header\b.*?</header>', lambda _: hb, h, count=1, flags=re.S)
         if n != 1: raise SystemExit("no old header found in " + path)
     # footer
     fb = C.footer("")
@@ -49,16 +51,27 @@ def apply(path, url):
         h = re.sub(r"<!-- sk-footer:start.*?<!-- sk-footer:end -->", lambda _: fb, h, flags=re.S)
     else:
         h, n = re.subn(r"<footer\b.*?</footer>", lambda _: fb, h, count=1, flags=re.S)
-        if n != 1: raise SystemExit("no old footer found in " + path)
+        if n != 1:  # page had no footer: add one after </main>
+            i = h.rfind("</main>")
+            if i < 0: raise SystemExit("no footer and no </main> in " + path)
+            h = h[:i + 7] + "\n" + fb + h[i + 7:]
+    # old page CSS written for a bare <header>/<footer> must not style the shared ones
+    def scope(css):
+        css = re.sub(r'(?<![\w.#:-])header(?=[\s,{:>+~\[])', 'header:not(.sk-header)', css)
+        return re.sub(r'(?<![\w.#:-])footer(?=[\s,{:>+~\[])', 'footer:not(.sk-footer)', css)
+    h = re.sub(r'(<style\b[^>]*>)(.*?)(</style>)', lambda m: m.group(1) + scope(m.group(2)) + m.group(3), h, flags=re.S)
     if h != orig:
         open(path, "w", encoding="utf-8").write(h)
     return h != orig
 
+# Full-screen app pages that keep their own layout for now
+EXCLUDE = {"free-tools/marketing-incrementality/index.html"}
 changed = 0; total = 0
 for f in folders:
     for d, _, fs in os.walk(os.path.join(root, f)):
         for name in sorted(fs):
             if not name.endswith(".html"): continue
             p = os.path.join(d, name); rel = os.path.relpath(p, root)
+            if rel.replace(os.sep, '/') in EXCLUDE: continue
             total += 1; changed += apply(p, url_of(rel))
 print(f"{changed} of {total} pages updated")
