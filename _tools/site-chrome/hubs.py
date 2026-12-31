@@ -6,7 +6,9 @@ HUBS = {
    ("Google Ads", "/paid-search-japan/google-ads-japan/"), ("LINEヤフー広告", "/paid-search-japan/yahoo-japan-search-ads/"),
    ("Keywords", "/paid-search-japan/japanese-keyword-research-ppc/"), ("Shopping ads", "/paid-search-japan/google-shopping-ads-japan/"),
    ("Brand keywords", "/paid-search-japan/brand-keyword-bidding/"), ("Audit", "/paid-search-japan/google-ads-audit-checklist/"),
-   ("Wasted spend", "/paid-search-japan/wasted-ad-spend/"), ("Agency report", "/paid-search-japan/ppc-agency-report/")]},
+   ("Wasted spend", "/paid-search-japan/wasted-ad-spend/"), ("Agency report", "/paid-search-japan/ppc-agency-report/"),
+   ("Structure", "/paid-search-japan/google-ads-account-structure-japan/"), ("B2B", "/paid-search-japan/b2b-search-ads-japan/"),
+   ("E-commerce", "/paid-search-japan/ecommerce-search-ads-japan/"), ("Not working?", "/paid-search-japan/listing-ads-not-working/")]},
  "/seo-japan/": {"name": "SEO in Japan", "group": "search", "links": [
    ("Start here", "/seo-japan/"), ("Keywords", "/seo-japan/japanese-keyword-research-seo/"),
    ("Technical", "/seo-japan/technical-seo-japan/"), ("hreflang", "/seo-japan/hreflang-japan/"),

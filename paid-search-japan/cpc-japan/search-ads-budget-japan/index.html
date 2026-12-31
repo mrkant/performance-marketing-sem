@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starting budget for search ads in Japan | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="A step-by-step method for a first search ad budget in Japan: margin to target cost per order, the data a test needs, daily limits, and when to raise or stop.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/paid-search-japan/cpc-japan/search-ads-budget-japan/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Starting budget for search ads in Japan | shashikant.jp">
+<meta property="og:description" content="A step-by-step method for a first search ad budget in Japan: margin to target cost per order, the data a test needs, daily limits, and when to raise or stop.">
+<meta property="og:url" content="https://shashikant.jp/paid-search-japan/cpc-japan/search-ads-budget-japan/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/paid-search-japan/og-paid-search-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Paid search in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/paid-search-japan/og-paid-search-japan.png">
+<meta name="twitter:title" content="Starting budget for search ads in Japan | shashikant.jp">
+<meta name="twitter:description" content="A step-by-step method for a first search ad budget in Japan: margin to target cost per order, the data a test needs, daily limits, and when to raise or stop.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+pre{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0;overflow-x:auto;max-width:100%;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+pre code{font:inherit}
+:not(pre)>code{overflow-wrap:anywhere}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/paid-search-japan/cpc-japan/search-ads-budget-japan/#webpage",
+   "url": "https://shashikant.jp/paid-search-japan/cpc-japan/search-ads-budget-japan/",
+   "name": "Starting budget for search ads in Japan | shashikant.jp",
+   "description": "A step-by-step method for a first search ad budget in Japan: margin to target cost per order, the data a test needs, daily limits, and when to raise or stop.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/paid-search-japan/cpc-japan/search-ads-budget-japan/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/paid-search-japan/cpc-japan/search-ads-budget-japan/#article",
+   "headline": "How to set a starting budget for search ads in Japan",
+   "description": "A step-by-step method for a first search ad budget in Japan: margin to target cost per order, the data a test needs, daily limits, and when to raise or stop.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/paid-search-japan/og-paid-search-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/paid-search-japan/cpc-japan/search-ads-budget-japan/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/paid-search-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Advertising budget"
+    },
+    {
+     "@type": "Thing",
+     "name": "Search advertising"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "search ads budget Japan, リスティング広告 予算 決め方, Google Ads starting budget, LINEヤフー広告 予算, test budget PPC",
+   "citation": [
+    "https://support.google.com/google-ads/answer/6385083?hl=en",
+    "https://support.google.com/google-ads/answer/10487143?hl=en",
+    "https://support.google.com/google-ads/answer/10486938?hl=en",
+    "https://support.google.com/google-ads/answer/15137812?hl=en",
+    "https://blog.google/products/ads-commerce/campaign-total-budgets/",
+    "https://support.google.com/google-ads/answer/10487241",
+    "https://support.google.com/google-ads/answer/6385220?hl=en",
+    "https://support.google.com/google-ads/answer/13685469",
+    "https://support.google.com/google-ads/answer/7103314?hl=en",
+    "https://support.google.com/google-ads/answer/7381968?hl=en",
+    "https://support.google.com/google-ads/answer/6268637?hl=en",
+    "https://support.google.com/google-ads/answer/13020501?hl=en",
+    "https://support.google.com/google-ads/answer/9230124?hl=en",
+    "https://support.google.com/google-ads/answer/3022575?hl=en",
+    "https://support.google.com/google-ads/answer/9842104?hl=en",
+    "https://support.google.com/google-ads/answer/2375370?hl=ja",
+    "https://go.lycbiz.com/rs/265-EZN-548/images/ly-ads_searchads_priceguide.pdf",
+    "https://www.lycbiz.com/jp/news/ly-ads/20261125/",
+    "https://www.lycbiz.com/jp/news/yahoo-ads/20230914",
+    "https://www.lycbiz.com/jp/column/ly-ads/searchads/technique/autobidtype",
+    "https://www.lycbiz.com/jp/column/ly-ads/marketing/search-ads-exam/",
+    "https://www.lycbiz.com/jp/news/20260218/",
+    "https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/",
+    "https://www.jftc.go.jp/en/pressreleases/yearly-2010/dec/individual-000002.html",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6303.htm",
+    "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/paid-search-japan/cpc-japan/search-ads-budget-japan/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Paid search in Japan",
+     "item": "https://shashikant.jp/paid-search-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Click costs",
+     "item": "https://shashikant.jp/paid-search-japan/cpc-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Starting budget",
+     "item": "https://shashikant.jp/paid-search-japan/cpc-japan/search-ads-budget-japan/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/paid-search-japan/cpc-japan/search-ads-budget-japan/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How much should I spend on search ads in Japan at first?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Enough to collect about 30 conversions on your main keywords. Divide 30 by your expected conversion rate and multiply by the expected click cost. For example, at a 2.5% rate and ¥70 a click, that is 1,200 clicks, or ¥84,000 before tax. These are illustrative figures; use your own."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a minimum budget for Google Ads or LINEヤフー広告?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "LY Corporation's price guide says there is no minimum spend and you can start with a few thousand yen a day. Google's budget help page sets no minimum. A test still needs enough clicks to produce conversions, so a very small budget may never answer your question."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I turn a monthly budget into a daily budget?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Divide the monthly figure by 30.4. Both Google Ads and LINEヤフー広告 limit a month's charges to 30.4 times the daily budget, and one day's charges to twice (200% of) the daily budget. A ¥90,000 month therefore becomes a daily budget of about ¥3,000, which can spend up to ¥6,000 on a busy day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why should I remove consumption tax before calculating my margin?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because Japanese consumer prices must be shown including tax under the 総額表示 rule. The standard rate is 10% and the reduced rate is 8%, so a ¥8,800 price at 10% means ¥8,000 of revenue. Margin and target cost per order should be based on revenue before tax."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many conversions do I need before using automated bidding targets?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google asks for at least 15 conversions in the past 30 days before Target ROAS on Search. LY Corporation's column on automatic bidding, published in September 2022, recommends 30 conversions in 30 days for a target CPA and 50 for a target ROAS, per campaign."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When should I stop a keyword group that is not converting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A useful rule: if it has spent three times your target cost per order with no conversions, it is about 95% likely that its true conversion rate is below what your target needs. Check that tracking, forms and pages work before pausing it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens if I change the daily budget in the middle of a month?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google says the day's limit becomes twice the highest budget set that day, and the monthly limit becomes the amount already spent plus the new daily budget times the days left. Changing a campaign's end date also counts as a budget change."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I know if raising the budget will pay off?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Look for a campaign at or under target CPA that Google shows as limited by budget or with material Search lost IS (budget). Then raise in steps and compare the extra spend with the extra conversions. If that marginal cost per order is above break-even, the extra money loses."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is changing in LINEヤフー広告 budgets in 2027?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "LY Corporation plans, from 1 February 2027, to spread the monthly limit over the active days of search campaigns that switch off whole days of the week. Spend can rise, though never above 200% of the daily budget in a day. Campaigns that only restrict hours are not affected, and the date may change."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/paid-search-japan/cpc-japan/search-ads-budget-japan/#howto",
+   "name": "Set a starting budget for search ads in Japan",
+   "description": "Size a first test budget from your own margin, conversion rate and click costs, then set daily budgets and stopping rules.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Find your break-even cost per order",
+     "text": "Remove consumption tax from the shelf price, subtract product, delivery and payment costs, and keep the profit you want: the rest is your target CPA.",
+     "url": "https://shashikant.jp/paid-search-japan/cpc-japan/search-ads-budget-japan/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Check the conversion rate you need",
+     "text": "Divide the expected cost per click by the target CPA and judge whether your landing page can reach that rate.",
+     "url": "https://shashikant.jp/paid-search-japan/cpc-japan/search-ads-budget-japan/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Use Keyword Planner ranges as scenarios",
+     "text": "Note the low and high top-of-page bids for two or three keyword themes and compare each with the required rate.",
+     "url": "https://shashikant.jp/paid-search-japan/cpc-japan/search-ads-budget-japan/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Fund about 30 conversions",
+     "text": "Divide the conversions you need by the expected conversion rate and multiply by the expected click cost.",
+     "url": "https://shashikant.jp/paid-search-japan/cpc-japan/search-ads-budget-japan/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Set the daily budget",
+     "text": "Divide the monthly figure by 30.4, the factor Google Ads and LINEヤフー広告 use for the monthly limit.",
+     "url": "https://shashikant.jp/paid-search-japan/cpc-japan/search-ads-budget-japan/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Write raise and stop rules",
+     "text": "Raise in steps while the marginal CPA stays under break-even; pause a theme that spends three times the target CPA without a conversion, after checking tracking.",
+     "url": "https://shashikant.jp/paid-search-japan/cpc-japan/search-ads-budget-japan/#step-6"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item" data-current=""><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/seo-japan/seo-traffic-drop/">Recover a traffic drop</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/japan-ecommerce/retail-media-japan/">Amazon and Rakuten ads</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/paid-search-japan/">Paid search in Japan</a><a class="sk-hubbar__link" href="/paid-search-japan/">Start here</a><a class="sk-hubbar__link" href="/paid-search-japan/cpc-japan/">Click costs</a><a class="sk-hubbar__link" href="/paid-search-japan/google-ads-japan/">Google Ads</a><a class="sk-hubbar__link" href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告</a><a class="sk-hubbar__link" href="/paid-search-japan/japanese-keyword-research-ppc/">Keywords</a><a class="sk-hubbar__link" href="/paid-search-japan/google-shopping-ads-japan/">Shopping ads</a><a class="sk-hubbar__link" href="/paid-search-japan/brand-keyword-bidding/">Brand keywords</a><a class="sk-hubbar__link" href="/paid-search-japan/google-ads-audit-checklist/">Audit</a><a class="sk-hubbar__link" href="/paid-search-japan/wasted-ad-spend/">Wasted spend</a><a class="sk-hubbar__link" href="/paid-search-japan/ppc-agency-report/">Agency report</a><a class="sk-hubbar__link" href="/paid-search-japan/google-ads-account-structure-japan/">Structure</a><a class="sk-hubbar__link" href="/paid-search-japan/b2b-search-ads-japan/">B2B</a><a class="sk-hubbar__link" href="/paid-search-japan/ecommerce-search-ads-japan/">E-commerce</a><a class="sk-hubbar__link" href="/paid-search-japan/listing-ads-not-working/">Not working?</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/paid-search-japan/cpc-japan/">Click costs</a></li><li aria-current="page">Starting budget</li></ol></nav>
+<article>
+<h1>How to set a starting budget for search ads in Japan</h1>
+<p class="standfirst">A first search ad budget is not a guess and not an industry average. It is a small, planned purchase of information, sized from your own margins and stopped or scaled by rules you write before launch.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 20 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">Set a starting budget from your own numbers. Turn your margin into a target cost per order, check which conversion rate that requires at the click costs Keyword Planner shows, and fund enough clicks to collect about 30 conversions on your main keywords. Divide the monthly figure by 30.4 to get the daily budget, the factor both Google Ads and LINEヤフー広告 use.</p>
+<ul><li>Google Ads and LINEヤフー広告 search ads both cap one day's charges at <strong>2 times (200%)</strong> the daily budget and a month's at <strong>30.4 times</strong>.</li><li>If a keyword group spends <strong>three times your target cost per order</strong> without a single conversion, you can be about 95% sure it cannot reach that target at its current click cost (a statistical rule, explained below).</li><li>Google asks for <strong>at least 15 conversions in the past 30 days</strong> before Target ROAS on Search. An LY Corporation column recommends 30 conversions for a target CPA and 50 for a target ROAS, per campaign in 30 days.</li><li>From <strong>1 February 2027</strong> (planned), LINEヤフー広告 spreads the monthly limit over the active days of campaigns that switch off whole days of the week, which can raise their monthly spend.</li></ul>
+</section>
+
+<h2>What is a starting budget actually for?</h2>
+<p>A starting budget buys information, not profit. In the first weeks of a new search account you learn which keywords bring buyers, what a click really costs in your category, and whether your landing page converts Japanese visitors. A budget that is too small never answers those questions. A budget that is too large pays full price for lessons you could have learned for less.</p>
+<p>The <a href="/paid-search-japan/cpc-japan/">click cost guide</a> explains what a click costs, why there is no official average for Japan, and how Keyword Planner's bid ranges are defined. This page builds on it. It turns those inputs into a number you can put in a budget request, a daily setting in each platform, and written rules for raising or stopping the spend.</p>
+<p>Three outcomes are possible from a well-sized test, and all three are useful:</p>
+<ul>
+<li><strong>It works.</strong> Cost per order sits at or below your target with enough conversions to trust it. You scale in steps.</li>
+<li><strong>It nearly works.</strong> Some keyword groups hit the target and others do not. You cut the weak groups and fix the page or offer before adding money.</li>
+<li><strong>It does not work at this price.</strong> The clicks you can afford do not convert often enough. You stop, and you know why, instead of wondering whether a bigger budget would have changed anything.</li>
+</ul>
+
+<h2>What do you need before you choose a number?</h2>
+<p>You need five inputs, and only one of them comes from the ad platform. Gather them first, because a budget built without them is just a round number.</p>
+<ul class="check">
+<li><strong>Your contribution margin per order or lead</strong>: what is left from one sale after product cost, delivery, payment fees and returns, before advertising.</li>
+<li><strong>Working conversion tracking</strong> that counts each order or enquiry once. A test without it produces spend and no answers.</li>
+<li><strong>A short list of buying keywords</strong> in the spellings Japanese searchers use. Our <a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research guide</a> shows how to build it.</li>
+<li><strong>Keyword Planner bid ranges</strong> for those keywords, set to Japan and the Japanese language.</li>
+<li><strong>A rough conversion rate</strong> from your own site data, or three honest scenarios if you have none.</li>
+</ul>
+
+<h2>Step 1: How do you turn your margin into a target cost per order?</h2>
+<p>Start from the money one order leaves you, not from what competitors spend. The most you could pay in advertising for one order without losing money is your break-even cost per acquisition (CPA). Your target CPA is that figure minus the profit you want to keep.</p>
+<p>Japan adds one trap here. Prices shown to consumers must include consumption tax under the 総額表示 (sōgaku hyōji, total price display) rule: the National Tax Agency describes the duty as showing the tax-inclusive price whenever a business displays a price to consumers in advance. The standard rate is 10%, and a reduced 8% rate applies to food and drink other than alcohol and eating out, and to certain subscribed newspapers. The yen figure on your product page is therefore not your revenue. Remove the tax before you calculate margin.</p>
+<div class="card"><h3>Worked example: a kitchenware brand (illustrative figures)</h3>
+<p>An iron frying pan sells for ¥8,800 including 10% tax, so revenue before tax is ¥8,000. Product cost is ¥3,200, delivery and packing ¥900, and payment fees ¥300. The contribution before advertising is ¥8,000 − ¥3,200 − ¥900 − ¥300 = <strong>¥3,600</strong>. That is the break-even CPA for a first order.</p>
+<p>The brand wants to keep ¥1,200 of profit per first order, so its <strong>target CPA is ¥2,400</strong>. If the pan were a food product taxed at 8%, the same ¥8,800 shelf price would mean revenue of about ¥8,148 before tax, and the whole calculation would shift.</p></div>
+<p>If customers come back and buy again, you may decide to accept a target above first-order break-even. Do that only with your own repeat-purchase data, and write the assumption down, because it is the first thing to check if the test disappoints.</p>
+<h3>What if you sell to businesses?</h3>
+<p>A lead is worth the profit it eventually produces multiplied by the chance it gets there. Suppose an industrial parts maker earns ¥600,000 of gross profit in the first year from a new customer, half of its web enquiries are genuine prospects, and one in ten genuine prospects becomes a customer. One enquiry is then worth about ¥600,000 × 0.5 × 0.1 = <strong>¥30,000</strong>. Sales time costs money too, so a target of ¥15,000 per enquiry is a cautious start. These are illustrative figures; use your own pipeline history. The sibling guide on <a href="/paid-search-japan/b2b-search-ads-japan/">search ads for B2B companies</a> covers lead quality and offline conversion import in depth.</p>
+
+<h2>Step 2: Which conversion rate does your target require?</h2>
+<p>Divide the expected click cost by your target CPA, and you get the conversion rate you must reach. The click cost guide shows the same relationship the other way round, as the most you can afford to pay per click. Looked at from this side, it answers a sharper question: is the conversion rate you need realistic for your page?</p>
+<p class="formula">Required conversion rate = expected cost per click ÷ target CPA</p>
+<div class="tablewrap"><table>
+<caption>Conversion rate needed for a ¥2,400 target CPA (illustrative click costs)</caption>
+<thead><tr><th scope="col">Average cost per click</th><th scope="col">Required conversion rate</th><th scope="col">How to read it</th></tr></thead>
+<tbody>
+<tr><td>¥40</td><td>1.67%</td><td>Within reach for a clear product page with a known brand.</td></tr>
+<tr><td>¥60</td><td>2.5%</td><td>Needs a page that matches the search closely.</td></tr>
+<tr><td>¥90</td><td>3.75%</td><td>Demanding for a first-time buyer who does not know the brand.</td></tr>
+<tr><td>¥120</td><td>5.0%</td><td>Hard for most new shops; plan to lose these auctions or raise the target.</td></tr>
+</tbody></table></div>
+<p>Neither Google nor LY Corporation publishes conversion rates for Japan, so do not borrow a number from a vendor's blog. If your site already gets visitors from other sources, look at the rate at which those visitors buy, and treat search as likely to be somewhat better for high-intent keywords and worse for broad ones. If the site is new, write down a low, middle and high scenario and size the budget on the middle one.</p>
+
+<h2>Step 3: How do you use Keyword Planner ranges in a budget?</h2>
+<p>Use the two bid columns as the edges of a scenario, not as a price. Google defines the low and high top-of-page bids as approximations of the 20th and 80th percentiles of what advertisers have paid, based on the last 30 days and your location and network settings. Group your keywords into two or three themes and note a low and high figure for each theme.</p>
+<ol class="steps">
+<li id="step-a"><strong>Pick the themes closest to a purchase.</strong> For the kitchenware brand that might be 鉄フライパン (iron frying pan) with its spelling variants, and a second theme around a specific size or use.</li>
+<li id="step-b"><strong>Write the low and high bid for each theme.</strong> Say ¥40 and ¥120 for the main theme, purely as an example.</li>
+<li id="step-c"><strong>Compare each end with Step 2.</strong> At ¥40 the brand needs 1.67%; at ¥120 it needs 5%. The test will show where in that band it actually lands.</li>
+<li id="step-d"><strong>Look at the forecast as a volume check.</strong> Google says Keyword Planner forecasts take your bid, budget, seasonality and historical ad quality into account, and shows clicks and cost as daily estimates averaged from a week of data. If the forecast shows few clicks even at a high bid, demand, not money, limits the test.</li>
+</ol>
+<p>LINEヤフー広告 offers no public bid-range tool, as the click cost guide explains. Budget the LINEヤフー広告 side of a test from the same themes, then replace the estimate with real average click costs from the first two weeks.</p>
+
+<h2>Step 4: How much data does a test need before you can judge it?</h2>
+<p>Enough conversions that the difference between a good and a bad result is larger than the noise. Conversions are counts of rare events, and small counts swing widely by chance. The table below uses a standard statistical approximation for counts to show how wide the plausible range around an observed result is.</p>
+<div class="tablewrap"><table>
+<caption>How certain is an observed conversion count? (approximate 95% range, statistical rule of thumb)</caption>
+<thead><tr><th scope="col">Conversions observed</th><th scope="col">Plausible range around the true rate</th><th scope="col">What a ¥2,400 observed CPA could really be</th></tr></thead>
+<tbody>
+<tr><td>10</td><td>about ±62%</td><td>roughly ¥1,500 to above ¥6,000</td></tr>
+<tr><td>20</td><td>about ±44%</td><td>roughly ¥1,700 to ¥4,300</td></tr>
+<tr><td>30</td><td>about ±36%</td><td>roughly ¥1,800 to ¥3,750</td></tr>
+<tr><td>50</td><td>about ±28%</td><td>roughly ¥1,900 to ¥3,300</td></tr>
+<tr><td>100</td><td>about ±20%</td><td>roughly ¥2,000 to ¥3,000</td></tr>
+</tbody></table></div>
+<p class="note">The range is ±1.96 divided by the square root of the count, a normal approximation. It assumes tracking is correct and conditions are stable. Use it to judge scale, not as an exact interval.</p>
+<p>Two lessons follow. First, around 30 conversions is the point where a test starts to separate "clearly profitable" from "clearly not". Below about 10, almost any result is compatible with almost any truth. Second, the CPA range is lopsided: bad luck makes a good campaign look far worse than good luck makes a bad one look better. Be slower to stop a theme on a weak early result than to scale one on a strong result.</p>
+<h3>What do the platforms themselves ask for?</h3>
+<ul>
+<li><strong>Google Target ROAS.</strong> Google's help page asks for at least 15 conversions in the past 30 days for Search campaigns, and conversion values set up before you apply it.</li>
+<li><strong>LINEヤフー広告 targets.</strong> LY Corporation's column on automatic bidding types, published in September 2022, recommends a target cost per conversion from 30 conversions in 30 days and a target return on ad spend from 50, judged per campaign, and suggests starting with click maximisation until a campaign gets there.</li>
+<li><strong>Google's learning status.</strong> Google says learning status never lasts more than 7 days, that performance settles within one to two conversion cycles, and that results should be judged over two conversion cycles or two weeks, whichever is longer. Conversions also arrive late: a sale on Friday from a click on Monday counts against Monday's spend.</li>
+</ul>
+
+<h2>Step 5: How do you turn the plan into monthly and daily budgets?</h2>
+<p>Work backwards from the conversions you need, then divide by 30.4. Both platforms use that factor for the monthly limit on a daily budget, so the daily setting and the finance team's monthly figure stay consistent.</p>
+<p class="formula">Test budget = conversions needed ÷ expected conversion rate × expected cost per click</p>
+<div class="card"><h3>Worked example continued (illustrative figures)</h3>
+<p>The kitchenware brand wants about 30 conversions from its main theme. In the middle scenario it expects a 2.5% conversion rate at an average click cost of ¥70. It needs 30 ÷ 0.025 = 1,200 clicks, which cost 1,200 × ¥70 = <strong>¥84,000</strong>. It rounds up to ¥90,000 for the first month, before tax.</p>
+<p>¥90,000 ÷ 30.4 is about ¥2,960, so it sets a daily budget of <strong>¥3,000</strong>. Under Google's rules that campaign can be charged up to ¥6,000 on a busy day and no more than ¥91,200 (¥3,000 × 30.4) in the month.</p></div>
+<p>The B2B parts maker gets a very different answer. At ¥300 a click and a required 2% enquiry rate, 30 enquiries need 1,500 clicks, or ¥450,000. If that is out of reach, the honest options are to accept a smaller sample (15 enquiries for about ¥225,000, with wider uncertainty), run the test for longer, or judge early on lead quality as well as count. What it should not do is fund 300 clicks and call six enquiries a result.</p>
+<p>Neither platform forces a minimum on you: LY Corporation's price guide says there is no minimum spend and you can start with a few thousand yen a day, and Google's budget help page sets no minimum. The limit on a small test is statistical, not contractual.</p>
+<p>Keep tax and fees on separate lines. Google says a 10% consumption tax is charged on Google Ads sales for accounts with a business address in Japan, and LINEヤフー広告 deposits carry consumption tax too. Whether your company can deduct that tax is a question for your accountant.</p>
+
+<h2>How should the budget be split across campaigns and platforms?</h2>
+<p>Split it so each question in the test has its own money. A test that pools everything in one campaign lets the cheapest clicks absorb the budget and tells you little about the rest.</p>
+<ul>
+<li><strong>Brand and non-brand apart.</strong> Searches for your own name convert cheaply and flatter the average. Give them a separate campaign and a small budget, and judge the non-brand test on its own. The <a href="/paid-search-japan/brand-keyword-bidding/">brand keyword guide</a> covers whether to bid on your name at all.</li>
+<li><strong>One campaign per theme you want an answer about.</strong> Two or three funded themes beat ten starved ones. The <a href="/paid-search-japan/google-ads-account-structure-japan/">account structure guide</a> shows how to lay this out.</li>
+<li><strong>Shared budgets with care.</strong> A Google shared budget is one average daily budget used by several campaigns, and Google moves unused budget to campaigns that can use it. It works for Search, Shopping, Display and Video campaigns, but not for Performance Max or campaigns with a total budget. LINEヤフー広告 added shared budgets for search ads on 28 November 2023; LY warns that you cannot set each campaign's share, so one campaign may use most of it. For a test, separate budgets are easier to read.</li>
+<li><strong>Google and LINEヤフー広告.</strong> Yahoo! JAPAN search results have used Google's search technology since the 2010 agreement, but the Japan Fair Trade Commission noted in December 2010 that the two companies run their search ad businesses separately, with different advertisers and bid prices. Testing both with the same keyword themes lets you compare cost per order directly; our <a href="/marketing-costs-japan/google-ads-vs-line-yahoo-ads-japan/">Google Ads vs LINEヤフー広告 comparison</a> explains how to avoid counting one customer twice.</li>
+</ul>
+<h3>Is a campaign total budget better for a fixed test?</h3>
+<p>It can be. Google's campaign total budget sets one amount for the whole flight, with start and end dates; for Search the flight runs from 3 to 90 days. Google says you are never billed more than the total, and that there is no daily limit, so spend can move between days. Google announced it for Search, Performance Max and Shopping in open beta on 15 January 2026, and the current help page lists Search among the eligible types. Two limits matter: the budget type cannot be changed after a campaign is created, and an existing daily-budget campaign cannot be switched, so decide before you build.</p>
+
+<h2>How do daily budgets behave when you change them?</h2>
+<p>The 2× and 30.4× limits are covered in the click cost guide. What catches teams out is what happens after a mid-month change. Google's help explains that the day's limit becomes twice the highest daily budget set that day, and the monthly limit becomes what you have already spent plus the new daily budget times the days left in the month. Changing a campaign's end date counts as a budget change too.</p>
+<div class="card"><h3>A mid-month change in yen (illustrative, following Google's rule)</h3>
+<p>A campaign has spent ¥55,000 by the morning of 20 November. You raise the daily budget to ¥5,000. With 11 days left including the 20th, the monthly limit becomes ¥55,000 + ¥5,000 × 11 = <strong>¥110,000</strong>. If you raise the budget to ¥8,000 and lower it to ¥5,000 on the same day, that day can still spend up to ¥16,000.</p></div>
+<p>Bidding strategy changes how the budget acts. Google says Maximize conversions will try to fully spend your average daily budget, so with that strategy the budget is the main control. Google also advises against relying on Search lost IS (budget) with Maximize conversions, because the strategy is designed to be budget-limited. A Target CPA strategy, by contrast, aims at the cost per conversion you choose and may spend less than the budget.</p>
+<h3>What is different in LINEヤフー広告?</h3>
+<p>LY Corporation describes the same two limits for search ads: one day's charges never exceed 200% of the daily budget, and a month's limit is 30.4 times it. Two Japan-specific points follow.</p>
+<ul>
+<li><strong>Prepaid balances stop ads.</strong> Many accounts are prepaid. LY's price guide says there is no minimum spend, you can start with a few thousand yen a day, and an automatic deposit adds a set amount once a month on the 1st. If the balance runs out mid-test, the test stops, and the data from the gap is lost.</li>
+<li><strong>A pacing change planned for 1 February 2027.</strong> LY announced on 25 November 2026 that search campaigns which switch off whole days of the week will have their monthly limit spread over the active days. In LY's own example, a ¥10,000 daily budget running only on 22 weekdays could spend about ¥304,000 a month instead of ¥220,000, still within the 200% daily cap. LY suggests lowering the daily budget, to about ¥7,200 in that example, to keep spend level. Campaigns that only restrict hours are not affected, and LY says the date may change.</li>
+</ul>
+<p>Finally, in Google Ads the account currency and time zone are set permanently when the account is created, and reports by time follow the account time zone. A team abroad that opens the account in its home currency and time zone will see Japanese days and yen budgets through a conversion. Choose yen and Japan time if the budget owner works in Japan.</p>
+
+<h2>When should you raise the budget?</h2>
+<p>Raise it when the extra money buys conversions below your break-even CPA, not merely when the average looks good. The average hides the cost of the last orders you bought.</p>
+<ul class="check">
+<li><strong>Cost per conversion is at or under target</strong> on at least 30 conversions for the theme.</li>
+<li><strong>Google shows the campaign as "Limited by budget"</strong>, or its budget pacing insight flags it. Google flags a campaign when it missed 5% or more of its potential traffic last week, or is projected to.</li>
+<li><strong>Search lost IS (budget) is material.</strong> Google defines it as the share of time ads did not show on the Search Network because of insufficient budget. It updates within 1 to 2 days and is available at campaign level.</li>
+<li><strong>The landing page and stock can handle more orders.</strong> More traffic to a page that is about to sell out wastes money.</li>
+</ul>
+<p>Raise in steps and measure the marginal cost per order: the extra spend divided by the extra conversions. Google says budget changes take effect immediately and do not trigger learning status, so a step change is safe to try.</p>
+<div class="card"><h3>Why the average can mislead (illustrative figures)</h3>
+<p>At ¥3,000 a day the kitchenware campaign gets 1.25 orders a day, a CPA of ¥2,400. At ¥4,500 a day it gets 1.6 orders. The new average CPA is about ¥2,810, still under the ¥3,600 break-even. But the extra ¥1,500 bought only 0.35 extra orders, a marginal CPA of about <strong>¥4,290</strong>. Every one of those extra orders loses money. The right move is to go back to the earlier level, or to improve conversion before trying again.</p></div>
+<p>Google's tools can help once there is history. The recommended budget behind "Limited by budget" draws on recent performance, the budget, keywords and targeting, and Google may not show one when a campaign rarely reaches its budget or has limited data. Performance Planner forecasts are refreshed daily from the last 7 to 10 days, and for Search a campaign needs spend in the last 17 days and at least one conversion to be eligible, so it does not help with a brand-new account.</p>
+
+<h2>When should you stop or rethink?</h2>
+<p>Write the stopping rule before launch, so a bad week does not become an argument. A simple rule falls out of the statistics: if a keyword theme has spent three times your target CPA and produced no conversions, you can be about 95% sure its true conversion rate is below the rate your target needs.</p>
+<p>The reasoning is short. With zero conversions in a number of clicks, the true rate is very probably below 3 divided by the number of clicks; statisticians call this the rule of three. The clicks you bought equal your spend divided by the click cost, and the rate you need equals the click cost divided by your target CPA. Put the two together and the click cost cancels out: the threshold is reached when spend exceeds three times the target CPA, at any click price. For the kitchenware brand, that is ¥7,200 per theme.</p>
+<p>Before you act on the rule, rule out the boring causes. A tracking tag that stopped firing, a broken form or a page that does not load on mobile produces the same zero. The guide to <a href="/paid-search-japan/listing-ads-not-working/">why listing ads are not working</a> lists the checks, and the <a href="/paid-search-japan/wasted-ad-spend/">wasted spend guide</a> shows where money leaks in Japanese accounts.</p>
+<div class="tablewrap"><table>
+<caption>Decisions at the end of a first test</caption>
+<thead><tr><th scope="col">What you see</th><th scope="col">Likely meaning</th><th scope="col">Next step</th></tr></thead>
+<tbody>
+<tr><td>CPA under target on 30 or more conversions, budget-limited</td><td>Profitable and short of money</td><td>Raise in steps; watch marginal CPA</td></tr>
+<tr><td>CPA under target, not budget-limited</td><td>Profitable but demand-limited</td><td>Add related keywords or a second platform; more budget alone will not spend</td></tr>
+<tr><td>CPA between target and break-even</td><td>Close; small gains matter</td><td>Cut the weakest theme, improve the page, keep the budget level</td></tr>
+<tr><td>CPA above break-even on 30 or more conversions</td><td>Not profitable at this price</td><td>Stop non-brand spend or change the offer before testing again</td></tr>
+<tr><td>Spend above 3× target CPA, zero conversions</td><td>The theme cannot reach target, or tracking is broken</td><td>Check tracking first, then pause the theme</td></tr>
+</tbody></table></div>
+<p>Even a profitable result may include sales you would have made anyway, especially on brand searches. A holdout test, where ads are switched off for a comparable group, shows how many sales the ads really added; the <a href="/free-tools/marketing-incrementality/">incrementality calculator</a> helps with the arithmetic.</p>
+
+<h2>How does the Japanese calendar affect a first test?</h2>
+<p>Avoid starting a test right before a long holiday unless your product sells during it, because a short burst of unusual days can distort a small sample. In 2027, the Cabinet Office lists 29 April and 3 to 5 May as national holidays, which together with the weekend make up the Golden Week period, and 22 March as a substitute holiday because the spring equinox falls on a Sunday. Year-end and New Year are quiet for many businesses and busy for some shops.</p>
+<p>Two practical points: LY Corporation's column on ad review says review usually takes about three business days, so leave room before a planned start; and if your test runs over the end of your company's fiscal year, confirm that the second half of the budget is approved before you launch.</p>
+
+<h2>How is setting a budget in Japan different from other markets?</h2>
+<p>The method is the same everywhere: Google's budget rules apply worldwide, and the arithmetic of margins and conversion rates does not change at the border. The inputs differ.</p>
+<div class="tablewrap"><table>
+<caption>Budget inputs in Japan compared with many other markets</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">In Japan</th><th scope="col">Elsewhere</th></tr></thead>
+<tbody>
+<tr><td>Price on the page</td><td>Tax-inclusive by law (総額表示); remove 10% or 8% to find revenue</td><td>In markets where prices are shown before tax, the page price is closer to revenue</td></tr>
+<tr><td>Platforms</td><td>Google Ads and LINEヤフー広告, with separate auctions and budgets</td><td>Where Google Ads is the only search platform you use, there is one set of budgets to plan</td></tr>
+<tr><td>Payment and pacing</td><td>Prepaid balances common on LINEヤフー広告; a stopped balance stops the test</td><td>Check the billing options each platform offers in that country; any prepaid balance carries the same risk</td></tr>
+<tr><td>Keywords</td><td>Kana, kanji and romaji spellings spread demand across more variants</td><td>Fewer spelling variants in alphabetic languages</td></tr>
+<tr><td>Benchmarks</td><td>No official click cost or conversion averages; vendor tables disagree</td><td>More published benchmarks exist, but they describe other advertisers, not you</td></tr>
+</tbody></table></div>
+
+<h2>How have budget controls changed?</h2>
+<p>The controls you set today are recent. Yahoo! JAPAN announced on 27 July 2010 that it would use Google's search technology and search ad delivery system, and the Japan Fair Trade Commission noted that December that the two companies would keep advertisers and bid prices separate. LINEヤフー広告's search ads gained shared budgets on 28 November 2023. Google opened campaign total budgets to Search in open beta on 15 January 2026. Yahoo!広告 search ads became LINEヤフー広告 search ads on 1 April 2026, and the day-of-week pacing change is planned for 1 February 2027. Expect more change, and recheck the help pages before each new budget cycle.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>How much should I spend on search ads in Japan at first?</summary><p>Enough to collect about 30 conversions on your main keywords. Divide 30 by your expected conversion rate and multiply by the expected click cost. For example, at a 2.5% rate and ¥70 a click, that is 1,200 clicks, or ¥84,000 before tax. These are illustrative figures; use your own.</p></details><details><summary>Is there a minimum budget for Google Ads or LINEヤフー広告?</summary><p>LY Corporation's price guide says there is no minimum spend and you can start with a few thousand yen a day. Google's budget help page sets no minimum. A test still needs enough clicks to produce conversions, so a very small budget may never answer your question.</p></details><details><summary>How do I turn a monthly budget into a daily budget?</summary><p>Divide the monthly figure by 30.4. Both Google Ads and LINEヤフー広告 limit a month's charges to 30.4 times the daily budget, and one day's charges to twice (200% of) the daily budget. A ¥90,000 month therefore becomes a daily budget of about ¥3,000, which can spend up to ¥6,000 on a busy day.</p></details><details><summary>Why should I remove consumption tax before calculating my margin?</summary><p>Because Japanese consumer prices must be shown including tax under the 総額表示 rule. The standard rate is 10% and the reduced rate is 8%, so a ¥8,800 price at 10% means ¥8,000 of revenue. Margin and target cost per order should be based on revenue before tax.</p></details><details><summary>How many conversions do I need before using automated bidding targets?</summary><p>Google asks for at least 15 conversions in the past 30 days before Target ROAS on Search. LY Corporation's column on automatic bidding, published in September 2022, recommends 30 conversions in 30 days for a target CPA and 50 for a target ROAS, per campaign.</p></details><details><summary>When should I stop a keyword group that is not converting?</summary><p>A useful rule: if it has spent three times your target cost per order with no conversions, it is about 95% likely that its true conversion rate is below what your target needs. Check that tracking, forms and pages work before pausing it.</p></details><details><summary>What happens if I change the daily budget in the middle of a month?</summary><p>Google says the day's limit becomes twice the highest budget set that day, and the monthly limit becomes the amount already spent plus the new daily budget times the days left. Changing a campaign's end date also counts as a budget change.</p></details><details><summary>How do I know if raising the budget will pay off?</summary><p>Look for a campaign at or under target CPA that Google shows as limited by budget or with material Search lost IS (budget). Then raise in steps and compare the extra spend with the extra conversions. If that marginal cost per order is above break-even, the extra money loses.</p></details><details><summary>What is changing in LINEヤフー広告 budgets in 2027?</summary><p>LY Corporation plans, from 1 February 2027, to spread the monthly limit over the active days of search campaigns that switch off whole days of the week. Spend can rise, though never above 200% of the daily budget in a day. Campaigns that only restrict hours are not affected, and the date may change.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>About average daily budgets (up to 2x a day, 30.4x a month), Google Ads Help. <a href="https://support.google.com/google-ads/answer/6385083?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6385083?hl=en</a> (checked 31 December 2026)</li><li>How budget changes take effect (daily and monthly limits after a mid-month change), Google Ads Help. <a href="https://support.google.com/google-ads/answer/10487143?hl=en" rel="noopener">https://support.google.com/google-ads/answer/10487143?hl=en</a> (checked 31 December 2026)</li><li>About campaign total budgets (3 to 90 days for Search; budget type cannot be changed after creation), Google Ads Help. <a href="https://support.google.com/google-ads/answer/10486938?hl=en" rel="noopener">https://support.google.com/google-ads/answer/10486938?hl=en</a> (checked 31 December 2026)</li><li>Campaign total budgets FAQs (Search included; never billed more than the total), Google Ads Help. <a href="https://support.google.com/google-ads/answer/15137812?hl=en" rel="noopener">https://support.google.com/google-ads/answer/15137812?hl=en</a> (checked 31 December 2026)</li><li>Campaign total budgets are now available in Search, Performance Max and Shopping campaigns (open beta, 15 January 2026), Google Ads &amp; Commerce Blog. <a href="https://blog.google/products/ads-commerce/campaign-total-budgets/" rel="noopener">https://blog.google/products/ads-commerce/campaign-total-budgets/</a> (checked 31 December 2026)</li><li>About shared budgets (Search, Shopping, Display and Video campaigns), Google Ads Help. <a href="https://support.google.com/google-ads/answer/10487241" rel="noopener">https://support.google.com/google-ads/answer/10487241</a> (checked 31 December 2026)</li><li>Fix &quot;Limited by budget&quot; status (recommended budget), Google Ads Help. <a href="https://support.google.com/google-ads/answer/6385220?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6385220?hl=en</a> (checked 31 December 2026)</li><li>About budget pacing insights (limited by budget when missing 5% or more of potential weekly traffic), Google Ads Help. <a href="https://support.google.com/google-ads/answer/13685469" rel="noopener">https://support.google.com/google-ads/answer/13685469</a> (checked 31 December 2026)</li><li>Get impression share data (Search lost IS (budget) and (rank)), Google Ads Help. <a href="https://support.google.com/google-ads/answer/7103314?hl=en" rel="noopener">https://support.google.com/google-ads/answer/7103314?hl=en</a> (checked 31 December 2026)</li><li>About Maximize conversions bidding (tries to fully spend the average daily budget), Google Ads Help. <a href="https://support.google.com/google-ads/answer/7381968?hl=en" rel="noopener">https://support.google.com/google-ads/answer/7381968?hl=en</a> (checked 31 December 2026)</li><li>About Target ROAS bidding (Search: at least 15 conversions in the past 30 days), Google Ads Help. <a href="https://support.google.com/google-ads/answer/6268637?hl=en" rel="noopener">https://support.google.com/google-ads/answer/6268637?hl=en</a> (checked 31 December 2026)</li><li>About Smart Bidding learning status and evaluating performance, Google Ads Help. <a href="https://support.google.com/google-ads/answer/13020501?hl=en" rel="noopener">https://support.google.com/google-ads/answer/13020501?hl=en</a> (checked 31 December 2026)</li><li>About Performance Planner (forecasts refreshed daily from the last 7-10 days; eligibility), Google Ads Help. <a href="https://support.google.com/google-ads/answer/9230124?hl=en" rel="noopener">https://support.google.com/google-ads/answer/9230124?hl=en</a> (checked 31 December 2026)</li><li>Using Keyword Planner: search volume and bid range statistics, Google Ads Help. <a href="https://support.google.com/google-ads/answer/3022575?hl=en" rel="noopener">https://support.google.com/google-ads/answer/3022575?hl=en</a> (checked 31 December 2026)</li><li>About your language, number format, time zone, and currency settings (currency and time zone set permanently), Google Ads Help. <a href="https://support.google.com/google-ads/answer/9842104?hl=en" rel="noopener">https://support.google.com/google-ads/answer/9842104?hl=en</a> (checked 31 December 2026)</li><li>日本の消費税について (Japanese consumption tax on Google Ads, statements issued by Google合同会社), Google 広告 ヘルプ. <a href="https://support.google.com/google-ads/answer/2375370?hl=ja" rel="noopener">https://support.google.com/google-ads/answer/2375370?hl=ja</a> (checked 31 December 2026)</li><li>LINEヤフー広告 検索広告 料金ガイド (as of April 2026, PDF), LY Corporation. <a href="https://go.lycbiz.com/rs/265-EZN-548/images/ly-ads_searchads_priceguide.pdf" rel="noopener">https://go.lycbiz.com/rs/265-EZN-548/images/ly-ads_searchads_priceguide.pdf</a> (checked 31 December 2026)</li><li>【検索広告】曜日・時間帯ターゲティング利用時の広告配信ペース変更 (announced 25 November 2026, planned for 1 February 2027; daily limit 200%, monthly limit 30.4x), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/ly-ads/20261125/" rel="noopener">https://www.lycbiz.com/jp/news/ly-ads/20261125/</a> (checked 31 December 2026)</li><li>【検索広告】キャンペーン間の共有予算機能の提供 (shared budgets from 28 November 2023), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/yahoo-ads/20230914" rel="noopener">https://www.lycbiz.com/jp/news/yahoo-ads/20230914</a> (checked 31 December 2026)</li><li>自動入札の種類 (column of 23 September 2022: target CPA recommended from 30 conversions and target ROAS from 50 conversions per 30 days), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/searchads/technique/autobidtype" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/searchads/technique/autobidtype</a> (checked 31 December 2026)</li><li>検索広告の審査とは (usually about 3 business days; No.1 claims need evidence; 4 September 2023), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/marketing/search-ads-exam/" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/marketing/search-ads-exam/</a> (checked 31 December 2026)</li><li>LINEヤフー広告 統合のお知らせ (Yahoo!広告 検索広告 renamed LINEヤフー広告 検索広告, released 1 April 2026), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/20260218/" rel="noopener">https://www.lycbiz.com/jp/news/20260218/</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN への検索技術と検索連動型広告配信システムの提供について (27 July 2010), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/" rel="noopener">https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/</a> (checked 31 December 2026)</li><li>Result of the preliminary investigation into the Yahoo! JAPAN and Google tie-up, 2 December 2010, Japan Fair Trade Commission. <a href="https://www.jftc.go.jp/en/pressreleases/yearly-2010/dec/individual-000002.html" rel="noopener">https://www.jftc.go.jp/en/pressreleases/yearly-2010/dec/individual-000002.html</a> (checked 31 December 2026)</li><li>No.6902 「総額表示」の義務付け (tax-inclusive price display to consumers; law as of 1 April 2026), National Tax Agency (国税庁). <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm</a> (checked 31 December 2026)</li><li>No.6303 消費税および地方消費税の税率 (standard 10%, reduced 8%; law as of 1 April 2026), National Tax Agency (国税庁). <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6303.htm" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6303.htm</a> (checked 31 December 2026)</li><li>国民の祝日について (2027 holiday list), Cabinet Office (内閣府). <a href="https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html" rel="noopener">https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html</a> (checked 31 December 2026)</li></ol>
+<p class="note">All sources are official pages of Google, LY Corporation, the National Tax Agency and the Cabinet Office. Worked examples use invented, labelled figures, and the 95% stopping rule and uncertainty ranges are standard statistical approximations, not platform rules. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/paid-search-japan/google-ads-account-structure-japan/"><b>Account structure for a Japan search launch</b><span>Campaigns, ad groups and naming for a first Japanese search account.</span></a><a href="/paid-search-japan/wasted-ad-spend/"><b>Wasted spend in Japanese search accounts</b><span>The common leaks, how to find them in your own data and what to fix first.</span></a><a href="/marketing-costs-japan/sample-marketing-budgets-japan/"><b>Sample marketing budgets in Japan</b><span>Illustrative budget splits for small and mid-sized advertisers.</span></a><a href="/free-tools/marketing-incrementality/"><b>Free incrementality calculator</b><span>Check how many sales an ad really added compared with a holdout.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/paid-search-japan/google-ads-account-structure-japan/">Account structure</a></li><li><a href="/paid-search-japan/b2b-search-ads-japan/">B2B search ads</a></li><li><a href="/paid-search-japan/ecommerce-search-ads-japan/">E-commerce search ads</a></li><li><a href="/paid-search-japan/listing-ads-not-working/">Ads not working?</a></li><li><a href="/paid-search-japan/">Paid search in Japan: the complete guide</a></li><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research for search ads</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/paid-search-japan/brand-keyword-bidding/">Brand keyword bidding</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Paid search audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>
