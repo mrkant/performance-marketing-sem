@@ -27,4 +27,19 @@ HUBS = {
    ("Recommendations", "/ai-search/how-ai-recommends-brands/"), ("Entity SEO", "/ai-search/entity-seo-brand-authority/"),
    ("Content", "/ai-search/content-for-ai-search/"), ("Measure", "/ai-search/measure-ai-search-visibility/"),
    ("Share of voice", "/ai-search/share-of-voice/"), ("Strategy", "/ai-search/visibility-strategy/")]},
+ "/japan-ecommerce/": {"name": "Japan e-commerce", "group": "ecommerce", "links": [
+   ("Start here", "/japan-ecommerce/"), ("Amazon", "/japan-ecommerce/amazon-japan/"),
+   ("Rakuten", "/japan-ecommerce/rakuten-ichiba/"), ("Yahoo! Shopping", "/japan-ecommerce/yahoo-shopping/"),
+   ("Resale", "/japan-ecommerce/resale-marketplaces/"), ("Temu, SHEIN and others", "/japan-ecommerce/chinese-ecommerce-platforms-japan/"),
+   ("Search ranking", "/japan-ecommerce/amazon-seo-japan/"), ("Market size", "/japan-ecommerce/ecommerce-market-japan/"),
+   ("Law", "/japan-ecommerce/ecommerce-law-japan/"), ("Agencies", "/japan-ecommerce/ecommerce-agency-japan/"),
+   ("Sources", "/japan-ecommerce/sources-and-method/")]},
+ "/agency-governance-japan/": {"name": "Agency governance", "group": "budget", "links": [
+   ("Five stages", "#stages"), ("Agency types", "#types"), ("Scorecard", "#scorecard"), ("Quote model", "#quote"),
+   ("Questions", "#questions"), ("Documents", "#documents"), ("Contract", "#contract"),
+   ("Disclosure", "#disclosure"), ("Legal notes", "#legal"), ("Related", "#related")]},
+ "/free-tools/": {"name": "Free tools", "group": "tools", "links": [
+   ("All tools", "/free-tools/"), ("SEO + AI audit", "/free-tools/seo-ai-audit/"),
+   ("Keyword research", "/free-tools/keyword-research/"), ("A/B test calculator", "/free-tools/ab-testing-calculator/"),
+   ("Incrementality", "/free-tools/marketing-incrementality/")]},
 }
