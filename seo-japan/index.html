@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEO in Japan (検索エンジン最適化): the hub | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="How organic search works in Japan: Google, Yahoo! JAPAN and Bing, crawling and indexing, AI Overviews in Japanese, local rules and which guide to read first.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/seo-japan/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="SEO in Japan (検索エンジン最適化): the hub | shashikant.jp">
+<meta property="og:description" content="How organic search works in Japan: Google, Yahoo! JAPAN and Bing, crawling and indexing, AI Overviews in Japanese, local rules and which guide to read first.">
+<meta property="og:url" content="https://shashikant.jp/seo-japan/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEO in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta name="twitter:title" content="SEO in Japan (検索エンジン最適化): the hub | shashikant.jp">
+<meta name="twitter:description" content="How organic search works in Japan: Google, Yahoo! JAPAN and Bing, crawling and indexing, AI Overviews in Japanese, local rules and which guide to read first.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "@id": "https://shashikant.jp/seo-japan/#webpage",
+   "url": "https://shashikant.jp/seo-japan/",
+   "name": "SEO in Japan (検索エンジン最適化): the hub | shashikant.jp",
+   "description": "How organic search works in Japan: Google, Yahoo! JAPAN and Bing, crawling and indexing, AI Overviews in Japanese, local rules and which guide to read first.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/seo-japan/#breadcrumb"
+   },
+   "dateModified": "2026-12-31",
+   "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "url": "https://shashikant.jp/seo-japan/japanese-keyword-research-seo/",
+      "name": "Japanese keyword research for SEO"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "url": "https://shashikant.jp/seo-japan/technical-seo-japan/",
+      "name": "Technical SEO for Japanese websites: crawling, indexing, encoding and speed"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "url": "https://shashikant.jp/seo-japan/hreflang-japan/",
+      "name": "Multilingual sites and hreflang for Japan: tell Google which page is for Japanese readers"
+     },
+     {
+      "@type": "ListItem",
+      "position": 4,
+      "url": "https://shashikant.jp/seo-japan/ecommerce-seo-japan/",
+      "name": "E-commerce SEO in Japan: category pages, product pages, filters and stock for your own online store"
+     },
+     {
+      "@type": "ListItem",
+      "position": 5,
+      "url": "https://shashikant.jp/seo-japan/seo-audit-checklist/",
+      "name": "SEO audit checklist for Japanese websites"
+     }
+    ]
+   }
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/seo-japan/#article",
+   "headline": "SEO in Japan: the hub",
+   "description": "How organic search works in Japan: Google, Yahoo! JAPAN and Bing, crawling and indexing, AI Overviews in Japanese, local rules and which guide to read first.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/seo-japan/og-seo-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/seo-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Search engine optimization"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "SEO Japan, 検索エンジン最適化 日本, Japanese SEO guide, Yahoo! JAPAN SEO, 自然検索 対策",
+   "citation": [
+    "https://developers.google.com/search/docs/fundamentals/how-search-works",
+    "https://developers.google.com/search/docs/essentials/technical",
+    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+    "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "https://developers.google.com/search/docs/essentials/spam-policies",
+    "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing",
+    "https://developers.google.com/search/docs/appearance/ai-features",
+    "https://developers.google.com/search/docs/fundamentals/gen-ai-controls",
+    "https://support.google.com/webmasters/answer/16984139?hl=en",
+    "https://blog.google/intl/ja-jp/products/explore-get-answers/ai-overviews/",
+    "https://support.google.com/websearch/answer/14901683?hl=ja",
+    "https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/",
+    "https://support.google.com/webmasters/answer/9128668?hl=en",
+    "https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/",
+    "https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf",
+    "https://www.jftc.go.jp/en/pressreleases/yearly-2010/dec/individual-000002.html",
+    "https://www.lycorp.co.jp/ja/company/history/yahoo/",
+    "https://www.lycorp.co.jp/ja/news/release/000846/",
+    "https://support.microsoft.com/bing/how-bing-delivers-search-results",
+    "https://gs.statcounter.com/search-engine-market-share/mobile/japan/",
+    "https://gs.statcounter.com/search-engine-market-share/all/japan/",
+    "https://blog.google/intl/ja-jp/products/explore-get-answers/2011_05_google/",
+    "https://blog.google/intl/ja-jp/products/explore-get-answers/2009_04_google-ear",
+    "https://www.bunka.go.jp/prmagazine/rensai/kotoba/kotoba_010.html",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm",
+    "https://about.google/our-story/"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/seo-japan/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "SEO in Japan",
+     "item": "https://shashikant.jp/seo-japan/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/seo-japan/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do I need separate SEO for Yahoo! JAPAN?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually not for web results. Yahoo! JAPAN announced on 27 July 2010 that it would use Google's search technology, so pages Google indexes well tend to appear there too. The page around the results is Yahoo! JAPAN's own, with its own services alongside, so search your main topics there to see what else competes for attention."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does Google decide which pages to show?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google describes three stages. It crawls pages it discovers through links and sitemaps, indexes what it finds and picks a canonical version among duplicates, then serves the pages it judges most relevant and highest quality for each search. Google says relevance depends on hundreds of factors, including the user's location, language and device."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I pay Google to rank higher in organic results?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google says it does not accept payment to crawl a site more often or to rank it higher, and it does not guarantee crawling, indexing or serving. Paid placement exists only in ads, which are bought by auction. In Japan Google Ads and LINEヤフー広告 are separate ad markets with separate accounts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are AI Overviews available in Japanese?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Google announced on 16 August 2024 that AI Overviews were expanding to six countries including Japan, and its Japanese help page lists Japan and 日本語 among current places and languages. AI Mode began rolling out in Japanese on 9 September 2025. Users cannot switch AI Overviews off, but the web filter shows plain links."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need special markup or an llms.txt file for AI search?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not for Google's AI features. Google's documentation says there is no special schema.org markup to add and no need for an LLMS.txt or other AI-specific file. A page must be indexed and eligible to be shown in Google Search with a snippet. Google says these features rest on its core ranking and quality systems, so optimising for them is still SEO."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is E-E-A-T a ranking factor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google says no. Its starter guide answers that question with a plain no, and its helpful content guidance says E-E-A-T itself is not a specific ranking factor. Google's systems use a mix of signals to identify content that shows experience, expertise, authoritativeness and trustworthiness, and Google says trust matters most of the four."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does SEO take to show results?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google's starter guide says some changes take effect within a few hours and others can take several months, and it suggests waiting a few weeks before judging a change. Nobody can promise a date or a ranking, because Google does not guarantee crawling, indexing or serving. Compare the same weeks year on year where seasons matter."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Japan's stealth marketing rule affect SEO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, where reviews or articles are paid for or requested. Since 1 October 2023 advertising that ordinary consumers cannot recognise as advertising violates the 景品表示法. The Consumer Affairs Agency says SNS posts and review posts are in scope and that the advertiser, not the influencer it hired, is the regulated party."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Bing worth any attention in Japan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Check your own analytics. StatCounter's November 2026 sample shows Bing at 30.9% of search referrals across all devices in Japan but far less on mobile, where Google shows 88.32%. Bing runs its own index and webmaster tools, and its published ranking parameters, such as relevance, quality, freshness and load time, reward the same work Google does."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item" data-current=""><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/seo-japan/">SEO in Japan</a><a class="sk-hubbar__link" href="/seo-japan/" aria-current="page">Start here</a><a class="sk-hubbar__link" href="/seo-japan/japanese-keyword-research-seo/">Keywords</a><a class="sk-hubbar__link" href="/seo-japan/technical-seo-japan/">Technical</a><a class="sk-hubbar__link" href="/seo-japan/hreflang-japan/">hreflang</a><a class="sk-hubbar__link" href="/seo-japan/ecommerce-seo-japan/">E-commerce</a><a class="sk-hubbar__link" href="/seo-japan/seo-audit-checklist/">Audit</a><a class="sk-hubbar__link" href="/marketing-intelligence/pages/seo-in-japan.html">Complete guide</a><a class="sk-hubbar__link" href="/marketing-costs-japan/seo-cost-japan/">Costs</a><a class="sk-hubbar__link" href="/free-tools/seo-ai-audit/">Free audit tool</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">SEO in Japan</li></ol></nav>
+<article>
+<h1>SEO in Japan: the hub</h1>
+<p class="standfirst">A plain starting point for anyone who wants Japanese searchers to find a website without paying per click: who runs search in Japan, how a page gets into the results, what AI answers change, and where to go next.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 20 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">SEO in Japan means making a website easy for search engines to find, understand and show to people searching in Japanese. Google's index matters most, because Yahoo! JAPAN has used Google's search technology since a 2010 agreement. The work covers crawling, indexing and how results are served, plus Japanese spelling variety, mobile pages, AI Overviews and local advertising law.</p>
+<ul><li>Google describes Search in <strong>three stages</strong>: crawling, indexing and serving. Not every page gets through each one, and Google says it does not accept payment to rank a site higher.</li><li>Yahoo! JAPAN announced on <strong>27 July 2010</strong> that it would use Google's search technology; Japan's Fair Trade Commission said in December 2010 that this raised Google's share of search engine technology in Japan to about 90%.</li><li>AI Overviews reached Japan in a rollout Google announced on <strong>16 August 2024</strong>, and AI Mode began rolling out in Japanese on <strong>9 September 2025</strong>.</li><li>Google says no special schema.org markup or AI text file is needed for its AI features: a page must be <strong>indexed and eligible to show a snippet</strong>.</li></ul>
+</section>
+
+<h2>What is SEO, and what does organic search look like in Japan today?</h2>
+<p>SEO, short for search engine optimisation, is the work of helping search engines understand your pages so that the right people find them. Google's own starter guide puts it in almost those words, and adds that SEO also helps people decide whether to visit. In Japanese the term is <strong>検索エンジン最適化</strong> (search engine optimisation), usually shortened to SEO or SEO対策 (SEO measures). The results that SEO aims at are called <strong>自然検索</strong> (natural search) or オーガニック検索 (organic search): the ordinary listings below or around the ads, which nobody pays for per click.</p>
+<p>The search page a Japanese user sees in late 2026 has three layers. At the top there may be ads, bought by auction (see the <a href="/paid-search-japan/">paid search hub</a>). There may be an AI-written summary, called AI による概要 (AI Overviews) in Japanese, with links to the pages it drew on. Then come the organic results: web pages, and often images, videos, shopping listings and local business details. SEO is about earning a place in that organic layer and, increasingly, being one of the pages an AI summary links to.</p>
+<p>Three engines matter in Japan, but they are not three separate indexes in practice. Google runs its own. Yahoo! JAPAN, now run by LY Corporation, shows web results built on Google's search technology under an agreement announced in 2010. Microsoft runs Bing. For most Japanese websites, being well understood by Google covers two of the three, and the basic good practice that works for Google also works for Bing.</p>
+
+<h2>Who runs search in Japan, and how much does each engine count?</h2>
+<div class="tablewrap"><table>
+<caption>The search engines a Japanese website should care about</caption>
+<thead><tr><th scope="col">Engine</th><th scope="col">Where its web results come from</th><th scope="col">What it means for SEO</th></tr></thead>
+<tbody>
+<tr><td>Google</td><td>Google's own crawler and index</td><td>The main target. Check how Google sees the site in Search Console, which Google offers free.</td></tr>
+<tr><td>Yahoo! JAPAN</td><td>Google's search technology, licensed under the 2010 agreement, with Yahoo! JAPAN's own page design and services around it</td><td>No separate index to optimise for. Pages Google indexes well tend to appear in Yahoo! JAPAN's web results, but the page around them looks different.</td></tr>
+<tr><td>Bing</td><td>Microsoft's own crawler and index</td><td>A separate index with its own webmaster tools. Microsoft publishes the main parameters it ranks on.</td></tr>
+</tbody></table></div>
+<p>The Yahoo! JAPAN arrangement is the single most important Japan-specific fact in SEO. On 27 July 2010 Google's Japan blog said it would license its search technology to Yahoo! JAPAN on a non-exclusive basis and power Yahoo! JAPAN's search ads at the back end, while each company kept its advertisers and ad data completely separate. The same post said Yahoo! JAPAN could adapt how search looked and worked for its users, and that content from Yahoo! JAPAN's auction, shopping and 知恵袋 (Chiebukuro, its question-and-answer service) would be provided for Google's Japanese results. Japan's Fair Trade Commission reviewed the deal and said on 2 December 2010 that it raised Google's share of search engine technology in Japan to about 90%, that it did not need to investigate further at that moment, and that it would keep monitoring.</p>
+<p>How much each engine is used is harder to state. The only public measure we use is StatCounter, a third party that counts page views referred by search engines across the sites carrying its code. For Japan in November 2026 it showed Google at 88.32% and Yahoo! at 8.72% of mobile search referrals. Across all devices it showed Google at 61.04%, Bing at 30.9% and Yahoo! at 6.39%, because its desktop sample leans towards Bing. Treat these as one sample, not a census. They are useful mainly as a reminder to check your own analytics: a B2B site visited from office computers may see far more Bing traffic than a shop visited from phones.</p>
+<p>Bing deserves a word of its own. Microsoft's support page on how Bing delivers results lists its main ranking parameters, in general order of importance: relevance, quality and credibility, user engagement, freshness, location and language, and page load time. Nothing on that list asks for a different kind of work from what Google rewards. A site that is clear, fast, accurate and written for its readers serves both.</p>
+
+<h2>How does a page get from your server into the search results?</h2>
+<p>A page reaches the results in three stages: it is crawled, then indexed, then served for a search. Google's in-depth guide to how Search works uses exactly these three stages and warns that not all pages make it through each one. Knowing which stage a page is stuck at is the fastest way to diagnose most SEO problems.</p>
+<ol class="steps">
+<li><strong>Crawling.</strong> Google has no central registry of web pages, so it has to discover them. It finds new URLs by following links from pages it already knows and by reading sitemaps that site owners submit. Its crawler, Googlebot, decides how often and how much to fetch, and backs off when a server struggles. Google renders pages with a recent version of Chrome and runs their JavaScript, because some content only appears after scripts run. Pages blocked by robots.txt or behind a login are not crawled.</li>
+<li><strong>Indexing.</strong> Google analyses the text, key tags and attributes, images and video on the page and stores what it learns in its index. It groups duplicate or very similar pages into clusters and picks one as the canonical, the version that may be shown in results. It also notes signals such as the page's language, the country it is local to and its usability. Low-quality content, a noindex rule or a design that makes indexing difficult can stop a page here.</li>
+<li><strong>Serving.</strong> When someone searches, Google looks for matching pages in its index and returns the ones it judges most relevant and highest quality. Google says relevance depends on hundreds of factors, including the user's location, language and device. A page can be indexed and still never be shown, for example if it does not match what people search for.</li>
+</ol>
+<p>Google's technical requirements set the bare minimum for a page to be eligible at all: Googlebot is not blocked, the page works (Google receives an HTTP 200 success status code), and the page has indexable content. Google adds plainly that meeting these requirements does not mean a page will be indexed. Two more statements from the same documentation are worth keeping in mind when someone promises results: Google does not accept payment to crawl a site more often or rank it higher, and it does not guarantee crawling, indexing or serving.</p>
+<div class="tablewrap"><table>
+<caption>What a site owner controls at each stage</caption>
+<thead><tr><th scope="col">Stage</th><th scope="col">What you control</th><th scope="col">Typical Japan-specific trap</th></tr></thead>
+<tbody>
+<tr><td>Crawling</td><td>Internal links, sitemaps, robots.txt, server health, whether key content needs a login</td><td>Japanese pages only reachable through a language switcher that uses scripts or cookies, so crawlers never find them</td></tr>
+<tr><td>Indexing</td><td>Unique useful text, canonical tags, noindex rules, character encoding, the language the page is written in</td><td>Machine-translated pages that read as near-duplicates of the English site, or garbled characters from a wrong encoding</td></tr>
+<tr><td>Serving</td><td>Matching the words and intent of real Japanese searches, page experience on phones, trustworthy content</td><td>Targeting one spelling of a word when searchers use another script for it</td></tr>
+</tbody></table></div>
+<p>Our guide to <a href="/seo-japan/technical-seo-japan/">technical SEO for Japanese websites</a> goes through crawling and indexing issues in detail, including encoding and Japanese URLs. Google's starter guide also sets expectations on timing: some changes take effect within hours, others can take several months, and it suggests waiting a few weeks before judging whether a change worked.</p>
+
+<h2>What do AI Overviews and AI Mode change for Japanese websites?</h2>
+<p>AI answers add a new layer to the results page, but they draw on the same index, so SEO still decides whether your page can be used and linked. Google's Japan blog announced on 16 August 2024 that AI Overviews were expanding to six countries including Japan, after a US launch in May 2024, with the rollout staged over several weeks. Google's Japanese help page for the feature lists Japan and 日本語 among the places and languages where it is currently offered, and says users cannot switch it off, although they can use the ウェブ (web) filter to see plain links only. AI Mode, a separate conversational search tab, began rolling out in Japanese on 9 September 2025. Google's post described a query fan-out technique that splits a question into sub-topics and runs searches for each.</p>
+<p>Google's Search Central page on its generative AI features, last updated on 2 December 2026, answers the question site owners ask most. It says these features are rooted in Google's core Search ranking and quality systems, and that optimising for them is still SEO. To be shown as a supporting link, a page must be indexed and eligible to be shown in Google Search with a snippet. Google also says there is no special schema.org markup to add and no need for an LLMS.txt file or other AI-specific machine-readable file.</p>
+<p>Site owners have controls. Google's page on generative AI controls, updated on 24 November 2026, lists a Search generative AI control in Search Console that manages whether a site's content is used for grounding or shown in these features, and says that control is not used as a ranking or inclusion signal for the rest of Search. The <code>nosnippet</code> and <code>max-snippet</code> rules can keep content from being used as a direct input for AI Overviews and AI Mode, <code>data-nosnippet</code> can exclude a passage, and <code>noindex</code> removes a page from Search altogether. The robots.txt token Google-Extended, by contrast, does not affect a site's inclusion in Search. Think carefully before using any of these: a page that cannot be quoted usually cannot be linked either.</p>
+<p>Measurement has caught up a little. Search Console Help describes a Generative AI performance report for AI Overviews and AI Mode, showing clicks, impressions and click-through rate, which can be grouped by page, country, date and device. The <a href="/ai-search/">AI search hub</a> explains how AI answers pick their sources and how that work relates to SEO.</p>
+
+<h2>How does SEO relate to paid search and AI search?</h2>
+<p>SEO, paid search and AI search all meet the same searcher, but they are bought and won in different ways. Paid search buys a place by auction and stops when the budget stops. SEO earns a place over time and keeps working while the page stays useful. AI answers sit on top of the organic index and cite pages they can use. A Japanese site that plans all three together avoids paying for clicks it would have earned anyway and spots gaps where neither ads nor organic pages answer a common question.</p>
+<div class="tablewrap"><table>
+<caption>Organic search, paid search and AI answers compared</caption>
+<thead><tr><th scope="col">Question</th><th scope="col">Organic search (SEO)</th><th scope="col">Paid search</th><th scope="col">AI answers</th></tr></thead>
+<tbody>
+<tr><td>How you get in</td><td>Crawled, indexed and judged relevant</td><td>Win an auction with a bid and a relevant ad</td><td>Be indexed and eligible to show a snippet; Google picks supporting links</td></tr>
+<tr><td>Can money buy position?</td><td>No. Google says it does not accept payment to rank higher</td><td>Yes, within the auction rules</td><td>No separate payment route for organic links</td></tr>
+<tr><td>Speed</td><td>Hours to months, per Google's starter guide</td><td>Can start within days once ads are approved</td><td>Follows the index; no separate submission</td></tr>
+<tr><td>Japan difference</td><td>Google's index also serves Yahoo! JAPAN's web results</td><td>Google Ads and LINEヤフー広告 are separate markets with separate accounts</td><td>AI Overviews and AI Mode are offered in Japanese</td></tr>
+</tbody></table></div>
+<p>One practical habit links them: use the search terms report from paid search to find real Japanese wording, and use organic pages to answer those questions in full. The <a href="/paid-search-japan/">paid search hub</a> covers the ad side. The acronyms GEO, AEO and LLMO that now appear in Japanese proposals are explained on the AI search hub; under the names, the groundwork is the crawl, index and serve sequence above.</p>
+
+<h2>What is different about SEO in Japan?</h2>
+<h3>Four writing systems and no spaces between words</h3>
+<p>Japanese mixes kanji, hiragana, katakana and the Latin alphabet, and the same idea can be written in more than one of them. Words are not separated by spaces, so a search engine has to work out where one word ends and the next begins. The government's list of kanji for general use, the 常用漢字表 (Jōyō kanji list), has 2,136 characters under a Cabinet notice of 30 November 2010, and many words can still be written in kana instead. Google's Japan blog wrote in May 2011 that finding correct synonyms across scripts automatically is harder than it looks, using しょうぶ as an example: written 勝負 it means a contest, written 菖蒲 it means an iris. In April 2009 the same blog explained that Google treated Google Earth and グーグルアース as the same word. Full-width and half-width forms of letters and numbers add another layer. The lesson is not that Google is confused, but that you cannot assume which spelling your buyers type. Our <a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research guide</a> shows how to find out.</p>
+<h3>Phones first</h3>
+<p>Google says it uses the mobile version of a site's content, crawled with the smartphone agent, for indexing and ranking. In Japan, where StatCounter's November 2026 mobile sample shows Google at 88.32% of search referrals, a page that is weaker on a phone than on a desktop is weaker in Google's index too. Check menus, tables and Japanese text size on a real phone, not only on a desktop browser.</p>
+<h3>Yahoo! JAPAN has its own surroundings</h3>
+<p>Yahoo! JAPAN's web results use Google's technology, but the page around them is Yahoo! JAPAN's own, with its own services alongside the results. A site does not need a separate SEO plan for Yahoo! JAPAN's web results, yet it is worth searching there for your main topics to see what else competes for attention on that page.</p>
+<h3>Reviews, prices and links follow Japanese rules</h3>
+<p>Since 1 October 2023, stealth marketing has been a violation of the 景品表示法 (Act against Unjustifiable Premiums and Misleading Representations). The Consumer Affairs Agency says the rule covers advertising that ordinary consumers cannot tell is advertising, that SNS posts and review posts are in scope, and that the regulated party is the advertiser, not the influencer it hired. For SEO, that means paid or requested reviews, sponsored articles and "user voices" on your own pages must be recognisable as advertising. Prices shown to consumers in advance must include tax under the 総額表示 (total-price display) rule; the National Tax Agency gives 11,000円（税込） as an accepted form. On links, Google's spam policies list buying or selling links for ranking purposes as link spam, while paid links marked with <code>rel="sponsored"</code> or <code>rel="nofollow"</code> are not a violation.</p>
+<h3>Marketplaces are search engines too</h3>
+<p>Many Japanese shoppers start on a marketplace rather than a web search engine, and each marketplace ranks products with its own system. That is a separate discipline from web SEO. For an online store, our <a href="/seo-japan/ecommerce-seo-japan/">e-commerce SEO guide</a> covers category and product pages on your own site.</p>
+
+<h2>What do Google's own documents say SEO is not?</h2>
+<p>Several popular beliefs are contradicted by Google's documentation, and checking them saves money. Google's starter guide says Google Search does not use the keywords meta tag. It says keywords in a domain name or URL path have hardly any effect beyond appearing in breadcrumbs. It asks whether E-E-A-T (experience, expertise, authoritativeness and trustworthiness) is a ranking factor and answers no. Google's guidance on helpful content adds that E-E-A-T itself is not a specific ranking factor, that its systems use a mix of signals to identify content showing those qualities, and that trust matters most.</p>
+<p>The same guidance asks three questions of any page: who made it, how it was made and why. It warns against fabricated author profiles, suggests telling readers how automation or AI was used where they would reasonably wonder, and says that using AI mainly to manipulate rankings breaks its spam policies. Those spam policies name scaled content abuse, defined as generating many pages mainly to manipulate rankings rather than help users, and list generative AI used to produce many pages without adding value as one example. Volume is not a strategy in itself.</p>
+<div class="card"><h3>Five quick checks before you accept SEO advice</h3>
+<ul class="check">
+<li>Does it promise a ranking or a date? Google guarantees neither.</li>
+<li>Does it rely on meta keywords or keyword-stuffed domains? Google says neither helps.</li>
+<li>Does it involve buying links without <code>rel="sponsored"</code>? That is link spam under Google's policies.</li>
+<li>Does it call for hundreds of near-identical pages? That risks the scaled content abuse policy.</li>
+<li>Does it use reviews or posts that readers cannot tell are paid? That risks Japan's stealth marketing rule.</li>
+</ul></div>
+
+<h2>A worked example: one product page, three stages</h2>
+<p>Take an illustrative case. A kitchenware brand from abroad publishes a Japanese page for a cast-iron pan. The figures below are invented for the example.</p>
+<ol class="steps">
+<li><strong>Crawl check.</strong> The page is linked only from a language pop-up that loads by script. The team adds a plain link from the Japanese home page and the Japanese category page, and lists the URL in the sitemap. Search Console now shows that Google has crawled it.</li>
+<li><strong>Index check.</strong> The page text is a direct translation of the English page, with the same specifications table and no Japan-specific details. The team rewrites it for Japanese cooks: induction hob compatibility, the weight in grams, care instructions in natural Japanese and a tax-inclusive price such as 8,800円（税込）, an example figure. The page now says something the English page does not.</li>
+<li><strong>Serve check.</strong> Search Console shows the page appearing for 鉄フライパン but rarely for 鉄製フライパン or スキレット, which the team hears customers use. The page adds those words where they read naturally, and a short question-and-answer section about seasoning. After a few weeks, as Google's starter guide suggests, the team compares impressions and clicks before and after.</li>
+</ol>
+<p>Nothing in the example needed a trick. Each fix answered a question: can Google find the page, is it worth storing, and does it match what Japanese searchers type?</p>
+
+<h2>A short history of search in Japan and abroad</h2>
+<p>The milestones below are limited to dates an official source states.</p>
+<div class="tablewrap"><table>
+<caption>Dated milestones in search, Japan and outside</caption>
+<thead><tr><th scope="col">Date</th><th scope="col">Event</th><th scope="col">Where</th></tr></thead>
+<tbody>
+<tr><td>1996</td><td>Larry Page and Sergey Brin build Backrub, a search engine that uses links to judge pages</td><td>United States</td></tr>
+<tr><td>1 April 1996</td><td>Yahoo! JAPAN starts what LY Corporation calls Japan's first commercial search service, with directory and keyword search</td><td>Japan</td></tr>
+<tr><td>August 1998</td><td>Google Inc. is formally established</td><td>United States</td></tr>
+<tr><td>6 April 2009</td><td>Google's Japan blog explains that Google Earth and グーグルアース are treated as the same word</td><td>Japan</td></tr>
+<tr><td>27 July 2010</td><td>Yahoo! JAPAN and Google announce that Yahoo! JAPAN will use Google's search and search ad technology</td><td>Japan</td></tr>
+<tr><td>30 November 2010</td><td>The current 常用漢字表 of 2,136 characters is issued by Cabinet notice</td><td>Japan</td></tr>
+<tr><td>2 December 2010</td><td>The Japan Fair Trade Commission ends its preliminary review of the tie-up and says it will keep monitoring</td><td>Japan</td></tr>
+<tr><td>May 2011</td><td>Google's Japan blog describes how it learns synonyms across Japanese scripts</td><td>Japan</td></tr>
+<tr><td>1 October 2023</td><td>LY Corporation begins operating; Japan's stealth marketing rule takes effect the same day</td><td>Japan</td></tr>
+<tr><td>May 2024</td><td>AI Overviews launch in the United States</td><td>United States</td></tr>
+<tr><td>16 August 2024</td><td>Google announces AI Overviews for six countries including Japan</td><td>Japan and others</td></tr>
+<tr><td>9 September 2025</td><td>AI Mode begins rolling out in Japanese</td><td>Japan</td></tr>
+</tbody></table></div>
+<p>The pattern is clear enough. Japan went from a human-edited directory to Google-powered results within fifteen years, and from ten blue links to AI summaries within another fifteen. The basics of being crawlable, indexable and genuinely useful in Japanese have stayed the same throughout.</p>
+
+<h2>Which guide should you read first?</h2>
+<p>Start from your situation, not from the topic list. Each guide in this hub answers one kind of problem in depth.</p>
+<div class="card"><h3>You are planning Japanese content and do not know what people search for</h3>
+<p>Read <a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research for SEO</a>. It shows how to collect the spellings buyers really use across kanji, kana and romaji, sort them by what the searcher wants, and give each group one page, so two of your own pages do not compete for the same search.</p></div>
+<div class="card"><h3>Your Japanese pages exist but do not appear in Google</h3>
+<p>Read <a href="/seo-japan/technical-seo-japan/">technical SEO for Japanese websites</a>. It works through the crawl and index stages: robots rules, sitemaps, canonical tags, character encoding, Japanese URLs, page speed and structured data, with what to check in Search Console at each step.</p></div>
+<div class="card"><h3>You run English and Japanese versions of one site</h3>
+<p>Read <a href="/seo-japan/hreflang-japan/">multilingual sites and hreflang for Japan</a>. It explains how to tell Google which page is meant for Japanese readers, how to set up language and country codes, and the mistakes that leave English pages showing in Japanese results.</p></div>
+<div class="card"><h3>You sell products online in Japan</h3>
+<p>Read <a href="/seo-japan/ecommerce-seo-japan/">e-commerce SEO in Japan</a>. It covers category and product pages, filter pages that multiply URLs, out-of-stock items, product structured data and tax-inclusive prices for a store's own website.</p></div>
+<div class="card"><h3>You need to know what is wrong with an existing site</h3>
+<p>Use the <a href="/seo-japan/seo-audit-checklist/">SEO audit checklist for Japan</a>, a section-by-section review you can run yourself, then try the <a href="/free-tools/seo-ai-audit/">free SEO + AI audit tool</a> for a quick automated check of a single page.</p></div>
+<div class="card"><h3>You want the big picture, a launch plan or a budget</h3>
+<p>The <a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan overview</a> includes a 90-day preparation plan and a launch checklist, which this hub does not repeat. For budgets and how fees are set, see <a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a>.</p></div>
+
+<h2>How should you measure organic search in Japan?</h2>
+<p>Measure organic search with the engines' own tools first, then with your analytics. Search Console is free, and Google says you do not have to sign up for it to appear in Google Search; it simply shows how Google sees the site, which queries bring impressions and clicks, and which pages have crawling or indexing problems. Because Yahoo! JAPAN's web results use Google's technology, Search Console tells you a lot about your organic health for both. Bing runs its own Bing Webmaster Tools for its separate index.</p>
+<p>Keep three habits. Separate searches that include your brand name from the rest, because brand searches grow with advertising and word of mouth rather than SEO. Judge pages by enquiries, orders or another business result, not by rankings alone. And compare like with like: the same weeks year on year where seasonality matters, such as the New Year and Golden Week holidays.</p>
+
+<h2>Which Japanese SEO terms will you hear?</h2>
+<dl class="defs">
+<dt>検索エンジン最適化 (kensaku enjin saitekika)</dt><dd>Search engine optimisation. Usually written SEO or SEO対策 in proposals.</dd>
+<dt>自然検索 / オーガニック検索</dt><dd>Organic search: the unpaid results, as opposed to リスティング広告 (search ads).</dd>
+<dt>検索意図 (kensaku ito)</dt><dd>Search intent: what the person wants when they type a query, such as to learn, compare, buy or find a place.</dd>
+<dt>クロール (kurōru)</dt><dd>Crawling: a search engine's program fetching pages. The program itself is a クローラー (crawler).</dd>
+<dt>インデックス (indekkusu)</dt><dd>The index, or the act of storing a page in it (インデックス登録). A page that is not indexed cannot rank.</dd>
+<dt>正規URL / カノニカル</dt><dd>The canonical URL: the version Google chooses to show among duplicates.</dd>
+<dt>被リンク (hi-rinku)</dt><dd>Backlinks: links from other sites to yours. Buying them for ranking is link spam under Google's policies.</dd>
+<dt>構造化データ (kōzōka dēta)</dt><dd>Structured data: code, usually schema.org vocabulary, that labels facts on a page such as a product price or an article's date.</dd>
+<dt>表記ゆれ (hyōki yure)</dt><dd>Spelling variation: one word written in different scripts or forms, such as 鉄フライパン and 鉄製フライパン.</dd>
+<dt>指名検索 (shimei kensaku)</dt><dd>Brand search: a query that includes your company or product name.</dd>
+<dt>検索順位 (kensaku jun'i)</dt><dd>Search ranking: a page's position for a given query, which varies by location, device and time.</dd>
+</dl>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>Do I need separate SEO for Yahoo! JAPAN?</summary><p>Usually not for web results. Yahoo! JAPAN announced on 27 July 2010 that it would use Google's search technology, so pages Google indexes well tend to appear there too. The page around the results is Yahoo! JAPAN's own, with its own services alongside, so search your main topics there to see what else competes for attention.</p></details><details><summary>How does Google decide which pages to show?</summary><p>Google describes three stages. It crawls pages it discovers through links and sitemaps, indexes what it finds and picks a canonical version among duplicates, then serves the pages it judges most relevant and highest quality for each search. Google says relevance depends on hundreds of factors, including the user's location, language and device.</p></details><details><summary>Can I pay Google to rank higher in organic results?</summary><p>No. Google says it does not accept payment to crawl a site more often or to rank it higher, and it does not guarantee crawling, indexing or serving. Paid placement exists only in ads, which are bought by auction. In Japan Google Ads and LINEヤフー広告 are separate ad markets with separate accounts.</p></details><details><summary>Are AI Overviews available in Japanese?</summary><p>Yes. Google announced on 16 August 2024 that AI Overviews were expanding to six countries including Japan, and its Japanese help page lists Japan and 日本語 among current places and languages. AI Mode began rolling out in Japanese on 9 September 2025. Users cannot switch AI Overviews off, but the web filter shows plain links.</p></details><details><summary>Do I need special markup or an llms.txt file for AI search?</summary><p>Not for Google's AI features. Google's documentation says there is no special schema.org markup to add and no need for an LLMS.txt or other AI-specific file. A page must be indexed and eligible to be shown in Google Search with a snippet. Google says these features rest on its core ranking and quality systems, so optimising for them is still SEO.</p></details><details><summary>Is E-E-A-T a ranking factor?</summary><p>Google says no. Its starter guide answers that question with a plain no, and its helpful content guidance says E-E-A-T itself is not a specific ranking factor. Google's systems use a mix of signals to identify content that shows experience, expertise, authoritativeness and trustworthiness, and Google says trust matters most of the four.</p></details><details><summary>How long does SEO take to show results?</summary><p>Google's starter guide says some changes take effect within a few hours and others can take several months, and it suggests waiting a few weeks before judging a change. Nobody can promise a date or a ranking, because Google does not guarantee crawling, indexing or serving. Compare the same weeks year on year where seasons matter.</p></details><details><summary>Does Japan&#x27;s stealth marketing rule affect SEO?</summary><p>Yes, where reviews or articles are paid for or requested. Since 1 October 2023 advertising that ordinary consumers cannot recognise as advertising violates the 景品表示法. The Consumer Affairs Agency says SNS posts and review posts are in scope and that the advertiser, not the influencer it hired, is the regulated party.</p></details><details><summary>Is Bing worth any attention in Japan?</summary><p>Check your own analytics. StatCounter's November 2026 sample shows Bing at 30.9% of search referrals across all devices in Japan but far less on mobile, where Google shows 88.32%. Bing runs its own index and webmaster tools, and its published ranking parameters, such as relevance, quality, freshness and load time, reward the same work Google does.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>In-depth guide to how Google Search works (crawling, indexing, serving; last updated 18 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/fundamentals/how-search-works" rel="noopener">https://developers.google.com/search/docs/fundamentals/how-search-works</a> (checked 31 December 2026)</li><li>Google Search technical requirements (Googlebot not blocked, HTTP 200, indexable content; last updated 18 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/essentials/technical" rel="noopener">https://developers.google.com/search/docs/essentials/technical</a> (checked 31 December 2026)</li><li>SEO Starter Guide (definition of SEO, timing of changes, keywords meta tag; E-E-A-T not a ranking factor), Google Search Central. <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" rel="noopener">https://developers.google.com/search/docs/fundamentals/seo-starter-guide</a> (checked 31 December 2026)</li><li>Creating helpful, reliable, people-first content (E-E-A-T, Who/How/Why; last updated 5 October 2026), Google Search Central. <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" rel="noopener">https://developers.google.com/search/docs/fundamentals/creating-helpful-content</a> (checked 31 December 2026)</li><li>Spam policies for Google web search (incl. scaled content abuse and link spam; last updated 23 November 2026), Google Search Central. <a href="https://developers.google.com/search/docs/essentials/spam-policies" rel="noopener">https://developers.google.com/search/docs/essentials/spam-policies</a> (checked 31 December 2026)</li><li>Mobile site and mobile-first indexing best practices (last updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing</a> (checked 31 December 2026)</li><li>Optimizing your website for generative AI features on Google Search (last updated 2 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/ai-features" rel="noopener">https://developers.google.com/search/docs/appearance/ai-features</a> (checked 31 December 2026)</li><li>Controls for generative AI uses of your content (Search generative AI control, nosnippet, Google-Extended; last updated 24 November 2026), Google Search Central. <a href="https://developers.google.com/search/docs/fundamentals/gen-ai-controls" rel="noopener">https://developers.google.com/search/docs/fundamentals/gen-ai-controls</a> (checked 31 December 2026)</li><li>Generative AI performance report (Search): AI Overviews and AI Mode clicks, impressions, CTR, Search Console Help. <a href="https://support.google.com/webmasters/answer/16984139?hl=en" rel="noopener">https://support.google.com/webmasters/answer/16984139?hl=en</a> (checked 31 December 2026)</li><li>AI による概要: ウェブにつながる新しい方法 (expansion to six countries including Japan, 16 August 2024), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/products/explore-get-answers/ai-overviews/" rel="noopener">https://blog.google/intl/ja-jp/products/explore-get-answers/ai-overviews/</a> (checked 31 December 2026)</li><li>Google 検索の AI による概要 (current countries and languages, incl. Japan and 日本語), Google 検索ヘルプ. <a href="https://support.google.com/websearch/answer/14901683?hl=ja" rel="noopener">https://support.google.com/websearch/answer/14901683?hl=ja</a> (checked 31 December 2026)</li><li>AI モードの日本語での提供開始 (9 September 2025), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/" rel="noopener">https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/</a> (checked 31 December 2026)</li><li>About Search Console (free; sign-up not needed to be included in Google Search), Search Console Help. <a href="https://support.google.com/webmasters/answer/9128668?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9128668?hl=en</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN への検索技術と検索連動型広告配信システムの提供について (27 July 2010), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/" rel="noopener">https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN press release on adopting Google search and search-ad technology, 27 July 2010 (PDF), LY Corporation (archive of Yahoo Japan Corporation). <a href="https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf" rel="noopener">https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf</a> (checked 31 December 2026)</li><li>Result of the preliminary investigation into the Yahoo! JAPAN and Google tie-up, 2 December 2010, Japan Fair Trade Commission. <a href="https://www.jftc.go.jp/en/pressreleases/yearly-2010/dec/individual-000002.html" rel="noopener">https://www.jftc.go.jp/en/pressreleases/yearly-2010/dec/individual-000002.html</a> (checked 31 December 2026)</li><li>沿革 ヤフー株式会社 (Yahoo! JAPAN service launched 1 April 1996), LY Corporation. <a href="https://www.lycorp.co.jp/ja/company/history/yahoo/" rel="noopener">https://www.lycorp.co.jp/ja/company/history/yahoo/</a> (checked 31 December 2026)</li><li>LINEヤフー株式会社 始動 (1 October 2023), LY Corporation. <a href="https://www.lycorp.co.jp/ja/news/release/000846/" rel="noopener">https://www.lycorp.co.jp/ja/news/release/000846/</a> (checked 31 December 2026)</li><li>How Bing delivers search results (main ranking parameters; last updated December 2026), Microsoft Support. <a href="https://support.microsoft.com/bing/how-bing-delivers-search-results" rel="noopener">https://support.microsoft.com/bing/how-bing-delivers-search-results</a> (checked 31 December 2026)</li><li>Search engine market share, Japan, mobile (November 2026), StatCounter Global Stats. <a href="https://gs.statcounter.com/search-engine-market-share/mobile/japan/" rel="noopener">https://gs.statcounter.com/search-engine-market-share/mobile/japan/</a> (checked 31 December 2026)</li><li>Search engine market share, Japan, all platforms (November 2026), StatCounter Global Stats. <a href="https://gs.statcounter.com/search-engine-market-share/all/japan/" rel="noopener">https://gs.statcounter.com/search-engine-market-share/all/japan/</a> (checked 31 December 2026)</li><li>Google 検索の日本語処理について (しょうぶ example, 18 May 2011), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/products/explore-get-answers/2011_05_google/" rel="noopener">https://blog.google/intl/ja-jp/products/explore-get-answers/2011_05_google/</a> (checked 31 December 2026)</li><li>Google Earth と グーグルアース (katakana and English as one word, 6 April 2009), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/products/explore-get-answers/2009_04_google-ear" rel="noopener">https://blog.google/intl/ja-jp/products/explore-get-answers/2009_04_google-ear</a> (checked 31 December 2026)</li><li>常用漢字表 (2,136 characters, Cabinet notice of 30 November 2010), Agency for Cultural Affairs (文化庁). <a href="https://www.bunka.go.jp/prmagazine/rensai/kotoba/kotoba_010.html" rel="noopener">https://www.bunka.go.jp/prmagazine/rensai/kotoba/kotoba_010.html</a> (checked 31 December 2026)</li><li>令和5年10月1日からステルスマーケティングは景品表示法違反となります, Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/</a> (checked 31 December 2026)</li><li>No.6902 「総額表示」の義務付け (tax-inclusive price display; laws as of 1 April 2026), National Tax Agency (国税庁). <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm</a> (checked 31 December 2026)</li><li>Our story (Backrub in 1996; Google Inc. in August 1998), Google. <a href="https://about.google/our-story/" rel="noopener">https://about.google/our-story/</a> (checked 31 December 2026)</li></ol>
+<p class="note">Google Search Central, Search Console Help, Google's blogs, Microsoft Support, LY Corporation, the Japan Fair Trade Commission, the Consumer Affairs Agency, the National Tax Agency and the Agency for Cultural Affairs are official sources. StatCounter is a third-party measurement of page views referred by search engines, not a count of all searches. The worked example uses invented figures. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/marketing-intelligence/pages/seo-in-japan.html"><b>SEO in Japan</b><span>How organic search works alongside paid search in Japan.</span></a><a href="/marketing-costs-japan/seo-cost-japan/"><b>SEO costs in Japan</b><span>What SEO work costs in Japan and how fees are set.</span></a><a href="/ai-search/seo-vs-geo-aeo-llmo/"><b>SEO vs GEO vs AEO vs LLMO</b><span>What the new search acronyms mean and how they relate to SEO.</span></a><a href="/paid-search-japan/"><b>Paid search in Japan: the complete guide</b><span>Start here: platforms, auction, Japanese text limits and review rules.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/seo-japan/japanese-keyword-research-seo/">Keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit</a></li><li><a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan: the complete guide for international businesses</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li><li><a href="/free-tools/seo-ai-audit/">Free SEO + AI audit tool</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>

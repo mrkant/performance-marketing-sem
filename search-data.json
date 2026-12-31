@@ -3608,5 +3608,155 @@
       "Paid Search Japan",
       "Japan"
     ]
+  },
+  {
+    "id": "page-seo-japan",
+    "title": "SEO in Japan: the hub",
+    "url": "/seo-japan/",
+    "type": "Knowledge Hub",
+    "status": "Live",
+    "description": "How organic search works in Japan: Google, Yahoo! JAPAN and Bing, crawling and indexing, AI Overviews in Japanese, local rules and which guide to read first.",
+    "excerpt": "How organic search works in Japan: Google, Yahoo! JAPAN and Bing, crawling and indexing, AI Overviews in Japanese, local rules and which guide to read first.",
+    "keywords": [
+      "SEO Japan",
+      "Japan"
+    ],
+    "tags": [
+      "SEO Japan"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 8,
+    "contentSummary": "How organic search works in Japan: Google, Yahoo! JAPAN and Bing, crawling and indexing, AI Overviews in Japanese, local rules and which guide to read first. · What is SEO, and what does organic search look like in Japan today? · Who runs search in Japan, and how much does each engine count? · How does a page get from your server into the search results? · What do AI Overviews and AI Mode change for Japanese websites? · How does SEO relate to paid search and AI search? · What is different about SEO in Japan? · What do Google's own documents say SEO is not? · A worked example: one product page, three stages · A short history of search in Japan and abroad · Which guide should you read first? · How should you measure organic search in Japan? · Which Japanese SEO terms will you hear? · Frequently asked questions · Sources",
+    "language": "en",
+    "topics": [
+      "SEO Japan",
+      "Japan"
+    ]
+  },
+  {
+    "id": "page-seo-japan-ecommerce-seo-japan",
+    "title": "E-commerce SEO in Japan: category pages, product pages, filters and stock for your own online store",
+    "url": "/seo-japan/ecommerce-seo-japan/",
+    "type": "Article",
+    "status": "Live",
+    "description": "How to make an own online store selling in Japan findable on Google: site structure, URLs, filters, product structured data, stock changes, 総額表示 and 特商法.",
+    "excerpt": "How to make an own online store selling in Japan findable on Google: site structure, URLs, filters, product structured data, stock changes, 総額表示 and 特商法.",
+    "keywords": [
+      "SEO Japan",
+      "Japan"
+    ],
+    "tags": [
+      "SEO Japan"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 5,
+    "contentSummary": "How to make an own online store selling in Japan findable on Google: site structure, URLs, filters, product structured data, stock changes, 総額表示 and 特商法. · What is e-commerce SEO for an own online store in Japan? · How did e-commerce search develop, in Japan and abroad? · How should an online store's site structure look? · What does a good category structure look like? A kitchenware example · How should e-commerce URLs be designed? · How should category pages and product pages differ? · How do you handle pagination, \"load more\" and infinite scroll? · How do you stop filters wasting crawling? · How should product names handle Japanese model numbers and spelling variants? · What should you do with manufacturer-supplied descriptions? · Which structured data should a product page use? · Should you also share product data through Merchant Center? · What should you do when a product is out of stock or discontinued? · How must prices be shown on a Japanese online store?",
+    "language": "en",
+    "topics": [
+      "SEO Japan",
+      "Japan"
+    ]
+  },
+  {
+    "id": "page-seo-japan-hreflang-japan",
+    "title": "Multilingual sites and hreflang for Japan: tell Google which page is for Japanese readers",
+    "url": "/seo-japan/hreflang-japan/",
+    "type": "Article",
+    "status": "Live",
+    "description": "How to point Japanese searchers to your Japanese pages: hreflang methods, ja vs ja-JP, x-default, return links, canonicals, URL choices and common mistakes.",
+    "excerpt": "How to point Japanese searchers to your Japanese pages: hreflang methods, ja vs ja-JP, x-default, return links, canonicals, URL choices and common mistakes.",
+    "keywords": [
+      "SEO Japan",
+      "Japan"
+    ],
+    "tags": [
+      "SEO Japan"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 5,
+    "contentSummary": "How to point Japanese searchers to your Japanese pages: hreflang methods, ja vs ja-JP, x-default, return links, canonicals, URL choices and common mistakes. · What does hreflang do, and when does a site for Japan need it? · How does Google decide which language a page is in? · Which language and region codes are right for Japan? · What are the three ways to declare hreflang? · Why must every version link back to itself and to the others? · What is x-default, and does a Japan site need it? · How do hreflang and the canonical tag work together? · Which URL structure suits a Japanese version? · Why are automatic redirects by IP or browser language risky? · What does the html lang attribute do if Google does not use it? · Can you machine-translate the Japanese version? · How should prices and currency appear on the Japanese version? · Worked example: an English and Japanese site for a B2B software firm · What are the most common hreflang mistakes?",
+    "language": "en",
+    "topics": [
+      "SEO Japan",
+      "Japan"
+    ]
+  },
+  {
+    "id": "page-seo-japan-japanese-keyword-research-seo",
+    "title": "Japanese keyword research for SEO",
+    "url": "/seo-japan/japanese-keyword-research-seo/",
+    "type": "Article",
+    "status": "Live",
+    "description": "How to research Japanese keywords for organic search: kana, kanji and katakana spellings, Search Console and Trends data, search intent, and one topic per page.",
+    "excerpt": "How to research Japanese keywords for organic search: kana, kanji and katakana spellings, Search Console and Trends data, search intent, and one topic per page.",
+    "keywords": [
+      "SEO Japan",
+      "Japan"
+    ],
+    "tags": [
+      "SEO Japan"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 5,
+    "contentSummary": "How to research Japanese keywords for organic search: kana, kanji and katakana spellings, Search Console and Trends data, search intent, and one topic per page. · What is Japanese keyword research for SEO? · How do Japanese scripts change the words people search? · Does Google treat Japanese spelling variants as the same keyword? · How do you find keyword ideas in Search Console? · What can Google Trends tell you, and what can it not? · Is Keyword Planner useful for organic research? · What do autocomplete and related searches tell you? · How do you read search intent from the results page? · How do you group keywords into topics and map them to pages? · How do you stop two pages competing for the same query? · How does the Japanese calendar shape seasonal keywords? · A worked example: keyword research for an iron frying pan maker · How does keyword research in Japan differ from research outside Japan? · What do AI search features change for keyword research?",
+    "language": "en",
+    "topics": [
+      "SEO Japan",
+      "Japan"
+    ]
+  },
+  {
+    "id": "page-seo-japan-seo-audit-checklist",
+    "title": "SEO audit checklist for Japanese websites",
+    "url": "/seo-japan/seo-audit-checklist/",
+    "type": "Article",
+    "status": "Live",
+    "description": "A section-by-section SEO audit for Japanese websites: Search Console, indexing, Japanese titles and text, Core Web Vitals, markup, spam, AI search and law.",
+    "excerpt": "A section-by-section SEO audit for Japanese websites: Search Console, indexing, Japanese titles and text, Core Web Vitals, markup, spam, AI search and law.",
+    "keywords": [
+      "SEO Japan",
+      "Japan"
+    ],
+    "tags": [
+      "SEO Japan"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 5,
+    "contentSummary": "A section-by-section SEO audit for Japanese websites: Search Console, indexing, Japanese titles and text, Core Web Vitals, markup, spam, AI search and law. · What is an SEO audit, and what should it cover for a Japanese site? · How do you prepare before the audit starts? · Section 1: Is Search Console set up and owned by the business? · Section 2: Can Google crawl and index the pages that matter? · Section 3: Do Japanese titles, headings and meta descriptions describe each page? · Section 4: Is the content helpful, original and trustworthy? · Section 5: Is the Japanese itself natural and consistent? · Section 6: Do internal links and site structure lead to every important page? · Section 7: Is structured data valid, visible and still useful? · Section 8: Does the site work well on phones, and how fast does it feel? · Section 9: Are international versions and hreflang set up correctly? · Section 10: What extra checks does an online shop need? · Section 11: Are there link or spam risks? · Section 12: Is the site visible in AI search features?",
+    "language": "en",
+    "topics": [
+      "SEO Japan",
+      "Japan"
+    ]
+  },
+  {
+    "id": "page-seo-japan-technical-seo-japan",
+    "title": "Technical SEO for Japanese websites: crawling, indexing, encoding and speed",
+    "url": "/seo-japan/technical-seo-japan/",
+    "type": "Article",
+    "status": "Live",
+    "description": "How Google crawls and indexes a Japanese site: robots.txt, noindex, canonical URLs, sitemaps, redirects, UTF-8, Japanese URLs and Core Web Vitals.",
+    "excerpt": "How Google crawls and indexes a Japanese site: robots.txt, noindex, canonical URLs, sitemaps, redirects, UTF-8, Japanese URLs and Core Web Vitals.",
+    "keywords": [
+      "SEO Japan",
+      "Japan"
+    ],
+    "tags": [
+      "SEO Japan"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 5,
+    "contentSummary": "How Google crawls and indexes a Japanese site: robots.txt, noindex, canonical URLs, sitemaps, redirects, UTF-8, Japanese URLs and Core Web Vitals. · What does technical SEO cover? · What can robots.txt do, and what can it not do? · How do you keep a page out of Google's index? · How does Google choose a canonical URL? · What should a Japanese site's XML sitemap contain? · Which HTTP status codes and redirects matter? · Can Google read pages built with JavaScript? · What does mobile-first indexing mean for a Japanese site? · Which character encoding should a Japanese site use? · Can URLs contain Japanese characters? · What are Core Web Vitals, and why are Japanese fonts a special case? · Which structured data still matters in 2026? · Which Search Console reports should you watch? · How is technical SEO different in Japan and elsewhere?",
+    "language": "en",
+    "topics": [
+      "SEO Japan",
+      "Japan"
+    ]
   }
 ]

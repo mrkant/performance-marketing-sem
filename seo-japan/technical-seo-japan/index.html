@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technical SEO for Japanese websites | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="How Google crawls and indexes a Japanese site: robots.txt, noindex, canonical URLs, sitemaps, redirects, UTF-8, Japanese URLs and Core Web Vitals.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/seo-japan/technical-seo-japan/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Technical SEO for Japanese websites | shashikant.jp">
+<meta property="og:description" content="How Google crawls and indexes a Japanese site: robots.txt, noindex, canonical URLs, sitemaps, redirects, UTF-8, Japanese URLs and Core Web Vitals.">
+<meta property="og:url" content="https://shashikant.jp/seo-japan/technical-seo-japan/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEO in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta name="twitter:title" content="Technical SEO for Japanese websites | shashikant.jp">
+<meta name="twitter:description" content="How Google crawls and indexes a Japanese site: robots.txt, noindex, canonical URLs, sitemaps, redirects, UTF-8, Japanese URLs and Core Web Vitals.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/seo-japan/technical-seo-japan/#webpage",
+   "url": "https://shashikant.jp/seo-japan/technical-seo-japan/",
+   "name": "Technical SEO for Japanese websites | shashikant.jp",
+   "description": "How Google crawls and indexes a Japanese site: robots.txt, noindex, canonical URLs, sitemaps, redirects, UTF-8, Japanese URLs and Core Web Vitals.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/seo-japan/technical-seo-japan/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/seo-japan/technical-seo-japan/#article",
+   "headline": "Technical SEO for Japanese websites: crawling, indexing, encoding and speed",
+   "description": "How Google crawls and indexes a Japanese site: robots.txt, noindex, canonical URLs, sitemaps, redirects, UTF-8, Japanese URLs and Core Web Vitals.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/seo-japan/og-seo-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/seo-japan/technical-seo-japan/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/seo-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Technical search engine optimisation"
+    },
+    {
+     "@type": "Thing",
+     "name": "Web crawling and indexing"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "technical SEO Japan, テクニカルSEO, robots.txt noindex, Japanese URL encoding, Core Web Vitals Japan",
+   "citation": [
+    "https://developers.google.com/search/docs/fundamentals/how-search-works",
+    "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+    "https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec",
+    "https://developers.google.com/search/docs/crawling-indexing/block-indexing",
+    "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+    "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+    "https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps",
+    "https://developers.google.com/crawling/docs/troubleshooting/http-status-codes",
+    "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+    "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+    "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing",
+    "https://developers.google.com/search/docs/crawling-indexing/url-structure",
+    "https://www.w3.org/International/questions/qa-html-encoding-declarations",
+    "https://encoding.spec.whatwg.org/",
+    "https://web.dev/articles/vitals",
+    "https://web.dev/articles/top-cwv",
+    "https://web.dev/articles/font-best-practices",
+    "https://developers.google.com/search/docs/appearance/core-web-vitals",
+    "https://support.google.com/webmasters/answer/9205520?hl=en",
+    "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+    "https://developers.google.com/search/docs/appearance/structured-data/search-gallery",
+    "https://developers.google.com/search/updates",
+    "https://support.google.com/webmasters/answer/7440203?hl=en",
+    "https://support.google.com/webmasters/answer/12482179?hl=en",
+    "https://blogs.bing.com/webmaster/2025/7/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search/",
+    "https://developers.google.com/search/blog/2009/02/specify-your-canonical",
+    "https://developers.google.com/search/blog/2016/11/mobile-first-indexing",
+    "https://developers.google.com/search/blog/2019/07/rep-id",
+    "https://developers.google.com/search/blog/2023/10/mobile-first-is-here",
+    "https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/",
+    "https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/seo-japan/technical-seo-japan/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "SEO in Japan",
+     "item": "https://shashikant.jp/seo-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Technical SEO",
+     "item": "https://shashikant.jp/seo-japan/technical-seo-japan/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/seo-japan/technical-seo-japan/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does robots.txt stop a page from appearing in Google?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google says robots.txt is not a mechanism for keeping a web page out of Google. It controls crawling. A blocked URL can still be indexed if other pages link to it, and may then appear without a description. To keep a page out of results, use noindex and leave the page crawlable."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why is my noindex page still in Google's results?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The most common reason is that the page is also blocked in robots.txt, so Google never reads the noindex rule. Google states that the page must not be blocked by robots.txt for noindex to work. Remove the block, wait for a recrawl, and check the page in the URL Inspection tool."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many URLs can one XML sitemap contain?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google's limit is 50,000 URLs or 50MB uncompressed per sitemap file. The file must be UTF-8 encoded and use absolute URLs. Larger sites use a sitemap index file, which can list up to 50,000 sitemaps, and Search Console accepts up to 500 index files per site."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use Japanese characters in URLs?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Google's URL guidance says Japanese words in the URL are fine for a Japanese audience, and that non-ASCII characters should be percent encoded. Browsers display the readable form. Keep one form per page, because full-width and half-width characters, or kana and kanji spellings, create different URLs."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should a Japanese website still use Shift_JIS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The W3C advises always using UTF-8, and the WHATWG Encoding Standard requires UTF-8 for new content and lists Shift_JIS as a legacy encoding. Google requires UTF-8 for sitemaps and robots.txt. Declare the charset within the first 1024 bytes and make the server header match it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many redirects will Googlebot follow?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google's crawlers follow up to 10 redirect hops by default. Permanent redirects (301 and 308) are a strong signal that the target should be processed, temporary ones (302 and 307) a weak signal. Flatten old chains to a single hop and use server-side redirects where possible."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are the Core Web Vitals thresholds?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Measured at the 75th percentile of page loads, separately for mobile and desktop: Largest Contentful Paint of 2.5 seconds or less, Interaction to Next Paint of 200 milliseconds or less, and Cumulative Layout Shift of 0.1 or less. Search Console labels LCP over 4 seconds, INP over 500 milliseconds and CLS over 0.25 as poor."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why do Japanese web fonts slow pages down?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "web.dev notes that CJK fonts may have over 10,000 characters, against roughly 100 to 1,000 glyphs in Latin fonts. A large font file can delay text and push back LCP, and font swapping can shift the layout. System fonts, subsetting with unicode-range, WOFF2 and a deliberate font-display choice help."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does FAQ markup still create rich results in Google?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google's documentation updates say the FAQ rich result stopped appearing in Google Search from 7 May 2026, and its documentation was removed on 15 June 2026. Check Google's search gallery for the structured data features it currently supports, such as Breadcrumb, Organization, Product and Article."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which Search Console reports matter most for technical SEO?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Page indexing report, which gives a reason for every URL not indexed; the URL Inspection tool, which shows the canonical Google selected and the crawled HTML; and the Core Web Vitals report, which uses real-user Chrome data. Google says you should not expect every URL to be indexed, only canonical pages."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/seo-japan/technical-seo-japan/#howto",
+   "name": "Run a basic technical SEO check on a Japanese website",
+   "description": "Eight checks, based on Google Search Central documentation, that find the most common crawling and indexing problems on Japanese sites.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Fetch robots.txt",
+     "text": "Confirm it returns 200, is UTF-8, is well under 500 KiB, and does not block pages, scripts or styles you need indexed or rendered.",
+     "url": "https://shashikant.jp/seo-japan/technical-seo-japan/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Search for stray noindex",
+     "text": "Check templates and headers for noindex on pages that should rank, and make sure hidden pages are not also blocked in robots.txt.",
+     "url": "https://shashikant.jp/seo-japan/technical-seo-japan/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Check canonicals",
+     "text": "Compare the declared canonical with the canonical Google selected in the URL Inspection tool.",
+     "url": "https://shashikant.jp/seo-japan/technical-seo-japan/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Validate the sitemap",
+     "text": "Confirm UTF-8, absolute URLs, under 50,000 URLs or 50MB per file, and only canonical 200 URLs listed.",
+     "url": "https://shashikant.jp/seo-japan/technical-seo-japan/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Trace redirects and errors",
+     "text": "Follow old URLs to the final destination, flatten chains to one hop and look for soft 404s.",
+     "url": "https://shashikant.jp/seo-japan/technical-seo-japan/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Compare mobile and desktop",
+     "text": "Check that text, headings, structured data and alt text match on the mobile version.",
+     "url": "https://shashikant.jp/seo-japan/technical-seo-japan/#step-6"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 7,
+     "name": "Check encoding and URLs",
+     "text": "Confirm the meta charset and server header both say UTF-8, and that each page has one URL form.",
+     "url": "https://shashikant.jp/seo-japan/technical-seo-japan/#step-7"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 8,
+     "name": "Review Core Web Vitals and structured data",
+     "text": "Read the Core Web Vitals report, check fonts and the LCP image, and test markup against the current search gallery.",
+     "url": "https://shashikant.jp/seo-japan/technical-seo-japan/#step-8"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item" data-current=""><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/seo-japan/">SEO in Japan</a><a class="sk-hubbar__link" href="/seo-japan/">Start here</a><a class="sk-hubbar__link" href="/seo-japan/japanese-keyword-research-seo/">Keywords</a><a class="sk-hubbar__link" href="/seo-japan/technical-seo-japan/" aria-current="page">Technical</a><a class="sk-hubbar__link" href="/seo-japan/hreflang-japan/">hreflang</a><a class="sk-hubbar__link" href="/seo-japan/ecommerce-seo-japan/">E-commerce</a><a class="sk-hubbar__link" href="/seo-japan/seo-audit-checklist/">Audit</a><a class="sk-hubbar__link" href="/marketing-intelligence/pages/seo-in-japan.html">Complete guide</a><a class="sk-hubbar__link" href="/marketing-costs-japan/seo-cost-japan/">Costs</a><a class="sk-hubbar__link" href="/free-tools/seo-ai-audit/">Free audit tool</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/seo-japan/">SEO in Japan</a></li><li aria-current="page">Technical SEO</li></ol></nav>
+<article>
+<h1>Technical SEO for Japanese websites: crawling, indexing, encoding and speed</h1>
+<p class="standfirst">Before any keyword or article can work, a search engine has to reach the page, read it and decide to keep it. This guide covers the technical layer for Japanese sites, using what Google's own documentation says rather than folklore.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 19 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">Technical SEO makes sure search engines can crawl, render and index the right version of each page. For a Japanese site that means a correct robots.txt, noindex rather than robots.txt to keep pages out of results, one canonical URL per page, a UTF-8 sitemap, clean redirects, UTF-8 encoding, percent-encoded Japanese URLs, and fonts and images that keep Core Web Vitals in the good range.</p>
+<ul><li>Google says robots.txt is <strong>not a mechanism for keeping a page out of Google</strong>. Use noindex, and do not block that page in robots.txt, or Google never sees the noindex.</li><li>One sitemap file may hold up to <strong>50,000 URLs or 50MB</strong> uncompressed, and it must be UTF-8 encoded. Google ignores priority and changefreq.</li><li>Google's crawlers follow up to <strong>10 redirect hops</strong>; Google enforces a <strong>500 KiB</strong> limit on robots.txt and usually caches it for up to 24 hours.</li><li>Good Core Web Vitals, measured at the <strong>75th percentile</strong> of page loads: LCP within 2.5 seconds, INP of 200 milliseconds or less, CLS of 0.1 or less.</li></ul>
+</section>
+
+<h2>What does technical SEO cover?</h2>
+<p>Technical SEO is the work that lets a search engine find a page, fetch it, understand it and store the right version of it. Google describes its own search in three stages: crawling (downloading pages), indexing (analysing them and storing them) and serving (showing them for a query). Google also says plainly that it does not guarantee it will crawl, index or serve any page, and that it does not accept payment to crawl a site more often or rank it higher. Technical SEO cannot force a result. What it can do is remove the obstacles that stop a good page from getting through each stage.</p>
+<p>It is a different job from content and keywords. A page can answer a question perfectly and still be missing from search because a template adds a stray <code>noindex</code>, because the server returns an error to crawlers, or because five URLs show the same product and the wrong one was chosen. Those problems are invisible to a reader and obvious in the right report. For the content side, read the <a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research guide</a>; for the broad picture, the <a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan overview</a>.</p>
+<p>In Japan the technical layer matters for one extra reason. Yahoo! JAPAN has used Google's search technology since the agreement announced in July 2010, so the two largest search brands in the country draw on the same underlying system for their web results. A page that Google cannot crawl or index is therefore unlikely to do well on either. That makes Google's documentation the practical rulebook for most Japanese sites.</p>
+
+<h2>What can robots.txt do, and what can it not do?</h2>
+<p>A robots.txt file tells crawlers which URLs on a host they may request; it controls crawling, not indexing. Google's guide says the file is mainly for managing crawler traffic so a server is not overloaded, and that it is "not a mechanism for keeping a web page out of Google". A URL blocked in robots.txt can still be indexed if other pages link to it. In that case it can appear in results without a description, because Google was not allowed to read the page.</p>
+<p>The rules Google applies to the file itself are specific:</p>
+<ul class="check">
+<li>The file sits at the top level of the host, and its rules apply only to that host, protocol and port. <code>https://example.jp/robots.txt</code> does not cover <code>https://shop.example.jp/</code>.</li>
+<li>It must be UTF-8 plain text. Google enforces a 500 KiB size limit and ignores content beyond it.</li>
+<li>Google generally caches the file for up to 24 hours, so a change is not seen at once.</li>
+<li>Rule paths are case sensitive. <code>/Sale/</code> and <code>/sale/</code> are different paths.</li>
+<li>Google supports four fields: <code>user-agent</code>, <code>allow</code>, <code>disallow</code> and <code>sitemap</code>. Other fields, such as <code>crawl-delay</code>, are not supported by Google.</li>
+</ul>
+<p>The status code of the robots.txt file matters as much as its content. If the file returns a 4xx error (other than 429), Google treats the site as having no crawl restrictions. If it returns a 5xx error or 429, Google stops crawling the site for the first 12 hours while it keeps trying to fetch the file, and may use a cached copy for up to 30 days. A broken server rule that turns robots.txt into a 503 can therefore pause crawling of a whole site, while a missing file simply opens everything.</p>
+<p>A short, original example for a small online shop that wants crawlers to skip its basket and internal search results:</p>
+<pre><code>User-agent: *
+Disallow: /cart/
+Disallow: /search?
+Allow: /
+
+Sitemap: https://example.jp/sitemap.xml</code></pre>
+<p>Notice what this does not do. It does not hide <code>/cart/</code> from results; it only stops crawling. Blocking scripts, style sheets or images that a page needs to display properly is also risky: Google's guide says to block such resources only if the page would not be significantly affected without them.</p>
+
+<h2>How do you keep a page out of Google's index?</h2>
+<p>Use a <code>noindex</code> rule and leave the page crawlable. Google's documentation states that for noindex to work, the page "must not be blocked by a robots.txt file". If it is blocked, the crawler never sees the rule, and the URL can still show up in results when other pages link to it. A site that tries to hide old campaign pages by adding their folder to robots.txt can therefore find the pages still listed.</p>
+<p>There are two ways to set the rule. In the HTML head:</p>
+<pre><code>&lt;meta name="robots" content="noindex"&gt;</code></pre>
+<p>Or as an HTTP response header, which also works for PDFs and images:</p>
+<pre><code>X-Robots-Tag: noindex</code></pre>
+<p>Google adds that some search engines may interpret noindex differently, and that a page needs to be recrawled before the rule takes effect. If the content must stay private, a password is the right tool, not either of these.</p>
+
+<h2>How does Google choose a canonical URL?</h2>
+<p>When several URLs show the same content, Google picks one as canonical and treats the others as duplicates. Japanese sites produce duplicates easily: tracking parameters from campaigns, the same page reachable on <code>www</code> and without it, separate mobile URLs on older sites, and the same catalogue as both a web page and a PDF. You can guide the choice with three signals that Google ranks by strength:</p>
+<div class="tablewrap"><table>
+<caption>Canonicalisation signals, as Google's documentation describes them</caption>
+<thead><tr><th scope="col">Method</th><th scope="col">How Google describes it</th><th scope="col">Typical use</th></tr></thead>
+<tbody>
+<tr><td>Permanent redirect</td><td>A strong signal that the redirect target should become canonical</td><td>Retired URLs, http to https, host changes</td></tr>
+<tr><td><code>rel="canonical"</code> link element or HTTP header</td><td>A strong signal that the specified URL should become canonical</td><td>Parameter variants that must stay reachable</td></tr>
+<tr><td>Listing in a sitemap</td><td>A weak signal</td><td>Supporting the other two, never alone</td></tr>
+</tbody></table></div>
+<p>A canonical link element is only accepted in the <code>&lt;head&gt;</code> of the HTML, and Google recommends absolute URLs:</p>
+<pre><code>&lt;link rel="canonical" href="https://example.jp/products/knife-210/"&gt;</code></pre>
+<p>Two things not to do, both stated in Google's guide: do not use robots.txt for canonicalisation, and do not use noindex to steer the choice of canonical within one site, because noindex removes the page from search entirely. Choose one link method per page rather than mixing the element and the header.</p>
+
+<h2>What should a Japanese site's XML sitemap contain?</h2>
+<p>A sitemap lists the canonical URLs you want crawled. Google's limits are 50MB uncompressed or 50,000 URLs per file, whichever comes first; gzip is allowed, but the 50MB limit applies to the uncompressed size. The file must be UTF-8 encoded and must use fully qualified absolute URLs. Larger sites split the list across several files and point to them from a sitemap index file, which may itself hold up to 50,000 <code>loc</code> entries. Search Console accepts up to 500 sitemap index files per site, and an index file that points to another index file is not supported.</p>
+<p>Google ignores the <code>&lt;priority&gt;</code> and <code>&lt;changefreq&gt;</code> values. It uses <code>&lt;lastmod&gt;</code> only when the dates are consistently and verifiably accurate, written in W3C date format with a time zone offset when a time is given. For a Japanese site that publishes in local time, write the offset explicitly, for example <code>2026-12-31T09:00:00+09:00</code>. Bing's webmaster team makes the same point about accuracy: do not stamp every URL with the time the sitemap was generated. Bing also recommends IndexNow for notifying it and other participating engines when URLs change.</p>
+<p>You can submit a sitemap in Search Console's Sitemaps report or list it on a <code>Sitemap:</code> line anywhere in robots.txt. Google treats a submitted sitemap as a hint, not an instruction. Keep in it only URLs that return 200, are canonical and are not set to noindex; a sitemap full of redirects and duplicates sends mixed signals.</p>
+
+<h2>Which HTTP status codes and redirects matter?</h2>
+<p>The status code is the first thing a crawler reads, and it decides what happens next. Google's crawler documentation sets out the behaviour:</p>
+<dl class="defs">
+<dt>2xx (success)</dt>
+<dd>The content is considered for indexing. Indexing is still not guaranteed.</dd>
+<dt>301 and 308 (permanent)</dt>
+<dd>A strong signal that the redirect target should be processed. In Search, the target usually replaces the old URL in results.</dd>
+<dt>302 and 307 (temporary)</dt>
+<dd>A weak signal. The source URL can stay in results, and the indexing pipeline does not use the redirect as a sign that the target should be canonical.</dd>
+<dt>404 and 410</dt>
+<dd>Google does not use content from 4xx URLs. Already indexed URLs that start returning 4xx are removed. Google says all 4xx codes except 429 are treated the same.</dd>
+<dt>429 and 5xx</dt>
+<dd>Treated as signs of an overloaded server. Google slows crawling; already indexed URLs are kept at first but eventually dropped if the errors continue.</dd>
+</dl>
+<p>By default Google's crawlers follow up to 10 redirect hops, so long chains left by several site rebuilds are worth flattening to a single hop. Google prefers server-side redirects, because they have the highest chance of being interpreted correctly; an instant meta refresh is read as permanent, and JavaScript redirects are a last resort because Google may not see them if rendering fails. Watch for the soft 404, a page that returns 200 but shows an empty or error-like page, such as a sold-out product that displays "該当する商品はありません" (no matching products). Search Console reports these separately. Shop-specific cases such as discontinued products are covered in the <a href="/seo-japan/ecommerce-seo-japan/">e-commerce SEO guide</a>.</p>
+
+<h2>Can Google read pages built with JavaScript?</h2>
+<p>Yes, with conditions. Google processes JavaScript pages in three phases: crawling, rendering and indexing. Pages that return 200 are queued for rendering, which can take from a few seconds to longer, and are then rendered by a headless Chromium browser. Google still describes server-side rendering or pre-rendering as "a great idea" because it makes pages faster for users and crawlers, and not every crawler runs JavaScript.</p>
+<ul class="check">
+<li>Make links real <code>&lt;a href&gt;</code> elements. Google discovers links only from anchors with an <code>href</code>.</li>
+<li>Use the History API for client-side routing, not URL fragments. Google Search generally does not support fragments that change content.</li>
+<li>Do not rely on JavaScript to remove a <code>noindex</code>. When Google finds noindex in the original HTML, it may skip rendering, so the script never runs.</li>
+<li>For error pages in single-page apps, redirect to a URL that returns 404 or add a noindex, so they do not become soft 404s.</li>
+</ul>
+
+<h2>What does mobile-first indexing mean for a Japanese site?</h2>
+<p>Google uses the mobile version of a page, crawled with its smartphone agent, for indexing and ranking. Whatever is missing on mobile is, for Google, missing. Google's best practices ask for the same content, the same structured data, the same robots meta tags, the same clear headings and the same image alt text on mobile and desktop, and warn against lazy-loading primary content only when a user interacts. Google recommends responsive web design as the easiest pattern to maintain.</p>
+<p>One pattern to check on older Japanese sites is a design that serves a cut-down smartphone page on a separate <code>/sp/</code> path, with tabs or "続きを読む" (read more) buttons hiding text. If the full specification table or the shipping conditions appear only on the desktop page, Google may never index them.</p>
+
+<h2>Which character encoding should a Japanese site use?</h2>
+<p>Use UTF-8. The W3C's internationalisation guidance says you should always use UTF-8, and the WHATWG Encoding Standard requires it for new content and formats. The same standard lists Shift_JIS, EUC-JP and ISO-2022-JP as legacy encodings. Some older Japanese sites and back-office systems still output Shift_JIS, which can turn product names into garbled text (文字化け, mojibake) when pages, feeds or sitemaps are combined with UTF-8 systems. Google's sitemap and robots.txt rules both require UTF-8, so a legacy site needs at least those two files converted.</p>
+<p>Declare the encoding early. The W3C advice is to put the declaration straight after the opening head tag, where it fits completely within the first 1024 bytes of the file:</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="ja"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;</code></pre>
+<p>If the server also sends a <code>Content-Type</code> header with a charset, the header takes precedence over the meta element, so both must say the same thing. A mismatch is a common cause of mojibake after a server move: the files were converted to UTF-8, but the old server configuration still announces Shift_JIS.</p>
+
+<h2>Can URLs contain Japanese characters?</h2>
+<p>Yes. Google's URL guidance says that if your audience searches in Japanese, Japanese words in the URL are fine, and that characters outside the ASCII range should be percent encoded. A browser shows the readable form; the request itself uses the encoded form. For example, a category page named 包丁 (kitchen knives) becomes:</p>
+<pre><code>https://example.jp/包丁/              (as displayed)
+https://example.jp/%E5%8C%85%E4%B8%81/  (as sent, UTF-8 percent-encoded)</code></pre>
+<p>The choice between Japanese and romaji or English slugs is a practical one. Japanese slugs are readable in the address bar, but they turn into long strings of percent codes when pasted into some email clients, chat apps and spreadsheets. Whichever you choose, be consistent. Google's URL handling is case sensitive, and the same logic applies to Japanese input: full-width ＡＢＣ or １２３ are different characters from half-width ABC or 123, so they produce different URLs. Hiragana, katakana and kanji spellings of the same word also produce different URLs. Pick one form per page and redirect the rest. Google also recommends hyphens rather than underscores to separate words, readable words rather than long ID numbers, and trimming parameters that do not change the content. Language versions and <code>hreflang</code> are covered in the separate <a href="/seo-japan/hreflang-japan/">multilingual and hreflang guide</a>.</p>
+
+<h2>What are Core Web Vitals, and why are Japanese fonts a special case?</h2>
+<p>Core Web Vitals are three field measurements of real visits, defined on web.dev. The good thresholds are measured at the 75th percentile of page loads, separately for mobile and desktop:</p>
+<div class="tablewrap"><table>
+<caption>Core Web Vitals thresholds (web.dev and the Search Console Core Web Vitals report)</caption>
+<thead><tr><th scope="col">Metric</th><th scope="col">What it measures</th><th scope="col">Good</th><th scope="col">Poor</th></tr></thead>
+<tbody>
+<tr><td>Largest Contentful Paint (LCP)</td><td>Loading: when the main content appears</td><td>2.5 seconds or less</td><td>Over 4 seconds</td></tr>
+<tr><td>Interaction to Next Paint (INP)</td><td>Responsiveness to taps, clicks and keys</td><td>200 milliseconds or less</td><td>Over 500 milliseconds</td></tr>
+<tr><td>Cumulative Layout Shift (CLS)</td><td>Visual stability: how much content jumps</td><td>0.1 or less</td><td>Over 0.25</td></tr>
+</tbody></table></div>
+<p>INP became a stable Core Web Vital in 2024, replacing First Input Delay. On ranking, Google's wording is careful: good Core Web Vitals, along with other page experience aspects, align with what its core ranking systems "seek to reward", and Google highly recommends achieving them. It does not promise that a fast page will outrank a more useful one.</p>
+<p>Japanese pages carry two weights that English pages often do not. The first is web fonts. web.dev notes that Latin fonts usually contain roughly 100 to 1,000 glyphs, while CJK fonts may have over 10,000 characters, and that optimising fonts for CJK languages is "particularly challenging". A full Japanese web font can delay text and push LCP back, and swapping from a fallback font can shift the layout and hurt CLS. Common remedies are system fonts for body text, subsetting with <code>unicode-range</code>, the WOFF2 format, and a deliberate <code>font-display</code> choice. The second is images with Japanese text baked in: when a banner puts the headline, price and campaign terms inside one large image, that image is often the largest element in view and so becomes the LCP element. web.dev's advice is to make the LCP image discoverable in the HTML, give it <code>fetchpriority="high"</code>, never lazy-load it, and set explicit sizes on images and embeds so the layout does not jump.</p>
+
+<h2>Which structured data still matters in 2026?</h2>
+<p>Structured data is code that describes a page's content in a standard vocabulary, mostly schema.org. Google supports JSON-LD, Microdata and RDFa, and generally recommends JSON-LD. Markup makes a page eligible for some search features; it does not guarantee them, and every required property must be present.</p>
+<p>Check the current list before you build. Google's search gallery, last updated in October 2026, lists features such as Article, Breadcrumb, Local business, Organization, Product, Review snippet and Video. Several types have been retired: the FAQ rich result stopped appearing in Google Search from 7 May 2026 and its documentation was removed on 15 June 2026, and course info, estimated salary, learning video, special announcement, vehicle listing and practice problem results are no longer shown. A short original breadcrumb example:</p>
+<pre><code>&lt;script type="application/ld+json"&gt;
+{"@context": "https://schema.org", "@type": "BreadcrumbList",
+ "itemListElement": [
+  {"@type": "ListItem", "position": 1, "name": "キッチン用品", "item": "https://example.jp/kitchen/"},
+  {"@type": "ListItem", "position": 2, "name": "包丁", "item": "https://example.jp/kitchen/knives/"}
+ ]}
+&lt;/script&gt;</code></pre>
+<p>Validate with Google's Rich Results Test and then watch the rich result reports in Search Console, because templates can break markup silently. How AI answers read the same pages is covered in <a href="/ai-search/how-ai-search-engines-work/">how AI search engines work</a>.</p>
+
+<h2>Which Search Console reports should you watch?</h2>
+<p>Three reports cover most technical problems. The <strong>Page indexing report</strong> shows how many URLs Google has indexed and gives a reason for each URL it has not. The reasons include "URL blocked by robots.txt", "URL marked 'noindex'", "Server error (5xx)", "Soft 404", "Not found (404)", "Page with redirect", "Crawled - currently not indexed", "Discovered - currently not indexed", "Duplicate without user-selected canonical" and "Alternate page with proper canonical tag", with "Indexed, though blocked by robots.txt" shown as a warning. Google is clear that you should not expect every URL to be indexed, only the canonical pages, and that non-indexed URLs can be fine. Example lists are capped at 1,000 rows.</p>
+<p>The <strong>URL Inspection tool</strong> shows what Google has stored for one URL, including the canonical it selected, and the HTML and HTTP responses from the crawl. "Test Live URL" fetches the page now and shows a screenshot, and "Request indexing" asks Google to try the page again after a change. The <strong>Core Web Vitals report</strong> uses real-user data from the Chrome UX Report, groups similar URLs, reports mobile and desktop separately, labels each group by its worst metric, and omits groups without enough data.</p>
+
+<h2>How is technical SEO different in Japan and elsewhere?</h2>
+<p>The rules are the same everywhere; the Japanese language adds its own traps.</p>
+<div class="tablewrap"><table>
+<caption>Technical SEO: what differs for a Japanese site</caption>
+<thead><tr><th scope="col">Area</th><th scope="col">Japanese site</th><th scope="col">English-language site</th></tr></thead>
+<tbody>
+<tr><td>Search engines to satisfy</td><td>Google, and Yahoo! JAPAN, which uses Google's search technology</td><td>Google, plus engines such as Bing that run their own crawlers</td></tr>
+<tr><td>Character encoding</td><td>Japanese legacy encodings (Shift_JIS, EUC-JP, ISO-2022-JP) exist; a mismatch with UTF-8 produces mojibake</td><td>Plain ASCII text is encoded identically in UTF-8, so a mismatch is less visible</td></tr>
+<tr><td>URLs</td><td>Japanese slugs are percent-encoded; full-width and half-width forms, and kana or kanji spellings, create separate URLs</td><td>ASCII words need no encoding; upper and lower case are the main variants</td></tr>
+<tr><td>Word separation</td><td>Japanese is written without spaces, so hyphens between words apply mainly to romaji or English slugs</td><td>Hyphens separate English words naturally</td></tr>
+<tr><td>Fonts</td><td>CJK fonts may have over 10,000 characters; subsetting matters</td><td>Latin fonts of roughly 100 to 1,000 glyphs</td></tr>
+<tr><td>Language versions</td><td>Japanese plus English or Chinese pages need clear signals (see the hreflang guide)</td><td>Regional versions, for example for the UK and the US, need the same kind of signals</td></tr>
+</tbody></table></div>
+
+<h2>How did technical SEO develop?</h2>
+<p>The tools on this page arrived one at a time. In July 2019 Google published a post on formalising the Robots Exclusion Protocol, the specification behind robots.txt. Google introduced the canonical link element on its blog in February 2009. It announced mobile-first indexing experiments in November 2016 and reported in October 2023 that the move was complete. web.dev first published the Web Vitals article in May 2020, and INP replaced First Input Delay in 2024. Structured data has moved in the other direction recently, with Google retiring several rich result types in 2025 and 2026.</p>
+<p>Japan's path had its own milestones. Yahoo! JAPAN adopted Google's search technology after the 2010 agreement, which is why Japanese technical work focuses on Googlebot. Japanese text also has encodings of its own from before UTF-8, which is why Shift_JIS, EUC-JP and ISO-2022-JP still have a place, as legacy entries, in today's Encoding Standard.</p>
+
+<h2>A worked example: moving an older Japanese shop to a new platform</h2>
+<p>Take an illustrative kitchenware brand with an older shop. Its product pages use URLs such as <code>/item.php?id=210</code>, the HTML is in Shift_JIS, smartphone visitors are sent to <code>/sp/item.php?id=210</code>, and a robots.txt rule blocks an old campaign folder to "hide" it. The new platform uses <code>/products/knife-210/</code>, UTF-8 and responsive templates. A sound plan, step by step:</p>
+<ul class="check">
+<li>Map every old URL, desktop and <code>/sp/</code>, to one new URL, and serve a single-hop 301 from each.</li>
+<li>Convert all text to UTF-8 and check that the server's <code>Content-Type</code> header and the meta charset agree.</li>
+<li>Remove the campaign folder from robots.txt, return 410 or 404 for pages that are gone, or set noindex on pages that must stay reachable.</li>
+<li>Generate a new UTF-8 sitemap of canonical 200 URLs only, with honest lastmod dates in +09:00.</li>
+<li>After launch, use URL Inspection on a sample of old and new URLs and watch the Page indexing report for "Page with redirect" growing and errors shrinking.</li>
+</ul>
+<p>The numbers in such a project are yours to measure; this page does not suggest how long reindexing takes, because Google publishes no fixed timeline. The full section-by-section checklist lives in the <a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a>, and the <a href="/free-tools/seo-ai-audit/">free SEO + AI audit tool</a> runs basic checks on a single page.</p>
+
+<h2>How do you run a basic technical check?</h2>
+<ol class="steps">
+<li id="step-1"><strong>Fetch robots.txt.</strong> Open it on every host you use. Confirm it returns 200, is UTF-8, is well under 500 KiB, and does not block pages, scripts or styles you need indexed or rendered.</li>
+<li id="step-2"><strong>Search for stray noindex.</strong> Check templates and HTTP headers for noindex on pages that should rank, and make sure pages you do want hidden are not also blocked in robots.txt.</li>
+<li id="step-3"><strong>Check canonicals.</strong> On a sample of pages with parameters, compare the declared canonical with the one Google selected in URL Inspection.</li>
+<li id="step-4"><strong>Validate the sitemap.</strong> Confirm UTF-8, absolute URLs, under 50,000 URLs or 50MB per file, and only canonical 200 URLs listed.</li>
+<li id="step-5"><strong>Trace redirects and errors.</strong> Follow old URLs to their final destination, flatten chains to one hop, and look for soft 404s.</li>
+<li id="step-6"><strong>Compare mobile and desktop.</strong> Check that text, headings, structured data and alt text are the same on the mobile version.</li>
+<li id="step-7"><strong>Check encoding and URLs.</strong> Confirm the meta charset and server header both say UTF-8, and that each page has one URL form, with no full-width or alternative-kana duplicates.</li>
+<li id="step-8"><strong>Review Core Web Vitals and structured data.</strong> Read the Core Web Vitals report for poor URL groups, check fonts and the LCP image, and test markup against the current search gallery.</li>
+</ol>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>Does robots.txt stop a page from appearing in Google?</summary><p>No. Google says robots.txt is not a mechanism for keeping a web page out of Google. It controls crawling. A blocked URL can still be indexed if other pages link to it, and may then appear without a description. To keep a page out of results, use noindex and leave the page crawlable.</p></details><details><summary>Why is my noindex page still in Google&#x27;s results?</summary><p>The most common reason is that the page is also blocked in robots.txt, so Google never reads the noindex rule. Google states that the page must not be blocked by robots.txt for noindex to work. Remove the block, wait for a recrawl, and check the page in the URL Inspection tool.</p></details><details><summary>How many URLs can one XML sitemap contain?</summary><p>Google's limit is 50,000 URLs or 50MB uncompressed per sitemap file. The file must be UTF-8 encoded and use absolute URLs. Larger sites use a sitemap index file, which can list up to 50,000 sitemaps, and Search Console accepts up to 500 index files per site.</p></details><details><summary>Can I use Japanese characters in URLs?</summary><p>Yes. Google's URL guidance says Japanese words in the URL are fine for a Japanese audience, and that non-ASCII characters should be percent encoded. Browsers display the readable form. Keep one form per page, because full-width and half-width characters, or kana and kanji spellings, create different URLs.</p></details><details><summary>Should a Japanese website still use Shift_JIS?</summary><p>No. The W3C advises always using UTF-8, and the WHATWG Encoding Standard requires UTF-8 for new content and lists Shift_JIS as a legacy encoding. Google requires UTF-8 for sitemaps and robots.txt. Declare the charset within the first 1024 bytes and make the server header match it.</p></details><details><summary>How many redirects will Googlebot follow?</summary><p>Google's crawlers follow up to 10 redirect hops by default. Permanent redirects (301 and 308) are a strong signal that the target should be processed, temporary ones (302 and 307) a weak signal. Flatten old chains to a single hop and use server-side redirects where possible.</p></details><details><summary>What are the Core Web Vitals thresholds?</summary><p>Measured at the 75th percentile of page loads, separately for mobile and desktop: Largest Contentful Paint of 2.5 seconds or less, Interaction to Next Paint of 200 milliseconds or less, and Cumulative Layout Shift of 0.1 or less. Search Console labels LCP over 4 seconds, INP over 500 milliseconds and CLS over 0.25 as poor.</p></details><details><summary>Why do Japanese web fonts slow pages down?</summary><p>web.dev notes that CJK fonts may have over 10,000 characters, against roughly 100 to 1,000 glyphs in Latin fonts. A large font file can delay text and push back LCP, and font swapping can shift the layout. System fonts, subsetting with unicode-range, WOFF2 and a deliberate font-display choice help.</p></details><details><summary>Does FAQ markup still create rich results in Google?</summary><p>No. Google's documentation updates say the FAQ rich result stopped appearing in Google Search from 7 May 2026, and its documentation was removed on 15 June 2026. Check Google's search gallery for the structured data features it currently supports, such as Breadcrumb, Organization, Product and Article.</p></details><details><summary>Which Search Console reports matter most for technical SEO?</summary><p>The Page indexing report, which gives a reason for every URL not indexed; the URL Inspection tool, which shows the canonical Google selected and the crawled HTML; and the Core Web Vitals report, which uses real-user Chrome data. Google says you should not expect every URL to be indexed, only canonical pages.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>In-depth guide to how Google Search works (three stages; updated 18 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/fundamentals/how-search-works" rel="noopener">https://developers.google.com/search/docs/fundamentals/how-search-works</a> (checked 31 December 2026)</li><li>Robots.txt introduction and guide (not a way to keep a page out of Google; updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/robots/intro</a> (checked 31 December 2026)</li><li>How Google interprets the robots.txt specification (500 KiB limit, 24-hour cache, status codes; updated 4 December 2026), Google Crawling Infrastructure documentation. <a href="https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec" rel="noopener">https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec</a> (checked 31 December 2026)</li><li>Block search indexing with noindex (page must not be blocked by robots.txt; updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/block-indexing</a> (checked 31 December 2026)</li><li>How to specify a canonical with rel=&quot;canonical&quot; and other methods (updated 10 July 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls</a> (checked 31 December 2026)</li><li>Build and submit a sitemap (50MB uncompressed or 50,000 URLs; UTF-8; updated 7 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap</a> (checked 31 December 2026)</li><li>Manage your sitemaps with sitemap index files (500 index files per site; no nesting; updated 7 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps</a> (checked 31 December 2026)</li><li>How HTTP status codes affect Google&#x27;s crawlers (up to 10 redirect hops; updated 4 February 2026), Google Crawling Infrastructure documentation. <a href="https://developers.google.com/crawling/docs/troubleshooting/http-status-codes" rel="noopener">https://developers.google.com/crawling/docs/troubleshooting/http-status-codes</a> (checked 31 December 2026)</li><li>Redirects and Google Search (updated 16 November 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/301-redirects" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/301-redirects</a> (checked 31 December 2026)</li><li>Understand JavaScript SEO basics (crawling, rendering, indexing; updated 4 March 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics</a> (checked 31 December 2026)</li><li>Mobile-first indexing best practices (updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing</a> (checked 31 December 2026)</li><li>URL structure best practices for Google Search (percent encoding, hyphens, case sensitivity; updated 21 October 2026), Google Search Central. <a href="https://developers.google.com/search/docs/crawling-indexing/url-structure" rel="noopener">https://developers.google.com/search/docs/crawling-indexing/url-structure</a> (checked 31 December 2026)</li><li>Declaring character encodings in HTML (use UTF-8; declaration within the first 1024 bytes), W3C Internationalization. <a href="https://www.w3.org/International/questions/qa-html-encoding-declarations" rel="noopener">https://www.w3.org/International/questions/qa-html-encoding-declarations</a> (checked 31 December 2026)</li><li>Encoding Standard (UTF-8 required for new content; Shift_JIS, EUC-JP and ISO-2022-JP listed as legacy encodings; last updated 21 December 2026), WHATWG. <a href="https://encoding.spec.whatwg.org/" rel="noopener">https://encoding.spec.whatwg.org/</a> (checked 31 December 2026)</li><li>Web Vitals (LCP 2.5 s, INP 200 ms, CLS 0.1 at the 75th percentile; updated 31 October 2024), web.dev. <a href="https://web.dev/articles/vitals" rel="noopener">https://web.dev/articles/vitals</a> (checked 31 December 2026)</li><li>The most effective ways to improve Core Web Vitals (updated 31 October 2024), web.dev. <a href="https://web.dev/articles/top-cwv" rel="noopener">https://web.dev/articles/top-cwv</a> (checked 31 December 2026)</li><li>Best practices for fonts (subsetting, WOFF2, font-display; CJK fonts may have over 10,000 characters; updated 4 October 2022), web.dev. <a href="https://web.dev/articles/font-best-practices" rel="noopener">https://web.dev/articles/font-best-practices</a> (checked 31 December 2026)</li><li>Understanding Core Web Vitals and Google search results (updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/core-web-vitals" rel="noopener">https://developers.google.com/search/docs/appearance/core-web-vitals</a> (checked 31 December 2026)</li><li>Core Web Vitals report (CrUX field data; Good, Needs improvement, Poor thresholds), Search Console Help. <a href="https://support.google.com/webmasters/answer/9205520?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9205520?hl=en</a> (checked 31 December 2026)</li><li>Introduction to structured data markup in Google Search (JSON-LD recommended; updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data" rel="noopener">https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data</a> (checked 31 December 2026)</li><li>Structured data markup that Google Search supports (search gallery; updated 16 October 2026), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/structured-data/search-gallery" rel="noopener">https://developers.google.com/search/docs/appearance/structured-data/search-gallery</a> (checked 31 December 2026)</li><li>Latest Google Search documentation updates (FAQ rich result no longer shown from 7 May 2026; documentation removed 15 June 2026), Google Search Central. <a href="https://developers.google.com/search/updates" rel="noopener">https://developers.google.com/search/updates</a> (checked 31 December 2026)</li><li>Page indexing report (reasons pages are not indexed), Search Console Help. <a href="https://support.google.com/webmasters/answer/7440203?hl=en" rel="noopener">https://support.google.com/webmasters/answer/7440203?hl=en</a> (checked 31 December 2026)</li><li>Inspect and troubleshoot a single page (URL Inspection tool), Search Console Help. <a href="https://support.google.com/webmasters/answer/12482179?hl=en" rel="noopener">https://support.google.com/webmasters/answer/12482179?hl=en</a> (checked 31 December 2026)</li><li>Keeping content discoverable with sitemaps in AI powered search (31 July 2025), Bing Webmaster Blog. <a href="https://blogs.bing.com/webmaster/2025/7/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search/" rel="noopener">https://blogs.bing.com/webmaster/2025/7/Keeping-Content-Discoverable-with-Sitemaps-in-AI-Powered-Search/</a> (checked 31 December 2026)</li><li>Specify your canonical (February 2009), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2009/02/specify-your-canonical" rel="noopener">https://developers.google.com/search/blog/2009/02/specify-your-canonical</a> (checked 31 December 2026)</li><li>Mobile-first indexing (November 2016), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2016/11/mobile-first-indexing" rel="noopener">https://developers.google.com/search/blog/2016/11/mobile-first-indexing</a> (checked 31 December 2026)</li><li>Formalizing the Robots Exclusion Protocol specification (July 2019), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2019/07/rep-id" rel="noopener">https://developers.google.com/search/blog/2019/07/rep-id</a> (checked 31 December 2026)</li><li>Mobile-first indexing has landed - thanks for all your support (October 2023), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2023/10/mobile-first-is-here" rel="noopener">https://developers.google.com/search/blog/2023/10/mobile-first-is-here</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN への検索技術と検索連動型広告配信システムの提供について (27 July 2010), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/" rel="noopener">https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN press release on adopting Google search and search-ad technology, 27 July 2010 (PDF), LY Corporation (archive of Yahoo Japan Corporation). <a href="https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf" rel="noopener">https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf</a> (checked 31 December 2026)</li></ol>
+<p class="note">All sources are official documentation: Google Search Central, Google's crawling documentation, Search Console Help, web.dev, the W3C, the WHATWG, the Bing Webmaster Blog and LY Corporation. The site migration is an illustrative example with no real figures. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/seo-japan/seo-audit-checklist/"><b>SEO audit checklist for Japan</b><span>A section-by-section check of a Japanese website&#x27;s organic search health.</span></a><a href="/seo-japan/hreflang-japan/"><b>Multilingual sites and hreflang for Japan</b><span>How to tell Google which page is for Japan, and the common hreflang mistakes.</span></a><a href="/seo-japan/ecommerce-seo-japan/"><b>E-commerce SEO in Japan</b><span>Category pages, product pages, filters and stock for an online store in Japan.</span></a><a href="/free-tools/seo-ai-audit/"><b>Free SEO + AI audit tool</b><span>Run basic SEO and AI search checks on one page in your browser.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/seo-japan/">SEO in Japan</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Keyword research</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit</a></li><li><a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan: the complete guide for international businesses</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li><li><a href="/free-tools/seo-ai-audit/">Free SEO + AI audit tool</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>
