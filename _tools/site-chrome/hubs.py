@@ -38,6 +38,13 @@ HUBS = {
    ("Five stages", "#stages"), ("Agency types", "#types"), ("Scorecard", "#scorecard"), ("Quote model", "#quote"),
    ("Questions", "#questions"), ("Documents", "#documents"), ("Contract", "#contract"),
    ("Disclosure", "#disclosure"), ("Legal notes", "#legal"), ("Related", "#related")]},
+ "/marketing-costs-japan/": {"name": "Marketing costs in Japan", "group": "budget", "links": [
+   ("Start here", "/marketing-costs-japan/"), ("Rate card", "/marketing-costs-japan/advertising-rate-card-japan/"),
+   ("Sample budgets", "/marketing-costs-japan/sample-marketing-budgets-japan/"), ("Agency fees", "/marketing-costs-japan/how-agencies-charge-japan/"),
+   ("Digital", "/marketing-costs-japan/digital-marketing-guide/"), ("Paid ads", "/marketing-costs-japan/paid-ads-japan/"),
+   ("Advertising media", "/marketing-costs-japan/paid-media-japan/"), ("TV", "/marketing-costs-japan/tv-advertising-japan/"),
+   ("Trains and stations", "/marketing-costs-japan/train-station-advertising-japan/"), ("Measuring results", "/marketing-costs-japan/advertising-results-measurement-japan/"),
+   ("Rules", "/marketing-costs-japan/marketing-rules-japan/"), ("FAQ", "/marketing-costs-japan/marketing-cost-faq-japan/")]},
  "/free-tools/": {"name": "Free tools", "group": "tools", "links": [
    ("All tools", "/free-tools/"), ("SEO + AI audit", "/free-tools/seo-ai-audit/"),
    ("Keyword research", "/free-tools/keyword-research/"), ("A/B test calculator", "/free-tools/ab-testing-calculator/"),

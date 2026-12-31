@@ -41,7 +41,7 @@ def apply(path, url):
     if "<!-- sk-header:start" in h:
         h = re.sub(r"<!-- sk-header:start.*?<!-- sk-header:end -->", lambda _: hb, h, flags=re.S)
     else:
-        h, n = re.subn(r'<a class="skip(?:-link)?" href="#[^"]+">Skip to content</a>\s*<header\b.*?</header>', lambda _: hb, h, count=1, flags=re.S)
+        h, n = re.subn(r'<a class="skip(?:-link)?" href="#[^"]+">\s*Skip to content\s*</a>\s*<header\b.*?</header>', lambda _: hb, h, count=1, flags=re.S)
         if n != 1:  # header with no skip link in front of it
             h, n = re.subn(r'(?:<!-- Header -->\s*)?<header\b.*?</header>', lambda _: hb, h, count=1, flags=re.S)
         if n != 1: raise SystemExit("no old header found in " + path)
@@ -57,8 +57,8 @@ def apply(path, url):
             h = h[:i + 7] + "\n" + fb + h[i + 7:]
     # old page CSS written for a bare <header>/<footer> must not style the shared ones
     def scope(css):
-        css = re.sub(r'(?<![\w.#:-])header(?=[\s,{:>+~\[])', 'header:not(.sk-header)', css)
-        return re.sub(r'(?<![\w.#:-])footer(?=[\s,{:>+~\[])', 'footer:not(.sk-footer)', css)
+        css = re.sub(r'(?<![\w.#:-])header(?!:not\(\.sk-)(?=[\s,{:>+~\[])', 'header:not(.sk-header)', css)
+        return re.sub(r'(?<![\w.#:-])footer(?!:not\(\.sk-)(?=[\s,{:>+~\[])', 'footer:not(.sk-footer)', css)
     h = re.sub(r'(<style\b[^>]*>)(.*?)(</style>)', lambda m: m.group(1) + scope(m.group(2)) + m.group(3), h, flags=re.S)
     if h != orig:
         open(path, "w", encoding="utf-8").write(h)
