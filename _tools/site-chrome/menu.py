@@ -9,7 +9,7 @@ GROUPS = [
    {"title":"AI search and GEO","href":"/ai-search/","desc":"How AI answers choose and cite sources",
     "links":[("How AI search engines work","/ai-search/how-ai-search-engines-work/"),("SEO vs GEO vs AEO","/ai-search/seo-vs-geo-aeo-llmo/"),("AI citations explained","/ai-search/citations/"),("Measure AI search visibility","/ai-search/measure-ai-search-visibility/")]},
    {"title":"SEO in Japan","href":"/seo-japan/","desc":"Organic search: keywords, technical SEO, audits",
-    "links":[("The complete guide","/marketing-intelligence/pages/seo-in-japan.html"),("Japanese keyword research","/seo-japan/japanese-keyword-research-seo/"),("Technical SEO","/seo-japan/technical-seo-japan/"),("hreflang for Japan","/seo-japan/hreflang-japan/"),("E-commerce SEO","/seo-japan/ecommerce-seo-japan/"),("SEO audit checklist","/seo-japan/seo-audit-checklist/"),("SEO costs in Japan","/marketing-costs-japan/seo-cost-japan/")]},
+    "links":[("The complete guide","/marketing-intelligence/pages/seo-in-japan.html"),("Japanese keyword research","/seo-japan/japanese-keyword-research-seo/"),("Technical SEO","/seo-japan/technical-seo-japan/"),("hreflang for Japan","/seo-japan/hreflang-japan/"),("E-commerce SEO","/seo-japan/ecommerce-seo-japan/"),("SEO audit checklist","/seo-japan/seo-audit-checklist/"),("Recover a traffic drop","/seo-japan/seo-traffic-drop/"),("SEO costs in Japan","/marketing-costs-japan/seo-cost-japan/")]},
   ]},
  {"id":"media","label":"Social & media","blurb":"Social, creators and traditional media in Japan.",
   "cols":[

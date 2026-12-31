@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real SEO traffic drop or tracking problem? | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Tell a real fall in organic search traffic from a measurement problem: Search Console vs GA4, consent mode, tag changes, data delays and channel rules in Japan.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Real SEO traffic drop or tracking problem? | shashikant.jp">
+<meta property="og:description" content="Tell a real fall in organic search traffic from a measurement problem: Search Console vs GA4, consent mode, tag changes, data delays and channel rules in Japan.">
+<meta property="og:url" content="https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEO in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta name="twitter:title" content="Real SEO traffic drop or tracking problem? | shashikant.jp">
+<meta name="twitter:description" content="Tell a real fall in organic search traffic from a measurement problem: Search Console vs GA4, consent mode, tag changes, data delays and channel rules in Japan.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+pre{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0;overflow-x:auto;max-width:100%;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+pre code{font:inherit}
+:not(pre)>code{overflow-wrap:anywhere}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/#webpage",
+   "url": "https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/",
+   "name": "Real SEO traffic drop or tracking problem? | shashikant.jp",
+   "description": "Tell a real fall in organic search traffic from a measurement problem: Search Console vs GA4, consent mode, tag changes, data delays and channel rules in Japan.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/#article",
+   "headline": "Is it a real traffic drop or a tracking problem?",
+   "description": "Tell a real fall in organic search traffic from a measurement problem: Search Console vs GA4, consent mode, tag changes, data delays and channel rules in Japan.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/seo-japan/og-seo-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/seo-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Web analytics"
+    },
+    {
+     "@type": "Thing",
+     "name": "Google Search Console"
+    },
+    {
+     "@type": "Thing",
+     "name": "Google Analytics 4"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "real traffic drop or tracking problem, Search Console GA4 difference, 自然検索 流入 減少 計測, サーチコンソール アナリティクス 数値 違い, consent mode organic traffic",
+   "citation": [
+    "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+    "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console",
+    "https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic",
+    "https://support.google.com/webmasters/answer/17010575?hl=en",
+    "https://support.google.com/webmasters/answer/96568?hl=en",
+    "https://support.google.com/webmasters/answer/7576553?hl=en-GB",
+    "https://support.google.com/webmasters/answer/17011259?hl=en",
+    "https://support.google.com/webmasters/answer/6211453?hl=en",
+    "https://support.google.com/webmasters/answer/17010961?hl=en",
+    "https://support.google.com/analytics/answer/10737381?hl=en",
+    "https://support.google.com/analytics/answer/11198161?hl=en",
+    "https://support.google.com/analytics/answer/9756891?hl=en",
+    "https://support.google.com/analytics/answer/13051316?hl=en",
+    "https://support.google.com/analytics/answer/9383630?hl=en",
+    "https://support.google.com/analytics/answer/10000067?hl=en",
+    "https://developers.google.com/tag-platform/security/concepts/consent-mode",
+    "https://support.google.com/analytics/answer/11161109?hl=en",
+    "https://support.google.com/analytics/answer/14847402?hl=en",
+    "https://support.google.com/analytics/answer/10327750?hl=en",
+    "https://support.google.com/analytics/answer/10089681?hl=en",
+    "https://support.google.com/trends/answer/4365533?hl=en",
+    "https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/gaibusoushin_kiritsu.html",
+    "https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/",
+    "https://gs.statcounter.com/search-engine-market-share/all/japan/",
+    "https://gs.statcounter.com/search-engine-market-share/mobile/japan/"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "SEO in Japan",
+     "item": "https://shashikant.jp/seo-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Traffic drop",
+     "item": "https://shashikant.jp/seo-japan/seo-traffic-drop/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Real drop or tracking?",
+     "item": "https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Which tool should I trust when Search Console and GA4 disagree?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Trust Search Console for how many people came from Google Search. Google's own guide says the source of truth for Search performance will always be Search Console, while Analytics is the source of truth for on-site behaviour. Use GA4 to see what visitors did after arriving, and investigate GA4 when the gap between the two suddenly changes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why is my GA4 organic traffic lower than Search Console clicks?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google lists several reasons: missing tags, visitors who opt out of tracking or block JavaScript, different time zones, attribution, canonical URLs and bot filtering. Small, steady gaps are normal. A gap that widens on one date usually points to a consent banner, a tag change or a redirect that removes the referrer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does Search Console data take to appear?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Search Console Help says collected data is usually available in 2 to 3 days. The newest data can be preliminary and is drawn as a dotted line. Search Console data shown inside GA4 is available 48 hours after Search Console collects it, so do not judge the last few days in either tool."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does a cookie consent banner reduce GA4 organic traffic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It can. With basic consent mode, no data goes to Google when a visitor declines, not even the consent status. With advanced consent mode, tags send cookieless pings. GA4 models declined users only after a property sends at least 1,000 denied events a day for 7 days and meets a user threshold, and never for dates before it became eligible."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a consent banner required for websites in Japan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not always. Japan's 外部送信規律, in force from 16 June 2023, lets covered businesses choose notice or publication, consent, or an opt-out when tags send user information to third parties. The ministry says online sales of a company's own products and company homepages are outside the rule. Other laws may apply, so take legal advice."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do clicks from AI Overviews and AI Mode count as organic in GA4?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Google's default channel group page says the AI Assistant channel excludes Google's AI Overviews and AI Mode, which fall under Organic Search. The AI Assistant channel covers referrals from tools such as ChatGPT or Gemini. Search Console's Generative AI report shows clicks from Google's AI features."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why did my Search Console impressions drop while clicks stayed the same?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Often because of a reporting change. Google's anomalies log records a logging error that affected impressions from 13 May 2025 until 27 April 2026, with clicks unaffected. FAQ rich results also stopped appearing from 7 May 2026, lowering FAQ impressions. If clicks hold steady, visitors did not fall."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Search Console include Yahoo! JAPAN clicks?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Do not assume so. Yahoo! JAPAN's web results have used Google's search technology since the 2010 agreement, but Search Console defines a click as a click from Google Search results and its documentation does not say Yahoo! JAPAN's results pages are included. Compare Search Console with GA4 visits from Google only."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I tell a real drop from a tracking problem quickly?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Compare the weekly ratio of GA4 Google organic sessions to Search Console clicks for the same country and device. A stable ratio with falling totals suggests a real drop. A ratio that steps down on one date suggests measurement. Confirm with server logs, the anomalies log and your own change log."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/#howto",
+   "name": "Check whether an organic traffic drop is real or a tracking problem",
+   "description": "Cross-check Search Console, GA4, server logs and Google Trends for the same dates, country and device before changing any pages.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Fix the comparison window",
+     "text": "Choose the drop period, the same length before it and, where seasonality matters, the same weeks a year earlier.",
+     "url": "https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Read Search Console clicks",
+     "text": "Filter the Performance report to Japan and to the Japanese folder or hostname, and compare clicks across the window.",
+     "url": "https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Check the data anomalies log",
+     "text": "Match the start of the drop against Google's list of known reporting events and the metric each one affected.",
+     "url": "https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Filter GA4 to Google organic",
+     "text": "Use session source google and medium organic, with the same country and device filters as Search Console.",
+     "url": "https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Compare the weekly ratio",
+     "text": "Divide GA4 Google organic sessions by Search Console clicks each week and look for a step change on one date.",
+     "url": "https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Check where visits moved",
+     "text": "See whether Direct, Referral or Unassigned rose on the date organic fell, and look for tag, banner or redirect changes.",
+     "url": "https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/#step-6"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 7,
+     "name": "Confirm with logs and demand",
+     "text": "Count Google-referred landing page requests in server logs and compare top queries in Google Trends.",
+     "url": "https://shashikant.jp/seo-japan/seo-traffic-drop/real-drop-or-tracking/#step-7"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item" data-current=""><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/seo-japan/seo-traffic-drop/">Recover a traffic drop</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/seo-japan/">SEO in Japan</a><a class="sk-hubbar__link" href="/seo-japan/">Start here</a><a class="sk-hubbar__link" href="/seo-japan/japanese-keyword-research-seo/">Keywords</a><a class="sk-hubbar__link" href="/seo-japan/technical-seo-japan/">Technical</a><a class="sk-hubbar__link" href="/seo-japan/hreflang-japan/">hreflang</a><a class="sk-hubbar__link" href="/seo-japan/ecommerce-seo-japan/">E-commerce</a><a class="sk-hubbar__link" href="/seo-japan/seo-audit-checklist/">Audit</a><a class="sk-hubbar__link" href="/seo-japan/seo-traffic-drop/">Traffic drops</a><a class="sk-hubbar__link" href="/seo-japan/site-migration-seo/">Migrations</a><a class="sk-hubbar__link" href="/seo-japan/seo-agency-japan/">Hiring help</a><a class="sk-hubbar__link" href="/seo-japan/international-seo-japan/">Foreign brands</a><a class="sk-hubbar__link" href="/marketing-intelligence/pages/seo-in-japan.html">Complete guide</a><a class="sk-hubbar__link" href="/marketing-costs-japan/seo-cost-japan/">Costs</a><a class="sk-hubbar__link" href="/free-tools/seo-ai-audit/">Free audit tool</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/seo-japan/">SEO in Japan</a></li><li><a href="/seo-japan/seo-traffic-drop/">Traffic drop</a></li><li aria-current="page">Real drop or tracking?</li></ol></nav>
+<article>
+<h1>Is it a real traffic drop or a tracking problem?</h1>
+<p class="standfirst">Before anyone rewrites pages or blames an algorithm update, check that the fall is in the searches and not in the measurement. This guide shows what each tool counts, why the numbers drift apart, and a cross-check you can finish in an afternoon.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 19 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">A fall in organic traffic is real when Search Console clicks fall along with your analytics sessions and server logs. If Search Console clicks hold steady while analytics drops, the cause is usually measurement: a consent banner, a broken or moved tag, a redirect that strips the referrer, a channel rule, or a data delay. Check Search Console first, because Google calls it the source of truth for search performance.</p>
+<ul><li>Search Console data is usually available in <strong>2 to 3 days</strong>, and its daily figures follow <strong>Pacific Time</strong>, not Japan time.</li><li>Google lists reasons the two tools differ, including <strong>consent choices, time zones, attribution, canonical URLs and bot filtering</strong>.</li><li>GA4 models users who decline analytics cookies only after a property sends <strong>at least 1,000 denied events a day for 7 days</strong> and meets a user threshold.</li><li>Google's log of reporting problems records a logging error that affected Search Console impressions from <strong>13 May 2025 to 27 April 2026</strong>; clicks were not affected.</li></ul>
+</section>
+
+<h2>Why check the measurement before treating a fall as real?</h2>
+<p>Because some "traffic drops" are changes in how visits are counted, not in how many people arrived. Fixing a page that was never the problem wastes weeks, and a real drop that is misread as a tracking bug goes untreated. Google's own guide to debugging search traffic drops lists "reporting or tracking glitches" next to algorithm updates, technical problems, security and spam issues, and changes in what people search for.</p>
+<p>This page covers the measurement side only. It explains what Search Console, Google Analytics 4 (GA4) and your server logs each count, the documented reasons they disagree, how consent banners and tag changes cut numbers, how GA4 decides a visit is organic, and how to cross-check. If the check shows the drop is real, the next step is the full diagnosis and recovery method in <a href="/seo-japan/seo-traffic-drop/">recovering from an organic traffic drop</a>.</p>
+<p>A simple rule frames everything below. A real drop shows up in every honest source at once. A tracking problem shows up in one source and not the others, or it starts on the day someone changed a tag, a banner or a template.</p>
+
+<h2>What does each tool actually count?</h2>
+<p>Each tool measures a different moment in the visit, so each answers a different question. Search Console counts what happened on Google's results page. GA4 counts what happened after your page loaded and its tag ran. Server logs count requests that reached your server.</p>
+<div class="tablewrap"><table>
+<caption>What each source counts for organic search</caption>
+<thead><tr><th scope="col">Source</th><th scope="col">Main unit</th><th scope="col">When it counts</th><th scope="col">Blind spots</th></tr></thead>
+<tbody>
+<tr><td>Search Console Performance report</td><td>Clicks and impressions</td><td>When a user selects your result on Google Search</td><td>Google only; some rare queries hidden for privacy; Google Ads clicks excluded</td></tr>
+<tr><td>GA4</td><td>Sessions, users, key events</td><td>After the page loads and the tag runs</td><td>Visitors who block scripts or decline consent; tag errors; channel rules</td></tr>
+<tr><td>Server logs</td><td>Requests with a Referer header</td><td>When the request reaches your server</td><td>Blank referrers; cached pages; bots unless filtered</td></tr>
+<tr><td>Google Trends</td><td>Relative interest, scaled 0 to 100</td><td>Sampled search interest over time</td><td>No absolute numbers; not your site's data</td></tr>
+</tbody></table></div>
+<p>Google's page on using the two tools together says that "the source of truth for Search performance will always be Search Console", while Analytics is the source of truth for what people do on the site. That is the key to this whole page. When the two disagree about how many people came from Google, believe Search Console first and look for the reason in analytics.</p>
+<dl class="defs">
+<dt>Click (Search Console)</dt><dd>Search Console Help defines it as the number of times a user clicked your site from Google Search results.</dd>
+<dt>Impression (Search Console)</dt><dd>How many times your site appeared in search results.</dd>
+<dt>Session (GA4)</dt><dd>A period in which a user interacts with your site. Google says clicks and sessions are calculated differently and will rarely match exactly.</dd>
+<dt>Referer header</dt><dd>The address a browser sends to say where a visit came from. Google Search uses the "origin" referrer policy, so it sends only the scheme and host, such as <code>https://www.google.co.jp/</code>, never the query.</dd>
+</dl>
+
+<h2>Why do Search Console and GA4 never show the same number?</h2>
+<p>They measure different things in different ways, and Google documents the reasons. Small gaps are normal; Google's advice is to watch the pattern, not the exact totals. A gap becomes interesting only when it changes suddenly.</p>
+<ul class="check">
+<li><strong>Implementation.</strong> Missing tags on some templates undercount GA4. Search Console is processed the same way for every site, so your settings matter less there.</li>
+<li><strong>Cookies and consent.</strong> Users who opt out of tracking reduce GA4 data.</li>
+<li><strong>JavaScript.</strong> Search Console Help notes that tools like Google Analytics count only users with JavaScript enabled.</li>
+<li><strong>Time zone.</strong> The Performance report labels daily data by Pacific Time, while GA4 uses the property's own time zone.</li>
+<li><strong>Attribution.</strong> Search Console counts every click. GA4 assigns credit with an attribution model.</li>
+<li><strong>Canonical URLs.</strong> Search Console reports the Google-selected canonical URL. GA4 reports every URL that carries the tag, so it often shows more URLs.</li>
+<li><strong>Traffic types.</strong> Search Console splits web, image, video, news and Discover. GA4 groups them differently.</li>
+<li><strong>Files.</strong> PDFs can appear in Search Console but are not measured in GA4 unless enhanced measurement records them.</li>
+<li><strong>Bots and processing.</strong> GA4 excludes known bots automatically. Search Console processes its source data in its own way, for example by removing duplicates.</li>
+<li><strong>Privacy and storage.</strong> Search Console omits rare queries and stores "top data rows and not all data rows", so query tables never add up to the chart total.</li>
+</ul>
+<h3>Why does the time zone matter more in Japan?</h3>
+<p>Search Console Help says the Performance report tracks daily data according to local time in California. Japan is many hours ahead of California, so one Search Console "day" covers the late afternoon of one Japanese date and most of the next. A campaign or TV mention on a Japanese evening lands on a different day in Search Console than in a GA4 property set to Japan time. Compare weekly or monthly totals, not single days, when the two tools are set to different zones.</p>
+<h3>Why can GA4 show more Google traffic than Search Console?</h3>
+<p>Because the same Google referrer covers more than web search. Google's guide to identifying its traffic says Discover uses the same referrer values as the surface where people saw it, and other Google services served from the same origins send the same values. Search Console keeps Discover in a separate report. So a GA4 row for <code>google / organic</code> can include Discover and Images visits that the Search results report does not count.</p>
+
+<h2>How do consent banners and consent mode change the numbers?</h2>
+<p>A consent banner can remove a large part of GA4's organic sessions overnight while Search Console clicks do not move. That is the classic sign of a measurement drop. Consent mode is Google's way for a site to tell Google tags whether a visitor agreed to storage and data use. Google states plainly that consent mode does not provide a banner: the site supplies its own banner or a consent management platform, and is responsible for obtaining consent.</p>
+<p>Google's developer documentation lists seven consent types. Four matter most for measurement and ads:</p>
+<ul>
+<li><code>analytics_storage</code>: cookies or app identifiers used for analytics, such as visit duration.</li>
+<li><code>ad_storage</code>: cookies or device identifiers used for advertising.</li>
+<li><code>ad_user_data</code>: consent to send user data to Google for online advertising.</li>
+<li><code>ad_personalization</code>: consent to personalised advertising.</li>
+</ul>
+<p>The others are <code>functionality_storage</code>, <code>personalization_storage</code> and <code>security_storage</code>.</p>
+<h3>What is the difference between basic and advanced consent mode?</h3>
+<div class="tablewrap"><table>
+<caption>Basic and advanced consent mode, as Google describes them</caption>
+<thead><tr><th scope="col">Point</th><th scope="col">Basic</th><th scope="col">Advanced</th></tr></thead>
+<tbody>
+<tr><td>When Google tags load</td><td>Only after the user interacts with the banner</td><td>When the page opens, with a default consent state</td></tr>
+<tr><td>If the user declines</td><td>No data goes to Google, "not even the consent status"</td><td>Tags send cookieless pings without storing cookies</td></tr>
+<tr><td>Modelling</td><td>General model only, for Ads conversions</td><td>Advertiser-specific modelling becomes possible</td></tr>
+</tbody></table></div>
+<h3>Will GA4 fill the gap with modelled data?</h3>
+<p>Only if the property qualifies, and never for the past. GA4's behavioural modelling estimates the activity of users who decline analytics cookies from similar users who accept. Google's eligibility rules include advanced consent mode on all pages, at least 1,000 events per day with <code>analytics_storage</code> denied for at least 7 days, and at least 1,000 daily users with <code>analytics_storage</code> granted for at least 7 of the previous 28 days. Meeting these does not guarantee eligibility. Modelled data appears only from the date the property became eligible, and only when the reporting identity is set to Blended. A smaller Japanese site may never reach these levels, so its GA4 numbers simply fall when a stricter banner goes live.</p>
+<h3>Do consent banners apply to Japanese websites?</h3>
+<p>It depends on the service, and this page does not give legal advice. What the Ministry of Internal Affairs and Communications (総務省) says about one specific rule is clear. Its 外部送信規律 (external transmission rule), added to the 電気通信事業法 (Telecommunications Business Act) by an amendment in June 2022 and in force from 16 June 2023, covers sending users' information to third parties through tags and modules. A covered business must do one of three things: notify or publish the details (通知・公表), obtain consent (同意取得), or offer an opt-out (オプトアウト措置). So consent is one option, not the only one. The ministry lists covered services such as SNS, search services and news or aggregator sites, and says that online sales of a company's own products and ordinary company homepages are not telecommunications business and are outside the rule. Other laws may still apply, so take legal advice on your own site.</p>
+<p>For measurement, the practical point is simpler. A global site that copies a European-style banner, which blocks tags until a visitor chooses, onto its Japanese pages will see GA4 sessions fall even though nobody searched less. Record the date the banner changed.</p>
+
+<h2>How can a tag or template change make traffic disappear?</h2>
+<p>A tag that stops firing, fires late or loses its identity data removes or misfiles sessions while visitors keep arriving. Look for these causes, roughly in order of how often a redesign triggers them:</p>
+<ol class="steps">
+<li><strong>Missing tag on a template.</strong> A new product or article template ships without the Google tag. Organic landing pages on that template vanish from GA4 while Search Console still shows their clicks. Compare the GA4 landing page list with the Search Console Pages tab for the same weeks.</li>
+<li><strong>Tag fires too late.</strong> Google's tagging best practices say to initialise the Google tag before any event method. Late configuration can turn data into "(not set)", and identity problems can inflate Direct and Unassigned traffic.</li>
+<li><strong>Two cookie prefixes.</strong> Google advises one consistent cookie prefix across the site. Mixed prefixes break the link between events and sessions.</li>
+<li><strong>Redirects that drop the referrer.</strong> Google's guide warns that client-side redirects (JavaScript or meta refresh) can replace the Referer, and a stricter <code>Referrer-Policy</code> on a redirect can remove it. A visit from Google then looks like Direct.</li>
+<li><strong>Checkout on another domain.</strong> When visitors pay on a separate payment domain and return, that domain can start a new referral session. GA4 lets you list unwanted referrals, up to 50 conditions per web data stream, and cross-domain measurement handles domains you own.</li>
+<li><strong>Server-side tagging set up halfway.</strong> Google advises against running server-side and standalone client-side tagging for the same property on one page.</li>
+</ol>
+<p>Redesigns and domain moves often trigger several of these at once; the <a href="/seo-japan/site-migration-seo/">site migration guide</a> covers launch checks and the first weeks after a move. The <a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a> also asks whether the analytics tag fires on every template.</p>
+
+<h2>How does GA4 decide a visit is Organic Search?</h2>
+<p>GA4 puts each session into a channel by fixed rules, and a change in those rules or in your tagging can move visits out of Organic Search without any fall in visits. Google's definition is that Organic Search applies when the source matches a list of search sites, or the medium exactly matches "organic". Which sites are on that list is Google's decision; the help page links to a downloadable spreadsheet of sources and categories.</p>
+<div class="tablewrap"><table>
+<caption>GA4 default channels that most often absorb "lost" organic visits</caption>
+<thead><tr><th scope="col">Channel</th><th scope="col">Google's rule, in short</th><th scope="col">How organic visits end up there</th></tr></thead>
+<tbody>
+<tr><td>Direct</td><td>Source is "(direct)" and medium is "(not set)" or "(none)"</td><td>Referrer removed by a redirect, browser privacy setting or app</td></tr>
+<tr><td>Referral</td><td>Medium is "referral", "app" or "link"</td><td>A payment or login domain restarts the session</td></tr>
+<tr><td>Unassigned</td><td>No other channel rule matches</td><td>Custom source or medium values; missing session or user identity</td></tr>
+<tr><td>AI Assistant</td><td>Referrer matches a list of AI assistants</td><td>Visits from tools such as ChatGPT or Gemini, which are not Google Search</td></tr>
+</tbody></table></div>
+<p>Two details trip people up. First, Google's channel page says the AI Assistant channel excludes Google's AI Overviews and AI Mode, which stay in Organic Search. So clicks from AI Overviews in Japanese still count as organic. Second, Google says custom channel groups "can be applied to your reports retroactively", so a group built by an agency can move visits between channels for past dates too, which looks like a drop on a chart that was fine yesterday. Ask who edited the channel groups and when. For how AI answers send visits, see <a href="/ai-search/measure-ai-search-visibility/">measuring AI search visibility</a>.</p>
+<p class="note">Google adds a <code>googsrc=ai-uk</code> parameter only to UK clicks from its AI features, so that marker does not help a Japanese site. Search Console's Generative AI report is the place to see those clicks.</p>
+
+<h2>What data delays and known anomalies should you rule out first?</h2>
+<p>Recent days are incomplete in both tools, and Google publishes a log of its own reporting problems. Rule both out before anything else.</p>
+<div class="tablewrap"><table>
+<caption>Documented delays in Search Console and GA4</caption>
+<thead><tr><th scope="col">Tool</th><th scope="col">What Google says</th></tr></thead>
+<tbody>
+<tr><td>Search Console</td><td>Collected data is usually available in 2 to 3 days; the newest data can be preliminary and is shown as a dotted line</td></tr>
+<tr><td>Search Console data inside GA4</td><td>Available 48 hours after Search Console collects it</td></tr>
+<tr><td>GA4 intraday</td><td>Typically 2 to 6 hours; traffic source fields can be temporarily incomplete</td></tr>
+<tr><td>GA4 daily</td><td>Typically 12 hours; Google says this is not a guarantee</td></tr>
+<tr><td>GA4 key event credit</td><td>Attribution can change for up to 12 days after the key event</td></tr>
+</tbody></table></div>
+<p>Then open Search Console's data anomalies page, which records known issues from the last 3 to 16 months. Entries checked on 31 December 2026 include:</p>
+<ul>
+<li>A logging error that stopped Search Console accurately reporting impressions from 13 May 2025 until 27 April 2026. Only impressions, CTR and average position were affected; clicks were not.</li>
+<li>From 7 May 2026, FAQ rich results no longer appear in Google Search, so FAQ impressions fell. This was a real change in the results, not a logging error.</li>
+<li>From 5 December 2026, more precise branded query classification may lower clicks and impressions when you filter to branded queries. Google says this is internal to Search Console.</li>
+<li>Bulk data exports for 28 February and 1 March 2026 were missing for some properties and will not be recovered.</li>
+</ul>
+<p>Each entry is a reminder that a sharp step in a chart can come from the report itself. If your drop starts on the date of a listed event and affects only the named metric, it is a reporting change.</p>
+
+<h2>What if impressions fall but clicks hold steady?</h2>
+<p>Then the fall is usually in how impressions are counted or what the results page shows, not in visitors. Clicks are what reach your site. The logging error above is one example: sites saw fewer impressions while clicks were unaffected, so CTR rose and average position moved without any change in visits. The loss of FAQ rich results is another, where impressions tied to that result type fell. Google's debugging guide also covers the opposite pattern: if impressions hold but clicks fall, the title or snippet may be less attractive, or other results may stand out more. That second pattern is a real change and belongs to the <a href="/seo-japan/seo-traffic-drop/">drop recovery guide</a>.</p>
+
+<h2>How do you cross-check the sources step by step?</h2>
+<p>Work from the source closest to Google outwards, using the same dates, country and device in each. This order is our own method, built on Google's documented differences.</p>
+<ol class="steps">
+<li><strong>Fix the window.</strong> Pick the drop period and the same length before it. Where seasonality matters, add the same weeks a year earlier; Search Console's date filter covers 16 months.</li>
+<li><strong>Read Search Console clicks.</strong> Filter to Japan, and to the Japanese folder or hostname on a global site. If clicks fell by a similar share to GA4, the drop is probably real.</li>
+<li><strong>Check the anomalies log.</strong> Match the start date against listed events and the metric they affected.</li>
+<li><strong>Split brand from non-brand.</strong> Search Console's branded queries filter has data from 11 March 2025, but it is not available for sub-properties or sites with low impression volume. A query regex with your brand in kanji, katakana and Latin letters works as a cross-check; the <a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research guide</a> explains spelling variants.</li>
+<li><strong>Read GA4 the same way.</strong> Use session source <code>google</code> and medium <code>organic</code>, the same filter Google's own dashboard template applies, rather than the whole Organic Search channel, which matches a list of search sites, not only Google.</li>
+<li><strong>Compare the ratio, not the totals.</strong> Divide GA4 Google organic sessions by Search Console clicks for each week. A stable ratio with falling totals means a real drop; a ratio that steps down on one date means measurement.</li>
+<li><strong>Look at Direct, Referral and Unassigned.</strong> If they rose on the date organic fell, visits were misfiled, not lost.</li>
+<li><strong>Check server logs.</strong> Count landing page requests whose Referer is a Google host, excluding images, CSS and scripts. Logs do not depend on consent or JavaScript.</li>
+<li><strong>Check demand.</strong> Compare top queries in Google Trends to see whether interest in the topic itself fell.</li>
+</ol>
+
+<h2>Which symptom points to which cause?</h2>
+<div class="tablewrap"><table>
+<caption>Reading the pattern across sources</caption>
+<thead><tr><th scope="col">Search Console clicks</th><th scope="col">GA4 Google organic</th><th scope="col">Other signs</th><th scope="col">Most likely cause</th></tr></thead>
+<tbody>
+<tr><td>Flat</td><td>Down on one date</td><td>Banner or tag change that day</td><td>Consent or tag problem</td></tr>
+<tr><td>Flat</td><td>Down</td><td>Direct or Referral up</td><td>Referrer lost or session restarted</td></tr>
+<tr><td>Flat</td><td>Down on some pages only</td><td>Those pages share a template</td><td>Tag missing on that template</td></tr>
+<tr><td>Impressions down, clicks flat</td><td>Flat</td><td>Matches an anomalies entry</td><td>Reporting change</td></tr>
+<tr><td>Down</td><td>Down by a similar share</td><td>Server logs also down</td><td>Real drop</td></tr>
+<tr><td>Down</td><td>Down</td><td>Trends shows lower interest</td><td>Real fall in demand</td></tr>
+</tbody></table></div>
+
+<div class="card"><h3>Worked example 1: a consent banner (illustrative figures)</h3>
+<p>A kitchenware brand runs a Japanese site from a global platform. In one week of March, GA4 shows Google organic sessions falling from about 10,000 a week to about 6,500, a 35% fall. The team prepares to rewrite category pages. First, the cross-check. Search Console clicks for Japan stay near 11,000 a week across the same period. The weekly ratio of GA4 sessions to Search Console clicks was steady at about 0.9 for months, then stepped down to about 0.6 in the week the global team rolled out a new banner that blocks tags until a choice is made. Server log requests from Google referrers are flat. Conclusion: no visitors were lost. The useful decisions are about the banner and modelling, not the category pages.</p></div>
+
+<div class="card"><h3>Worked example 2: a payment domain (illustrative figures)</h3>
+<p>A bicycle parts maker sees organic sessions flat but organic purchases down by half, while purchases credited to Referral rise by almost the same number. The referral source is the payment provider's domain, where customers confirm payment before returning to a thank-you page. Search Console clicks and sessions are unchanged. Adding the payment domain to the unwanted referrals list tells GA4 not to show it as a traffic source. The team marks the date of the fix on its reports and compares like with like from then on.</p></div>
+
+<h2>What is different about measuring search traffic in Japan?</h2>
+<div class="tablewrap"><table>
+<caption>Japan compared with a typical English-language market</caption>
+<thead><tr><th scope="col">Area</th><th scope="col">Japan</th><th scope="col">Elsewhere</th></tr></thead>
+<tbody>
+<tr><td>Search engines in analytics</td><td>Google, Yahoo! JAPAN and Bing all send organic visits; Search Console covers Google</td><td>Often mostly Google; varies by market</td></tr>
+<tr><td>Time zone gap</td><td>Japan is many hours ahead of Search Console's Pacific Time days</td><td>Smaller for audiences in the Americas</td></tr>
+<tr><td>Consent rules</td><td>外部送信規律 offers notice, consent or opt-out for covered services</td><td>Some regions expect prior consent for analytics cookies</td></tr>
+<tr><td>Brand queries</td><td>Brand written in kanji, katakana and Latin letters</td><td>Usually one script plus misspellings</td></tr>
+<tr><td>AI click marker</td><td>No googsrc parameter for Japan</td><td>UK clicks from AI features carry googsrc=ai-uk</td></tr>
+</tbody></table></div>
+<p>Yahoo! JAPAN deserves a note. Since the arrangement announced on 27 July 2010, Yahoo! JAPAN's web results use Google's search technology. Search Console's documentation defines a click as a click from Google Search results and does not say that clicks on Yahoo! JAPAN's own results pages are included, so do not assume they are. In GA4, check the source column: a visit from a Yahoo! JAPAN results page comes from Yahoo! JAPAN's own site, not from a Google host. Bing matters too: StatCounter, a third party measuring page views referred by search engines, showed Bing at 30.9% across all platforms in Japan in November 2026, but Google at 88.32% on mobile. A B2B site used from office computers can therefore see its GA4 Organic Search total move for reasons Search Console never shows. That is why the cross-check above filters GA4 to Google only.</p>
+<p>Seasons matter too: the New Year period and national holidays can shift searches in Japan. Comparing the same weeks a year earlier removes most of it; the broader <a href="/seo-japan/">SEO in Japan hub</a> covers how to keep brand and non-brand searches apart in regular reporting.</p>
+
+<h2>How did search traffic measurement get here?</h2>
+<p>For years most sites judged organic search by one analytics tool. Three changes made cross-checking necessary. The referrer carries little detail: Google Search sends only the origin, so queries can be seen only in Search Console. Analytics changed model: standard Universal Analytics properties stopped processing data on 1 July 2023, and GA4 is a different product with its own definitions, so year-on-year charts that cross that date compare unlike things. And consent became part of measurement, through consent mode and national rules such as Japan's 外部送信規律 from 16 June 2023. Each change widened the normal gap between clicks and sessions, and made a sudden change in that gap the best single clue.</p>
+
+<h2>What should you set up now so the next drop is easier to read?</h2>
+<ul class="check">
+<li><strong>A change log.</strong> Date every tag, banner, template, channel group and redirect change. Search Console also lets you add annotations to its charts.</li>
+<li><strong>The GA4 link to Search Console.</strong> It needs the Editor role in GA4 and a verified owner in Search Console. One web data stream links to one Search Console property, and the report collection is unpublished until you publish it.</li>
+<li><strong>A weekly ratio.</strong> Track GA4 Google organic sessions divided by Search Console clicks for Japan.</li>
+<li><strong>Unwanted referrals.</strong> List payment and login domains in GA4.</li>
+<li><strong>Log retention.</strong> Keep server logs long enough to compare a drop with the weeks before it.</li>
+<li><strong>Thresholds understood.</strong> GA4 withholds some rows with low user counts, and the thresholds cannot be adjusted; widen the date range rather than reading gaps as losses.</li>
+</ul>
+<p>For the business side of measurement, such as linking organic visits to sales and judging what an extra visit is worth, see <a href="/marketing-costs-japan/advertising-results-measurement-japan/">how advertising results are measured</a>.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>Which tool should I trust when Search Console and GA4 disagree?</summary><p>Trust Search Console for how many people came from Google Search. Google's own guide says the source of truth for Search performance will always be Search Console, while Analytics is the source of truth for on-site behaviour. Use GA4 to see what visitors did after arriving, and investigate GA4 when the gap between the two suddenly changes.</p></details><details><summary>Why is my GA4 organic traffic lower than Search Console clicks?</summary><p>Google lists several reasons: missing tags, visitors who opt out of tracking or block JavaScript, different time zones, attribution, canonical URLs and bot filtering. Small, steady gaps are normal. A gap that widens on one date usually points to a consent banner, a tag change or a redirect that removes the referrer.</p></details><details><summary>How long does Search Console data take to appear?</summary><p>Search Console Help says collected data is usually available in 2 to 3 days. The newest data can be preliminary and is drawn as a dotted line. Search Console data shown inside GA4 is available 48 hours after Search Console collects it, so do not judge the last few days in either tool.</p></details><details><summary>Does a cookie consent banner reduce GA4 organic traffic?</summary><p>It can. With basic consent mode, no data goes to Google when a visitor declines, not even the consent status. With advanced consent mode, tags send cookieless pings. GA4 models declined users only after a property sends at least 1,000 denied events a day for 7 days and meets a user threshold, and never for dates before it became eligible.</p></details><details><summary>Is a consent banner required for websites in Japan?</summary><p>Not always. Japan's 外部送信規律, in force from 16 June 2023, lets covered businesses choose notice or publication, consent, or an opt-out when tags send user information to third parties. The ministry says online sales of a company's own products and company homepages are outside the rule. Other laws may apply, so take legal advice.</p></details><details><summary>Do clicks from AI Overviews and AI Mode count as organic in GA4?</summary><p>Yes. Google's default channel group page says the AI Assistant channel excludes Google's AI Overviews and AI Mode, which fall under Organic Search. The AI Assistant channel covers referrals from tools such as ChatGPT or Gemini. Search Console's Generative AI report shows clicks from Google's AI features.</p></details><details><summary>Why did my Search Console impressions drop while clicks stayed the same?</summary><p>Often because of a reporting change. Google's anomalies log records a logging error that affected impressions from 13 May 2025 until 27 April 2026, with clicks unaffected. FAQ rich results also stopped appearing from 7 May 2026, lowering FAQ impressions. If clicks hold steady, visitors did not fall.</p></details><details><summary>Does Search Console include Yahoo! JAPAN clicks?</summary><p>Do not assume so. Yahoo! JAPAN's web results have used Google's search technology since the 2010 agreement, but Search Console defines a click as a click from Google Search results and its documentation does not say Yahoo! JAPAN's results pages are included. Compare Search Console with GA4 visits from Google only.</p></details><details><summary>How do I tell a real drop from a tracking problem quickly?</summary><p>Compare the weekly ratio of GA4 Google organic sessions to Search Console clicks for the same country and device. A stable ratio with falling totals suggests a real drop. A ratio that steps down on one date suggests measurement. Confirm with server logs, the anomalies log and your own change log.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>Debugging drops in Google Search traffic (updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops" rel="noopener">https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops</a> (checked 31 December 2026)</li><li>Using Search Console and Google Analytics data for SEO (updated 7 January 2026), Google Search Central. <a href="https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console" rel="noopener">https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console</a> (checked 31 December 2026)</li><li>Identifying Google Search traffic in analytics and logs (updated 1 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic" rel="noopener">https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic</a> (checked 31 December 2026)</li><li>Performance report (Search results): troubleshooting data discrepancies, Search Console Help. <a href="https://support.google.com/webmasters/answer/17010575?hl=en" rel="noopener">https://support.google.com/webmasters/answer/17010575?hl=en</a> (checked 31 December 2026)</li><li>About Search Console data (2-3 day delay, California time, 1,000-row tables), Search Console Help. <a href="https://support.google.com/webmasters/answer/96568?hl=en" rel="noopener">https://support.google.com/webmasters/answer/96568?hl=en</a> (checked 31 December 2026)</li><li>Performance report (Search results): overview and basic setup, Search Console Help. <a href="https://support.google.com/webmasters/answer/7576553?hl=en-GB" rel="noopener">https://support.google.com/webmasters/answer/7576553?hl=en-GB</a> (checked 31 December 2026)</li><li>Performance report: anonymized queries, Search Console Help. <a href="https://support.google.com/webmasters/answer/17011259?hl=en" rel="noopener">https://support.google.com/webmasters/answer/17011259?hl=en</a> (checked 31 December 2026)</li><li>Data anomalies in Search Console (log of known reporting events), Search Console Help. <a href="https://support.google.com/webmasters/answer/6211453?hl=en" rel="noopener">https://support.google.com/webmasters/answer/6211453?hl=en</a> (checked 31 December 2026)</li><li>Performance report (Search results): common tasks and use cases (branded queries filter from 11 March 2025), Search Console Help. <a href="https://support.google.com/webmasters/answer/17010961?hl=en" rel="noopener">https://support.google.com/webmasters/answer/17010961?hl=en</a> (checked 31 December 2026)</li><li>Connect Search Console to Google Analytics (data available 48 hours after collection), Google Analytics Help. <a href="https://support.google.com/analytics/answer/10737381?hl=en" rel="noopener">https://support.google.com/analytics/answer/10737381?hl=en</a> (checked 31 December 2026)</li><li>[GA4] Data freshness (intraday 2-6 hours, daily 12 hours), Google Analytics Help. <a href="https://support.google.com/analytics/answer/11198161?hl=en" rel="noopener">https://support.google.com/analytics/answer/11198161?hl=en</a> (checked 31 December 2026)</li><li>[GA4] Default channel group (Organic Search, AI Assistant, Direct, Unassigned), Google Analytics Help. <a href="https://support.google.com/analytics/answer/9756891?hl=en" rel="noopener">https://support.google.com/analytics/answer/9756891?hl=en</a> (checked 31 December 2026)</li><li>[GA4] Custom channel groups (can be applied to reports retroactively), Google Analytics Help. <a href="https://support.google.com/analytics/answer/13051316?hl=en" rel="noopener">https://support.google.com/analytics/answer/13051316?hl=en</a> (checked 31 December 2026)</li><li>[GA4] About data thresholds, Google Analytics Help. <a href="https://support.google.com/analytics/answer/9383630?hl=en" rel="noopener">https://support.google.com/analytics/answer/9383630?hl=en</a> (checked 31 December 2026)</li><li>About consent mode (basic and advanced), Google Analytics Help. <a href="https://support.google.com/analytics/answer/10000067?hl=en" rel="noopener">https://support.google.com/analytics/answer/10000067?hl=en</a> (checked 31 December 2026)</li><li>Consent mode overview (consent types; updated 30 July 2026), Google for Developers, Tag Platform. <a href="https://developers.google.com/tag-platform/security/concepts/consent-mode" rel="noopener">https://developers.google.com/tag-platform/security/concepts/consent-mode</a> (checked 31 December 2026)</li><li>[GA4] Behavioral modeling for consent mode (eligibility thresholds, Blended reporting identity), Google Analytics Help. <a href="https://support.google.com/analytics/answer/11161109?hl=en" rel="noopener">https://support.google.com/analytics/answer/11161109?hl=en</a> (checked 31 December 2026)</li><li>Tagging best practices to avoid unassigned, (not set), and direct traffic issues, Google Analytics Help. <a href="https://support.google.com/analytics/answer/14847402?hl=en" rel="noopener">https://support.google.com/analytics/answer/14847402?hl=en</a> (checked 31 December 2026)</li><li>Identify unwanted referrals (up to 50 conditions per data stream), Google Analytics Help. <a href="https://support.google.com/analytics/answer/10327750?hl=en" rel="noopener">https://support.google.com/analytics/answer/10327750?hl=en</a> (checked 31 December 2026)</li><li>Introducing the next generation of Google Analytics (standard Universal Analytics stopped processing data on 1 July 2023), Google Analytics Help. <a href="https://support.google.com/analytics/answer/10089681?hl=en" rel="noopener">https://support.google.com/analytics/answer/10089681?hl=en</a> (checked 31 December 2026)</li><li>FAQ about Google Trends data (sample, scaled 0 to 100), Google Trends Help. <a href="https://support.google.com/trends/answer/4365533?hl=en" rel="noopener">https://support.google.com/trends/answer/4365533?hl=en</a> (checked 31 December 2026)</li><li>外部送信規律 (in force 16 June 2023), Ministry of Internal Affairs and Communications (総務省). <a href="https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/gaibusoushin_kiritsu.html" rel="noopener">https://www.soumu.go.jp/main_sosiki/joho_tsusin/d_syohi/gaibusoushin_kiritsu.html</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN への検索技術と検索連動型広告配信システムの提供について (27 July 2010), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/" rel="noopener">https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/</a> (checked 31 December 2026)</li><li>Search engine market share, Japan, all platforms (November 2026), StatCounter Global Stats. <a href="https://gs.statcounter.com/search-engine-market-share/all/japan/" rel="noopener">https://gs.statcounter.com/search-engine-market-share/all/japan/</a> (checked 31 December 2026)</li><li>Search engine market share, Japan, mobile (November 2026), StatCounter Global Stats. <a href="https://gs.statcounter.com/search-engine-market-share/mobile/japan/" rel="noopener">https://gs.statcounter.com/search-engine-market-share/mobile/japan/</a> (checked 31 December 2026)</li></ol>
+<p class="note">All sources are official except StatCounter, a third party whose figures measure page views referred by search engines and are a sample, not a census. Official sources are Google Search Central documentation, Search Console Help, Google Analytics Help, Google for Developers, the Google Japan Blog and the Ministry of Internal Affairs and Communications. The cross-check order and both worked examples are our own and illustrative. This is an educational resource, not an offer of services and not legal advice. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/seo-japan/seo-traffic-drop/"><b>Recovering from an organic traffic drop</b><span>How to find out why organic visits fell, and what to fix first.</span></a><a href="/seo-japan/seo-audit-checklist/"><b>SEO audit checklist for Japan</b><span>A section-by-section check of a Japanese website&#x27;s organic search health.</span></a><a href="/marketing-costs-japan/advertising-results-measurement-japan/"><b>How advertising results are measured</b><span>ROI, ROAS, CPA and what cannot be measured cleanly.</span></a><a href="/ai-search/measure-ai-search-visibility/"><b>Measure AI search visibility</b><span>How to track whether AI answers mention and cite you.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/seo-japan/">SEO in Japan</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit</a></li><li><a href="/seo-japan/seo-traffic-drop/">Traffic drop</a></li><li><a href="/seo-japan/site-migration-seo/">Site migrations</a></li><li><a href="/seo-japan/seo-agency-japan/">Hiring SEO help</a></li><li><a href="/seo-japan/international-seo-japan/">Foreign brands</a></li><li><a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan: the complete guide for international businesses</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li><li><a href="/free-tools/seo-ai-audit/">Free SEO + AI audit tool</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>

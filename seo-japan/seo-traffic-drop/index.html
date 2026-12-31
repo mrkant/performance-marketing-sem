@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recovering from an organic traffic drop | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="How to diagnose and recover from a fall in Google organic traffic on a Japanese website: size the drop, match it to a cause, fix what you can prove, then wait.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/seo-japan/seo-traffic-drop/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Recovering from an organic traffic drop | shashikant.jp">
+<meta property="og:description" content="How to diagnose and recover from a fall in Google organic traffic on a Japanese website: size the drop, match it to a cause, fix what you can prove, then wait.">
+<meta property="og:url" content="https://shashikant.jp/seo-japan/seo-traffic-drop/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEO in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/seo-japan/og-seo-japan.png">
+<meta name="twitter:title" content="Recovering from an organic traffic drop | shashikant.jp">
+<meta name="twitter:description" content="How to diagnose and recover from a fall in Google organic traffic on a Japanese website: size the drop, match it to a cause, fix what you can prove, then wait.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+pre{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0;overflow-x:auto;max-width:100%;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+pre code{font:inherit}
+:not(pre)>code{overflow-wrap:anywhere}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/seo-japan/seo-traffic-drop/#webpage",
+   "url": "https://shashikant.jp/seo-japan/seo-traffic-drop/",
+   "name": "Recovering from an organic traffic drop | shashikant.jp",
+   "description": "How to diagnose and recover from a fall in Google organic traffic on a Japanese website: size the drop, match it to a cause, fix what you can prove, then wait.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/seo-japan/seo-traffic-drop/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/seo-japan/seo-traffic-drop/#article",
+   "headline": "Recovering from an organic traffic drop",
+   "description": "How to diagnose and recover from a fall in Google organic traffic on a Japanese website: size the drop, match it to a cause, fix what you can prove, then wait.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/seo-japan/og-seo-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/seo-japan/seo-traffic-drop/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/seo-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Organic search traffic"
+    },
+    {
+     "@type": "Thing",
+     "name": "Google Search Console"
+    },
+    {
+     "@type": "Thing",
+     "name": "Google core updates"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "organic traffic drop recovery, SEO traffic drop Japan, 検索流入 急減 原因, アクセス 減少 SEO 対策, Google core update recovery",
+   "citation": [
+    "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops?hl=ja",
+    "https://support.google.com/webmasters/answer/9079473?hl=en",
+    "https://support.google.com/webmasters/answer/6211453?hl=en",
+    "https://support.google.com/webmasters/answer/7576553?hl=en",
+    "https://support.google.com/webmasters/answer/17011259",
+    "https://developers.google.com/search/updates/core-updates",
+    "https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history",
+    "https://developers.google.com/search/help/status-dashboard",
+    "https://developers.google.com/search/blog/2022/12/status-dashboard",
+    "https://developers.google.com/search/docs/appearance/ranking-systems-guide",
+    "https://support.google.com/webmasters/answer/7440203?hl=en",
+    "https://support.google.com/webmasters/answer/9012289?hl=en",
+    "https://support.google.com/webmasters/answer/9679690?hl=en",
+    "https://support.google.com/webmasters/answer/9689846?hl=en",
+    "https://developers.google.com/search/docs/essentials/spam-policies",
+    "https://developers.google.com/search/updates/spam-updates",
+    "https://support.google.com/webmasters/answer/9044175?hl=en",
+    "https://support.google.com/webmasters/answer/2648487?hl=en",
+    "https://support.google.com/webmasters/answer/9044101?hl=en",
+    "https://web.dev/articles/fix-the-japanese-keyword-hack?hl=en",
+    "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "https://support.google.com/webmasters/answer/16984139?hl=en",
+    "https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/",
+    "https://support.google.com/trends/answer/4365533?hl=en",
+    "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+    "https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/",
+    "https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf",
+    "https://gs.statcounter.com/search-engine-market-share/all/japan/",
+    "https://gs.statcounter.com/search-engine-market-share/mobile/japan/",
+    "https://support.microsoft.com/bing/how-bing-delivers-search-results",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing",
+    "https://developers.google.com/search/blog/2021/07/search-traffic-drops",
+    "https://developers.google.com/search/blog/2024/03/core-update-spam-policies"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/seo-japan/seo-traffic-drop/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "SEO in Japan",
+     "item": "https://shashikant.jp/seo-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Traffic drop",
+     "item": "https://shashikant.jp/seo-japan/seo-traffic-drop/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/seo-japan/seo-traffic-drop/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What are the main causes of a drop in Google organic traffic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google's debugging guide names six: algorithmic updates, technical issues, security issues, spam issues, seasonality and changing interests, and site moves and migrations. It also advises checking Search Console's data anomalies page, because a drop can come from a change in data processing or a logging error rather than from search itself. Match the start date of your drop to the evidence for each cause."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long should I wait after a core update before analysing a drop?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google recommends waiting at least a full week after a core update completes before analysing your site in Search Console, then comparing that week with the week before the update began. Check start dates and durations on the Search Status Dashboard, because updates vary in length; the December 2026 core update, for example, lasted 23 days, 19 hours."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does it take to recover from a core update?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no fixed time. Google says some changes take effect in a few days, but it could take several months for its systems to confirm a site is producing helpful content. If nothing changes after a few months, recovery could mean waiting until the next core update. Google also notes that pages which move down are not necessarily bad."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Impressions are steady but clicks fell. What does that mean?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google's guide says that when impressions stay the same but clicks drop, titles and snippets may not be as effective as they could be, or other results may be more appealing. Check the results page for the lost queries, search appearance in the Performance report, and changes such as FAQ rich results, which no longer appear in Google Search from 7 May 2026."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does a manual action review take?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google says most reconsideration reviews can take several days or weeks. Fix the issue on every affected page first, because fixing only some will not earn a partial return to results, then make sure Googlebot can reach the pages and select Request Review with a description of the problem, the fix and the result. Do not resubmit while a request is pending."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I use the disavow tool after a traffic drop?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Usually not. Google calls it an advanced feature to use with caution and says misuse can harm performance. It recommends disavowing only when you have a considerable number of spammy, artificial or low-quality links that have caused, or likely will cause, a manual action. The tool does not support Domain properties, and a file can take a few weeks to take effect."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the Japanese keyword hack?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is an attack described in a Google web.dev article in which hackers create pages of auto-generated Japanese text in randomly named directories, linking to stores selling fake brand goods. Hackers may add themselves as Search Console owners. Check the Security issues report, run a site: search, inspect suspicious URLs and remove unknown owners. A security review can take from a few days to a few weeks."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I tell a seasonal dip from a real problem in Japan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Set Search Console to the past 16 months and compare with the same period last year, then check Google Trends, which shows relative interest from 0 to 100, not volume. Line the dip up with the Japanese calendar: national holidays such as the 2027 Golden Week days of 29 April and 3 to 5 May, plus お盆 and 2 to 3 January, which are not national holidays."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does a drop in Google also affect Yahoo! JAPAN?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yahoo! JAPAN announced on 27 July 2010 that it would adopt Google's search technology, so a ranking cause in Google should show in Yahoo! JAPAN organic referrals too. Check the two side by side. If only one falls, suspect a measurement or referral issue on that side. Bing is separate: it runs its own crawler and ranking, so check it on its own, especially for desktop-heavy B2B sites."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/seo-japan/seo-traffic-drop/#howto",
+   "name": "Diagnose and recover from an organic traffic drop",
+   "description": "Confirm a fall in organic search traffic is real, locate it in Search Console, match it to one of Google's named causes, fix what the evidence proves and measure recovery over weeks.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Start a drop log",
+     "text": "Record the start date, every site change around it and outside events such as Google updates and Japanese holidays. Make no drastic changes yet.",
+     "url": "https://shashikant.jp/seo-japan/seo-traffic-drop/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Rule out measurement",
+     "text": "Compare Search Console clicks with analytics sessions, check the data anomalies page and confirm you are viewing the right property.",
+     "url": "https://shashikant.jp/seo-japan/seo-traffic-drop/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Size and locate the drop",
+     "text": "Use the Performance report over 16 months with the Compare tab; check pages, queries, countries, devices, search type and branded queries.",
+     "url": "https://shashikant.jp/seo-japan/seo-traffic-drop/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Match the cause",
+     "text": "Test the six named causes: update dates on the Search Status Dashboard, Page indexing and Crawl Stats, Manual actions, Security issues, Google Trends and recent site moves.",
+     "url": "https://shashikant.jp/seo-japan/seo-traffic-drop/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Fix what you can prove",
+     "text": "Correct technical faults and validate them, clean hacked pages, fix every page under a manual action before requesting review, or improve pages after a core update.",
+     "url": "https://shashikant.jp/seo-japan/seo-traffic-drop/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Re-measure after weeks",
+     "text": "Compare like periods, wait at least a full week after an update completes, and expect content-led recovery to take months.",
+     "url": "https://shashikant.jp/seo-japan/seo-traffic-drop/#step-6"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item" data-current=""><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/seo-japan/seo-traffic-drop/">Recover a traffic drop</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/seo-japan/">SEO in Japan</a><a class="sk-hubbar__link" href="/seo-japan/">Start here</a><a class="sk-hubbar__link" href="/seo-japan/japanese-keyword-research-seo/">Keywords</a><a class="sk-hubbar__link" href="/seo-japan/technical-seo-japan/">Technical</a><a class="sk-hubbar__link" href="/seo-japan/hreflang-japan/">hreflang</a><a class="sk-hubbar__link" href="/seo-japan/ecommerce-seo-japan/">E-commerce</a><a class="sk-hubbar__link" href="/seo-japan/seo-audit-checklist/">Audit</a><a class="sk-hubbar__link" href="/seo-japan/seo-traffic-drop/" aria-current="page">Traffic drops</a><a class="sk-hubbar__link" href="/seo-japan/site-migration-seo/">Migrations</a><a class="sk-hubbar__link" href="/seo-japan/seo-agency-japan/">Hiring help</a><a class="sk-hubbar__link" href="/seo-japan/international-seo-japan/">Foreign brands</a><a class="sk-hubbar__link" href="/marketing-intelligence/pages/seo-in-japan.html">Complete guide</a><a class="sk-hubbar__link" href="/marketing-costs-japan/seo-cost-japan/">Costs</a><a class="sk-hubbar__link" href="/free-tools/seo-ai-audit/">Free audit tool</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/seo-japan/">SEO in Japan</a></li><li aria-current="page">Traffic drop</li></ol></nav>
+<article>
+<h1>Recovering from an organic traffic drop</h1>
+<p class="standfirst">A step-by-step method for working out why organic search visits fell on a Japanese website, which of Google's named causes fits the evidence, and what recovery realistically looks like. Every rule here is tied to Google's own documentation.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How this hub is made and checked</a> · about 23 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">To recover from an organic traffic drop, first confirm the fall is real, then locate it in Search Console by page, query, country and device, and match its start date to one of Google's six named causes: algorithmic updates, technical issues, security issues, spam issues, seasonality or a site move. Fix only what the evidence proves, record the date, and judge the result over weeks, not days.</p>
+<ul><li>Google's debugging guide names <strong>six main causes</strong> of a drop: algorithmic updates, technical issues, security issues, spam issues, seasonality and changing interests, and site moves and migrations.</li><li>After a core update, Google recommends waiting <strong>at least a full week after it completes</strong> before analysing, then comparing that week with the week before the rollout began.</li><li>Search Console can show the <strong>past 16 months</strong>, enough to tell a yearly seasonal dip from a new problem.</li><li>Most manual action reconsideration reviews take <strong>several days or weeks</strong>; Page indexing validation typically takes <strong>up to about two weeks</strong>.</li></ul>
+</section>
+
+<h2>What counts as an organic traffic drop, and what should you do first?</h2>
+<p>An organic traffic drop is a fall in visits from unpaid search results that is larger or longer than the site's normal week-to-week movement. Every site moves up and down a little. A drop worth investigating is one that breaks the pattern: a step down that holds for more than a few days, a fall concentrated on the pages that earn money, or a decline that started on a date you can name.</p>
+<p>The first thing to do is nothing drastic. Changing titles, deleting pages or rewriting content in the first days destroys the evidence you need, because later you cannot tell whether a movement came from the original cause or from your own changes. Instead, open a plain text file or spreadsheet called a <strong>drop log</strong> and write three things in it:</p>
+<ol>
+<li><strong>The date the fall started</strong>, as precisely as the data allows.</li>
+<li><strong>Everything that changed on or around that date</strong>: site releases, template edits, CMS or plug-in updates, new redirects, server or CDN changes, a new consent banner or analytics tag, and price or stock changes.</li>
+<li><strong>What is outside your control</strong>: Google update announcements, Japanese public holidays, news events, and a competitor's launch or sale.</li>
+</ol>
+<p>This log is the backbone of the method on this page. Many drops have a date, and a date usually has a reason. For the wider picture of how organic search works in Japan, start at the <a href="/seo-japan/">SEO in Japan hub</a>.</p>
+
+<h2>Is the drop real, or is it a measurement problem?</h2>
+<p>Before you look for a search cause, rule out a measurement cause, because some apparent drops are changes in counting rather than in searching. The quick test is to compare two independent sources. If Search Console clicks are steady but your analytics tool shows fewer organic sessions, suspect tracking: a removed tag, a consent banner, or a change in how channels are classified. If both fall together, the drop is probably real.</p>
+<p>Search Console itself also records counting changes. Its <strong>data anomalies</strong> help page lists known logging errors and reporting changes. For example, it records that a logging error prevented accurate impression reporting from 13 May 2025 until 27 April 2026; impressions, CTR and average position were affected, but clicks were not. An entry dated 5 December 2026 notes that more precise branded query classification may show a decrease in branded clicks and impressions, a change internal to Search Console that does not affect Search. Google's debugging guide also points to this page.</p>
+<p>One more basic check comes from Google's help page on traffic drops: make sure you are looking at the right property. It calls mixing up http and https "probably the most common reason" for missing search traffic. The full method for separating real drops from tracking problems, including consent mode, tag changes and channel grouping, is in the companion guide <a href="/seo-japan/seo-traffic-drop/real-drop-or-tracking/">Real traffic drop or a tracking problem?</a>. The rest of this page assumes the drop is real.</p>
+
+<h2>How do you measure the size and shape of the drop?</h2>
+<p>Measure the drop in Search Console's Performance report before you guess at causes, because the shape of the fall usually points to the cause. The report shows clicks, impressions, CTR and average position. Its default view is the past three months, and the newest data can be preliminary for a few hours.</p>
+<ol class="steps">
+<li><strong>Widen the date range to 16 months.</strong> Google's debugging guide suggests this to see whether the same dip happened last year. For longer history it points to the Search Analytics API or bulk data export.</li>
+<li><strong>Use the Compare tab.</strong> The guide names two useful comparisons: the past three months against the previous period, and the past three months against the same period a year earlier. For a sudden step, set a custom comparison of equal length either side of the start date.</li>
+<li><strong>Check every dimension.</strong> Look at queries, pages, countries, devices and search appearance in turn. Sort the pages table by the difference in clicks to find the pages that lost most.</li>
+<li><strong>Check the search type.</strong> The Search type filter separates Web from Image, Video and News results. A drop confined to image search points to a different cause from a drop in web results.</li>
+<li><strong>Split branded from non-branded queries.</strong> The branded queries filter separates searches that contain your brand name. Search Console Help says it is not available for sites with a low number of impressions, that some queries may be misclassified, and that its history starts from March 2025.</li>
+</ol>
+<p>A simple calculation makes the result easy to share:</p>
+<span class="formula">Share of the loss = (page group's lost clicks) ÷ (site's total lost clicks)</span>
+<p>If one folder or template accounts for most of the loss, the cause is probably local to it. If every group lost a similar share, look for something site-wide.</p>
+
+<h2>What do clicks, impressions and position tell you together?</h2>
+<p>The combination of the three metrics narrows the cause quickly. Google's documentation describes the main patterns, and the table below summarises them with the next check for each.</p>
+<div class="tablewrap"><table>
+<caption>Reading a drop from Search Console metrics</caption>
+<thead><tr><th scope="col">Pattern</th><th scope="col">What it usually means</th><th scope="col">Next check</th></tr></thead>
+<tbody>
+<tr><td>Impressions steady, clicks down</td><td>Google's guide says titles and snippets may not be as effective as they could be, or other results may be more attractive.</td><td>Look at the results page for the lost queries; check search appearance and title links.</td></tr>
+<tr><td>Impressions and clicks both down, position steady</td><td>Fewer people are searching, or the page appears for fewer queries.</td><td>Google Trends for the main queries; year-on-year comparison.</td></tr>
+<tr><td>Position down for many queries</td><td>A ranking change: an update, stronger competing pages, or lost relevance.</td><td>Search Status Dashboard dates; content self-assessment.</td></tr>
+<tr><td>Pages vanish from the data</td><td>Indexing or availability problem, removal, or a manual action.</td><td>Page indexing report, URL Inspection, Manual actions, Removals.</td></tr>
+<tr><td>Drop in one country only</td><td>Search Console Help suggests checking hreflang for country drops.</td><td>Country filter; language-version setup.</td></tr>
+</tbody></table></div>
+<p>Google's debugging guide warns against reading too much into average position alone: impressions and clicks are the measures of success. Treat position as a clue, not as the result.</p>
+
+<h2>Which causes does Google name, and how do you tell them apart?</h2>
+<p>Google's guide to debugging traffic drops names six main causes, and almost every real drop fits one of them or a mix. The skill is matching the evidence to the cause, not picking the cause you fear most.</p>
+<div class="tablewrap"><table>
+<caption>Google's six named causes and the evidence for each</caption>
+<thead><tr><th scope="col">Cause</th><th scope="col">Typical signature</th><th scope="col">Where to confirm it</th></tr></thead>
+<tbody>
+<tr><td>Algorithmic update</td><td>Positions shift across many queries; start date matches a listed update.</td><td>Search Status Dashboard; Performance report comparison.</td></tr>
+<tr><td>Technical issues</td><td>Site-wide fall after server or robots.txt errors, or a slower fall after a misplaced noindex.</td><td>Page indexing, Crawl Stats, URL Inspection.</td></tr>
+<tr><td>Security issues</td><td>Warnings in results or the browser; unfamiliar pages indexed.</td><td>Security issues report.</td></tr>
+<tr><td>Spam issues</td><td>Demotion of the whole site or a section; possibly a manual action.</td><td>Manual actions report; spam policies.</td></tr>
+<tr><td>Seasonality and changing interests</td><td>Same dip last year; falling interest in the topic itself.</td><td>16-month view; Google Trends.</td></tr>
+<tr><td>Site moves and migrations</td><td>Fall starts on a launch date; old URLs drop before new ones rise.</td><td>Redirect checks; Page indexing for old and new URLs.</td></tr>
+</tbody></table></div>
+<p>Two causes often travel together. A redesign can introduce a noindex tag (technical) during a migration (site move) in the same week as a core update (algorithmic). The drop log exists for exactly this: list every candidate, then test each against the data rather than settling on the first explanation.</p>
+
+<h2>How do you check whether a Google update caused the drop?</h2>
+<p>Check the Google Search Status Dashboard first, because Google lists ranking updates there with start dates and durations. The dashboard covers crawling, indexing, ranking and serving, and reports widespread issues, meaning ones that affect many sites or users. A problem that only affects your site will not appear there. Past entries stay on its history page for five years.</p>
+<p>Updates vary a lot in length, so check the end date as well as the start. The ranking history showed, for example, a December 2026 core update starting on 24 November 2026 and lasting 23 days, 19 hours, a November 2026 core update starting on 10 November 2026 and lasting 13 days, 20 hours, and a December 2026 spam update starting on 8 December 2026 and lasting 1 day, 4 hours. In 2026 the history listed core updates starting on 27 March, 21 May, 10 November and 24 November, and spam updates in March, June, August, September and December.</p>
+<p>Two practical points follow. First, back-to-back updates make clean comparisons hard: in late 2026 one core update ended within days of the next one starting. Second, Google's core updates page recommends waiting at least a full week after an update completes before analysing, and comparing that week with the week before the update began. Comparing mid-rollout days produces noise.</p>
+<p>Google also says most sites do not need to worry about core updates, that pages which move down are not necessarily bad, and that it makes smaller core updates which are not announced. So a date match is a strong clue, not proof. If the fall began between announced updates, keep the other five causes open.</p>
+<h3>Small drop or large drop?</h3>
+<p>Google's debugging guide separates the two. A small drop is a shift within the top results, such as from position 2 to 4 for a query; Google advises against drastic changes, especially if the page still performs well. A large drop is a notable fall out of the top results across a wide range of terms; here Google suggests a broad self-assessment of the site, described below.</p>
+
+<h2>How do you find technical causes?</h2>
+<p>Technical causes are the most fixable, so rule them in or out early. Google's technical problems include server availability errors, robots.txt fetch errors and pages not found, and the debugging guide notes that a misplaced noindex tag may cause a slower decline rather than a cliff.</p>
+<ul class="check">
+<li><strong>Page indexing report.</strong> Look for a rise in a not-indexed reason that matches your start date: "Server error (5xx)", "URL marked 'noindex'", "Not found (404)", "Soft 404", "Redirect error" or "Duplicate, Google chose different canonical than user". Search Console Help says error spikes may come from a template change.</li>
+<li><strong>Crawl Stats report.</strong> Found under Settings, it shows host status for the past 90 days across robots.txt fetching, DNS resolution and server connectivity. Google says Googlebot throttles back when server errors rise or responses slow down, and that it will slow or stop crawling until it gets an acceptable robots.txt response.</li>
+<li><strong>URL Inspection.</strong> Inspect a few lost pages. Compare the user-declared canonical with the Google-selected canonical, and run a live test. Remember the live test does not check sitemaps, duplicates, manual actions or removals, and a valid result does not guarantee indexing.</li>
+<li><strong>Removals tool.</strong> Search Console Help lists a removal request among reasons a site can go missing. A temporary removal lasts about six months, and it can be cancelled from the request history.</li>
+<li><strong>A <code>site:</code> search.</strong> Google's help page suggests it as a quick availability check, though it is not a full count of indexed pages.</li>
+</ul>
+<p>After fixing an indexing problem, use Validate fix in the report. Google says validation typically takes up to about two weeks and sometimes much longer, and asks you not to click it again until validation succeeds or fails. Recrawling a site can take a week or more. The <a href="/seo-japan/technical-seo-japan/">technical SEO guide for Japanese websites</a> explains robots.txt, noindex, canonicals and status codes in depth.</p>
+
+<h2>What if the cause is a manual action or a spam problem?</h2>
+<p>Open the Manual actions report: a manual action is issued when a human reviewer at Google decides that pages do not comply with its spam policies, and it names the type and the affected pages. Types listed in Search Console Help include unnatural links to your site, thin content with little or no added value, user-generated spam, site abused with third-party spam, hidden text and/or keyword stuffing, structured data issue and the site reputation policy. An action can cover a section or the whole site.</p>
+<p>The recovery steps are fixed by Google. Fix the issue on every affected page, because fixing only some pages "will not earn you a partial return" to results. Make sure Googlebot can reach the fixed pages. Then select Request Review and describe the problem, what you did and the result. Google says most reconsideration reviews can take several days or weeks, and asks you not to resubmit while a request is pending.</p>
+<h3>When there is no manual action</h3>
+<p>Most spam enforcement is automated. Google's spam updates page describes SpamBrain as its AI-based spam-prevention system, and says that if a site fixes violations, automated systems may learn "over a period of months" that it now complies. For link spam there is a harder rule: when systems remove the effect of spammy links, any ranking benefit those links gave "cannot be regained". A site that rose on bought links should not expect to return to that level.</p>
+<p>The disavow tool is not a general cure. Google calls it an advanced feature to use with caution, says misuse can harm performance, and recommends it only when you have a considerable number of spammy, artificial or low-quality links that have caused, or likely will cause, a manual action. It does not support Domain properties, and Google says it can take a few weeks to incorporate a disavow file.</p>
+
+<h2>What if the site has been hacked?</h2>
+<p>Check the Security issues report whenever unfamiliar pages appear in results or visitors report warnings. It covers hacked content, malware and unwanted software, and social engineering. Affected pages can carry a warning label in search results or a warning page in the browser, which cuts clicks even if rankings hold.</p>
+<p>One attack has a Japan link in its name. Google's web.dev article on the <strong>Japanese keyword hack</strong> (an older article, last updated in 2015) describes hackers creating pages of auto-generated Japanese text in randomly named directories, with affiliate links to stores selling fake brand goods. It warns that hackers may add themselves as verified owners in Search Console, and that some hacked pages are made to look removed when they are not. Its checks include the Security issues report, a <code>site:</code> search across several result pages, the URL Inspection tool to see hidden content, and a review of Search Console owners. Any site can be hit, not only Japanese ones, but on a Japanese site the spam pages are written in the same script as the real ones, so they may be noticed later.</p>
+<p>Fix the whole site, then request a review in the report. Search Console Help says a security review can take from a few days to a few weeks.</p>
+
+<h2>Is it seasonality or falling demand?</h2>
+<p>If impressions and clicks fall together while positions hold, people may simply be searching less. Google's guide names two forms: annual seasonality and changing interests, where events or new associations move searches elsewhere. Its example compares a strongly seasonal term with a mildly seasonal one and a stable one.</p>
+<p>Use two checks. The 16-month view shows whether the same dip happened last year. Google Trends shows whether interest in the topic fell across Google, not only for you. Trends uses a sample of searches, scales results from 0 to 100 relative to all searches in that place and time, and shows low-volume terms as 0, so it shows direction, not volume.</p>
+<p>The Japanese calendar matters here. National holidays are set by law and listed by the Cabinet Office (内閣府). In 2027 the late April to early May run, often called Golden Week (ゴールデンウィーク), includes 29 April and 3, 4 and 5 May. お盆 (Obon), when many businesses close in mid-August, is not on the national holiday list, and neither are 2 and 3 January; only 1 January (元日) is. B2B sites often dip in these periods while leisure and shopping topics rise. A dip that lines up with them, and with last year, is usually not a problem to fix. For seasonal keyword planning, see the <a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research guide</a>.</p>
+
+<h2>Did a site change or migration cause it?</h2>
+<p>If the drop started on a launch date, treat the launch as the prime suspect. Google's debugging guide says that when URLs change, rankings can fluctuate while Google recrawls and reindexes, and that a medium-sized site can take a few weeks for the change to be noticed, larger sites longer. Search Console Help adds host name changes and moves from http to https to the list.</p>
+<p>Quick checks: sample old URLs and confirm each redirects in one step to its closest new equivalent; confirm the new pages are indexable and canonical to themselves; and confirm the sitemap lists new URLs only. Redirect maps, launch checks and the first weeks after a move are covered in <a href="/seo-japan/site-migration-seo/">SEO for site migrations and redesigns</a>.</p>
+
+<h2>Could AI features or changes on the results page explain it?</h2>
+<p>Changes in how results are displayed can reduce clicks without any change in your rankings, which is why the "impressions steady, clicks down" pattern needs its own check. Search Console's data anomalies page records one clear example: from 7 May 2026 FAQ rich results no longer appear in Google Search, so FAQ impressions in reports dropped. A page that relied on that display lost it for every site at once.</p>
+<p>AI features are part of the results page too: Google announced AI Mode in Japanese on 9 September 2025. Search Console's Generative AI performance report shows clicks, impressions and CTR for links to your site in AI Overviews and AI Mode. Search Console Help says it was rolled out to all properties worldwide as of 31 August 2026, and that it is a filtered view of Web search data in the main Performance report, not extra traffic. Use it to see whether lost clicks moved to queries where AI features appear. Do not assume the cause without that evidence. Measuring visibility in AI answers more widely is covered in <a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a>.</p>
+
+<h2>How do you recover from a ranking drop after a core update?</h2>
+<p>Recovery from a core update means improving the pages, not repairing a fault, because Google says there may be nothing wrong with pages that fell. Its debugging guide asks site owners facing a large drop to assess whether the site is helpful, reliable and people-first, and its helpful content guidance gives the self-assessment questions. Three are especially useful in a recovery review:</p>
+<ul>
+<li>"Does the content provide original information, reporting, research, or analysis?"</li>
+<li>"Is this the sort of page you'd want to bookmark, share with a friend, or recommend?"</li>
+<li>"Is the content produced well, or does it appear sloppy or hastily produced?"</li>
+</ul>
+<p>The same guidance lists warning signs of search-engine-first content. Two matter after a drop because they are tempting quick fixes: changing the date of pages to make them seem fresh when the content has not substantially changed, and adding a lot of new content or removing a lot of older content mainly to seem fresh. Google's core updates page also advises against quick-fix changes and asks for changes that are sustainable in the long term.</p>
+<h3>A practical recovery sequence</h3>
+<ol class="steps">
+<li><strong>Pick the pages that lost most</strong> from the clicks-difference sort, and the queries they lost.</li>
+<li><strong>Search those queries yourself</strong> in Japanese, on a phone, and note what now ranks above you and why a searcher might prefer it.</li>
+<li><strong>Review each page honestly</strong> with the self-assessment questions, ideally with a fluent Japanese reader who did not write it.</li>
+<li><strong>Improve substance</strong>: first-hand detail, clearer answers, current facts, better structure. Merge thin pages that cover the same need.</li>
+<li><strong>Record each change</strong> in the drop log with its date.</li>
+<li><strong>Wait, then re-measure</strong>. Google says some changes take effect in a few days but it could take several months for its systems to confirm a site is producing helpful content, and if nothing changes after a few months, it could mean waiting until the next core update.</li>
+</ol>
+<p>Google also states that its ranking systems work at the page level while some site-wide signals also contribute. That is why a weak section can hold back a site's reputation as well as its own pages, and why a recovery review should cover whole sections, not only the pages with the biggest losses. A structured way to review a whole site is in the <a href="/seo-japan/seo-audit-checklist/">SEO audit checklist for Japan</a>.</p>
+
+<h2>A worked example: a bicycle parts maker's Japanese site</h2>
+<p>All figures below are illustrative, invented to show the method. A bicycle parts maker runs a Japanese site with product category pages, product pages and a guide section. Weekly organic clicks from Japan fall from about 4,000 to about 2,800, a loss of 1,200 clicks or 30%.</p>
+<div class="tablewrap"><table>
+<caption>Illustrative example: where the 1,200 lost weekly clicks went</caption>
+<thead><tr><th scope="col">Page group</th><th scope="col">Clicks before</th><th scope="col">Clicks after</th><th scope="col">Lost</th><th scope="col">Share of loss</th></tr></thead>
+<tbody>
+<tr><td>Brake parts category (/ja/brakes/)</td><td>1,400</td><td>500</td><td>900</td><td>75%</td></tr>
+<tr><td>Guides (/ja/guide/)</td><td>1,200</td><td>900</td><td>300</td><td>25%</td></tr>
+<tr><td>Other product pages</td><td>1,400</td><td>1,400</td><td>0</td><td>0%</td></tr>
+<tr><td><strong>Total</strong></td><td>4,000</td><td>2,800</td><td>1,200</td><td>100%</td></tr>
+</tbody></table></div>
+<p><strong>Step 1, measurement.</strong> Search Console and analytics both show the fall, so it is real.</p>
+<p><strong>Step 2, the brake parts loss.</strong> Impressions for brake queries fell to almost nothing. The Page indexing report shows a rise in "URL marked 'noindex'" starting the day after a template release. URL Inspection on three brake pages confirms a noindex rule added by a new filter template. The team removes it, checks the live test, and clicks Validate fix. In this example clicks return over the following four to six weeks, within the range Google describes for recrawling and validation.</p>
+<p><strong>Step 3, the guides loss.</strong> Guide pages lost positions, not indexing. The start date falls inside a core update's rollout on the Search Status Dashboard. Searching the lost queries shows that competing pages answer them with measured comparisons, while the maker's guides are short and generic. The team waits a full week after the update completes, confirms the pattern, and rewrites the five guides with its own test results. It does not change publication dates or delete the section.</p>
+<p><strong>Step 4, the record.</strong> The drop log now shows two causes, two dates and two fixes. Without the per-group split, the team might have blamed the core update for everything and missed a noindex fault that cost three quarters of the loss.</p>
+
+<h2>What is different about recovering from a drop in Japan?</h2>
+<p>The method is the same worldwide, but several facts change how you read the evidence in Japan.</p>
+<ul>
+<li><strong>Yahoo! JAPAN uses Google's search technology.</strong> Yahoo! JAPAN announced on 27 July 2010 that it would adopt Google's search technology. In practice, look at Yahoo! JAPAN organic referrals next to Google's: a ranking cause should show in both, while a fall in only one suggests a measurement or referral issue on that side.</li>
+<li><strong>Bing can matter on desktop.</strong> StatCounter, a third-party measure of page views referred by search engines, showed Bing at 30.9% across all devices in Japan in November 2026, but Google at 88.32% on mobile. A B2B site with office visitors should check Bing too. Bing runs its own crawler, Bingbot, and its own ranking, and offers Bing Webmaster Tools for site owners.</li>
+<li><strong>The site reputation manual action applies in Japan.</strong> Google says the site reputation policy action does not apply to results shown to users in the European Economic Area, where such pages may instead be treated separately from the main site. Japan is outside the EEA, so a Japanese host site hosting third-party content mainly to borrow its ranking signals can receive the manual action.</li>
+<li><strong>Quick fixes can break Japanese law.</strong> Buying reviews or paying for undisclosed posts to rebuild visibility is risky twice over. The Consumer Affairs Agency says stealth marketing became a violation of 景品表示法 from 1 October 2023, and that the advertiser, not the person who posts, is regulated. See <a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Japan's stealth marketing rule</a>.</li>
+<li><strong>Spelling variants split the data.</strong> One product may be searched in kanji, katakana or Latin letters. Before concluding that demand fell, check whether the lost query simply moved to another spelling that you rank for less well.</li>
+<li><strong>Global sites hide local drops.</strong> On a .com with a Japanese folder, filter by country and by the Japanese folder. A global chart can look flat while the Japanese version halves. If a country drop appears, the hreflang setup is a prime suspect; see <a href="/seo-japan/hreflang-japan/">multilingual sites and hreflang for Japan</a>.</li>
+</ul>
+
+<h2>How has diagnosing traffic drops changed over time?</h2>
+<p>Google has gradually moved from naming separate algorithms to describing broad systems and publishing its own diagnostic guidance. Its ranking systems guide lists several retired systems: Panda became part of the core ranking systems in 2015, Penguin was integrated into them in 2016, and the helpful content system became part of them in March 2024. In the same month Google published a post on its March 2024 core update and new spam policies. For site owners this means a drop is now rarely explained by one named filter; it is read through core updates, spam systems and technical health together.</p>
+<p>Google's tools for owners grew alongside. Its Search Central Blog published guidance on analysing Search traffic drops in July 2021. The Search Status Dashboard was introduced in December 2022 and now lists ranking updates with their start dates and durations. The branded queries filter added a way to separate brand demand, with data from March 2025, and the Generative AI performance report reached all properties as of 31 August 2026.</p>
+<p>In Japan, the 2010 move of Yahoo! JAPAN to Google's search technology made Google's guidance the reference for most organic search in the country. Elsewhere, markets with strong local engines still need separate diagnosis for each engine, which is part of why the method above checks Bing too.</p>
+
+<h2>Which mistakes make a traffic drop worse?</h2>
+<ul class="check">
+<li><strong>Changing many things at once</strong> in the first week, so no fix can be credited or blamed.</li>
+<li><strong>Mass-deleting or noindexing pages</strong> without evidence that they caused the drop. Google lists removing a lot of older content to seem fresh among warning signs.</li>
+<li><strong>Re-dating old pages</strong> without real changes.</li>
+<li><strong>Disavowing links by default</strong> when there is no manual action or link scheme behind them.</li>
+<li><strong>Requesting review before every page is fixed</strong>, or resubmitting while a review is pending.</li>
+<li><strong>Clicking Request indexing for hundreds of URLs.</strong> There is a daily limit, a request does not guarantee indexing, and Google points to sitemaps for many pages.</li>
+<li><strong>Judging recovery after days.</strong> Plan to re-measure after weeks, and after core updates, after months.</li>
+<li><strong>Blaming an update without a date match</strong>, or ignoring one that fits.</li>
+</ul>
+<p>If outside help is needed, the <a href="/seo-japan/seo-agency-japan/">guide to hiring an SEO company in Japan</a> explains how to brief and supervise it; ask any adviser to show the evidence for each cause they name.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>What are the main causes of a drop in Google organic traffic?</summary><p>Google's debugging guide names six: algorithmic updates, technical issues, security issues, spam issues, seasonality and changing interests, and site moves and migrations. It also advises checking Search Console's data anomalies page, because a drop can come from a change in data processing or a logging error rather than from search itself. Match the start date of your drop to the evidence for each cause.</p></details><details><summary>How long should I wait after a core update before analysing a drop?</summary><p>Google recommends waiting at least a full week after a core update completes before analysing your site in Search Console, then comparing that week with the week before the update began. Check start dates and durations on the Search Status Dashboard, because updates vary in length; the December 2026 core update, for example, lasted 23 days, 19 hours.</p></details><details><summary>How long does it take to recover from a core update?</summary><p>There is no fixed time. Google says some changes take effect in a few days, but it could take several months for its systems to confirm a site is producing helpful content. If nothing changes after a few months, recovery could mean waiting until the next core update. Google also notes that pages which move down are not necessarily bad.</p></details><details><summary>Impressions are steady but clicks fell. What does that mean?</summary><p>Google's guide says that when impressions stay the same but clicks drop, titles and snippets may not be as effective as they could be, or other results may be more appealing. Check the results page for the lost queries, search appearance in the Performance report, and changes such as FAQ rich results, which no longer appear in Google Search from 7 May 2026.</p></details><details><summary>How long does a manual action review take?</summary><p>Google says most reconsideration reviews can take several days or weeks. Fix the issue on every affected page first, because fixing only some will not earn a partial return to results, then make sure Googlebot can reach the pages and select Request Review with a description of the problem, the fix and the result. Do not resubmit while a request is pending.</p></details><details><summary>Should I use the disavow tool after a traffic drop?</summary><p>Usually not. Google calls it an advanced feature to use with caution and says misuse can harm performance. It recommends disavowing only when you have a considerable number of spammy, artificial or low-quality links that have caused, or likely will cause, a manual action. The tool does not support Domain properties, and a file can take a few weeks to take effect.</p></details><details><summary>What is the Japanese keyword hack?</summary><p>It is an attack described in a Google web.dev article in which hackers create pages of auto-generated Japanese text in randomly named directories, linking to stores selling fake brand goods. Hackers may add themselves as Search Console owners. Check the Security issues report, run a site: search, inspect suspicious URLs and remove unknown owners. A security review can take from a few days to a few weeks.</p></details><details><summary>How do I tell a seasonal dip from a real problem in Japan?</summary><p>Set Search Console to the past 16 months and compare with the same period last year, then check Google Trends, which shows relative interest from 0 to 100, not volume. Line the dip up with the Japanese calendar: national holidays such as the 2027 Golden Week days of 29 April and 3 to 5 May, plus お盆 and 2 to 3 January, which are not national holidays.</p></details><details><summary>Does a drop in Google also affect Yahoo! JAPAN?</summary><p>Yahoo! JAPAN announced on 27 July 2010 that it would adopt Google's search technology, so a ranking cause in Google should show in Yahoo! JAPAN organic referrals too. Check the two side by side. If only one falls, suspect a measurement or referral issue on that side. Bing is separate: it runs its own crawler and ranking, so check it on its own, especially for desktop-heavy B2B sites.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>Google 検索トラフィックの減少をデバッグする (Debugging drops in Google Search traffic: six main causes, 16-month view, comparison options; Japanese version last updated 9 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops?hl=ja" rel="noopener">https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops?hl=ja</a> (checked 31 December 2026)</li><li>Why did my site traffic drop? (property mix-ups, recrawl time, symptom-based checks), Search Console Help. <a href="https://support.google.com/webmasters/answer/9079473?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9079473?hl=en</a> (checked 31 December 2026)</li><li>Data anomalies in Search Console (2026 entries incl. impressions logging error and FAQ rich results), Search Console Help. <a href="https://support.google.com/webmasters/answer/6211453?hl=en" rel="noopener">https://support.google.com/webmasters/answer/6211453?hl=en</a> (checked 31 December 2026)</li><li>Performance report (Search results): overview and basic setup (default past three months; preliminary data), Search Console Help. <a href="https://support.google.com/webmasters/answer/7576553?hl=en" rel="noopener">https://support.google.com/webmasters/answer/7576553?hl=en</a> (checked 31 December 2026)</li><li>Performance report (Search results): dimensions and data groupings (branded queries filter from March 2025; anonymized queries), Search Console Help. <a href="https://support.google.com/webmasters/answer/17011259" rel="noopener">https://support.google.com/webmasters/answer/17011259</a> (checked 31 December 2026)</li><li>Google Search&#x27;s core updates and your website (wait at least a full week after completion; last updated 1 December 2026), Google Search Central. <a href="https://developers.google.com/search/updates/core-updates" rel="noopener">https://developers.google.com/search/updates/core-updates</a> (checked 31 December 2026)</li><li>Google Search Status Dashboard: Ranking incident history (2025 and 2026 core and spam updates), Google. <a href="https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history" rel="noopener">https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history</a> (checked 31 December 2026)</li><li>Using the Google Search Status Dashboard (widespread issues; history kept for 5 years; last updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/help/status-dashboard" rel="noopener">https://developers.google.com/search/help/status-dashboard</a> (checked 31 December 2026)</li><li>Introducing the Google Search Status Dashboard (December 2022), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2022/12/status-dashboard" rel="noopener">https://developers.google.com/search/blog/2022/12/status-dashboard</a> (checked 31 December 2026)</li><li>A guide to Google Search ranking systems (retired systems: Panda 2015, Penguin 2016, helpful content March 2024; last updated 1 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/ranking-systems-guide" rel="noopener">https://developers.google.com/search/docs/appearance/ranking-systems-guide</a> (checked 31 December 2026)</li><li>Page indexing report (not-indexed reasons; validation typically up to about two weeks), Search Console Help. <a href="https://support.google.com/webmasters/answer/7440203?hl=en" rel="noopener">https://support.google.com/webmasters/answer/7440203?hl=en</a> (checked 31 December 2026)</li><li>URL Inspection tool (indexed version, live test limits, request indexing), Search Console Help. <a href="https://support.google.com/webmasters/answer/9012289?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9012289?hl=en</a> (checked 31 December 2026)</li><li>Crawl Stats report (host status for the past 90 days; Googlebot throttles back on server errors), Search Console Help. <a href="https://support.google.com/webmasters/answer/9679690?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9679690?hl=en</a> (checked 31 December 2026)</li><li>Removals and SafeSearch reports tool (temporary removal lasts about six months), Search Console Help. <a href="https://support.google.com/webmasters/answer/9689846?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9689846?hl=en</a> (checked 31 December 2026)</li><li>Spam policies for Google web search (incl. site reputation policy and EEA note; last updated 23 November 2026), Google Search Central. <a href="https://developers.google.com/search/docs/essentials/spam-policies" rel="noopener">https://developers.google.com/search/docs/essentials/spam-policies</a> (checked 31 December 2026)</li><li>Google Search spam updates and your site (SpamBrain; lost link benefit cannot be regained; last updated 1 December 2026), Google Search Central. <a href="https://developers.google.com/search/updates/spam-updates" rel="noopener">https://developers.google.com/search/updates/spam-updates</a> (checked 31 December 2026)</li><li>Manual actions report (action types; fix all affected pages; most reviews take several days or weeks), Search Console Help. <a href="https://support.google.com/webmasters/answer/9044175?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9044175?hl=en</a> (checked 31 December 2026)</li><li>Disavow links to your site (advanced feature; 100,000 lines and 2MB; not for Domain properties), Search Console Help. <a href="https://support.google.com/webmasters/answer/2648487?hl=en" rel="noopener">https://support.google.com/webmasters/answer/2648487?hl=en</a> (checked 31 December 2026)</li><li>Security issues report (hacked content, malware and unwanted software, social engineering; review takes a few days to a few weeks), Search Console Help. <a href="https://support.google.com/webmasters/answer/9044101?hl=en" rel="noopener">https://support.google.com/webmasters/answer/9044101?hl=en</a> (checked 31 December 2026)</li><li>Fix the Japanese keyword hack (older article, last updated 1 January 2015), web.dev (Google). <a href="https://web.dev/articles/fix-the-japanese-keyword-hack?hl=en" rel="noopener">https://web.dev/articles/fix-the-japanese-keyword-hack?hl=en</a> (checked 31 December 2026)</li><li>Creating helpful, reliable, people-first content (self-assessment questions; last updated 5 October 2026), Google Search Central. <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" rel="noopener">https://developers.google.com/search/docs/fundamentals/creating-helpful-content</a> (checked 31 December 2026)</li><li>Generative AI performance report (Search): AI Overviews and AI Mode; rolled out to all properties worldwide as of 31 August 2026, Search Console Help. <a href="https://support.google.com/webmasters/answer/16984139?hl=en" rel="noopener">https://support.google.com/webmasters/answer/16984139?hl=en</a> (checked 31 December 2026)</li><li>AI モードの日本語での提供開始 (9 September 2025), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/" rel="noopener">https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/</a> (checked 31 December 2026)</li><li>FAQ about Google Trends data (sample, scaled 0 to 100), Google Trends Help. <a href="https://support.google.com/trends/answer/4365533?hl=en" rel="noopener">https://support.google.com/trends/answer/4365533?hl=en</a> (checked 31 December 2026)</li><li>国民の祝日について (2027 holiday list), Cabinet Office (内閣府). <a href="https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html" rel="noopener">https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN への検索技術と検索連動型広告配信システムの提供について (27 July 2010), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/" rel="noopener">https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/</a> (checked 31 December 2026)</li><li>Yahoo! JAPAN press release on adopting Google search and search-ad technology, 27 July 2010 (PDF), LY Corporation (archive of Yahoo Japan Corporation). <a href="https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf" rel="noopener">https://www.lycorp.co.jp/news/archive/Y/ja/ja20100727_A.pdf</a> (checked 31 December 2026)</li><li>Search engine market share, Japan, all platforms (November 2026), StatCounter Global Stats. <a href="https://gs.statcounter.com/search-engine-market-share/all/japan/" rel="noopener">https://gs.statcounter.com/search-engine-market-share/all/japan/</a> (checked 31 December 2026)</li><li>Search engine market share, Japan, mobile (November 2026), StatCounter Global Stats. <a href="https://gs.statcounter.com/search-engine-market-share/mobile/japan/" rel="noopener">https://gs.statcounter.com/search-engine-market-share/mobile/japan/</a> (checked 31 December 2026)</li><li>How Bing delivers search results (Bingbot, ranking parameters, Bing Webmaster Tools; last updated December 2026), Microsoft Support. <a href="https://support.microsoft.com/bing/how-bing-delivers-search-results" rel="noopener">https://support.microsoft.com/bing/how-bing-delivers-search-results</a> (checked 31 December 2026)</li><li>ステルスマーケティングに関する景品表示法 (stealth marketing a violation from 1 October 2023; the advertiser is regulated), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing</a> (checked 31 December 2026)</li><li>Analyzing Google Search traffic drops (July 2021), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2021/07/search-traffic-drops" rel="noopener">https://developers.google.com/search/blog/2021/07/search-traffic-drops</a> (checked 31 December 2026)</li><li>What web creators should know about our March 2024 core update and new spam policies (March 2024), Google Search Central Blog. <a href="https://developers.google.com/search/blog/2024/03/core-update-spam-policies" rel="noopener">https://developers.google.com/search/blog/2024/03/core-update-spam-policies</a> (checked 31 December 2026)</li></ol>
+<p class="note">Official sources: Google Search Central documentation and blog, Search Console Help, the Google Search Status Dashboard, web.dev, Google Trends Help, the Google Japan Blog, LY Corporation, Microsoft Support, the Cabinet Office and the Consumer Affairs Agency. StatCounter is a third-party measurement of page views referred by search engines, not a count of all searches. The worked example and its figures are illustrative. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/seo-japan/seo-traffic-drop/real-drop-or-tracking/"><b>Real traffic drop or a tracking problem?</b><span>How to tell a fall in searches from a fall in measurement, before you change anything.</span></a><a href="/seo-japan/site-migration-seo/"><b>SEO for site migrations and redesigns</b><span>Redirect maps, launch checks and the first weeks after a move.</span></a><a href="/seo-japan/seo-audit-checklist/"><b>SEO audit checklist for Japan</b><span>A section-by-section check of a Japanese website&#x27;s organic search health.</span></a><a href="/seo-japan/technical-seo-japan/"><b>Technical SEO for Japanese websites</b><span>Crawling, indexing, encoding, Japanese URLs, page speed and structured data.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/seo-japan/">SEO in Japan</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit</a></li><li><a href="/seo-japan/seo-traffic-drop/real-drop-or-tracking/">Real drop or tracking?</a></li><li><a href="/seo-japan/site-migration-seo/">Site migrations</a></li><li><a href="/seo-japan/seo-agency-japan/">Hiring SEO help</a></li><li><a href="/seo-japan/international-seo-japan/">Foreign brands</a></li><li><a href="/marketing-intelligence/pages/seo-in-japan.html">SEO in Japan: the complete guide for international businesses</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li><li><a href="/free-tools/seo-ai-audit/">Free SEO + AI audit tool</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>
