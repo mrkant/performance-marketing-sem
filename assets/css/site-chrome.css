@@ -86,6 +86,7 @@ html{scroll-padding-top:120px}
 .sk-crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .sk-crumbs li+li::before{content:"›";margin-right:6px;color:#9aa3b5}
 .sk-crumbs a{color:var(--sk-accent);text-decoration:underline;text-underline-offset:3px}
+.sk-crumbs--dark{color:#a9b6c9}.sk-crumbs--dark a{color:#7ee0bd}.sk-crumbs--dark li+li::before{color:#6b7a90}
 /* ---------- hub bar (in-this-hub menu) ---------- */
 .sk-hubbar{background:var(--sk-card);border-bottom:1px solid var(--sk-line);font-family:var(--sk-sans)}
 .sk-hubbar__row{display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
