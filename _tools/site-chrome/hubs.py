@@ -39,7 +39,10 @@ HUBS = {
    ("Start here", "/japan-ecommerce/"), ("Amazon", "/japan-ecommerce/amazon-japan/"),
    ("Rakuten", "/japan-ecommerce/rakuten-ichiba/"), ("Yahoo! Shopping", "/japan-ecommerce/yahoo-shopping/"),
    ("Resale", "/japan-ecommerce/resale-marketplaces/"), ("Temu, SHEIN and others", "/japan-ecommerce/chinese-ecommerce-platforms-japan/"),
-   ("Search ranking", "/japan-ecommerce/amazon-seo-japan/"), ("Market size", "/japan-ecommerce/ecommerce-market-japan/"),
+   ("Shopify", "/japan-ecommerce/shopify-japan/"), ("Cross-border", "/japan-ecommerce/cross-border-ecommerce-japan/"),
+   ("Search ranking", "/japan-ecommerce/amazon-seo-japan/"), ("Retail media", "/japan-ecommerce/retail-media-japan/"),
+   ("Amazon Ads", "/japan-ecommerce/amazon-ads-japan/"), ("Rakuten ads", "/japan-ecommerce/rakuten-rpp/"),
+   ("Market size", "/japan-ecommerce/ecommerce-market-japan/"),
    ("Law", "/japan-ecommerce/ecommerce-law-japan/"), ("Agencies", "/japan-ecommerce/ecommerce-agency-japan/"),
    ("Sources", "/japan-ecommerce/sources-and-method/")]},
  "/agency-governance-japan/": {"name": "Agency governance", "group": "budget", "links": [

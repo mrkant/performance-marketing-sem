@@ -25,7 +25,7 @@ GROUPS = [
    {"title":"Japan e-commerce","href":"/japan-ecommerce/","desc":"Choose a channel and plan the launch",
     "links":[("Amazon Japan","/japan-ecommerce/amazon-japan/"),("Rakuten Ichiba","/japan-ecommerce/rakuten-ichiba/"),("Yahoo! Shopping","/japan-ecommerce/yahoo-shopping/"),("Resale marketplaces","/japan-ecommerce/resale-marketplaces/"),("Temu, SHEIN and others","/japan-ecommerce/chinese-ecommerce-platforms-japan/")]},
    {"title":"Selling and ranking","href":"/japan-ecommerce/amazon-seo-japan/","desc":"Search, ads and rules for shops",
-    "links":[("Amazon and Rakuten search ranking","/japan-ecommerce/amazon-seo-japan/"),("Google Shopping ads","/paid-search-japan/google-shopping-ads-japan/"),("E-commerce law and compliance","/japan-ecommerce/ecommerce-law-japan/"),("Market size and growth","/japan-ecommerce/ecommerce-market-japan/"),("Marketplace costs","/marketing-costs-japan/ecommerce-marketplace-cost-japan/")]},
+    "links":[("Amazon and Rakuten search ranking","/japan-ecommerce/amazon-seo-japan/"),("Amazon and Rakuten ads","/japan-ecommerce/retail-media-japan/"),("Google Shopping ads","/paid-search-japan/google-shopping-ads-japan/"),("E-commerce law and compliance","/japan-ecommerce/ecommerce-law-japan/"),("Market size and growth","/japan-ecommerce/ecommerce-market-japan/"),("Marketplace costs","/marketing-costs-japan/ecommerce-marketplace-cost-japan/")]},
   ]},
  {"id":"budget","label":"Budget & measure","blurb":"Costs, agencies, results and the rules.",
   "cols":[

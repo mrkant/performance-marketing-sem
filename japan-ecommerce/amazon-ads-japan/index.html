@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon Ads in Japan: Sponsored Products | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="How Amazon&#x27;s ad types work on Amazon.co.jp: who can use them, Brand Registry, keyword and product targeting, bidding, reports, ACOS, ROAS and Japan specifics.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/japan-ecommerce/amazon-ads-japan/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Amazon Ads in Japan: Sponsored Products | shashikant.jp">
+<meta property="og:description" content="How Amazon&#x27;s ad types work on Amazon.co.jp: who can use them, Brand Registry, keyword and product targeting, bidding, reports, ACOS, ROAS and Japan specifics.">
+<meta property="og:url" content="https://shashikant.jp/japan-ecommerce/amazon-ads-japan/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/japan-ecommerce/amazon-seo-japan/og-marketplace-search-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Japan e-commerce, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/japan-ecommerce/amazon-seo-japan/og-marketplace-search-japan.png">
+<meta name="twitter:title" content="Amazon Ads in Japan: Sponsored Products | shashikant.jp">
+<meta name="twitter:description" content="How Amazon&#x27;s ad types work on Amazon.co.jp: who can use them, Brand Registry, keyword and product targeting, bidding, reports, ACOS, ROAS and Japan specifics.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+pre{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0;overflow-x:auto;max-width:100%;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+pre code{font:inherit}
+:not(pre)>code{overflow-wrap:anywhere}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/japan-ecommerce/amazon-ads-japan/#webpage",
+   "url": "https://shashikant.jp/japan-ecommerce/amazon-ads-japan/",
+   "name": "Amazon Ads in Japan: Sponsored Products | shashikant.jp",
+   "description": "How Amazon's ad types work on Amazon.co.jp: who can use them, Brand Registry, keyword and product targeting, bidding, reports, ACOS, ROAS and Japan specifics.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/japan-ecommerce/amazon-ads-japan/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/japan-ecommerce/amazon-ads-japan/#article",
+   "headline": "Amazon Ads in Japan: Sponsored Products, Sponsored Brands and display ads",
+   "description": "How Amazon's ad types work on Amazon.co.jp: who can use them, Brand Registry, keyword and product targeting, bidding, reports, ACOS, ROAS and Japan specifics.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/japan-ecommerce/amazon-seo-japan/og-marketplace-search-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/japan-ecommerce/amazon-ads-japan/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/japan-ecommerce/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Amazon Ads"
+    },
+    {
+     "@type": "Thing",
+     "name": "Retail media"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "Amazon Ads Japan, Amazon スポンサー広告, スポンサープロダクト広告, Sponsored Brands Japan, ACOS ROAS Amazon",
+   "citation": [
+    "https://advertising.amazon.com/ja-jp/solutions/products/sponsored-products",
+    "https://advertising.amazon.com/ja-jp/solutions/products/sponsored-brands",
+    "https://advertising.amazon.com/ja-jp/solutions/products/sponsored-display",
+    "https://advertising.amazon.com/ja-jp/resources/faq",
+    "https://advertising.amazon.com/ja-jp/library/guides/targeting-with-sponsored-products",
+    "https://advertising.amazon.com/ja-jp/library/guides/sponsored-products-best-practices",
+    "https://advertising.amazon.com/ja-jp/library/guides/dynamic-bidding-sponsored-products",
+    "https://advertising.amazon.com/library/guides/acos-advertising-cost-of-sales",
+    "https://advertising.amazon.com/ja-jp/solutions/products/amazon-attribution",
+    "https://advertising.amazon.com/en-gb/resources/whats-new/view-attribution-updates-for-amazon-store-ads",
+    "https://advertising.amazon.com/library/guides/sponsored-brands-display-ads-moderation",
+    "https://advertising.amazon.com/library/news/amazon-ads-agent",
+    "https://advertising.amazon.com/library/news/unboxed-tokyo-2026-news",
+    "https://sell.amazon.co.jp/brand-registry/",
+    "https://sell.amazon.co.jp/learn/seo",
+    "https://www.aboutamazon.jp/news/retail/prime-day-2026-date-announce-and-tvcm-featuring-hana",
+    "https://www.aboutamazon.jp/news/amazon-prime/prime-appreciation-sale-2026",
+    "https://press.aboutamazon.com/news-releases/news-release-details/amazoncom-launches-amazoncojp-comprehensive-catalog-japanese-and",
+    "https://www.mof.go.jp/tax_policy/summary/consumption/210107leaflet_sougaku.pdf",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/japan-ecommerce/amazon-ads-japan/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Japan e-commerce",
+     "item": "https://shashikant.jp/japan-ecommerce/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Amazon Ads in Japan",
+     "item": "https://shashikant.jp/japan-ecommerce/amazon-ads-japan/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/japan-ecommerce/amazon-ads-japan/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Who can use Sponsored Products on Amazon.co.jp?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Amazon's Japanese page lists professional sellers (大口出品者), vendors, book vendors, KDP authors and agencies. Each advertised product must be in an eligible category and qualify for the featured offer. Adult products, used items, refurbished items and products in categories that cannot be advertised are excluded, and the ad shows only while the product is in stock."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need Brand Registry to advertise on Amazon Japan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not for Sponsored Products. Amazon's Japanese Brand Registry page lists Sponsored Brands, display ads and a free Brand Store among the benefits of enrolment. Enrolment is free and needs a pending or registered trademark from the designated government office of a country with an Amazon store, owned by you, plus the brand name or logo fixed to products or packaging."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a minimum budget for Amazon Ads in Japan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Amazon's FAQ sets the daily minimum for Sponsored Products and Sponsored Brands at US$1.00 or the local-currency equivalent. Sponsored Products has no monthly or setup fee, and Amazon says Sponsored Brands CPC and vCPM campaigns have no minimum spend. Amazon averages the daily budget over the month, so one day can vary by up to 25%."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is ACOS calculated, and what is a good ACOS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Amazon defines ACOS as ad spend divided by ad sales, times 100, and ROAS as ad sales divided by ad spend. There is no universal good figure. Amazon's rule is that ACOS must be lower than your profit margin to stay profitable, so work out a break-even ACOS for each product from its own margin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What do the Sponsored Products bidding strategies do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Amazon lists four: dynamic bids down only, which lowers bids when a sale looks less likely; dynamic bids up and down, which can move bids up to 100% either way; fixed bids, used as entered; and rule-based bidding for ROAS goals. Placement bid adjustments can add up to 900%, and the final cost per click never exceeds the adjusted maximum."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are the automatic targeting groups?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Amazon's Japanese guide names four: ほぼ一致 (close match), おおまか一致 (loose match), 代替商品 (substitutes) and 補完商品 (complements). The first two match searches, and the last two show the ad on detail pages of similar or related products. Amazon suggests running an automatic campaign for about two weeks before building manual campaigns."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How should I handle Japanese spellings in Amazon keywords?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cover the scripts buyers use: kanji, hiragana, katakana and romaji, plus full-width and half-width forms of model numbers. Amazon's Japanese SEO guide recommends registering such variants, using 浴衣 and ゆかた as its example. A keyword can have up to 10 words and 80 characters; check the search term report to see how unspaced Japanese phrases match."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happened to Sponsored Display?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Amazon's Japanese page now calls it ディスプレイ広告 (display ads) and says existing Sponsored Display campaigns continue without interruption. On 29 September 2026 Amazon renamed its unified ad platform Amazon Ads Agent, and on 5 November 2026 it said DVA+, which brings display, Sponsored TV and programmatic campaigns together, would reach Japan in the coming months."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I measure Google or social traffic I send to Amazon?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, with Amazon Attribution. Amazon's Japanese page describes it as a free tool, available in Japan, for professional sellers enrolled in Brand Registry, vendors, KDP authors and agencies. It measures off-Amazon channels such as search, social and email, using a 14-day attribution window, and reports clicks, detail page views, add-to-cart, purchases and sales."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which Japanese laws apply to Amazon ad creative?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "景品表示法 bans representations that make quality or terms look much better than they are, and the Consumer Affairs Agency can ask for evidence behind performance claims. Since 1 October 2023 stealth marketing also breaches the act, with the advertiser regulated. Prices shown to consumers must include tax (総額表示), required since 1 April 2021."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/japan-ecommerce/amazon-ads-japan/#howto",
+   "name": "Set up a first Amazon Ads test on Amazon.co.jp",
+   "description": "Prepare the listing, set a break-even ACOS, then move from automatic to manual Sponsored Products campaigns and add Sponsored Brands once Brand Registry is in place.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Fix the listing",
+     "text": "Check the Japanese title, images, price, stock and featured-offer status before spending on ads.",
+     "url": "https://shashikant.jp/japan-ecommerce/amazon-ads-japan/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Work out break-even ACOS",
+     "text": "Divide the margin per order before advertising by the selling price, on the same tax basis as the ad report.",
+     "url": "https://shashikant.jp/japan-ecommerce/amazon-ads-japan/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Run an automatic campaign",
+     "text": "Run an automatic Sponsored Products campaign for about two weeks with a modest daily budget.",
+     "url": "https://shashikant.jp/japan-ecommerce/amazon-ads-japan/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Build manual campaigns",
+     "text": "Use the search term report to add exact-match keywords that brought orders and negatives for irrelevant searches.",
+     "url": "https://shashikant.jp/japan-ecommerce/amazon-ads-japan/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Separate brand and generic",
+     "text": "Put brand keywords and generic keywords in different campaigns so their costs stay visible.",
+     "url": "https://shashikant.jp/japan-ecommerce/amazon-ads-japan/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Review weekly",
+     "text": "Change one thing at a time, keep a dated log, and check profit against settlement records.",
+     "url": "https://shashikant.jp/japan-ecommerce/amazon-ads-japan/#step-6"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item"><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/seo-japan/seo-traffic-drop/">Recover a traffic drop</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item" data-current=""><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/japan-ecommerce/retail-media-japan/">Amazon and Rakuten ads</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/japan-ecommerce/">Japan e-commerce</a><a class="sk-hubbar__link" href="/japan-ecommerce/">Start here</a><a class="sk-hubbar__link" href="/japan-ecommerce/amazon-japan/">Amazon</a><a class="sk-hubbar__link" href="/japan-ecommerce/rakuten-ichiba/">Rakuten</a><a class="sk-hubbar__link" href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a><a class="sk-hubbar__link" href="/japan-ecommerce/resale-marketplaces/">Resale</a><a class="sk-hubbar__link" href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a><a class="sk-hubbar__link" href="/japan-ecommerce/shopify-japan/">Shopify</a><a class="sk-hubbar__link" href="/japan-ecommerce/cross-border-ecommerce-japan/">Cross-border</a><a class="sk-hubbar__link" href="/japan-ecommerce/amazon-seo-japan/">Search ranking</a><a class="sk-hubbar__link" href="/japan-ecommerce/retail-media-japan/">Retail media</a><a class="sk-hubbar__link" href="/japan-ecommerce/amazon-ads-japan/" aria-current="page">Amazon Ads</a><a class="sk-hubbar__link" href="/japan-ecommerce/rakuten-rpp/">Rakuten ads</a><a class="sk-hubbar__link" href="/japan-ecommerce/ecommerce-market-japan/">Market size</a><a class="sk-hubbar__link" href="/japan-ecommerce/ecommerce-law-japan/">Law</a><a class="sk-hubbar__link" href="/japan-ecommerce/ecommerce-agency-japan/">Agencies</a><a class="sk-hubbar__link" href="/japan-ecommerce/sources-and-method/">Sources</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li aria-current="page">Amazon Ads in Japan</li></ol></nav>
+<article>
+<h1>Amazon Ads in Japan: Sponsored Products, Sponsored Brands and display ads</h1>
+<p class="standfirst">Amazon sells three main self-service ad types to sellers on Amazon.co.jp. This guide explains how each one works, who may use it, how bids and reports behave, and what is different about running them in Japanese.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/japan-ecommerce/sources-and-method/">Sources, methods and corrections</a> · about 21 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">Amazon Ads on Amazon.co.jp are auction-based ads shown inside Amazon's shopping results and product pages. Sponsored Products promotes single items and is open to professional sellers and vendors. Sponsored Brands adds a logo, headline, several products or a video, and for sellers needs Amazon Brand Registry. Display ads reach audiences on and off Amazon. You set bids and budgets, and pay mainly per click.</p>
+<ul><li>Sponsored Products has <strong>no monthly or setup fee</strong>; you pay per click, and an ad shows only while the product is in stock and eligible for the featured offer.</li><li>Amazon's FAQ sets a daily minimum budget of <strong>US$1.00 or the local-currency equivalent</strong> for Sponsored Products and Sponsored Brands.</li><li>Amazon defines <strong>ACOS = ad spend ÷ ad sales × 100</strong> and ROAS as its inverse; to stay profitable, ACOS needs to be below your profit margin.</li><li>On 29 September 2026 Amazon renamed its unified ad platform <strong>Amazon Ads Agent</strong>; Sponsored Display is now called ディスプレイ広告 (display ads) on Amazon's Japanese page.</li></ul>
+</section>
+
+<h2>What are Amazon Ads on Amazon.co.jp?</h2>
+<p>Amazon Ads are paid placements that Amazon sells inside its own store and, for some formats, on other sites and apps. On Amazon.co.jp they appear among the search results a shopper sees after typing a query, on product detail pages and on the home page. Each placement carries an advertising label, and the right to appear is decided by an auction among advertisers who want the same shopper.</p>
+<p>This page covers the self-service ads that most sellers use: スポンサープロダクト広告 (Sponsored Products), スポンサーブランド広告 (Sponsored Brands) and the display format Amazon used to call スポンサーディスプレイ広告 (Sponsored Display). It does not cover organic search ranking, which is explained in our guide to <a href="/japan-ecommerce/amazon-seo-japan/">marketplace search ranking on Amazon and Rakuten</a>, or the fees for selling on Amazon, which are in <a href="/japan-ecommerce/amazon-japan/">selling on Amazon Japan</a>. For how Amazon fits among other marketplace and retailer ad sellers, see <a href="/japan-ecommerce/retail-media-japan/">retail media in Japan</a>.</p>
+<p>Three words recur on every Amazon Ads screen, so it helps to fix them first.</p>
+<dl class="defs">
+<dt>Campaign</dt>
+<dd>The container that holds a budget, a start date and a bidding strategy. One campaign belongs to one ad type.</dd>
+<dt>Ad group</dt>
+<dd>A set of products that share the same targets and bids inside a campaign. Amazon's best-practice guide says an ad group can take up to 1,000 products at once, and advises keeping the products in it closely related, because targeting and bids apply to all of them.</dd>
+<dt>Target</dt>
+<dd>What the ad is matched against: a keyword a shopper types, a product or category the shopper is looking at, or, for display ads, an audience.</dd>
+</dl>
+
+<h2>How did advertising on Amazon.co.jp develop?</h2>
+<p>Amazon.co.jp began as a catalogue retailer. Amazon's press release, datelined Seattle on 31 October 2000, announced the Japanese store with more than 1.7 million Japanese and English-language titles. Today third-party sellers list on it too, and when several of them offer the same item, Amazon chooses one featured offer to show first on the shared product page. That structure is why Amazon's ads are built around products rather than shops: the unit that competes for a shopper's attention is the product, and the offer shown on its page.</p>
+<p>The ad tools themselves have been renamed and merged several times, and 2026 brought two more changes that matter for anyone reading older guides. On 29 September 2026 Amazon announced that its unified platform, which joined the self-service ads console and the Amazon DSP (demand-side platform) into one buying screen, would be called <strong>Amazon Ads Agent</strong>, with AI tools added in stages. Amazon's Japanese Sponsored Display page now says that スポンサーディスプレイ広告 has been renamed ディスプレイ広告 (display ads) and that existing Sponsored Display campaigns continue without interruption. At unBoxed Tokyo, in an article dated 5 November 2026, Amazon said that DVA+, a buying option that brings Sponsored Display, Sponsored TV and programmatic campaigns together, and its conversational planning tools would reach advertisers in Japan "in the coming months". No date was given, so check your own console before assuming a feature is live for a Japanese account.</p>
+<p class="note">Many Japanese blog posts still use the old names スポンサーディスプレイ広告 and 広告コンソール. They describe the same products; only the labels have moved.</p>
+
+<h2>Which Amazon ad types can a seller use in Japan?</h2>
+<p>Three self-service types matter to most sellers, and each answers a different question. Sponsored Products asks "which single product should this shopper see?", Sponsored Brands asks "which brand should this shopper notice?", and display ads ask "who should see this product again, on or off Amazon?"</p>
+<div class="tablewrap"><table>
+<caption>Amazon's main self-service ad types in Japan, as Amazon's Japanese pages describe them (checked 31 December 2026)</caption>
+<thead><tr><th scope="col">Ad type</th><th scope="col">What it shows</th><th scope="col">Who may use it</th><th scope="col">How it is charged</th></tr></thead>
+<tbody>
+<tr><td>スポンサープロダクト広告 (Sponsored Products)</td><td>One product, looking much like a normal result, in shopping results and on product pages; image or video</td><td>Professional sellers (大口出品者), vendors (お取引企業様), book vendors, KDP authors and agencies</td><td>Per click; no monthly or setup fee</td></tr>
+<tr><td>スポンサーブランド広告 (Sponsored Brands)</td><td>A brand logo and headline with several products, an image or a video, at the top of results and on product pages</td><td>Businesses enrolled in Amazon Brand Registry, book vendors, KDP authors, agencies and professional sellers</td><td>Per click (CPC) or per 1,000 viewable impressions (vCPM); no minimum spend</td></tr>
+<tr><td>ディスプレイ広告 (display ads, formerly Sponsored Display)</td><td>Product or brand creative shown to chosen audiences on Amazon and beyond</td><td>Listed by Amazon's Japanese Brand Registry page as a benefit of enrolment</td><td>Amazon's Brand Registry page describes cost-per-click campaigns; check options in your console</td></tr>
+</tbody></table></div>
+<p>Beyond these, Amazon sells larger formats through the Amazon DSP and managed services, including video on Japanese partners that Amazon named at unBoxed Tokyo 2026, such as TVer and U-NEXT. Those are usually bought by brands with dedicated media budgets and are outside the scope of this guide.</p>
+
+<h2>Who is eligible for Sponsored Products in Japan?</h2>
+<p>Professional sellers, vendors, book vendors, KDP authors and agencies can use Sponsored Products, and each advertised product must sit in an eligible category and qualify for the featured offer (おすすめ出品). Amazon's Japanese product page states both conditions, and also lists what is excluded: adult products, used items, refurbished items and products in categories that cannot be advertised.</p>
+<p>The featured-offer condition is easy to overlook. When several sellers list the same product, Amazon chooses one offer to show first, and only an offer that qualifies for that position can be advertised. A seller who loses featured-offer eligibility because of price, stock or delivery terms can see an ad stop without changing anything in the ad account. Amazon also says the ad shows only when the advertised product is in stock. In practice, many sudden drops in impressions are stock or offer problems rather than bid problems, so the first check is always whether the product can be bought.</p>
+<p>Individual sellers (小口出品者) are not on Amazon's list. If you are still on the individual plan, the plan comparison in <a href="/japan-ecommerce/amazon-japan/">selling on Amazon Japan</a> explains the trade-off.</p>
+
+<h2>Why does Brand Registry matter for advertising?</h2>
+<p>Amazon Brand Registry is the programme that confirms a business as the owner of a brand on Amazon, and it is the gate to brand-level advertising for sellers. Amazon's Japanese Brand Registry page lists Sponsored Brands, display ads and a free Brand Store among the benefits of enrolment, and Amazon's Sponsored Brands page names businesses enrolled in Brand Registry among those who may use the format.</p>
+<p>The page describes the programme as free. To enrol, Amazon says you need:</p>
+<ul class="check">
+<li>A brand name, or a logo containing the brand name, permanently fixed to the products or packaging.</li>
+<li>A pending or registered trademark for that name or logo, issued by the designated government trademark office of a country where there is an Amazon store.</li>
+<li>To be the trademark owner yourself, with the registration or application number to hand.</li>
+<li>A list of the product categories the brand sells in.</li>
+</ul>
+<p>Amazon also describes IP Accelerator, which connects brands without a trademark to Amazon-approved legal service providers who guide them through registration. For a foreign brand entering Japan, the practical question is whether its existing trademark office counts for Amazon.co.jp, or whether a Japanese filing is needed. Amazon's page answers the general rule, but the right filing route is a legal decision: ask a qualified trademark attorney (弁理士) rather than relying on a marketplace page. Our page on <a href="/japan-ecommerce/ecommerce-law-japan/">e-commerce compliance in Japan</a> lists the wider legal questions to take to advisers.</p>
+
+<h2>How does targeting work in Sponsored Products?</h2>
+<p>You choose between automatic targeting, where Amazon matches the ad for you, and manual targeting, where you name the keywords or products yourself. Most accounts use both, because each finds things the other misses.</p>
+<h3>Automatic targeting</h3>
+<p>Amazon's Japanese targeting guide names four automatic groups, and you can bid on each separately or switch it off:</p>
+<ul>
+<li><strong>ほぼ一致 (close match):</strong> searches closely related to your product.</li>
+<li><strong>おおまか一致 (loose match):</strong> searches more loosely related to it.</li>
+<li><strong>代替商品 (substitutes):</strong> detail pages of products similar to yours.</li>
+<li><strong>補完商品 (complements):</strong> detail pages of products that go with yours.</li>
+</ul>
+<p>Amazon's systems choose the matches, so in practice a thin or inaccurate listing gives them less to work with. The same guide suggests running an automatic campaign for about two weeks before building manual campaigns from what it finds.</p>
+<h3>Keyword targeting and match types</h3>
+<p>Manual keywords come with three match types, described in Amazon's guide as follows. <strong>部分一致 (broad)</strong> is the widest: the words can appear in any order, and plurals and synonyms may count. <strong>フレーズ一致 (phrase)</strong> requires all parts of the keyword in the same order. <strong>完全一致 (exact)</strong> requires the same words in the same order, and Amazon says it tends to give the highest conversion rate. A keyword can have up to 10 words and 80 characters, using only letters, numbers and spaces.</p>
+<p>Negative keywords stop an ad from showing on searches you do not want. Amazon recommends phrase or exact match for negatives, and suggests collecting at least 20 clicks before judging a keyword and running a change for at least two weeks before changing the strategy again. Those thresholds are Amazon's suggestions, not rules, and a low-traffic product may need longer.</p>
+<h3>Product targeting</h3>
+<p>Product targeting shows your ad on the detail pages or in the results for chosen products or whole categories. Amazon's guide says you can target individual ASINs (Amazon's 10-character product identifiers) or categories, and narrow a category by brand, price range, star rating or Prime delivery. Typical uses are placing an accessory on the page of the device it fits, or defending your own product pages by advertising your other products there.</p>
+
+<h2>Why are Japanese keywords harder on Amazon?</h2>
+<p>Japanese buyers type the same product in several scripts, and Amazon's own seller guide tells you to cover them. Its Japanese SEO page recommends registering variations in English spelling and in kanji, hiragana and katakana, using 浴衣 and ゆかた as the example. A shopper looking for a frying pan might type フライパン, ふらいぱん or an English brand name with a Japanese product word, and a bicycle parts buyer might mix a romaji part number with katakana.</p>
+<p>Two features of Japanese text affect keyword ads in particular:</p>
+<ul>
+<li><strong>No spaces between words.</strong> Japanese queries often arrive as one unbroken string, such as 自転車ライト充電式. Amazon's guide defines the 10-word limit but does not explain how it splits Japanese text into words, so test whether a long unspaced phrase behaves as you expect by watching the search term report.</li>
+<li><strong>Full-width and half-width characters.</strong> The same digits and Latin letters can be typed full-width (ＡＢＣ１２３) or half-width (ABC123). Amazon's SEO guide says a full-width Japanese character averages 3 bytes when counting the hidden search terms field, which shows that Amazon stores the two differently. Include both forms where buyers use model numbers.</li>
+</ul>
+<p>Our guide to <a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research for search ads</a> explains how to build a spelling list for Google and LINEヤフー広告; the same list is the right starting point for Amazon, checked against Amazon's own search term report once ads are running.</p>
+
+<h2>How does bidding work, and what do the four strategies do?</h2>
+<p>You set a maximum bid, the most you are willing to pay for one click, and Amazon's auction decides whether and where the ad appears. Amazon's Japanese Sponsored Products page lists four bidding strategies:</p>
+<ol>
+<li><strong>Dynamic bids, down only (動的な入札 - ダウンのみ):</strong> Amazon lowers the bid when a click looks less likely to lead to a sale. Amazon suggests it for new advertisers.</li>
+<li><strong>Dynamic bids, up and down (動的な入札 - アップとダウン):</strong> Amazon raises or lowers the bid based on the chance of a sale. Amazon's guide says bids can move up to 100% either way, so a ¥50 bid could become ¥100, and tells advertisers to be ready to spend up to twice the bid they entered.</li>
+<li><strong>Fixed bids (固定入札額):</strong> the bid you set is used as it is, which gives the most control.</li>
+<li><strong>Rule-based bidding:</strong> Amazon describes this as the option for advertisers working to a ROAS goal.</li>
+</ol>
+<p>On top of the strategy you can raise bids for particular placements, such as the top of the first page of search results. Amazon's best-practice guide says these placement adjustments can go up to 900%, and that the final cost per click never exceeds the adjusted maximum bid. A large adjustment multiplies cost quickly, so raise it in steps and compare each step's results.</p>
+<div class="card"><h3>Worked example: setting a first bid (illustrative figures only)</h3>
+<p>A kitchenware brand sells a frying pan for ¥4,400 including consumption tax. After product cost, Amazon's selling fees and fulfilment, it keeps ¥1,300 per order before advertising. It decides it can spend up to ¥900 in advertising to win one order and still keep ¥400.</p>
+<p>If it expects 8% of ad clicks to become orders, the most it can afford per click is ¥900 × 0.08 = <strong>¥72</strong>. With dynamic bids up and down, Amazon may raise a bid by up to 100%, so to keep the highest possible charge near ¥72 the brand would enter about ¥36, or choose fixed bids and enter ¥72. If after two weeks the real conversion rate is 5%, the affordable click falls to ¥45 and the bids should follow.</p>
+<p>These numbers are invented for the example. Your own margin, conversion rate and fees decide your figures.</p></div>
+
+<h2>How do Sponsored Brands and display ads work?</h2>
+<h3>Sponsored Brands</h3>
+<p>Sponsored Brands put a brand in front of shoppers with a logo, a headline and several products, an image, or a video. Amazon's Japanese page says the formats are video, image and collection; that a video linked to a Brand Store can feature up to three products; and that the shopper can be sent either to the Brand Store or to a product detail page. Ads appear in prominent positions such as the top of search results and on product pages.</p>
+<p>You can pay per click (CPC) or per 1,000 viewable impressions (vCPM), and Amazon says neither has a minimum spend. A third option, Reserve Share of Voice, is a prepaid fixed price for top-of-search placement on brand keywords and does require a minimum commitment. Amazon says Sponsored Brands ads are reviewed within 72 hours, so plan creative changes ahead of sale events.</p>
+<p>Sponsored Brands is also where Amazon reports <strong>new-to-brand</strong> figures: orders and sales from customers buying the brand on Amazon for the first time, tracked over a 12-month lookback. Amazon itself recommends reading them alongside ACOS and ROAS, because those two ratios cannot show whether the brand's customer base grew.</p>
+<h3>Display ads</h3>
+<p>Display ads use Amazon-generated or your own creative to reach audiences where they browse, on Amazon and beyond. Amazon's Japanese page, now titled ディスプレイ広告, describes reach across Amazon's own properties and selected inventory on the open internet. Amazon's FAQ mentions audiences built from product detail page views, which lets a seller reach people who looked at a product but did not buy. Because the format is being folded into new buying options in 2026, check which audience and placement settings your console shows before planning around a guide written earlier.</p>
+<p>If you also run your own <a href="/japan-ecommerce/shopify-japan/">Shopify store</a>, note that Sponsored Products and Sponsored Brands send shoppers to Amazon pages (a product detail page or a Brand Store), not to your own site. Measuring outside traffic that you send to Amazon is a separate tool, covered below.</p>
+
+<h2>What reports does Amazon give, and what do they measure?</h2>
+<p>Amazon's reports show impressions, clicks, spend and the sales Amazon attributes to the ads, by campaign, product, target and placement. Two reports deserve a fixed place in every weekly review.</p>
+<ul>
+<li><strong>Search term report.</strong> Amazon's best-practice guide says it lists the customer search terms that led to at least one click. It is where you find new keywords to add as exact matches, and irrelevant terms to add as negatives.</li>
+<li><strong>Results by placement.</strong> Amazon's Sponsored Products page says reports show performance by product, target and placement. The placement split which tells you whether a placement bid adjustment is paying for itself.</li>
+</ul>
+<p>Attributed sales are not the same as extra sales. A shopper who searched your brand name and clicked your ad might have bought anyway through the organic result below it. Amazon's attribution also changed in 2026: from 1 January 2026, for Sponsored Brands and display campaigns bought on a vCPM basis, Amazon moved its default reporting to a "shopping-signal enhanced last-touch" model that gives some credit to ad views, and Japan is among the listed countries. Click-based attribution was not changed. When you compare months either side of that date, compare like with like.</p>
+<p>For traffic you send to Amazon from outside, such as Google search ads, social posts or email, Amazon offers <strong>Amazon Attribution</strong>. Its Japanese page describes it as a free measurement tool, available in Japan, for professional sellers enrolled in Brand Registry, vendors, KDP authors and agencies, with a 14-day attribution window. It is the cleanest way to see whether a Google campaign that sends people to an Amazon.co.jp listing is producing orders there.</p>
+
+<h2>What are ACOS and ROAS, and what is a good figure?</h2>
+<p>ACOS (advertising cost of sales, 広告費売上高比率) is ad spend divided by attributed ad sales, shown as a percentage, and ROAS (return on ad spend, 広告費用対効果) is the same ratio turned upside down. Amazon gives the formulas as follows.</p>
+<p class="formula">ACOS = ad spend ÷ ad sales × 100</p>
+<p class="formula">ROAS = ad sales ÷ ad spend</p>
+<p>There is no universal good figure, because the right ACOS depends on your margin. Amazon's own guide puts the rule simply: to stay profitable, ACOS needs to be lower than your profit margin. That gives a break-even line for each product.</p>
+<div class="card"><h3>Worked example: break-even ACOS (illustrative figures only)</h3>
+<p>The frying pan above sells for ¥4,400 including tax and leaves ¥1,300 before advertising. Measured against the ¥4,400 price, that margin is 1,300 ÷ 4,400 ≈ <strong>29.5%</strong>. An ACOS above about 29.5% means the ads cost more than the order earned; below it, each attributed order still leaves money. A campaign at 20% ACOS (ROAS 5) leaves about ¥420 per attributed order: ¥1,300 minus ¥880 of advertising.</p>
+<p>Before you rely on such a line, check whether your report's sales figure includes consumption tax, because your margin calculation must use the same basis. The figures here are invented for the example.</p></div>
+<p>Three cautions apply to every ACOS target. First, an ACOS target says nothing about whether the sales were extra; a brand-keyword campaign can show a very low ACOS while adding few orders, a question our guide to <a href="/paid-search-japan/brand-keyword-bidding/">brand keyword bidding</a> works through. Second, many teams also track total ad spend divided by all sales, sometimes called TACOS. It is an industry term, not one defined on Amazon's ACOS page, but it shows whether advertising is growing the whole business or only reshuffling credit. Third, a launch product may run above break-even on purpose to collect first sales and reviews; if so, set a limit on the total loss and a date to stop, in advance. To test whether ads truly add sales, compare against a period or a set of products with ads paused, and use our <a href="/free-tools/marketing-incrementality/">incrementality calculator</a> on the result.</p>
+
+<h2>How do budgets and payment work for a Japanese account?</h2>
+<p>You set a daily budget per campaign, and Amazon treats it as an average across the month. Amazon's Japanese Sponsored Products page says the budget is averaged over the month, so spending on a single day can vary by up to 25%. Its FAQ sets the daily minimum for Sponsored Products and Sponsored Brands at US$1.00 or the equivalent in local currency, and gives an example in which a $100 daily budget can reach up to $3,100 in a 31-day month.</p>
+<p>The FAQ also says advertising charges are taken from the seller or vendor account balance or charged to a credit card, with invoicing available to vendors by invitation. Check how consumption tax appears on your Amazon advertising statements with your accountant: this page does not state a tax treatment because the public pages opened for it did not set one out.</p>
+<p>A sensible first budget is worked out backwards from the data you need. If you want about 20 clicks on each of 15 main keywords in the first two weeks, that is 300 clicks; at an illustrative ¥40 average, ¥12,000, or roughly ¥860 a day. This is an example, not a recommendation of an amount. Our guide to <a href="/paid-search-japan/cpc-japan/">click costs and budgets in Japan</a> explains the same working-backwards method for search ads.</p>
+
+<h2>What is different about Amazon Ads in Japan compared with other countries?</h2>
+<p>The ad products, auction and reports are the same worldwide, so the differences come from language, law, the calendar and which new features have arrived. The table summarises what Amazon's and the Japanese government's pages say.</p>
+<div class="tablewrap"><table>
+<caption>Japan specifics for Amazon advertising (sources listed below; checked 31 December 2026)</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">In Japan</th><th scope="col">Outside Japan</th></tr></thead>
+<tbody>
+<tr><td>Ad language</td><td>Amazon's moderation guide says ads must be in the primary language of the Amazon site where they appear, so Japanese on Amazon.co.jp; official slogans and brand names need no translation.</td><td>The same rule applies, in each site's own language.</td></tr>
+<tr><td>Keywords</td><td>Several scripts (kanji, hiragana, katakana, romaji), no spaces, full-width and half-width forms.</td><td>Mostly one script with spaces between words.</td></tr>
+<tr><td>Price shown to shoppers</td><td>Since 1 April 2021 businesses must show tax-inclusive prices (総額表示) to consumers, in any medium, according to the Ministry of Finance.</td><td>Price display rules differ by country; check each market separately.</td></tr>
+<tr><td>Claims in creative</td><td>景品表示法 bans claims that make quality or terms look much better than they are, and the Consumer Affairs Agency can ask for evidence behind performance claims.</td><td>Each country has its own advertising law; Amazon's own policy also rejects unsupported superiority claims everywhere.</td></tr>
+<tr><td>Reviews and posts arranged by a seller</td><td>Since 1 October 2023 stealth marketing breaches 景品表示法, and the advertiser is the party regulated.</td><td>Rules on undisclosed promotion vary by country.</td></tr>
+<tr><td>New features</td><td>DVA+ and conversational tools announced for Japan "in the coming months" (5 November 2026). Amazon Attribution is available.</td><td>Some 2026 features launched first in the United States; Amazon said on 29 September 2026 that Full-Funnel Campaigns were available to all US advertisers.</td></tr>
+</tbody></table></div>
+<h3>Japanese sale events</h3>
+<p>Amazon Japan's own calendar shapes advertising demand. Amazon Japan announced Prime Day 2026 for 10 to 13 July, with an early sale from 7 to 9 July, and a Prime members' sale, プライム感謝祭, for 16 to 19 October with a pre-sale from 13 to 15 October. Plan for these dates: set budgets and bid limits before they start, submit any Sponsored Brands creative well ahead of the 72-hour review window, and read results against a comparable non-event period. For Rakuten's very different campaign rhythm, see <a href="/japan-ecommerce/rakuten-rpp/">Rakuten advertising</a>.</p>
+
+<h2>How should a seller set up a first Amazon Ads test in Japan?</h2>
+<p>Start small, separate brand searches from generic ones, and judge the test on profit after advertising rather than on attributed sales alone.</p>
+<ol class="steps">
+<li id="step-1"><strong>Fix the listing first.</strong> Check the Japanese title, images, price, stock and featured-offer status. Ads send shoppers to the listing, and Amazon's automatic targeting reads it.</li>
+<li id="step-2"><strong>Work out the break-even ACOS</strong> for each product from its margin, using the same tax basis as the report.</li>
+<li id="step-3"><strong>Run an automatic Sponsored Products campaign</strong> for about two weeks, as Amazon's guide suggests, with a modest daily budget.</li>
+<li id="step-4"><strong>Build manual campaigns</strong> from the search term report: exact-match keywords that brought orders, phrase-match keywords for exploration, and negatives for irrelevant terms.</li>
+<li id="step-5"><strong>Separate brand and generic keywords</strong> into different campaigns, so cheap brand clicks do not hide the cost of finding new customers.</li>
+<li id="step-6"><strong>Review weekly and change one thing at a time</strong>, keeping a dated log of bid, price, stock and listing changes.</li>
+<li id="step-7"><strong>Add Sponsored Brands once Brand Registry is in place</strong>, and judge it with new-to-brand figures as well as ACOS.</li>
+</ol>
+<p>Settlement records, not ad dashboards, are the final word on whether the test made money; the 90-day pilot plan in <a href="/japan-ecommerce/amazon-japan/">selling on Amazon Japan</a> shows how to reconcile the two.</p>
+
+<h2>What mistakes do sellers make with Amazon Ads in Japan?</h2>
+<ul class="check">
+<li><strong>Advertising a product that cannot win the featured offer,</strong> then raising bids when impressions stop. Fix price, stock or delivery first.</li>
+<li><strong>Machine-translated creative.</strong> Amazon's moderation guide lists spelling and grammar errors, unsupported superiority claims, urgency cues and deal wording without a live deal among common rejection reasons. Have a native Japanese reader check headlines.</li>
+<li><strong>One spelling per keyword.</strong> Covering only the katakana form misses kanji, hiragana and romaji searches.</li>
+<li><strong>Judging everything by ACOS.</strong> A low ACOS from brand searches can coexist with falling profit; track total sales and contribution too.</li>
+<li><strong>Arranged reviews to make ads convert better.</strong> Under the stealth marketing rule, reviews a business arranges without showing they are advertising can breach 景品表示法; see <a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Japan's stealth marketing rule</a>.</li>
+<li><strong>Old guides for new screens.</strong> Names changed in 2026; check the current console before following a step-by-step article.</li>
+</ul>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>Who can use Sponsored Products on Amazon.co.jp?</summary><p>Amazon's Japanese page lists professional sellers (大口出品者), vendors, book vendors, KDP authors and agencies. Each advertised product must be in an eligible category and qualify for the featured offer. Adult products, used items, refurbished items and products in categories that cannot be advertised are excluded, and the ad shows only while the product is in stock.</p></details><details><summary>Do I need Brand Registry to advertise on Amazon Japan?</summary><p>Not for Sponsored Products. Amazon's Japanese Brand Registry page lists Sponsored Brands, display ads and a free Brand Store among the benefits of enrolment. Enrolment is free and needs a pending or registered trademark from the designated government office of a country with an Amazon store, owned by you, plus the brand name or logo fixed to products or packaging.</p></details><details><summary>Is there a minimum budget for Amazon Ads in Japan?</summary><p>Amazon's FAQ sets the daily minimum for Sponsored Products and Sponsored Brands at US$1.00 or the local-currency equivalent. Sponsored Products has no monthly or setup fee, and Amazon says Sponsored Brands CPC and vCPM campaigns have no minimum spend. Amazon averages the daily budget over the month, so one day can vary by up to 25%.</p></details><details><summary>How is ACOS calculated, and what is a good ACOS?</summary><p>Amazon defines ACOS as ad spend divided by ad sales, times 100, and ROAS as ad sales divided by ad spend. There is no universal good figure. Amazon's rule is that ACOS must be lower than your profit margin to stay profitable, so work out a break-even ACOS for each product from its own margin.</p></details><details><summary>What do the Sponsored Products bidding strategies do?</summary><p>Amazon lists four: dynamic bids down only, which lowers bids when a sale looks less likely; dynamic bids up and down, which can move bids up to 100% either way; fixed bids, used as entered; and rule-based bidding for ROAS goals. Placement bid adjustments can add up to 900%, and the final cost per click never exceeds the adjusted maximum.</p></details><details><summary>What are the automatic targeting groups?</summary><p>Amazon's Japanese guide names four: ほぼ一致 (close match), おおまか一致 (loose match), 代替商品 (substitutes) and 補完商品 (complements). The first two match searches, and the last two show the ad on detail pages of similar or related products. Amazon suggests running an automatic campaign for about two weeks before building manual campaigns.</p></details><details><summary>How should I handle Japanese spellings in Amazon keywords?</summary><p>Cover the scripts buyers use: kanji, hiragana, katakana and romaji, plus full-width and half-width forms of model numbers. Amazon's Japanese SEO guide recommends registering such variants, using 浴衣 and ゆかた as its example. A keyword can have up to 10 words and 80 characters; check the search term report to see how unspaced Japanese phrases match.</p></details><details><summary>What happened to Sponsored Display?</summary><p>Amazon's Japanese page now calls it ディスプレイ広告 (display ads) and says existing Sponsored Display campaigns continue without interruption. On 29 September 2026 Amazon renamed its unified ad platform Amazon Ads Agent, and on 5 November 2026 it said DVA+, which brings display, Sponsored TV and programmatic campaigns together, would reach Japan in the coming months.</p></details><details><summary>Can I measure Google or social traffic I send to Amazon?</summary><p>Yes, with Amazon Attribution. Amazon's Japanese page describes it as a free tool, available in Japan, for professional sellers enrolled in Brand Registry, vendors, KDP authors and agencies. It measures off-Amazon channels such as search, social and email, using a 14-day attribution window, and reports clicks, detail page views, add-to-cart, purchases and sales.</p></details><details><summary>Which Japanese laws apply to Amazon ad creative?</summary><p>景品表示法 bans representations that make quality or terms look much better than they are, and the Consumer Affairs Agency can ask for evidence behind performance claims. Since 1 October 2023 stealth marketing also breaches the act, with the advertiser regulated. Prices shown to consumers must include tax (総額表示), required since 1 April 2021.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>スポンサープロダクト広告 (who can use it, featured-offer eligibility, excluded items, cost per click, no monthly or setup fee, four bidding strategies, in-stock rule, daily budget averaged over the month), Amazon Ads (Japan). <a href="https://advertising.amazon.com/ja-jp/solutions/products/sponsored-products" rel="noopener">https://advertising.amazon.com/ja-jp/solutions/products/sponsored-products</a> (checked 31 December 2026)</li><li>スポンサーブランド広告 (eligibility, video, image and collection formats, CPC and vCPM, no minimum spend, review within 72 hours, new-to-brand metrics with a 12-month lookback), Amazon Ads (Japan). <a href="https://advertising.amazon.com/ja-jp/solutions/products/sponsored-brands" rel="noopener">https://advertising.amazon.com/ja-jp/solutions/products/sponsored-brands</a> (checked 31 December 2026)</li><li>ディスプレイ広告 (Sponsored Display renamed; existing campaigns continue without interruption), Amazon Ads (Japan). <a href="https://advertising.amazon.com/ja-jp/solutions/products/sponsored-display" rel="noopener">https://advertising.amazon.com/ja-jp/solutions/products/sponsored-display</a> (checked 31 December 2026)</li><li>よくある質問 (daily minimum budget of US$1.00 or the local-currency equivalent; payment from the seller or vendor account balance or by credit card), Amazon Ads (Japan). <a href="https://advertising.amazon.com/ja-jp/resources/faq" rel="noopener">https://advertising.amazon.com/ja-jp/resources/faq</a> (checked 31 December 2026)</li><li>スポンサープロダクト広告のターゲティングガイド (four automatic targeting groups, match types, negative keywords, product targeting, up to 10 words and 80 characters per keyword), Amazon Ads (Japan). <a href="https://advertising.amazon.com/ja-jp/library/guides/targeting-with-sponsored-products" rel="noopener">https://advertising.amazon.com/ja-jp/library/guides/targeting-with-sponsored-products</a> (checked 31 December 2026)</li><li>スポンサープロダクト広告のベストプラクティス (placement bid adjustments up to 900%; search term report; up to 1,000 products per ad group), Amazon Ads (Japan). <a href="https://advertising.amazon.com/ja-jp/library/guides/sponsored-products-best-practices" rel="noopener">https://advertising.amazon.com/ja-jp/library/guides/sponsored-products-best-practices</a> (checked 31 December 2026)</li><li>動的な入札 (dynamic bids up and down: up to 100% higher or lower; be ready to spend up to twice the bid), Amazon Ads (Japan). <a href="https://advertising.amazon.com/ja-jp/library/guides/dynamic-bidding-sponsored-products" rel="noopener">https://advertising.amazon.com/ja-jp/library/guides/dynamic-bidding-sponsored-products</a> (checked 31 December 2026)</li><li>What is advertising cost of sales (ACOS)? (formula; ROAS as its inverse; ACOS below profit margin), Amazon Ads. <a href="https://advertising.amazon.com/library/guides/acos-advertising-cost-of-sales" rel="noopener">https://advertising.amazon.com/library/guides/acos-advertising-cost-of-sales</a> (checked 31 December 2026)</li><li>Amazon Attribution (free; off-Amazon channels; 14-day attribution window; available in Japan), Amazon Ads (Japan). <a href="https://advertising.amazon.com/ja-jp/solutions/products/amazon-attribution" rel="noopener">https://advertising.amazon.com/ja-jp/solutions/products/amazon-attribution</a> (checked 31 December 2026)</li><li>View attribution updates for Amazon Store ads (from 1 January 2026; vCPM Sponsored Brands and Sponsored Display; Japan included), Amazon Ads. <a href="https://advertising.amazon.com/en-gb/resources/whats-new/view-attribution-updates-for-amazon-store-ads" rel="noopener">https://advertising.amazon.com/en-gb/resources/whats-new/view-attribution-updates-for-amazon-store-ads</a> (checked 31 December 2026)</li><li>A complete guide to Sponsored Brands and display ads moderation (ads in the site&#x27;s primary language; common rejection reasons), Amazon Ads. <a href="https://advertising.amazon.com/library/guides/sponsored-brands-display-ads-moderation" rel="noopener">https://advertising.amazon.com/library/guides/sponsored-brands-display-ads-moderation</a> (checked 31 December 2026)</li><li>Introducing Amazon Ads Agent (29 September 2026), Amazon Ads. <a href="https://advertising.amazon.com/library/news/amazon-ads-agent" rel="noopener">https://advertising.amazon.com/library/news/amazon-ads-agent</a> (checked 31 December 2026)</li><li>unBoxed Tokyo 2026 news (5 November 2026: DVA+ and conversational tools to reach Japan in the coming months), Amazon Ads. <a href="https://advertising.amazon.com/library/news/unboxed-tokyo-2026-news" rel="noopener">https://advertising.amazon.com/library/news/unboxed-tokyo-2026-news</a> (checked 31 December 2026)</li><li>Amazon Brand Registry (free; pending or registered trademark from the designated government office; Sponsored Brands and Sponsored Display listed as benefits), Amazon, sell.amazon.co.jp. <a href="https://sell.amazon.co.jp/brand-registry/" rel="noopener">https://sell.amazon.co.jp/brand-registry/</a> (checked 31 December 2026)</li><li>Amazon SEO とは (search terms under 500 bytes, 250 bytes in some categories; a full-width character averages 3 bytes; register kanji, hiragana and katakana variants), Amazon, sell.amazon.co.jp. <a href="https://sell.amazon.co.jp/learn/seo" rel="noopener">https://sell.amazon.co.jp/learn/seo</a> (checked 31 December 2026)</li><li>プライムデー2026は7月10日（金）〜13日（月）に開催 (early sale 7 to 9 July), About Amazon Japan. <a href="https://www.aboutamazon.jp/news/retail/prime-day-2026-date-announce-and-tvcm-featuring-hana" rel="noopener">https://www.aboutamazon.jp/news/retail/prime-day-2026-date-announce-and-tvcm-featuring-hana</a> (checked 31 December 2026)</li><li>プライム感謝祭 2026 (16 to 19 October; pre-sale 13 to 15 October; published 15 September 2026), About Amazon Japan. <a href="https://www.aboutamazon.jp/news/amazon-prime/prime-appreciation-sale-2026" rel="noopener">https://www.aboutamazon.jp/news/amazon-prime/prime-appreciation-sale-2026</a> (checked 31 December 2026)</li><li>Amazon.com launches Amazon.co.jp (press release datelined Seattle, 31 October 2000; more than 1.7 million titles), Amazon. <a href="https://press.aboutamazon.com/news-releases/news-release-details/amazoncom-launches-amazoncojp-comprehensive-catalog-japanese-and" rel="noopener">https://press.aboutamazon.com/news-releases/news-release-details/amazoncom-launches-amazoncojp-comprehensive-catalog-japanese-and</a> (checked 31 December 2026)</li><li>令和3年4月1日より、税込価格の表示（総額表示）が必要になります (leaflet; any display medium), Ministry of Finance (財務省). <a href="https://www.mof.go.jp/tax_policy/summary/consumption/210107leaflet_sougaku.pdf" rel="noopener">https://www.mof.go.jp/tax_policy/summary/consumption/210107leaflet_sougaku.pdf</a> (checked 31 December 2026)</li><li>表示規制の概要 (優良誤認表示, 有利誤認表示, 不実証広告規制), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/</a> (checked 31 December 2026)</li><li>ステルスマーケティング: a breach of 景品表示法 from 1 October 2023; the advertiser is regulated; review posts can be covered, Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing</a> (checked 31 December 2026)</li></ol>
+<p class="note">All sources are official: Amazon Ads and Amazon.co.jp seller pages, Amazon and About Amazon Japan press pages, and pages of Japan's Ministry of Finance and Consumer Affairs Agency. Seller Central and Amazon Ads console help pages are behind logins and were not quoted. Worked examples use invented figures. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/japan-ecommerce/amazon-seo-japan/"><b>Marketplace search ranking: Amazon and Rakuten</b><span>How products are ordered in Amazon.co.jp and Rakuten Ichiba search, and what a seller controls.</span></a><a href="/japan-ecommerce/retail-media-japan/"><b>Retail media in Japan</b><span>The marketplace and retailer ad landscape, and how to judge what it adds.</span></a><a href="/japan-ecommerce/rakuten-rpp/"><b>Rakuten advertising (RPP and more)</b><span>How RPP search ads and Rakuten&#x27;s other ad products work for a shop.</span></a><a href="/japan-ecommerce/amazon-japan/"><b>Selling on Amazon Japan</b><span>Fees, fulfilment and a 90-day Amazon pilot.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/japan-ecommerce/shopify-japan/">Shopify in Japan</a></li><li><a href="/japan-ecommerce/cross-border-ecommerce-japan/">Cross-border e-commerce</a></li><li><a href="/japan-ecommerce/retail-media-japan/">Retail media</a></li><li><a href="/japan-ecommerce/rakuten-rpp/">Rakuten advertising (RPP)</a></li><li><a href="/japan-ecommerce/">Japan e-commerce: choose a channel</a></li><li><a href="/japan-ecommerce/amazon-japan/">Selling on Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Selling on Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Selling on Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Marketplace search ranking</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce compliance in Japan</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Japan e-commerce market size</a></li><li><a href="/japan-ecommerce/ecommerce-agency-japan/">Choosing an e-commerce agency</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>
