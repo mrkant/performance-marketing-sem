@@ -44,6 +44,8 @@ HUBS = {
    ("Shopify", "/japan-ecommerce/shopify-japan/"), ("Cross-border", "/japan-ecommerce/cross-border-ecommerce-japan/"),
    ("Search ranking", "/japan-ecommerce/amazon-seo-japan/"), ("Retail media", "/japan-ecommerce/retail-media-japan/"),
    ("Amazon Ads", "/japan-ecommerce/amazon-ads-japan/"), ("Rakuten ads", "/japan-ecommerce/rakuten-rpp/"),
+   ("Listings", "/japan-ecommerce/product-listing-optimization-japan/"), ("Operations", "/japan-ecommerce/ecommerce-operations-japan/"),
+   ("Sale events", "/japan-ecommerce/rakuten-super-sale/"), ("Health check", "/japan-ecommerce/marketplace-audit-checklist/"),
    ("Market size", "/japan-ecommerce/ecommerce-market-japan/"),
    ("Law", "/japan-ecommerce/ecommerce-law-japan/"), ("Agencies", "/japan-ecommerce/ecommerce-agency-japan/"),
    ("Sources", "/japan-ecommerce/sources-and-method/")]},

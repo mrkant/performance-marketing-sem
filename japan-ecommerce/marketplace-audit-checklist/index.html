@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketplace health check checklist for Japan | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="A section-by-section health check of a shop on Amazon.co.jp, Rakuten Ichiba and Yahoo! Shopping: account metrics, listings, prices, stock, ads, reviews, rules.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/japan-ecommerce/marketplace-audit-checklist/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Marketplace health check checklist for Japan | shashikant.jp">
+<meta property="og:description" content="A section-by-section health check of a shop on Amazon.co.jp, Rakuten Ichiba and Yahoo! Shopping: account metrics, listings, prices, stock, ads, reviews, rules.">
+<meta property="og:url" content="https://shashikant.jp/japan-ecommerce/marketplace-audit-checklist/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/japan-ecommerce/amazon-seo-japan/og-marketplace-search-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Japan e-commerce, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/japan-ecommerce/amazon-seo-japan/og-marketplace-search-japan.png">
+<meta name="twitter:title" content="Marketplace health check checklist for Japan | shashikant.jp">
+<meta name="twitter:description" content="A section-by-section health check of a shop on Amazon.co.jp, Rakuten Ichiba and Yahoo! Shopping: account metrics, listings, prices, stock, ads, reviews, rules.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+pre{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0;overflow-x:auto;max-width:100%;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+pre code{font:inherit}
+:not(pre)>code{overflow-wrap:anywhere}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/japan-ecommerce/marketplace-audit-checklist/#webpage",
+   "url": "https://shashikant.jp/japan-ecommerce/marketplace-audit-checklist/",
+   "name": "Marketplace health check checklist for Japan | shashikant.jp",
+   "description": "A section-by-section health check of a shop on Amazon.co.jp, Rakuten Ichiba and Yahoo! Shopping: account metrics, listings, prices, stock, ads, reviews, rules.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/japan-ecommerce/marketplace-audit-checklist/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/japan-ecommerce/marketplace-audit-checklist/#article",
+   "headline": "Marketplace health check checklist for Amazon.co.jp, Rakuten Ichiba and Yahoo! Shopping",
+   "description": "A section-by-section health check of a shop on Amazon.co.jp, Rakuten Ichiba and Yahoo! Shopping: account metrics, listings, prices, stock, ads, reviews, rules.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/japan-ecommerce/amazon-seo-japan/og-marketplace-search-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/japan-ecommerce/marketplace-audit-checklist/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/japan-ecommerce/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Online marketplace"
+    },
+    {
+     "@type": "Thing",
+     "name": "Seller performance"
+    },
+    {
+     "@type": "Thing",
+     "name": "Audit checklist"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "marketplace audit Japan, Amazon account health Japan, 楽天 違反点数制度, Yahoo!ショッピング 優良配送, EC モール 健全性 チェック",
+   "citation": [
+    "https://m.media-amazon.com/images/G/09/jpmplegal/G200205250_jp.pdf",
+    "https://m.media-amazon.com/images/G/09/jpmplegal/G200205250_EN.pdf",
+    "https://www.meti.go.jp/press/2025/12/20251217001/20251217001-9r.pdf",
+    "https://advertising.amazon.com/ja-jp/solutions/products/sponsored-products",
+    "https://trustworthyshopping.aboutamazon.com/how-amazon-maintains-a-trusted-review-experience",
+    "https://www.jftc.go.jp/houdou/pressrelease/2026/nov/261111_daigo_amazon_01.pdf",
+    "https://www.meti.go.jp/press/2025/12/20251217001/20251217001-10r.pdf",
+    "https://www.meti.go.jp/press/2025/12/20251217001/20251217001-11r.pdf",
+    "https://www.lycorp.co.jp/ja/news/release/020233/",
+    "https://www.meti.go.jp/press/2025/12/20251217001/20251217001.html",
+    "https://www.meti.go.jp/policy/mono_info_service/digitalplatform/provider.html",
+    "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20120200603038.htm",
+    "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210510032.htm",
+    "https://www.kokusen.go.jp/wko/pdf/wko-202601_01.pdf",
+    "https://www.no-trouble.caa.go.jp/foreignlanguage/english/mailorder/advertising.html",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/double_price/",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/",
+    "https://corp.rakuten.co.jp/event/anniversary25th/history/",
+    "https://press.aboutamazon.com/news-releases/news-release-details/amazoncom-launches-amazoncojp-comprehensive-catalog-japanese-and",
+    "https://www.efta.int/eea-lex/32019R1150",
+    "https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials",
+    "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/japan-ecommerce/marketplace-audit-checklist/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Japan e-commerce",
+     "item": "https://shashikant.jp/japan-ecommerce/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Marketplace health check",
+     "item": "https://shashikant.jp/japan-ecommerce/marketplace-audit-checklist/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/japan-ecommerce/marketplace-audit-checklist/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What are Amazon Japan's account health targets?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Amazon's Japanese help page asks sellers to keep the order defect rate under 1% over 60 days, the cancellation rate under 2.5% over 7 days and the late shipment rate under 4% over 10 or 30 days. Above these, the account may be suspended. It also sets a 95% valid tracking rate, and recommends over 97% on-time delivery."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What counts as an order defect on Amazon.co.jp?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Amazon names three kinds: a low rating, an A-to-z Guarantee claim that was not rejected, and a credit card chargeback. The order defect rate is the number of such orders divided by all orders in a specified 60-day period, and Amazon asks sellers to keep it under 1%."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do the cancellation and late shipment rates apply to FBA orders?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Amazon's help page says the cancellation rate, late shipment rate, valid tracking rate and on-time delivery rate apply only to orders the seller ships. Read them for your own shipments only; the help page sets no such limit for the order defect rate."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does Rakuten's violation points system work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Rakuten says the 違反点数制度, introduced in 2016, lowers the search ranking of affected products when a shop's points pass a set level, and they may leave search results if nothing improves. Its report to METI names cumulative 80 points (level IV) and 100 points (level V-A) among grounds for suspension."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does advertising improve organic ranking on Rakuten Ichiba?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Rakuten's report to METI states that using optional paid services, including advertising, does not affect search ranking or the use of other services. Judge Rakuten ads on the sales they bring, and treat ranking problems as a matter of product information, performance and rule compliance."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is 優良配送 on Yahoo! Shopping?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is delivery that meets a standard Yahoo! Shopping sets, such as delivery within two days of the order date. LY Corporation says 優良配送 items generally rank above others in the recommended order, and since December 2025 a tracking number must be entered so the delivery can be checked."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which Japanese marketplaces must report to METI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "METI lists four designated online malls under the digital platform transparency act: Amazon.co.jp, Rakuten Ichiba, Yahoo! Shopping, and Qoo10, which was added on 12 June 2026. Each sends a yearly report with a self-assessment, and METI published its fourth evaluation of the malls on 17 December 2025."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a buyer find out who a marketplace seller is?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Under Japan's 2021 act protecting consumers who buy through platforms, in force since 1 May 2022, a buyer can ask the platform for a seller's identifying details to pursue a monetary claim over ¥10,000. Keep your seller information on every platform complete and correct."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I offer a coupon to buyers who leave a review?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not as a reward tied to the review. Amazon says sellers cannot offer compensation for a positive or negative review, Rakuten treats improperly obtained positive reviews as a breach, and reviews a business asks third parties to write can count as advertising under Japan's stealth marketing rule."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How often should a marketplace health check be done?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A short check of platform metrics and stock every week, a full check of every section every month, and an extra check before each large sale event. Date each check, keep screenshots, and rerun the same items after a fix to confirm the platform's own measure has moved."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/japan-ecommerce/marketplace-audit-checklist/#howto",
+   "name": "Run a health check on a Japanese marketplace shop",
+   "description": "Check a shop on Amazon.co.jp, Rakuten Ichiba or Yahoo! Shopping against each platform's own measures, then listings, prices, stock, ads, reviews and law.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Record the platform measures",
+     "text": "Note Amazon's account health metrics with their windows, Rakuten's violation points, or Yahoo! Shopping's store performance and 優良配送 share, with the date.",
+     "url": "https://shashikant.jp/japan-ecommerce/marketplace-audit-checklist/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Check legal disclosures",
+     "text": "Compare the seller information, tax-inclusive prices and comparison prices with the Consumer Affairs Agency and National Tax Agency rules.",
+     "url": "https://shashikant.jp/japan-ecommerce/marketplace-audit-checklist/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Sample the listings",
+     "text": "Compare best-sellers, new items and slow items with the physical product, in natural Japanese.",
+     "url": "https://shashikant.jp/japan-ecommerce/marketplace-audit-checklist/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Check prices and stock",
+     "text": "Confirm featured-offer eligibility, margins after points and coupons, and stock against the warehouse count.",
+     "url": "https://shashikant.jp/japan-ecommerce/marketplace-audit-checklist/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Check ads and reviews",
+     "text": "Find ads that cannot serve, compare ad sales with total sales, and remove any reward linked to reviews.",
+     "url": "https://shashikant.jp/japan-ecommerce/marketplace-audit-checklist/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Rank and assign fixes",
+     "text": "Label each finding red, amber or green, give it an owner and a date, and rerun the check after the fix.",
+     "url": "https://shashikant.jp/japan-ecommerce/marketplace-audit-checklist/#step-6"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item"><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/seo-japan/seo-traffic-drop/">Recover a traffic drop</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item" data-current=""><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/japan-ecommerce/retail-media-japan/">Amazon and Rakuten ads</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/japan-ecommerce/">Japan e-commerce</a><a class="sk-hubbar__link" href="/japan-ecommerce/">Start here</a><a class="sk-hubbar__link" href="/japan-ecommerce/amazon-japan/">Amazon</a><a class="sk-hubbar__link" href="/japan-ecommerce/rakuten-ichiba/">Rakuten</a><a class="sk-hubbar__link" href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a><a class="sk-hubbar__link" href="/japan-ecommerce/resale-marketplaces/">Resale</a><a class="sk-hubbar__link" href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a><a class="sk-hubbar__link" href="/japan-ecommerce/shopify-japan/">Shopify</a><a class="sk-hubbar__link" href="/japan-ecommerce/cross-border-ecommerce-japan/">Cross-border</a><a class="sk-hubbar__link" href="/japan-ecommerce/amazon-seo-japan/">Search ranking</a><a class="sk-hubbar__link" href="/japan-ecommerce/retail-media-japan/">Retail media</a><a class="sk-hubbar__link" href="/japan-ecommerce/amazon-ads-japan/">Amazon Ads</a><a class="sk-hubbar__link" href="/japan-ecommerce/rakuten-rpp/">Rakuten ads</a><a class="sk-hubbar__link" href="/japan-ecommerce/product-listing-optimization-japan/">Listings</a><a class="sk-hubbar__link" href="/japan-ecommerce/ecommerce-operations-japan/">Operations</a><a class="sk-hubbar__link" href="/japan-ecommerce/rakuten-super-sale/">Sale events</a><a class="sk-hubbar__link" href="/japan-ecommerce/marketplace-audit-checklist/" aria-current="page">Health check</a><a class="sk-hubbar__link" href="/japan-ecommerce/ecommerce-market-japan/">Market size</a><a class="sk-hubbar__link" href="/japan-ecommerce/ecommerce-law-japan/">Law</a><a class="sk-hubbar__link" href="/japan-ecommerce/ecommerce-agency-japan/">Agencies</a><a class="sk-hubbar__link" href="/japan-ecommerce/sources-and-method/">Sources</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li aria-current="page">Marketplace health check</li></ol></nav>
+<article>
+<h1>Marketplace health check checklist for Amazon.co.jp, Rakuten Ichiba and Yahoo! Shopping</h1>
+<p class="standfirst">Each Japanese marketplace judges its sellers by its own yardstick. This checklist walks through what each one officially measures, then the listings, prices, stock, ads, reviews and legal points worth checking in any shop.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/japan-ecommerce/sources-and-method/">Sources, methods and corrections</a> · about 20 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">A marketplace health check in Japan starts with each platform's own yardstick: Amazon.co.jp's account health metrics, such as an order defect rate under 1% over 60 days; Rakuten Ichiba's violation points; and Yahoo! Shopping's store performance and 優良配送 delivery standard. Then check listings, tax-inclusive prices, stock, ads, reviews and Japanese consumer law, and rank each finding by risk.</p>
+<ul><li>Amazon.co.jp asks sellers to keep the <strong>order defect rate under 1%</strong>, <strong>cancellation rate under 2.5%</strong> and <strong>late shipment rate under 4%</strong>; above these the account may be suspended.</li><li>Rakuten Ichiba's <strong>違反点数制度</strong> (violation points, since 2016) can push products down search results, and cumulative <strong>80 or 100 points</strong> can lead to suspension.</li><li>Yahoo! Shopping ranks <strong>優良配送</strong> items generally above others in its default order, and since December 2025 it requires a tracking number to check them.</li><li>All three malls are designated under Japan's <strong>platform transparency act</strong> and report to METI every year, so their rules for sellers are partly public.</li></ul>
+</section>
+
+<h2>What is a marketplace health check?</h2>
+<p>A marketplace health check is a structured review of a shop on a marketplace, done to find what could get it suspended, what is losing it sales and what is costing it money it does not need to spend. It is not a growth plan. It is the inspection you do before you decide on one, in the same way that you would check a car before a long drive.</p>
+<p>In Japan the check has a particular shape because the three big general marketplaces judge sellers in different ways. Amazon.co.jp publishes numeric targets for order quality. Rakuten Ichiba, called 楽天市場 in Japanese, runs a points system for rule breaches. Yahoo! Shopping, Yahoo!ショッピング, scores stores on delivery and store ratings. A shop that is healthy on one can be in trouble on another, so a single "health score" across platforms hides more than it shows.</p>
+<p>This checklist is organised so that you can run it on one marketplace or all three. The first half covers each platform's own measures. The second half covers checks that apply everywhere: Japanese law, listings, prices, stock, advertising, reviews and account ownership. For how to set up a shop in the first place, start with the platform guides in the <a href="/japan-ecommerce/">Japan e-commerce hub</a>.</p>
+
+<h2>Who should run the check, and how often?</h2>
+<p>Run a short version weekly and the full version monthly, plus once before every large sale event. The weekly version takes the platform metrics and stock only, because those can turn red within days. The monthly version covers every section on this page. The pre-sale version adds a stock forecast and a price review, because a sale magnifies every weakness.</p>
+<p>The person who runs the check should not be the only person who runs the shop. A second pair of eyes finds the habits the operator no longer notices. A useful room has four people: whoever handles orders and customers, whoever owns the catalogue, whoever controls the money, and someone who reads Japanese well enough to judge product pages and customer messages as a Japanese buyer would. The weekly routine that sits around this check is covered in the guide to <a href="/japan-ecommerce/ecommerce-operations-japan/">e-commerce operations in Japan</a>.</p>
+<ul class="check">
+<li>Name one owner for the check and one for each fix.</li>
+<li>Write down the date, the platform and the period each metric covers, because each metric uses a different window.</li>
+<li>Keep screenshots of the platform's own pages on the day, so the next check compares like with like.</li>
+<li>Record anything you could not see, such as a report behind a login you do not hold. A gap is a finding too.</li>
+</ul>
+
+<h2>How does Amazon.co.jp define account health?</h2>
+<p>Amazon.co.jp defines account health as performance against its targets plus compliance with its selling policies, shown on the アカウント健全性 (Account Health) page in Seller Central. Amazon's Japanese help page says you reach it from the Seller Central home page under パフォーマンス (Performance). Amazon Japan's report to METI for the year to March 2025 adds that the dashboard shows a score based on policy compliance and performance, and lists any violations in order of their impact on account health.</p>
+<p>The help page names six order metrics. Four of them apply only to orders you ship yourself (出品者出荷), not to orders fulfilled by Amazon.</p>
+<div class="tablewrap"><table>
+<caption>Amazon.co.jp account health metrics, as Amazon's Japanese help page defines them (checked 31 December 2026)</caption>
+<thead><tr><th scope="col">Metric</th><th scope="col">Target</th><th scope="col">Window</th><th scope="col">What Amazon says can happen</th></tr></thead>
+<tbody>
+<tr><td>注文不良率 (order defect rate, ODR)</td><td>Under 1%</td><td>A specified 60 days</td><td>Above 1%, the account may be suspended.</td></tr>
+<tr><td>キャンセル率 (cancellation rate), seller-fulfilled only</td><td>Under 2.5%</td><td>A specified 7 days</td><td>Above 2.5%, the account may be suspended.</td></tr>
+<tr><td>出荷遅延率 (late shipment rate), seller-fulfilled only</td><td>Under 4%</td><td>10 or 30 days</td><td>Above 4%, the account may be suspended.</td></tr>
+<tr><td>追跡可能率 (valid tracking rate), seller-fulfilled only</td><td>95%</td><td>30 days, per product category</td><td>Below 95% in a category, selling in it with your own shipping may be stopped.</td></tr>
+<tr><td>期日内配送率 (on-time delivery rate), seller-fulfilled only</td><td>Over 97% recommended</td><td>Not stated</td><td>No penalty at present.</td></tr>
+<tr><td>返品の不満足度 (return dissatisfaction rate)</td><td>Under 10%</td><td>Not stated</td><td>No penalty at present.</td></tr>
+</tbody></table></div>
+<p>An order defect, in Amazon's definition, is one of three things: a low rating, an A-to-z Guarantee claim (Amazonマーケットプレイス保証申請) that was not rejected, or a credit card chargeback. The cancellation rate counts only cancellations made for the seller's reasons. The late shipment rate counts orders whose shipping confirmation was sent after the expected ship date, so a parcel that left on time but was confirmed late still counts as late. The return metric includes return requests with no action within 48 hours. Amazon also says that accounts with very poor performance may be suspended at once.</p>
+<ul class="check">
+<li>Open Account Health and record every metric with its window and the date.</li>
+<li>Check the policy compliance section, and read every listed violation, starting from the top of the list.</li>
+<li>For seller-fulfilled orders, compare the expected ship date in each order with when the confirmation was actually sent.</li>
+<li>Confirm a valid tracking number is entered for every seller-fulfilled shipment, category by category.</li>
+<li>Check that return requests get an action within 48 hours, including weekends and Japanese public holidays.</li>
+<li>Read the last 60 days of low ratings and A-to-z claims, and sort them by cause: delivery, product, description or service.</li>
+</ul>
+
+<h3>Worked example: reading the metrics (illustrative figures only)</h3>
+<p>Imagine a kitchenware brand that ships its own orders. Over the latest 60 days it has 400 orders and 3 order defects: two low ratings and one chargeback. That is 3 ÷ 400 = 0.75%, inside the 1% target but close enough that two more defects would breach it. In the latest 7 days it had 120 orders and cancelled 4 because a supplier delivery slipped. That is 4 ÷ 120 = 3.3%, above the 2.5% target. Late shipment over 30 days is 15 late confirmations out of 520 orders, or 2.9%, inside the 4% target.</p>
+<p>The finding is not "health is mostly fine". It is that the cancellation rate is over target because stock shown as available did not exist. The fix belongs in stock control, not in customer service, and it should come before any spend on ads, because ads bring more orders into the same broken process. These are example figures, not benchmarks.</p>
+
+<h2>How does Rakuten Ichiba judge a shop?</h2>
+<p>Rakuten Ichiba judges shops mainly through rule compliance, using a violation points system called 違反点数制度. Rakuten's report to METI for the year to March 2025 says the system was introduced in 2016. When a shop's points exceed a set level, the ranking of the products concerned drops, and if nothing improves they may be removed from search results. The same report names violation level IV (cumulative 80 points) and level V-A (cumulative 100 points) among the grounds for suspension, and says a contract can be ended when the points guideline's criteria for termination are met.</p>
+<p>Rakuten's report also lists the factors in its search order. The March 2025 version names four: how relevant the search words are to the product, how appropriate the product information is, the performance of the product and the shop, and compliance with rules and guidelines, which includes violation points. The report states that using optional paid services, including advertising, does not affect search ranking. It also says that obtaining positive reviews by improper means breaks Rakuten's guidelines.</p>
+<p>On notice, Rakuten's report says it gives at least 15 days for minor wording changes to its rules, at least 30 days for substantive changes that affect shops, and at least 3 months for major changes, judged case by case. Ending a shop's whole service comes with at least 30 days' notice by email, apart from legal exceptions.</p>
+<ul class="check">
+<li>Ask for the shop's current violation points and the notice behind each one. If nobody can produce them, record that as a finding.</li>
+<li>For each point, find the product pages concerned and check whether the cause was fixed on every page, not only the one reported.</li>
+<li>Read every rule-change notice from Rakuten in the last three months and list any that need action.</li>
+<li>Check that product names, categories and specifications match the actual item, since information quality is one of the ranking factors.</li>
+<li>Check that any review request sent to buyers offers nothing in return for a positive review.</li>
+<li>Do not treat ad spend as a fix for low organic ranking; Rakuten says advertising does not affect it. How Rakuten ads work is covered in <a href="/japan-ecommerce/rakuten-rpp/">Rakuten advertising (RPP)</a>.</li>
+</ul>
+
+<h2>How does Yahoo! Shopping judge a store?</h2>
+<p>Yahoo! Shopping judges stores through delivery speed, store ratings and a count of rule violations. LY Corporation's report to METI describes scores shown to stores as ストアパフォーマンス (store performance), including order count and the average store rating. It also describes 優良配送 (roughly "excellent delivery") as delivery that meets a standard the platform sets, giving as an example delivery within two days of the order date. In the default おすすめ順 (recommended) order, 優良配送 items are generally placed above other items.</p>
+<p>LY Corporation's safety report for the second half of 2025, released on 27 March 2026, adds three points that matter for an audit. From December 2025, entering a delivery tracking number became mandatory for 優良配送, and LY checks the delivery with the carrier. It plans a review of the 優良配送 criteria in 2026. And it says it deleted 36,454 store reviews and 360,161 product reviews judged fraudulent in that half-year, and from July 2025 began measures against fake orders used to manipulate the 優良ストア (excellent store) icon and rankings.</p>
+<p>On violations, LY's report says breaches found by patrols are counted per store by seriousness and frequency, and internal standards decide whether a store is suspended (休店) or closed (退店). A closure notice takes effect on the last day of the month after next from the notice date. Minor rule changes come with 15 days' notice and larger ones with one to three months.</p>
+<ul class="check">
+<li>Record the store performance figures and the share of items that qualify for 優良配送.</li>
+<li>Check that the delivery date shown on each item matches what the warehouse can do, including on weekends.</li>
+<li>Confirm every shipment has its tracking number entered, since 優良配送 now depends on it.</li>
+<li>List every violation notice received and the fix made, with dates.</li>
+<li>Check that store and product reviews come only from real orders, with no reward tied to the rating.</li>
+<li>Confirm paid placements in search show the "PR" label, which LY's report says marks ads as not part of the recommended order.</li>
+</ul>
+
+<h2>What does Japanese law add to the check?</h2>
+<p>Japanese law adds two layers: rules on the platforms themselves, and rules on the seller. Both belong in the audit, because the first explains what the platform must tell you and the second explains what you must tell the buyer.</p>
+<h3>Rules on the platforms</h3>
+<p>The 特定デジタルプラットフォームの透明性及び公正性の向上に関する法律 (Act No. 38 of 2020), usually called the digital platform transparency act, requires designated platforms to disclose terms to business users and to give advance notice and reasons before changing terms or refusing service, as Article 5 sets out. METI lists four designated online malls: Amazon.co.jp, 楽天市場, Yahoo!ショッピング and Qoo10, which was added on 12 June 2026. Each must send METI a yearly report with a self-assessment. METI published its fourth evaluation of the online malls on 17 December 2025, together with summaries of those reports. The reports are the source of much of what this page says about Rakuten and Yahoo! Shopping, because their seller manuals sit behind logins.</p>
+<p>A second law, 取引デジタルプラットフォームを利用する消費者の利益の保護に関する法律 (Act No. 32 of 2021), protects consumers who buy through platforms. An article by a Consumer Affairs Agency official in the January 2026 issue of 国民生活 says it came into force on 1 May 2022, that buyers can ask a platform for a seller's identifying details to pursue a monetary claim over ¥10,000, and that by October 2025 the agency had asked platforms ten times to remove misleading listings. For an audit, the practical point is simple: your seller details on each platform must be complete and correct, because a buyer can obtain them.</p>
+<h3>Rules on the seller</h3>
+<ul class="check">
+<li><strong>Mail-order disclosures (特定商取引法).</strong> The Consumer Affairs Agency lists what a mail-order advertisement must show, including the price with consumption tax where it is charged, shipping charges, payment methods and timing, delivery timing, whether returns are accepted and on what terms, and the seller's name, address and telephone number. Check each shop's seller information page against that list.</li>
+<li><strong>Tax-inclusive prices (総額表示).</strong> The National Tax Agency says prices shown to consumers in advance must include consumption tax. Its page also notes that the consumption tax rate on food and drink will be reduced from 1 April 2027 to 31 March 2029, with a special display rule for food, so a food seller should put a price review in its 2027 plan.</li>
+<li><strong>Comparison prices (二重価格表示).</strong> The Consumer Affairs Agency says a former price used for comparison should be one the item was actually sold at "最近相当期間にわたって" (over a reasonable recent period); otherwise it may mislead unless the timing and length of that price are stated accurately.</li>
+<li><strong>Stealth marketing.</strong> Since 1 October 2023, advertising that consumers cannot recognise as advertising breaches 景品表示法, and the regulated party is the advertiser. Posts and reviews that a business asks a third party to write can count as advertising. See <a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Japan's stealth marketing rule</a>.</li>
+</ul>
+<p>The full compliance picture, including privacy, imports and product-specific rules, is in <a href="/japan-ecommerce/ecommerce-law-japan/">e-commerce compliance in Japan</a>. A marketplace check should flag questions for a qualified adviser, not settle them.</p>
+
+<h2>What should the listing and catalogue check cover?</h2>
+<p>The listing check asks whether every live product page is accurate, complete and in natural Japanese. Accuracy comes first, because an inaccurate page produces returns, low ratings and violation notices, and all three feed the platform measures above.</p>
+<ul class="check">
+<li>Take a sample of best-sellers, new items and slow items, and compare each page with the physical product and its packaging.</li>
+<li>Check sizes, capacities and voltages in the units Japanese buyers use, written the same way in title, bullets and images.</li>
+<li>Check that the Japanese reads as written for Japanese buyers, not as a translation, and that the 全角 and 半角 (full-width and half-width) forms of model numbers are consistent.</li>
+<li>Look for variants grouped wrongly, duplicate pages for one product and pages for discontinued items still live.</li>
+<li>Check that claims such as "No.1" or "the lightest" have evidence you could produce if asked.</li>
+</ul>
+<p>How to write and improve the pages themselves is covered in <a href="/japan-ecommerce/product-listing-optimization-japan/">product page optimisation for Japanese marketplaces</a>, and how search order works on each platform in <a href="/japan-ecommerce/amazon-seo-japan/">marketplace search ranking</a>.</p>
+
+<h2>How do you check prices, points and promotions?</h2>
+<p>Check that each price is tax-inclusive, consistent across channels in the way you intend, and still profitable after fees, points and coupons. Japanese marketplaces layer points and coupons on top of the price, so the price a buyer sees is rarely the amount the shop keeps.</p>
+<p>On Amazon.co.jp the price also decides whether an offer can win the featured offer, おすすめ出品, the offer shown by default on a product page. On 11 November 2026 the Japan Fair Trade Commission approved a commitment plan from Amazon Japan about a system in use since September 2019 that makes offers priced above a 「競争力のある価格」 (competitive price) ineligible. The JFTC describes that reference price as the lowest price for the same product among a substantial number of other online stores Amazon treats as substitutes. Under the plan, when no seller qualifies, the product page must show the lowest-total-cost offer prominently with a way to buy it, for five years from when that display starts. Approval of a plan is not a finding that the law was broken.</p>
+<ul class="check">
+<li>List items that are not eligible for the featured offer, and find out why for each one.</li>
+<li>Compare your price on each marketplace with your own store and other channels, and note deliberate and accidental gaps.</li>
+<li>For every crossed-out or "usual price" display, keep the sales record that supports it.</li>
+<li>Recalculate the margin of each promoted item after platform fees, points funded by the shop, coupons and shipping.</li>
+<li>Check that promotions ended when planned and that no expired coupon is still showing.</li>
+</ul>
+<p>Planning prices and stock for the big events is covered in <a href="/japan-ecommerce/rakuten-super-sale/">big sale events in Japan</a>.</p>
+
+<h2>What should the stock and fulfilment check cover?</h2>
+<p>The stock check asks whether what the marketplace shows as available can be shipped on the promised date. Out-of-stock items lose sales and, on Amazon, cannot carry ads; stock shown but not held produces cancellations, which Amazon counts against the seller.</p>
+<ul class="check">
+<li>Compare stock on each marketplace with the warehouse count for a sample of items on the same day.</li>
+<li>Check that the same units are not promised to two channels at once.</li>
+<li>Check the handling time and delivery date shown for each item against the warehouse's real cut-off times.</li>
+<li>Review the delivery promises around Japanese public holidays and the year-end break.</li>
+<li>Check which items are fulfilled by the platform and which by you, and that the metrics are read for the right group.</li>
+<li>List returned stock waiting for inspection and how long it has waited.</li>
+</ul>
+
+<h2>How do you check marketplace advertising?</h2>
+<p>Check that ads run only on items that can sell, that spend matches a decision someone made, and that ad results are not mistaken for total results. The three platforms differ in how ads relate to the rest of the shop.</p>
+<ul class="check">
+<li><strong>Amazon.co.jp:</strong> Amazon Ads says a Sponsored Products ad needs an item in an eligible category that qualifies for the featured offer, and it shows only while the item is in stock. Used, refurbished and adult items are excluded. Find ads that are switched on but not serving for these reasons.</li>
+<li><strong>Rakuten Ichiba:</strong> Rakuten states that advertising does not affect search ranking, so judge ads on the sales they bring, not on ranking hopes.</li>
+<li><strong>Yahoo! Shopping:</strong> paid placements carry a PR label and are separate from the recommended order.</li>
+<li>On every platform, compare sales attributed to ads with total shop sales over the same period. If both rise and fall together, ask how much the ads added.</li>
+<li>Check who can change budgets and bids, and whether changes are logged.</li>
+</ul>
+<p>The detail of each ad system is in <a href="/japan-ecommerce/amazon-ads-japan/">Amazon Ads in Japan</a> and the Rakuten advertising guide linked above.</p>
+
+<h2>What should the reviews and customer contact check cover?</h2>
+<p>Check that every review comes from a real buyer without a reward tied to it, and that customer messages are answered on time in good Japanese. Reviews are now policed by platforms and, through the stealth marketing rule, by the regulator.</p>
+<p>Amazon says sellers cannot offer compensation in exchange for a positive or negative review, and cannot ask customers to edit or remove a review; its Vine programme is the route it offers for early reviews of new products. Rakuten's report treats improperly obtained positive reviews as a guideline breach. LY's figures above show how many reviews Yahoo! Shopping removes.</p>
+<ul class="check">
+<li>Read every message template, package insert and follow-up email sent to buyers, and remove any wording that links a reward to a review.</li>
+<li>Check the time taken to answer buyer messages over the last month, including holidays.</li>
+<li>Group the last three months of negative reviews by cause and match each cause to a fix in listings, stock or packing.</li>
+<li>Check that replies to reviews are polite, factual and in Japanese a buyer would expect from a shop.</li>
+</ul>
+
+<h2>Who owns the accounts?</h2>
+<p>Check that the business, not an agency or a single employee, owns every marketplace account and can prove it. An account held by someone else can be lost in a dispute, and a lost seller account means lost reviews and sales history.</p>
+<ul class="check">
+<li>List every user with access on each platform, with their role and whether they still need it.</li>
+<li>Check that the main account email, bank account and phone number belong to the business.</li>
+<li>Check that two-step sign-in is on for every user.</li>
+<li>Store the platform notices and violation history outside the platform too, so a change of staff or agency does not erase them.</li>
+</ul>
+<p>What to put in an agency contract about access and handover is covered in <a href="/japan-ecommerce/ecommerce-agency-japan/">choosing an e-commerce agency in Japan</a>.</p>
+
+<h2>How do you turn the findings into a fix list?</h2>
+<p>Sort every finding by what it puts at risk, fix in that order, and give each fix an owner and a date. A simple three-level scale works better than a score out of 100, because it forces a decision.</p>
+<div class="tablewrap"><table>
+<caption>A three-level priority scale for audit findings (a method suggested on this page, not a platform rule)</caption>
+<thead><tr><th scope="col">Level</th><th scope="col">What it means</th><th scope="col">Examples</th><th scope="col">When to act</th></tr></thead>
+<tbody>
+<tr><td>Red: account risk</td><td>Could lead to suspension or a legal problem</td><td>Amazon metric over target; Rakuten points rising; missing seller details; reward for reviews</td><td>This week, before other work</td></tr>
+<tr><td>Amber: sales risk</td><td>Losing visibility or orders</td><td>Items not eligible for the featured offer; items losing 優良配送; stock mismatch</td><td>Within the month</td></tr>
+<tr><td>Green: efficiency</td><td>Costing more than needed</td><td>Ads on slow items; promotions with negative margin; duplicate pages</td><td>In the next planning cycle</td></tr>
+</tbody></table></div>
+<p>Two habits make the list useful. First, write each finding with its evidence, such as a screenshot, an order number or a metric with its window, so someone else can check it. Second, rerun the same check after the fix and record the result. A fix that does not move the platform's own measure has not fixed the finding.</p>
+
+<h2>How is this different outside Japan?</h2>
+<p>Outside Japan, the law around marketplace sellers takes a different shape. In the European Union, Regulation (EU) 2019/1150 on fairness and transparency for business users of online platforms has applied since 12 July 2020, and it covers the same relationship as Japan's transparency act: the terms a platform sets for sellers. In the United States, the Federal Trade Commission's rule on consumer reviews and testimonials, 16 CFR part 465, took effect on 21 October 2024. It bans fake reviews, incentives that depend on a review being positive or negative, and the suppression of negative reviews. In Japan, the tools covered on this page for the same problem are the stealth marketing rule in 景品表示法 and the platforms' own guidelines.</p>
+<p>The bigger practical difference is the platform mix. Japan has three large general malls of different design rather than one dominant one. Rakuten Ichiba started in May 1997 with 13 shops as a mall of independent stores, and Amazon announced Amazon.co.jp on 31 October 2000 as a catalogue where many sellers can offer the same product. Yahoo! Shopping is another mall of stores. A shop-based mall judges the shop; a catalogue judges the offer. That is why a single checklist has to read each platform on its own terms.</p>
+
+<h2>What can a marketplace health check not tell you?</h2>
+<p>A health check tells you whether a shop is safe and sound; it does not tell you whether the business is worth growing. It cannot measure demand you have not tested, it cannot see reports behind logins you do not hold, and it cannot replace legal advice. Platform metrics also change: Amazon notes that some targets carry no penalty at present, and LY plans a review of its delivery criteria. Date every check and reread the platform's own pages before you rely on an old one.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>What are Amazon Japan&#x27;s account health targets?</summary><p>Amazon's Japanese help page asks sellers to keep the order defect rate under 1% over 60 days, the cancellation rate under 2.5% over 7 days and the late shipment rate under 4% over 10 or 30 days. Above these, the account may be suspended. It also sets a 95% valid tracking rate, and recommends over 97% on-time delivery.</p></details><details><summary>What counts as an order defect on Amazon.co.jp?</summary><p>Amazon names three kinds: a low rating, an A-to-z Guarantee claim that was not rejected, and a credit card chargeback. The order defect rate is the number of such orders divided by all orders in a specified 60-day period, and Amazon asks sellers to keep it under 1%.</p></details><details><summary>Do the cancellation and late shipment rates apply to FBA orders?</summary><p>No. Amazon's help page says the cancellation rate, late shipment rate, valid tracking rate and on-time delivery rate apply only to orders the seller ships. Read them for your own shipments only; the help page sets no such limit for the order defect rate.</p></details><details><summary>How does Rakuten&#x27;s violation points system work?</summary><p>Rakuten says the 違反点数制度, introduced in 2016, lowers the search ranking of affected products when a shop's points pass a set level, and they may leave search results if nothing improves. Its report to METI names cumulative 80 points (level IV) and 100 points (level V-A) among grounds for suspension.</p></details><details><summary>Does advertising improve organic ranking on Rakuten Ichiba?</summary><p>No. Rakuten's report to METI states that using optional paid services, including advertising, does not affect search ranking or the use of other services. Judge Rakuten ads on the sales they bring, and treat ranking problems as a matter of product information, performance and rule compliance.</p></details><details><summary>What is 優良配送 on Yahoo! Shopping?</summary><p>It is delivery that meets a standard Yahoo! Shopping sets, such as delivery within two days of the order date. LY Corporation says 優良配送 items generally rank above others in the recommended order, and since December 2025 a tracking number must be entered so the delivery can be checked.</p></details><details><summary>Which Japanese marketplaces must report to METI?</summary><p>METI lists four designated online malls under the digital platform transparency act: Amazon.co.jp, Rakuten Ichiba, Yahoo! Shopping, and Qoo10, which was added on 12 June 2026. Each sends a yearly report with a self-assessment, and METI published its fourth evaluation of the malls on 17 December 2025.</p></details><details><summary>Can a buyer find out who a marketplace seller is?</summary><p>Yes. Under Japan's 2021 act protecting consumers who buy through platforms, in force since 1 May 2022, a buyer can ask the platform for a seller's identifying details to pursue a monetary claim over ¥10,000. Keep your seller information on every platform complete and correct.</p></details><details><summary>Can I offer a coupon to buyers who leave a review?</summary><p>Not as a reward tied to the review. Amazon says sellers cannot offer compensation for a positive or negative review, Rakuten treats improperly obtained positive reviews as a breach, and reviews a business asks third parties to write can count as advertising under Japan's stealth marketing rule.</p></details><details><summary>How often should a marketplace health check be done?</summary><p>A short check of platform metrics and stock every week, a full check of every section every month, and an extra check before each large sale event. Date each check, keep screenshots, and rerun the same items after a fix to confirm the platform's own measure has moved.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>アカウント健全性の確認 (account health page: 注文不良率, キャンセル率, 出荷遅延率, 追跡可能率, 期日内配送率, 返品の不満足度; PDF), Amazon Seller Central help (Japan). <a href="https://m.media-amazon.com/images/G/09/jpmplegal/G200205250_jp.pdf" rel="noopener">https://m.media-amazon.com/images/G/09/jpmplegal/G200205250_jp.pdf</a> (checked 31 December 2026)</li><li>Account Health (English version of the same help page; metric names and targets, PDF), Amazon Seller Central help. <a href="https://m.media-amazon.com/images/G/09/jpmplegal/G200205250_EN.pdf" rel="noopener">https://m.media-amazon.com/images/G/09/jpmplegal/G200205250_EN.pdf</a> (checked 31 December 2026)</li><li>Amazon Japan G.K. 令和6年度 定期報告書 (概要) (submitted 30 May 2025; account health dashboard, appeals, notice periods, complaint figures; PDF), METI. <a href="https://www.meti.go.jp/press/2025/12/20251217001/20251217001-9r.pdf" rel="noopener">https://www.meti.go.jp/press/2025/12/20251217001/20251217001-9r.pdf</a> (checked 31 December 2026)</li><li>スポンサープロダクト広告 (who can advertise, featured-offer eligibility, ads shown only while in stock, excluded items), Amazon Ads (Japan). <a href="https://advertising.amazon.com/ja-jp/solutions/products/sponsored-products" rel="noopener">https://advertising.amazon.com/ja-jp/solutions/products/sponsored-products</a> (checked 31 December 2026)</li><li>How Amazon maintains a trusted review experience (no compensation for reviews; Vine), Amazon. <a href="https://trustworthyshopping.aboutamazon.com/how-amazon-maintains-a-trusted-review-experience" rel="noopener">https://trustworthyshopping.aboutamazon.com/how-amazon-maintains-a-trusted-review-experience</a> (checked 31 December 2026)</li><li>Approval of Amazon Japan&#x27;s commitment plan on the featured offer and 「競争力のある価格」 (11 November 2026, PDF), Japan Fair Trade Commission (公正取引委員会). <a href="https://www.jftc.go.jp/houdou/pressrelease/2026/nov/261111_daigo_amazon_01.pdf" rel="noopener">https://www.jftc.go.jp/houdou/pressrelease/2026/nov/261111_daigo_amazon_01.pdf</a> (checked 31 December 2026)</li><li>楽天グループ 令和6年度 定期報告書 (概要) (submitted 30 May 2025; 違反点数制度, ranking axes, notice periods; PDF), METI. <a href="https://www.meti.go.jp/press/2025/12/20251217001/20251217001-10r.pdf" rel="noopener">https://www.meti.go.jp/press/2025/12/20251217001/20251217001-10r.pdf</a> (checked 31 December 2026)</li><li>LINEヤフー 令和6年度 定期報告書 (概要), Yahoo!ショッピング section (ストアパフォーマンス, 優良配送, violations, PR label; PDF), METI. <a href="https://www.meti.go.jp/press/2025/12/20251217001/20251217001-11r.pdf" rel="noopener">https://www.meti.go.jp/press/2025/12/20251217001/20251217001-11r.pdf</a> (checked 31 December 2026)</li><li>Yahoo!ショッピング、2025年下半期の「安全・安心への取り組みレポート」を公開 (27 March 2026), LY Corporation (LINEヤフー). <a href="https://www.lycorp.co.jp/ja/news/release/020233/" rel="noopener">https://www.lycorp.co.jp/ja/news/release/020233/</a> (checked 31 December 2026)</li><li>「特定デジタルプラットフォームの透明性及び公正性についての評価」を取りまとめました (17 December 2025), Ministry of Economy, Trade and Industry (経済産業省). <a href="https://www.meti.go.jp/press/2025/12/20251217001/20251217001.html" rel="noopener">https://www.meti.go.jp/press/2025/12/20251217001/20251217001.html</a> (checked 31 December 2026)</li><li>特定デジタルプラットフォーム提供者 (designated online malls incl. Qoo10, added 12 June 2026), METI. <a href="https://www.meti.go.jp/policy/mono_info_service/digitalplatform/provider.html" rel="noopener">https://www.meti.go.jp/policy/mono_info_service/digitalplatform/provider.html</a> (checked 31 December 2026)</li><li>特定デジタルプラットフォームの透明性及び公正性の向上に関する法律 (Act No. 38 of 2020), Article 5, House of Representatives (衆議院). <a href="https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20120200603038.htm" rel="noopener">https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20120200603038.htm</a> (checked 31 December 2026)</li><li>取引デジタルプラットフォームを利用する消費者の利益の保護に関する法律 (Act No. 32 of 2021, 10 May 2021), House of Representatives (衆議院). <a href="https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210510032.htm" rel="noopener">https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210510032.htm</a> (checked 31 December 2026)</li><li>特集1 取引デジタルプラットフォーム消費者保護法の運用状況等について (in force 1 May 2022; claims over ¥10,000; 10 removal requests by October 2025), article by a Consumer Affairs Agency official, 国民生活 January 2026 (PDF), National Consumer Affairs Center of Japan (国民生活センター). <a href="https://www.kokusen.go.jp/wko/pdf/wko-202601_01.pdf" rel="noopener">https://www.kokusen.go.jp/wko/pdf/wko-202601_01.pdf</a> (checked 31 December 2026)</li><li>Mail order: items an advertisement must show under the Act on Specified Commercial Transactions, Consumer Affairs Agency (消費者庁). <a href="https://www.no-trouble.caa.go.jp/foreignlanguage/english/mailorder/advertising.html" rel="noopener">https://www.no-trouble.caa.go.jp/foreignlanguage/english/mailorder/advertising.html</a> (checked 31 December 2026)</li><li>No.6902 「総額表示」の義務付け (incl. note on food and drink, 1 April 2027 to 31 March 2029), National Tax Agency (国税庁). <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm</a> (checked 31 December 2026)</li><li>二重価格表示 (former prices as comparison prices: 最近相当期間にわたって販売されていた価格), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/double_price/" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/double_price/</a> (checked 31 December 2026)</li><li>令和5年10月1日からステルスマーケティングは景品表示法違反となります, Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/</a> (checked 31 December 2026)</li><li>楽天グループ25年のあゆみ (楽天市場 started in May 1997 with 13 shops), Rakuten Group. <a href="https://corp.rakuten.co.jp/event/anniversary25th/history/" rel="noopener">https://corp.rakuten.co.jp/event/anniversary25th/history/</a> (checked 31 December 2026)</li><li>Amazon.com launches Amazon.co.jp (press release datelined Seattle, 31 October 2000), Amazon. <a href="https://press.aboutamazon.com/news-releases/news-release-details/amazoncom-launches-amazoncojp-comprehensive-catalog-japanese-and" rel="noopener">https://press.aboutamazon.com/news-releases/news-release-details/amazoncom-launches-amazoncojp-comprehensive-catalog-japanese-and</a> (checked 31 December 2026)</li><li>Regulation (EU) 2019/1150 on fairness and transparency for business users of online intermediation services (compliance date 12 July 2020), EFTA, EEA-Lex. <a href="https://www.efta.int/eea-lex/32019R1150" rel="noopener">https://www.efta.int/eea-lex/32019R1150</a> (checked 31 December 2026)</li><li>Trade Regulation Rule on the Use of Consumer Reviews and Testimonials, 16 CFR part 465 (effective 21 October 2024), Federal Register (US Federal Trade Commission). <a href="https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials" rel="noopener">https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials</a> (checked 31 December 2026)</li><li>Federal Trade Commission announces final rule banning fake reviews and testimonials (14 August 2024), US Federal Trade Commission. <a href="https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials" rel="noopener">https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials</a> (checked 31 December 2026)</li></ol>
+<p class="note">Official sources are Amazon's and Amazon Ads' public pages, the yearly reports Amazon Japan, Rakuten Group and LY Corporation filed with METI, LY Corporation's press release, Japanese laws and the pages of METI, the Japan Fair Trade Commission, the Consumer Affairs Agency and the National Tax Agency, plus EU and US official texts for comparison. The 国民生活 article is by a Consumer Affairs Agency official writing in a personal capacity. Seller Central, RMS and store manager tools are behind logins and were not quoted. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/japan-ecommerce/ecommerce-operations-japan/"><b>E-commerce operations in Japan (EC運用)</b><span>The weekly and monthly work of running a shop: stock, prices, campaigns, customer service and reporting.</span></a><a href="/japan-ecommerce/product-listing-optimization-japan/"><b>Product page optimisation for Japanese marketplaces</b><span>Titles, images, descriptions and reviews that help a listing sell on Amazon, Rakuten and Yahoo! Shopping.</span></a><a href="/japan-ecommerce/ecommerce-law-japan/"><b>E-commerce compliance in Japan</b><span>The rules an online store has to follow.</span></a><a href="/japan-ecommerce/amazon-seo-japan/"><b>Marketplace search ranking: Amazon and Rakuten</b><span>How products are ordered in Amazon.co.jp and Rakuten Ichiba search, and what a seller controls.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/japan-ecommerce/product-listing-optimization-japan/">Product page optimisation</a></li><li><a href="/japan-ecommerce/ecommerce-operations-japan/">E-commerce operations (EC運用)</a></li><li><a href="/japan-ecommerce/rakuten-super-sale/">Big sale events</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/rakuten-vs-amazon-japan/">Rakuten or Amazon first?</a></li><li><a href="/japan-ecommerce/">Japan e-commerce: choose a channel</a></li><li><a href="/japan-ecommerce/amazon-japan/">Selling on Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Selling on Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Selling on Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Marketplace search ranking</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce compliance in Japan</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Japan e-commerce market size</a></li><li><a href="/japan-ecommerce/ecommerce-agency-japan/">Choosing an e-commerce agency</a></li><li><a href="/japan-ecommerce/shopify-japan/">Shopify in Japan</a></li><li><a href="/japan-ecommerce/cross-border-ecommerce-japan/">Cross-border e-commerce</a></li><li><a href="/japan-ecommerce/retail-media-japan/">Retail media in Japan</a></li><li><a href="/japan-ecommerce/amazon-ads-japan/">Amazon Ads in Japan</a></li><li><a href="/japan-ecommerce/rakuten-rpp/">Rakuten advertising (RPP)</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>

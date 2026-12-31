@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-commerce operations in Japan (EC運用) | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="The weekly and monthly work of running an online shop in Japan: stock, delivery, prices, promotions, customer service, reviews, returns and reporting.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="E-commerce operations in Japan (EC運用) | shashikant.jp">
+<meta property="og:description" content="The weekly and monthly work of running an online shop in Japan: stock, delivery, prices, promotions, customer service, reviews, returns and reporting.">
+<meta property="og:url" content="https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2026-12-31">
+<meta property="og:image" content="https://shashikant.jp/japan-ecommerce/amazon-seo-japan/og-marketplace-search-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Japan e-commerce, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/japan-ecommerce/amazon-seo-japan/og-marketplace-search-japan.png">
+<meta name="twitter:title" content="E-commerce operations in Japan (EC運用) | shashikant.jp">
+<meta name="twitter:description" content="The weekly and monthly work of running an online shop in Japan: stock, delivery, prices, promotions, customer service, reviews, returns and reporting.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+pre{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0;overflow-x:auto;max-width:100%;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+pre code{font:inherit}
+:not(pre)>code{overflow-wrap:anywhere}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/#webpage",
+   "url": "https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/",
+   "name": "E-commerce operations in Japan (EC運用) | shashikant.jp",
+   "description": "The weekly and monthly work of running an online shop in Japan: stock, delivery, prices, promotions, customer service, reviews, returns and reporting.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/#breadcrumb"
+   },
+   "dateModified": "2026-12-31"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/#article",
+   "headline": "E-commerce operations in Japan (EC運用): what running an online shop involves",
+   "description": "The weekly and monthly work of running an online shop in Japan: stock, delivery, prices, promotions, customer service, reviews, returns and reporting.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/japan-ecommerce/amazon-seo-japan/og-marketplace-search-japan.png",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/japan-ecommerce/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "E-commerce operations"
+    },
+    {
+     "@type": "Thing",
+     "name": "Online marketplace"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "e-commerce operations Japan, EC運用, ネットショップ 運営 業務, marketplace account health Japan, online shop customer service Japan",
+   "citation": [
+    "https://sell.amazon.co.jp/fulfill/fulfillment-by-amazon",
+    "https://m.media-amazon.com/images/G/09/jpmplegal/G200205250_jp.pdf",
+    "https://www.meti.go.jp/press/2025/12/20251217001/20251217001-9r.pdf",
+    "https://www.meti.go.jp/press/2025/12/20251217001/20251217001-10r.pdf",
+    "https://www.meti.go.jp/press/2025/12/20251217001/20251217001-11r.pdf",
+    "https://www.jftc.go.jp/houdou/pressrelease/2026/nov/261111_daigo_amazon_01.pdf",
+    "https://trustworthyshopping.aboutamazon.com/how-amazon-maintains-a-trusted-review-experience",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6498.htm",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/double_price/",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/premium/lotteries",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/premium/not_lotteries",
+    "https://www.no-trouble.caa.go.jp/what/mailorder/advertising.html",
+    "https://www.pref.osaka.lg.jp/faq/o070120/faq_002102.html",
+    "https://www.no-trouble.caa.go.jp/pdf/20220209ac02.pdf",
+    "https://www.ppc.go.jp/news/kaiseihou_feature/roueitouhoukoku_gimuka/",
+    "https://www.mhlw.go.jp/stf/houdou_kouhou/kouhou_shuppan/magazine/202312_001.html",
+    "https://www.maff.go.jp/hokkaido/suishin/syokuhinsangyou/butsuryu-kouritsuka.html",
+    "https://www.mlit.go.jp/report/press/tokatsu01_hh_001056.html",
+    "https://www.mlit.go.jp/seisakutokatsu/freight/re_delivery_research.html",
+    "https://www.post.japanpost.jp/question/187.html",
+    "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+    "https://corp.rakuten.co.jp/event/anniversary25th/history/",
+    "https://press.aboutamazon.com/news-releases/news-release-details/amazoncom-launches-amazoncojp-comprehensive-catalog-japanese-and",
+    "https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm",
+    "https://ftc.gov/business-guidance/resources/business-guide-ftcs-mail-internet-or-telephone-order-merchandise-rule",
+    "https://help.shopify.com/en/manual/taxes/include-exclude-taxes"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Japan e-commerce",
+     "item": "https://shashikant.jp/japan-ecommerce/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "E-commerce operations (EC運用)",
+     "item": "https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does EC運用 mean?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "EC運用 means e-commerce operations: the recurring work that keeps an online shop selling after launch. It covers stock and delivery, prices and promotions, customer service in Japanese, reviews, returns, account health and monthly reporting. It is separate from building the store (EC構築) and from advertising, although the three overlap every week."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What account health targets does Amazon Japan set?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Amazon's Japanese account health guide asks for an order defect rate below 1% over 60 days. For orders you ship yourself, it asks for a cancellation rate below 2.5% over 7 days, a late shipment rate below 4% over 10 or 30 days, and a valid tracking rate of at least 95% per category over 30 days."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do online shops in Japan have to accept returns?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not always. Online purchases have no cooling-off period, so the seller's stated return terms apply. If the seller shows no return terms, the buyer may return goods within 8 days including the day of receipt and pays the return shipping. Return terms must be specific, not case by case."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Must prices on a Japanese online shop include tax?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Under the Consumption Tax Act Article 63, prices shown to consumers in advance must include consumption tax. The National Tax Agency gives examples such as 11,000円 and 10,000円（税込価格11,000円）. It also notes a special display rule for food and drink from 1 April 2027 to 31 March 2029."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How large can a gift with purchase be in Japan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For a gift given to every buyer, the Consumer Affairs Agency sets the cap at ¥200 when the transaction is under ¥1,000 and two-tenths of the transaction value at ¥1,000 or more. Prize draws have different limits: 20 times the transaction value under ¥5,000, ¥100,000 at ¥5,000 or more, and 2% of planned sales in total."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a seller pay for reviews in Japan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Amazon says sellers cannot offer compensation for a positive or negative review, with its Vine programme as the exception. Since 1 October 2023, stealth marketing has also breached 景品表示法, and the advertiser is the party regulated. Rakuten treats obtaining positive reviews by improper means as a guideline breach."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does delivery planning matter more in Japan now?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Since April 2024 truck drivers' overtime has been capped at 960 hours a year, and the logistics industry calls the resulting pressure the 2024年問題. Since April 2025 all shippers have had a duty to make efforts towards efficient logistics, and designated large shippers have had mandatory duties since April 2026."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much notice do marketplaces give before changing their rules?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "According to their 2024 reports to the Japanese government, Amazon Japan usually gives at least 15 days and about 3 months for FBA fee changes. Rakuten gives at least 15 days for minor changes, 30 days for substantive ones and 3 months for major ones. Yahoo! Shopping gives 15 days or between 1 and 3 months."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should a monthly e-commerce report include?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Start from settlement statements reconciled to orders, then show sales before tax, product cost, platform and fulfilment fees, refunds, advertising and the resulting contribution. Add stock-outs, late shipments, message response times, reviews and upcoming rule changes. Treat platform-attributed advertising sales with care, because some would have happened anyway."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should a foreign brand outsource e-commerce operations in Japan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Language is a common reason to, because customer service and platform notices need fluent Japanese. Whatever the model, keep the seller, advertising and payment accounts owned by your company, name an internal approver for prices and complaints, limit access to customer data, and make sure reports trace back to settlement statements you can open yourself."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/#howto",
+   "name": "Set up an e-commerce operations routine in Japan",
+   "description": "Put the recurring work of a Japanese online shop in order: accounts, stock, prices, customer service, returns, account health and reporting.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "List accounts and owners",
+     "text": "Record every marketplace, store, ad, payment and carrier account, and who can log in to each.",
+     "url": "https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Set stock rules",
+     "text": "Calculate a reorder point for each top item from daily sales, measured lead time and safety days.",
+     "url": "https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Write price and promotion rules",
+     "text": "Show tax-inclusive prices, keep evidence for comparison prices, stay within gift and prize limits and name an approver.",
+     "url": "https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Prepare Japanese customer service",
+     "text": "Write reply templates in polite Japanese, set response targets, plan holiday cover and limit data access.",
+     "url": "https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Publish one return policy",
+     "text": "State clearly whether returns are accepted, under what conditions and who pays shipping, and use it on every channel.",
+     "url": "https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Log rule changes and account health",
+     "text": "Check each platform's dashboard and notices weekly and record what changes, when and who acts.",
+     "url": "https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/#step-6"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 7,
+     "name": "Close the first month",
+     "text": "Reconcile settlement statements to orders and write the first monthly report.",
+     "url": "https://shashikant.jp/japan-ecommerce/ecommerce-operations-japan/#step-7"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item"><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/seo-japan/seo-traffic-drop/">Recover a traffic drop</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item" data-current=""><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/japan-ecommerce/retail-media-japan/">Amazon and Rakuten ads</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/japan-ecommerce/">Japan e-commerce</a><a class="sk-hubbar__link" href="/japan-ecommerce/">Start here</a><a class="sk-hubbar__link" href="/japan-ecommerce/amazon-japan/">Amazon</a><a class="sk-hubbar__link" href="/japan-ecommerce/rakuten-ichiba/">Rakuten</a><a class="sk-hubbar__link" href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a><a class="sk-hubbar__link" href="/japan-ecommerce/resale-marketplaces/">Resale</a><a class="sk-hubbar__link" href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a><a class="sk-hubbar__link" href="/japan-ecommerce/shopify-japan/">Shopify</a><a class="sk-hubbar__link" href="/japan-ecommerce/cross-border-ecommerce-japan/">Cross-border</a><a class="sk-hubbar__link" href="/japan-ecommerce/amazon-seo-japan/">Search ranking</a><a class="sk-hubbar__link" href="/japan-ecommerce/retail-media-japan/">Retail media</a><a class="sk-hubbar__link" href="/japan-ecommerce/amazon-ads-japan/">Amazon Ads</a><a class="sk-hubbar__link" href="/japan-ecommerce/rakuten-rpp/">Rakuten ads</a><a class="sk-hubbar__link" href="/japan-ecommerce/product-listing-optimization-japan/">Listings</a><a class="sk-hubbar__link" href="/japan-ecommerce/ecommerce-operations-japan/" aria-current="page">Operations</a><a class="sk-hubbar__link" href="/japan-ecommerce/rakuten-super-sale/">Sale events</a><a class="sk-hubbar__link" href="/japan-ecommerce/marketplace-audit-checklist/">Health check</a><a class="sk-hubbar__link" href="/japan-ecommerce/ecommerce-market-japan/">Market size</a><a class="sk-hubbar__link" href="/japan-ecommerce/ecommerce-law-japan/">Law</a><a class="sk-hubbar__link" href="/japan-ecommerce/ecommerce-agency-japan/">Agencies</a><a class="sk-hubbar__link" href="/japan-ecommerce/sources-and-method/">Sources</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li aria-current="page">E-commerce operations (EC運用)</li></ol></nav>
+<article>
+<h1>E-commerce operations in Japan (EC運用): what running an online shop involves</h1>
+<p class="standfirst">Opening a shop takes a few weeks. Running it is a weekly routine that never stops. This guide lays out that routine for Amazon.co.jp, Rakuten Ichiba, Yahoo! Shopping and your own store, with the Japanese rules each task touches.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2026-12-31">31 December 2026</time> · <a href="/japan-ecommerce/sources-and-method/">Sources, methods and corrections</a> · about 20 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">E-commerce operations, called EC運用 in Japan, is the routine work that keeps an online shop selling after launch: keeping stock in place, shipping on time, setting tax-inclusive prices and lawful promotions, answering customers in Japanese, handling reviews and returns, watching each marketplace's account health rules and reconciling sales into a monthly report. Most of it repeats daily, weekly and monthly.</p>
+<ul><li>Amazon's Japanese account health guide asks for an order defect rate <strong>below 1%</strong> over 60 days and, for orders you ship yourself, a late shipment rate <strong>below 4%</strong>.</li><li>Prices shown to consumers must include consumption tax (<strong>総額表示</strong>, Consumption Tax Act Article 63).</li><li>If an online shop states no return terms, buyers may return goods within <strong>8 days</strong> including the day of receipt, paying the return shipping themselves.</li><li>In October 2026 the redelivery rate for parcels from Japan's six large carriers was <strong>8.1%</strong>, according to the Ministry of Land, Infrastructure, Transport and Tourism.</li></ul>
+</section>
+
+<h2>What does e-commerce operations (EC運用) mean?</h2>
+<p>E-commerce operations is the recurring work that turns a finished online shop into a shop that keeps selling. In Japanese job ads and agency proposals you will see it as EC運用 (operations) or ネットショップ運営 (running an online shop), kept separate from EC構築 (building the store) and from advertising, even though the three overlap every week.</p>
+<p>A useful way to define it is by what breaks when nobody does it. Stock runs out and listings go inactive. A price stays at the sale level after the sale ends. A customer question goes unanswered over a three-day holiday. A marketplace changes a rule and the shop misses the notice. None of these is a strategy failure. They are routine failures, and in Japan they are punished quickly, because shoppers compare offers side by side and marketplaces measure seller reliability with published metrics.</p>
+<dl class="defs">
+<dt>Daily operations</dt>
+<dd>Orders, shipping, stock levels, customer messages and anything flagged by a marketplace dashboard.</dd>
+<dt>Weekly operations</dt>
+<dd>Price and promotion checks, advertising checks, reviews, stock forecasts and preparation for upcoming events.</dd>
+<dt>Monthly operations</dt>
+<dd>Settlement reconciliation, the performance report, the next month's campaign calendar and a review of rule changes announced by each platform.</dd>
+</dl>
+<p>This page covers that routine. Choosing a channel belongs to the Japan e-commerce hub, and the content of a listing belongs to the guide on <a href="/japan-ecommerce/product-listing-optimization-japan/">product page optimisation</a>.</p>
+
+<h2>How did e-commerce operations develop in Japan and elsewhere?</h2>
+<p>Japan's operations culture grew out of the mall model. Rakuten Group's own history says 楽天市場 opened in May 1997 with six employees, one server and 13 shops. Each shop ran its own storefront inside the mall, so merchants learned to treat page design, campaign entries and customer e-mails as daily craft work done by a shop manager, often called 店長. Rakuten began issuing 楽天ポイント in 2002, and points have shaped Japanese promotion planning ever since.</p>
+<p>Amazon arrived with a different model. Its press release announcing Amazon.co.jp is datelined Seattle, 31 October 2000. On Amazon, many sellers offer the same catalogue item, so operations centre on price, stock and delivery promises rather than shop design. Amazon's periodic report to the Japanese government says it has offered Fulfillment by Amazon in Japan since 2008, which moved storage, packing and much customer service from sellers to Amazon for the stock they send in.</p>
+<p>Outside Japan the same split exists: catalogue marketplaces on one side, and brand-run stores on platforms such as Shopify on the other. What sets Japan apart in the last few years is logistics regulation. From April 2024 truck drivers' overtime became subject to an annual cap of 960 hours, and the logistics industry calls the resulting capacity pressure the 2024年問題, according to the Ministry of Health, Labour and Welfare. Delivery is now something an operations team has to plan with care, not assume.</p>
+
+<h2>What does a normal operating week look like?</h2>
+<p>A normal week has a fixed rhythm: short daily checks, one longer weekly review and a monthly close. The table below is an illustrative schedule for a small team selling on two marketplaces. Adjust the days, not the content.</p>
+<div class="tablewrap"><table>
+<caption>An illustrative weekly operating rhythm (example schedule, not a platform requirement)</caption>
+<thead><tr><th scope="col">When</th><th scope="col">Task</th><th scope="col">Output</th></tr></thead>
+<tbody>
+<tr><td>Every morning</td><td>Check new orders, shipping exceptions, customer messages and each account health dashboard</td><td>All messages answered or assigned; problems logged</td></tr>
+<tr><td>Every morning</td><td>Check stock for top-selling items and anything below its reorder point</td><td>Reorder or inbound shipment started</td></tr>
+<tr><td>Monday</td><td>Review last week's sales, ad spend and returns by item</td><td>Short list of items to fix this week</td></tr>
+<tr><td>Tuesday</td><td>Check prices against the plan and the comparison-price rules</td><td>Price changes approved and recorded</td></tr>
+<tr><td>Wednesday</td><td>Read new reviews and questions; update listings where a question repeats</td><td>Listing edits and replies</td></tr>
+<tr><td>Thursday</td><td>Prepare the next event or promotion: stock, pages, coupons, ads</td><td>Event checklist updated</td></tr>
+<tr><td>Friday</td><td>Read platform notices and plan cover for the weekend and any holidays</td><td>Rule-change log; holiday rota</td></tr>
+<tr><td>Month end</td><td>Reconcile settlements to orders and write the monthly report</td><td>Report and next month's calendar</td></tr>
+</tbody></table></div>
+<p>The point of a fixed rhythm is that problems surface on a known day. If price checks happen every Tuesday, a forgotten sale price can live for at most a week.</p>
+
+<h2>How should stock and fulfilment be managed?</h2>
+<p>Stock and fulfilment decide whether you can sell at all, so they come first in any routine. The first decision is who ships each item. With Fulfillment by Amazon, Amazon's Japanese seller page says that once goods arrive at its fulfilment centre, Amazon takes care of order handling, packing, shipping, customer service and returns for those orders. The same page lists the fee types you pay: fulfilment fees, storage fees, a long-term storage surcharge for stock held more than 270 days, fees for non-compliant receiving, return and disposal fees, and customer return fees. It points to Amazon's pricing page and fee simulator for amounts, and so does this guide; fees are covered in our <a href="/japan-ecommerce/amazon-japan/">Amazon Japan guide</a>.</p>
+<p>If you ship orders yourself, the marketplace measures you directly. Amazon's Japanese account health guide sets these targets for seller-fulfilled orders: a cancellation rate below 2.5% over 7 days, a late shipment rate below 4% over 10 or 30 days, and a valid tracking rate of at least 95% per product category over 30 days. Yahoo! Shopping uses a delivery standard called 優良配送. LY Corporation's report to the Japanese government gives delivery within the order date plus two days as an example, and says items meeting it generally appear above others in the default sort order. Rakuten's report describes a 最強翌日配送 label linked to a delivery quality programme it introduced in July 2024.</p>
+<h3>Working out a reorder point (illustrative figures)</h3>
+<p>A reorder point tells you when to send more stock so that you never run out while a shipment is on its way. Suppose a kitchenware seller sells 20 units of a frying pan a day. It takes 14 days from placing a factory order to stock being available for sale in the warehouse, and the seller wants 7 days of safety stock for delays.</p>
+<p><span class="formula">Reorder point = daily sales × (lead time + safety days) = 20 × (14 + 7) = 420 units</span></p>
+<p>When available stock falls to 420 units, the next order goes out. These are example figures. Measure your own lead time from real shipments, and add extra time before national holidays and large sale events, when warehouses and carriers are busiest.</p>
+<h3>Delivery promises and redelivery</h3>
+<p>Japanese shoppers can usually choose a delivery time slot. Japan Post, for example, offers six slots for ゆうパック: morning, 12-14, 14-16, 16-18, 18-20 and 19-21. Missed deliveries are a national concern. The Ministry of Land, Infrastructure, Transport and Tourism reports a redelivery rate of 8.1% for October 2026 across the six large parcel carriers, up from 7.6% in April 2026 and down from 8.3% in October 2025. The government's logistics plan of 31 March 2026 aims to raise the use of other receiving methods, such as lockers and drop-off points, from 25.6% in February 2025 to about 50% by fiscal 2030. Offering those options at checkout is now part of good operations.</p>
+<p>Shippers also have legal duties. Under the amended logistics efficiency law (物流効率化法), every shipper has had a duty to make efforts towards more efficient logistics since April 2025, and larger shippers designated as 特定荷主 have had mandatory duties since April 2026, including appointing a logistics manager, preparing a medium- to long-term plan and filing periodic reports. Check with the authorities whether your volume makes you a designated shipper.</p>
+
+<h2>How should prices and promotions be run?</h2>
+<p>Prices and promotions need a written rule set, because the Japanese rules are strict and marketplaces copy prices across many pages. Four rules matter most.</p>
+<ol class="steps">
+<li id="price-rule-1"><strong>Show tax-inclusive prices.</strong> The National Tax Agency explains that businesses showing prices to consumers in advance must show the amount including consumption tax (総額表示, Consumption Tax Act Article 63). At the standard 10% rate, its examples include "11,000円", "11,000円（税込）" and "10,000円（税込価格11,000円）". The same page notes a temporary change for food and drink from 1 April 2027 to 31 March 2029, with a special display rule for that period. Food sellers should read it before repricing.</li>
+<li id="price-rule-2"><strong>Use honest comparison prices.</strong> The Consumer Affairs Agency says a past price used as a comparison (二重価格表示) should be a price at which the item was actually sold over a reasonable recent period. Otherwise you must state accurately when and for how long it was sold, or the display may be misleading. Keep a dated price history for every item you discount.</li>
+<li id="price-rule-3"><strong>Keep gifts and prize draws inside the limits.</strong> The Consumer Affairs Agency's Q&amp;A on premiums sets out the caps under 景品表示法 (Act against Unjustifiable Premiums and Misleading Representations). For a gift given to every buyer, the cap is ¥200 when the transaction is under ¥1,000 and two-tenths of the transaction value at ¥1,000 or more. For a prize draw, a single prize may be worth up to 20 times the transaction value when that is under ¥5,000, and up to ¥100,000 at ¥5,000 or more, and the total value of prizes must stay within 2% of planned sales for the campaign. Both draw limits apply together.</li>
+<li id="price-rule-4"><strong>Record who changed what.</strong> Every price change should have a date, a reason and an approver. When a campaign ends, someone checks that every price returned to the plan.</li>
+</ol>
+<h3>Checking a promotion before it runs (illustrative figures)</h3>
+<p>A bicycle parts maker sells a light at ¥4,400 including tax, which is ¥4,000 before tax. Product cost is ¥1,600, and fees and shipping come to about ¥1,000 per unit. Contribution per unit is ¥4,000 − ¥1,600 − ¥1,000 = ¥1,400. A 20% discount cuts the pre-tax price to ¥3,200. If fees and shipping stayed near ¥1,000 (a simplification, as percentage fees fall slightly), contribution becomes ¥600 per unit. To earn the same total contribution, the promotion must sell about 2.3 times the normal volume (1,400 ÷ 600). If it cannot, the discount gives margin away.</p>
+<p>The same seller wants a prize draw for buyers of the ¥4,400 light. Because the transaction is under ¥5,000, one prize could be worth up to ¥88,000, which is 20 times ¥4,400. But if planned sales for the campaign are ¥2,000,000, total prizes must stay within ¥40,000, which is 2%. The smaller limit wins, so the top prize cannot be ¥88,000. Example figures only; check the agency's guidance before you run a draw.</p>
+<h3>Prices on Amazon's featured offer</h3>
+<p>On Amazon.co.jp, many sellers can offer the same product, and the offer shown in the main buy area (おすすめ出品, the featured offer) wins most sales. On 11 November 2026 the Japan Fair Trade Commission approved a commitment plan from Amazon Japan after looking into how sellers priced above a "competitive price" were made ineligible for the featured offer. Under the plan, when no featured offer is shown, the product page is to show the lowest-priced available offer, including shipping, with a way to buy it, for five years from the start of that display. The commission notes that the approval is not a finding of a violation. For operations, the lesson is simple: watch whether your offer is featured, and record why your price is where it is.</p>
+<p>Sale events add their own preparation. The guide to <a href="/japan-ecommerce/rakuten-super-sale/">big sale events in Japan</a> covers the calendar and how to judge whether a sale added profit.</p>
+
+<h2>How do you plan the operating calendar for a year in Japan?</h2>
+<p>Start with national holidays, because they change delivery times, customer service cover and demand. The Cabinet Office lists these holidays for 2027, among others: 29 April (昭和の日, a Thursday), 3, 4 and 5 May (Golden Week, Monday to Wednesday), 19 July (海の日), 11 August (山の日), 20 and 23 September, 11 October, 3 November and 23 November. Note that 31 December and 2 and 3 January are not national holidays, yet many businesses close then. LY Corporation's phone helpdesk for Yahoo! Shopping stores, for example, excludes the year-end and New Year period.</p>
+<div class="tablewrap"><table>
+<caption>Operating tasks around the Japanese year (illustrative plan; holiday dates from the Cabinet Office list for 2027)</caption>
+<thead><tr><th scope="col">Period</th><th scope="col">What changes</th><th scope="col">Operations task</th></tr></thead>
+<tbody>
+<tr><td>Early January</td><td>Year-end closures end; New Year sales</td><td>Clear the message backlog; restart shipments; check return requests from December</td></tr>
+<tr><td>March</td><td>End of the fiscal year for many Japanese companies; holiday on 22 March 2027</td><td>For B2B buyers, expect requests for receipts and qualified invoices</td></tr>
+<tr><td>Late April to early May</td><td>Golden Week holidays</td><td>Send stock to warehouses early; state delivery times clearly; staff customer service</td></tr>
+<tr><td>July to August</td><td>Summer gift season and 海の日 and 山の日 holidays</td><td>Gift wrapping options; holiday shipping notices</td></tr>
+<tr><td>September to October</td><td>Two holidays in September and one in October</td><td>Plan stock for the year-end peak</td></tr>
+<tr><td>November to December</td><td>Year-end gift season and sale events</td><td>Lock stock levels; publish year-end shipping cut-offs and closure dates</td></tr>
+</tbody></table></div>
+
+<h2>What does customer service in Japanese involve?</h2>
+<p>Customer service in Japan means fast, polite, written replies in natural Japanese, plus a few procedures that buyers expect. Most questions on a marketplace arrive as messages: delivery dates, changes to an order, size or compatibility, receipts and returns. Prepare reply templates in polite business Japanese (敬語), and have a native speaker review them once. A machine-translated reply that sounds odd damages trust faster than a slow reply.</p>
+<ul class="check">
+<li>Answer every message, including short confirmations that need no action. A brief, polite acknowledgement costs little and shows the shop is attended.</li>
+<li>Act on Amazon return requests quickly. Amazon's account health guide says a return request left without action for 48 hours counts against the return dissatisfaction rate, which it asks sellers to keep below 10%.</li>
+<li>Prepare for receipt requests. Business buyers may ask for a 領収書 (receipt) or a qualified invoice. Since 1 October 2023 only businesses registered with the tax office may issue a qualified invoice (適格請求書), and the National Tax Agency explains that a registration number is "T" followed by 13 digits.</li>
+<li>Plan holiday cover. Publish your closed days on the shop page and in automatic replies before each long holiday.</li>
+<li>Protect customer data. Since 1 April 2022 the Personal Information Protection Commission has required businesses to report certain personal data leaks and notify the people affected, including leaks of more than 1,000 people's data, leaks that could cause financial damage and leaks carried out with wrongful intent. It asks for a prompt report, roughly within 3 to 5 days.</li>
+</ul>
+<p>Keep a log of question types. If the same question about size arrives five times in a month, the listing is missing information, and fixing the page is cheaper than answering again.</p>
+
+<h2>How should reviews be handled in Japan?</h2>
+<p>Reviews should be read every week, answered where the platform allows, and never bought. Amazon says selling partners "cannot offer compensation in exchange for a positive or negative review", and that neither Amazon nor sellers may edit or remove a review or ask a customer to. Its Vine programme is the stated exception: chosen reviewers receive free products for unbiased feedback, and their reviews carry a badge.</p>
+<p>Japanese law adds a second layer. Since 1 October 2023 stealth marketing has been a breach of 景品表示法. The Consumer Affairs Agency explains that a post a business asks or instructs a third party to make counts as the business's advertisement, that the business (the advertiser) is the one regulated, and that review posts can be covered when consumers cannot tell they are advertising. Our page on <a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Japan's stealth marketing rule</a> explains the details.</p>
+<p>Each marketplace also has its own rules. Rakuten's report to the government says review information is part of the "product and shop track record" used in its search ranking, and that obtaining positive reviews by improper means breaches its guidelines. LY Corporation's report says it published a guideline notice on product and store review violations in August 2024, and that store performance scores in its store tool draw on order counts and average store rating.</p>
+<p>In practice, a weekly review routine has three steps. Sort new reviews into product problems, delivery problems and misunderstandings. Fix the cause for the first two. For misunderstandings, improve the listing so the next buyer is not misled. Reply politely to critical reviews where replies are possible, without arguing and without revealing order details.</p>
+
+<h2>How do returns work for online shops in Japan?</h2>
+<p>Online purchases in Japan have no cooling-off period, so the shop's own return policy (返品特約) decides what buyers can return. Osaka Prefecture's consumer guidance, updated 13 November 2026, explains that mail-order sales cannot be cancelled by cooling-off, that buyers follow the return terms the seller sets, and that if the seller shows no return terms, the buyer may return the goods within 8 days including the day of receipt, paying the return shipping. The rule comes from the Act on Specified Commercial Transactions (特定商取引法).</p>
+<p>The Consumer Affairs Agency's guide to mail-order advertising says the return terms must be specific: whether returns are accepted, under what conditions and who pays shipping. It gives "we will discuss each return case by case" as an example of wording that is not acceptable. Since 1 June 2022, the final confirmation screen of an online order must also show six items, including quantity, price, payment timing and method, delivery timing and the terms for withdrawal or cancellation. Marketplaces build their own checkout screens, but on your own store you are responsible. The <a href="/japan-ecommerce/ecommerce-law-japan/">e-commerce compliance guide</a> covers the set-up of an own store in more detail.</p>
+<p>An operations team turns these rules into a routine: one written policy used everywhere, a process for inspecting returned goods, a decision on whether returned items can be resold, and a monthly count of returns by reason.</p>
+
+<h2>How do you keep marketplace accounts healthy?</h2>
+<p>Keep accounts healthy by watching each platform's published metrics and its rule-change notices, every week. Marketplaces can restrict listings or suspend a shop, and the triggers are written down. The table brings together what the platforms' own documents say.</p>
+<div class="tablewrap"><table>
+<caption>Account health and rule-change notice, as the platforms describe them (checked 31 December 2026)</caption>
+<thead><tr><th scope="col">Platform</th><th scope="col">What is measured or enforced</th><th scope="col">How rule changes are announced</th></tr></thead>
+<tbody>
+<tr><td>Amazon.co.jp</td><td>Order defect rate below 1% (60 days); cancellation rate below 2.5% (7 days) and late shipment rate below 4% for seller-fulfilled orders; valid tracking rate at least 95% per category. Policy warnings stay on the account for 180 days.</td><td>Usually at least 15 days before a change takes effect; FBA fee changes usually 3 months ahead.</td></tr>
+<tr><td>Rakuten Ichiba</td><td>A violation point system, introduced in 2016. Accumulated points can lower an item's search ranking; level IV (80 points) and level V-A (100 points) are named as criteria for decisions such as suspension.</td><td>Through the RMS merchant system: at least 15 days for minor changes, 30 days for substantive changes and 3 months for changes with a large impact.</td></tr>
+<tr><td>Yahoo! Shopping</td><td>Violating listings are removed; repeated or serious breaches can lead to suspension (休店) or termination (退店).</td><td>15 days ahead for low-impact changes; between 1 and 3 months ahead for larger ones.</td></tr>
+</tbody></table></div>
+<p class="note">Sources: Amazon's Japanese account health guide and the 2024 periodic reports of Amazon Japan, Rakuten Group and LY Corporation, published by the Ministry of Economy, Trade and Industry in December 2025. Thresholds can change; check the current version in each seller tool.</p>
+<p>Two habits prevent most surprises. First, keep a rule-change log: date announced, date effective, what it changes and who acts. Second, keep evidence ready, such as invoices for stock and product safety documents, because appeals move faster with documents in hand. The <a href="/japan-ecommerce/marketplace-audit-checklist/">marketplace health check checklist</a> turns this into a full section-by-section review.</p>
+
+<h2>What belongs in a monthly operations report?</h2>
+<p>A monthly report should show whether the shop made money and why, not only how much it sold. Sales from a marketplace dashboard are not the same as money received: settlements deduct fees, refunds, points and advertising. Reconcile the settlement statement to orders first, then build the report on that base.</p>
+<div class="tablewrap"><table>
+<caption>An illustrative monthly report for one marketplace (example figures, not market data)</caption>
+<thead><tr><th scope="col">Line</th><th scope="col">This month</th><th scope="col">What it tells you</th></tr></thead>
+<tbody>
+<tr><td>Sales before tax</td><td>¥3,000,000</td><td>Demand, before costs</td></tr>
+<tr><td>Product cost</td><td>¥1,200,000</td><td>Margin on the goods</td></tr>
+<tr><td>Platform, payment and fulfilment fees</td><td>¥600,000</td><td>Cost of the channel</td></tr>
+<tr><td>Refunds and returns</td><td>¥90,000</td><td>Product or listing problems</td></tr>
+<tr><td>Advertising</td><td>¥300,000</td><td>Paid demand</td></tr>
+<tr><td>Contribution</td><td>¥810,000</td><td>What the channel adds before overheads</td></tr>
+</tbody></table></div>
+<p>Add a short operations section: stock-outs (items and days out of stock), late shipments, messages answered within one business day, reviews received and the rule changes coming next month. Advertising results need separate care, because platform reports credit ads with sales that might have happened anyway. The guides to <a href="/japan-ecommerce/amazon-ads-japan/">Amazon Ads in Japan</a> and <a href="/japan-ecommerce/rakuten-rpp/">Rakuten advertising</a> explain each platform's attribution, and the <a href="/free-tools/marketing-incrementality/">incrementality calculator</a> helps you test what ads really added.</p>
+
+<h2>Should operations be run in-house or outsourced?</h2>
+<p>Most shops in Japan mix the two: the brand owns decisions and accounts, while specialists do parts of the work. Japanese agencies and freelancers sell this work as operations support (運用代行), from page updates to full shop management. Whichever model you choose, keep these points under your control.</p>
+<ul class="check">
+<li>The seller accounts, advertising accounts and payment relationships are owned by your company, with the agency given named user access.</li>
+<li>Price changes, promotions and replies to complaints have a named approver inside your company.</li>
+<li>Customer data goes only to the people who need it, with a record of who has access.</li>
+<li>Someone in-house reads platform notices, even when an agency also reads them.</li>
+<li>Monthly reports trace back to settlement statements you can open yourself.</li>
+</ul>
+<p>Language is a common reason for foreign brands to outsource: Japanese customer service and platform notices need fluent readers. Our guide to <a href="/japan-ecommerce/ecommerce-agency-japan/">choosing an e-commerce agency in Japan</a> covers scope, fee bases and handover in depth.</p>
+
+<h2>How is running an online shop in Japan different from other countries?</h2>
+<p>The work is similar everywhere, but several Japanese rules and habits change the detail. The comparison below uses official sources for each rule.</p>
+<div class="tablewrap"><table>
+<caption>Selected operating rules: Japan compared with the EU and the US</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">Japan</th><th scope="col">Outside Japan</th></tr></thead>
+<tbody>
+<tr><td>Price display</td><td>Tax-inclusive prices required for consumers (総額表示)</td><td>Shopify notes that US customers expect tax to be added at checkout, while UK prices include VAT</td></tr>
+<tr><td>Changing your mind after an online order</td><td>No cooling-off; the seller's return terms apply; 8 days if no terms are shown, buyer pays return shipping</td><td>EU: 14 days from delivery without giving a reason; the buyer usually pays return postage unless the seller offers to pay or did not say so before purchase</td></tr>
+<tr><td>Shipping promises</td><td>Delivery timing must be shown in mail-order advertising; time-slot delivery is common</td><td>US: the FTC rule requires a reasonable basis for the stated shipping time, or 30 days if none is stated, and consent to any delay</td></tr>
+<tr><td>Paid or incentivised reviews</td><td>Stealth marketing banned under 景品表示法 since 1 October 2023; platform rules on top</td><td>Platform rules apply; national rules vary by country</td></tr>
+<tr><td>Marketplace transparency</td><td>Large online malls must report to the government each year, and the reports are published</td><td>Varies by jurisdiction</td></tr>
+</tbody></table></div>
+<p>Selling into Japan from abroad, without stock in the country, adds duties, consumption tax and long delivery times to this routine; the cross-border guide in this hub covers those.</p>
+
+<h2>How do you set up an operations routine from scratch?</h2>
+<p>Build the routine in the order that protects sales first.</p>
+<ol class="steps">
+<li id="step-1"><strong>List every account and owner.</strong> Marketplaces, own store, ads, payments and carriers, with who can log in.</li>
+<li id="step-2"><strong>Set stock rules.</strong> A reorder point for each top item, from measured lead times.</li>
+<li id="step-3"><strong>Write the price and promotion rules.</strong> Tax-inclusive display, comparison-price evidence, gift and prize limits, approvals.</li>
+<li id="step-4"><strong>Prepare Japanese customer service.</strong> Templates, response targets, holiday cover and data-access rules.</li>
+<li id="step-5"><strong>Publish one return policy.</strong> Specific terms, used on every channel.</li>
+<li id="step-6"><strong>Start the rule-change and account health log.</strong> Weekly check of each dashboard and notice board.</li>
+<li id="step-7"><strong>Close the first month.</strong> Reconcile settlements and write the first report.</li>
+</ol>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>What does EC運用 mean?</summary><p>EC運用 means e-commerce operations: the recurring work that keeps an online shop selling after launch. It covers stock and delivery, prices and promotions, customer service in Japanese, reviews, returns, account health and monthly reporting. It is separate from building the store (EC構築) and from advertising, although the three overlap every week.</p></details><details><summary>What account health targets does Amazon Japan set?</summary><p>Amazon's Japanese account health guide asks for an order defect rate below 1% over 60 days. For orders you ship yourself, it asks for a cancellation rate below 2.5% over 7 days, a late shipment rate below 4% over 10 or 30 days, and a valid tracking rate of at least 95% per category over 30 days.</p></details><details><summary>Do online shops in Japan have to accept returns?</summary><p>Not always. Online purchases have no cooling-off period, so the seller's stated return terms apply. If the seller shows no return terms, the buyer may return goods within 8 days including the day of receipt and pays the return shipping. Return terms must be specific, not case by case.</p></details><details><summary>Must prices on a Japanese online shop include tax?</summary><p>Yes. Under the Consumption Tax Act Article 63, prices shown to consumers in advance must include consumption tax. The National Tax Agency gives examples such as 11,000円 and 10,000円（税込価格11,000円）. It also notes a special display rule for food and drink from 1 April 2027 to 31 March 2029.</p></details><details><summary>How large can a gift with purchase be in Japan?</summary><p>For a gift given to every buyer, the Consumer Affairs Agency sets the cap at ¥200 when the transaction is under ¥1,000 and two-tenths of the transaction value at ¥1,000 or more. Prize draws have different limits: 20 times the transaction value under ¥5,000, ¥100,000 at ¥5,000 or more, and 2% of planned sales in total.</p></details><details><summary>Can a seller pay for reviews in Japan?</summary><p>No. Amazon says sellers cannot offer compensation for a positive or negative review, with its Vine programme as the exception. Since 1 October 2023, stealth marketing has also breached 景品表示法, and the advertiser is the party regulated. Rakuten treats obtaining positive reviews by improper means as a guideline breach.</p></details><details><summary>Why does delivery planning matter more in Japan now?</summary><p>Since April 2024 truck drivers' overtime has been capped at 960 hours a year, and the logistics industry calls the resulting pressure the 2024年問題. Since April 2025 all shippers have had a duty to make efforts towards efficient logistics, and designated large shippers have had mandatory duties since April 2026.</p></details><details><summary>How much notice do marketplaces give before changing their rules?</summary><p>According to their 2024 reports to the Japanese government, Amazon Japan usually gives at least 15 days and about 3 months for FBA fee changes. Rakuten gives at least 15 days for minor changes, 30 days for substantive ones and 3 months for major ones. Yahoo! Shopping gives 15 days or between 1 and 3 months.</p></details><details><summary>What should a monthly e-commerce report include?</summary><p>Start from settlement statements reconciled to orders, then show sales before tax, product cost, platform and fulfilment fees, refunds, advertising and the resulting contribution. Add stock-outs, late shipments, message response times, reviews and upcoming rule changes. Treat platform-attributed advertising sales with care, because some would have happened anyway.</p></details><details><summary>Should a foreign brand outsource e-commerce operations in Japan?</summary><p>Language is a common reason to, because customer service and platform notices need fluent Japanese. Whatever the model, keep the seller, advertising and payment accounts owned by your company, name an internal approver for prices and complaints, limit access to customer data, and make sure reports trace back to settlement statements you can open yourself.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>フルフィルメント by Amazon (FBA): what Amazon handles, inbound steps and fee types incl. long-term storage surcharge after 270 days, Amazon (sell.amazon.co.jp). <a href="https://sell.amazon.co.jp/fulfill/fulfillment-by-amazon" rel="noopener">https://sell.amazon.co.jp/fulfill/fulfillment-by-amazon</a> (checked 31 December 2026)</li><li>アカウント健全性の確認 (seller performance targets: order defect rate, cancellation rate, late shipment rate, valid tracking rate; undated help document), Amazon Seller Central Japan (PDF hosted by Amazon). <a href="https://m.media-amazon.com/images/G/09/jpmplegal/G200205250_jp.pdf" rel="noopener">https://m.media-amazon.com/images/G/09/jpmplegal/G200205250_jp.pdf</a> (checked 31 December 2026)</li><li>Amazon Japan 令和6年度 定期報告書 (概要): notice periods, account health dashboard, seller support, FBA in Japan since 2008, Ministry of Economy, Trade and Industry (経済産業省), December 2025 release. <a href="https://www.meti.go.jp/press/2025/12/20251217001/20251217001-9r.pdf" rel="noopener">https://www.meti.go.jp/press/2025/12/20251217001/20251217001-9r.pdf</a> (checked 31 December 2026)</li><li>楽天グループ 令和6年度 定期報告書 (概要), submitted 30 May 2025: RMS notices, reviews, 最強翌日配送 label, violation points, Ministry of Economy, Trade and Industry (経済産業省), December 2025 release. <a href="https://www.meti.go.jp/press/2025/12/20251217001/20251217001-10r.pdf" rel="noopener">https://www.meti.go.jp/press/2025/12/20251217001/20251217001-10r.pdf</a> (checked 31 December 2026)</li><li>LINEヤフー 令和6年度 定期報告書 (概要), Yahoo!ショッピング: notice periods, 優良配送, store inquiries, review guideline, Ministry of Economy, Trade and Industry (経済産業省), December 2025 release. <a href="https://www.meti.go.jp/press/2025/12/20251217001/20251217001-11r.pdf" rel="noopener">https://www.meti.go.jp/press/2025/12/20251217001/20251217001-11r.pdf</a> (checked 31 December 2026)</li><li>Approval of Amazon Japan&#x27;s commitment plan on the featured offer (おすすめ出品), 11 November 2026, Japan Fair Trade Commission (公正取引委員会). <a href="https://www.jftc.go.jp/houdou/pressrelease/2026/nov/261111_daigo_amazon_01.pdf" rel="noopener">https://www.jftc.go.jp/houdou/pressrelease/2026/nov/261111_daigo_amazon_01.pdf</a> (checked 31 December 2026)</li><li>How Amazon maintains a trusted review experience (no compensation for reviews; Vine exception), Amazon. <a href="https://trustworthyshopping.aboutamazon.com/how-amazon-maintains-a-trusted-review-experience" rel="noopener">https://trustworthyshopping.aboutamazon.com/how-amazon-maintains-a-trusted-review-experience</a> (checked 31 December 2026)</li><li>令和5年10月1日からステルスマーケティングは景品表示法違反となります, Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing</a> (checked 31 December 2026)</li><li>No.6902 「総額表示」の義務付け (消費税法 Article 63; display examples; 令和8年4月1日現在法令等), National Tax Agency (国税庁). <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm</a> (checked 31 December 2026)</li><li>No.6498 適格請求書等保存方式 (インボイス制度) from 1 October 2023; registration numbers, National Tax Agency (国税庁). <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6498.htm" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6498.htm</a> (checked 31 December 2026)</li><li>二重価格表示 (comparison prices and past selling prices), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/double_price/" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/double_price/</a> (checked 31 December 2026)</li><li>景品に関するQ&amp;A: 懸賞 (20 times the transaction value or ¥100,000; total within 2%), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/premium/lotteries" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/premium/lotteries</a> (checked 31 December 2026)</li><li>景品に関するQ&amp;A: 総付景品 (¥200 under ¥1,000; two-tenths at ¥1,000 or more), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/premium/not_lotteries" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/premium/not_lotteries</a> (checked 31 December 2026)</li><li>通信販売広告について (items mail-order advertising must show; return terms), Consumer Affairs Agency, 特定商取引法ガイド. <a href="https://www.no-trouble.caa.go.jp/what/mailorder/advertising.html" rel="noopener">https://www.no-trouble.caa.go.jp/what/mailorder/advertising.html</a> (checked 31 December 2026)</li><li>通信販売で購入した商品を返品したい (no cooling-off; 8 days when no return terms are shown; updated 13 November 2026), Osaka Prefecture (大阪府). <a href="https://www.pref.osaka.lg.jp/faq/o070120/faq_002102.html" rel="noopener">https://www.pref.osaka.lg.jp/faq/o070120/faq_002102.html</a> (checked 31 December 2026)</li><li>全てのEC事業者様へのお知らせ: 最終確認画面 (six items to show from 1 June 2022), Consumer Affairs Agency (消費者庁). <a href="https://www.no-trouble.caa.go.jp/pdf/20220209ac02.pdf" rel="noopener">https://www.no-trouble.caa.go.jp/pdf/20220209ac02.pdf</a> (checked 31 December 2026)</li><li>漏えい等報告・本人への通知の義務化について (from 1 April 2022), Personal Information Protection Commission (個人情報保護委員会). <a href="https://www.ppc.go.jp/news/kaiseihou_feature/roueitouhoukoku_gimuka/" rel="noopener">https://www.ppc.go.jp/news/kaiseihou_feature/roueitouhoukoku_gimuka/</a> (checked 31 December 2026)</li><li>広報誌「厚生労働」2023年12月号: 年960時間の上限規制 and the 2024年問題, Ministry of Health, Labour and Welfare (厚生労働省). <a href="https://www.mhlw.go.jp/stf/houdou_kouhou/kouhou_shuppan/magazine/202312_001.html" rel="noopener">https://www.mhlw.go.jp/stf/houdou_kouhou/kouhou_shuppan/magazine/202312_001.html</a> (checked 31 December 2026)</li><li>物流効率化法について (effort duty for all shippers from April 2025; 特定荷主 duties from April 2026), Ministry of Agriculture, Forestry and Fisheries, Hokkaido office (農林水産省 北海道農政事務所). <a href="https://www.maff.go.jp/hokkaido/suishin/syokuhinsangyou/butsuryu-kouritsuka.html" rel="noopener">https://www.maff.go.jp/hokkaido/suishin/syokuhinsangyou/butsuryu-kouritsuka.html</a> (checked 31 December 2026)</li><li>宅配便の再配達率 サンプル調査, October 2026 (8.1%; published 18 December 2026), Ministry of Land, Infrastructure, Transport and Tourism (国土交通省). <a href="https://www.mlit.go.jp/report/press/tokatsu01_hh_001056.html" rel="noopener">https://www.mlit.go.jp/report/press/tokatsu01_hh_001056.html</a> (checked 31 December 2026)</li><li>再配達削減に向けた取組 (survey list; target for diverse receiving methods by FY2030), Ministry of Land, Infrastructure, Transport and Tourism (国土交通省). <a href="https://www.mlit.go.jp/seisakutokatsu/freight/re_delivery_research.html" rel="noopener">https://www.mlit.go.jp/seisakutokatsu/freight/re_delivery_research.html</a> (checked 31 December 2026)</li><li>ゆうパックの配達希望時間帯 (six time slots), Japan Post (日本郵便). <a href="https://www.post.japanpost.jp/question/187.html" rel="noopener">https://www.post.japanpost.jp/question/187.html</a> (checked 31 December 2026)</li><li>国民の祝日について (2027 holiday list), Cabinet Office (内閣府). <a href="https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html" rel="noopener">https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html</a> (checked 31 December 2026)</li><li>楽天グループ25年のあゆみ (楽天市場 opened May 1997 with 13 shops; 楽天ポイント from 2002), Rakuten Group. <a href="https://corp.rakuten.co.jp/event/anniversary25th/history/" rel="noopener">https://corp.rakuten.co.jp/event/anniversary25th/history/</a> (checked 31 December 2026)</li><li>Amazon.com launches Amazon.co.jp (press release datelined Seattle, 31 October 2000), Amazon. <a href="https://press.aboutamazon.com/news-releases/news-release-details/amazoncom-launches-amazoncojp-comprehensive-catalog-japanese-and" rel="noopener">https://press.aboutamazon.com/news-releases/news-release-details/amazoncom-launches-amazoncojp-comprehensive-catalog-japanese-and</a> (checked 31 December 2026)</li><li>Returns: 14 days to cancel online purchases (page last checked 28 April 2026), Your Europe (European Union). <a href="https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm" rel="noopener">https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm</a> (checked 31 December 2026)</li><li>Business guide to the FTC&#x27;s Mail, Internet, or Telephone Order Merchandise Rule, US Federal Trade Commission. <a href="https://ftc.gov/business-guidance/resources/business-guide-ftcs-mail-internet-or-telephone-order-merchandise-rule" rel="noopener">https://ftc.gov/business-guidance/resources/business-guide-ftcs-mail-internet-or-telephone-order-merchandise-rule</a> (checked 31 December 2026)</li><li>Including or excluding tax in product prices (US customers expect tax added at checkout; UK prices include VAT), Shopify Help Center. <a href="https://help.shopify.com/en/manual/taxes/include-exclude-taxes" rel="noopener">https://help.shopify.com/en/manual/taxes/include-exclude-taxes</a> (checked 31 December 2026)</li></ol>
+<p class="note">Official sources are Japanese government pages (National Tax Agency, Consumer Affairs Agency, Osaka Prefecture, Personal Information Protection Commission, Ministry of Health, Labour and Welfare, Ministry of Agriculture, Forestry and Fisheries, Ministry of Land, Infrastructure, Transport and Tourism, Cabinet Office, Japan Fair Trade Commission), the platforms' own reports to the Ministry of Economy, Trade and Industry, Amazon and Rakuten pages, Japan Post, the Shopify Help Center, the EU and the US FTC. Amazon's account health guide is an undated help document. All worked figures are illustrative. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/japan-ecommerce/marketplace-audit-checklist/"><b>Marketplace health check checklist</b><span>A section-by-section check of a shop on a Japanese marketplace.</span></a><a href="/japan-ecommerce/rakuten-super-sale/"><b>Big sale events in Japan</b><span>Rakuten Super SALE, Prime Day, Black Friday and how to plan for them.</span></a><a href="/japan-ecommerce/ecommerce-agency-japan/"><b>Choosing an e-commerce agency in Japan</b><span>Scope, fee bases and protecting account ownership.</span></a><a href="/japan-ecommerce/ecommerce-law-japan/"><b>E-commerce compliance in Japan</b><span>The rules an online store has to follow.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/japan-ecommerce/product-listing-optimization-japan/">Product page optimisation</a></li><li><a href="/japan-ecommerce/marketplace-audit-checklist/">Marketplace health check</a></li><li><a href="/japan-ecommerce/rakuten-super-sale/">Big sale events</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/rakuten-vs-amazon-japan/">Rakuten or Amazon first?</a></li><li><a href="/japan-ecommerce/">Japan e-commerce: choose a channel</a></li><li><a href="/japan-ecommerce/amazon-japan/">Selling on Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Selling on Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Selling on Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Marketplace search ranking</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce compliance in Japan</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Japan e-commerce market size</a></li><li><a href="/japan-ecommerce/ecommerce-agency-japan/">Choosing an e-commerce agency</a></li><li><a href="/japan-ecommerce/shopify-japan/">Shopify in Japan</a></li><li><a href="/japan-ecommerce/cross-border-ecommerce-japan/">Cross-border e-commerce</a></li><li><a href="/japan-ecommerce/retail-media-japan/">Retail media in Japan</a></li><li><a href="/japan-ecommerce/amazon-ads-japan/">Amazon Ads in Japan</a></li><li><a href="/japan-ecommerce/rakuten-rpp/">Rakuten advertising (RPP)</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>
