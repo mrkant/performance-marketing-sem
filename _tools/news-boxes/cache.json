@@ -1,0 +1,784 @@
+{
+ "bing-webmaster": [
+  {
+   "date": "2026-10-13T15:16:06Z",
+   "link": "https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/",
+   "title": "Introducing Topics Portfolio (Beta) in AI Performance"
+  },
+  {
+   "date": "2026-02-11T00:56:23Z",
+   "link": "https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/",
+   "title": "Introducing AI Performance in Bing Webmaster Tools Public Preview"
+  }
+ ],
+ "deepmind": [
+  {
+   "date": "2026-12-27T14:50:31Z",
+   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "title": "Dedicated cryptanalysis safeguards for Gemini"
+  },
+  {
+   "date": "2026-12-22T14:02:46Z",
+   "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "title": "Bringing real-time security oversight to AI agents"
+  },
+  {
+   "date": "2026-12-16T20:03:38Z",
+   "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+  },
+  {
+   "date": "2026-12-16T16:00:35Z",
+   "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "title": "Advancing frontier cyber defense with Gemini Titanium"
+  },
+  {
+   "date": "2026-12-15T17:53:30Z",
+   "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "title": "How Gemini 4 is helping scientists accelerate their research"
+  },
+  {
+   "date": "2026-12-15T09:55:26Z",
+   "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "title": "Gemini Decision 2: A frontier decision model"
+  },
+  {
+   "date": "2026-12-08T14:20:38Z",
+   "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "title": "Introducing Gemini Helium"
+  },
+  {
+   "date": "2026-11-23T16:59:40Z",
+   "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "title": "Finding faster quantum algorithms with agents and formal verification"
+  },
+  {
+   "date": "2026-11-18T21:35:43Z",
+   "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+   "title": "Introducing Gemini 4 Neon"
+  },
+  {
+   "date": "2026-11-18T21:35:43Z",
+   "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate"
+  },
+  {
+   "date": "2026-11-12T18:00:50Z",
+   "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+   "title": "Introducing Gemini 4 Hydrogen"
+  },
+  {
+   "date": "2026-11-10T16:03:47Z",
+   "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+   "title": "Gemini 4 Carbon is now available"
+  },
+  {
+   "date": "2026-11-10T11:13:04Z",
+   "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+   "title": "Opening the datasets behind our AI weather models"
+  },
+  {
+   "date": "2026-11-09T19:51:47Z",
+   "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+   "title": "Gemini Robotics 2.5 accelerates real-world general dexterity"
+  },
+  {
+   "date": "2026-11-05T17:05:16Z",
+   "link": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+   "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips"
+  },
+  {
+   "date": "2026-10-28T17:00:58Z",
+   "link": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+   "title": "Gemini 4 Carbon: Our next frontier model"
+  },
+  {
+   "date": "2026-10-14T02:00:14Z",
+   "link": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
+   "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection"
+  },
+  {
+   "date": "2026-10-13T19:43:07Z",
+   "link": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
+   "title": "Developing Gemini 4 Argon responsibly and safely"
+  },
+  {
+   "date": "2026-10-13T16:01:58Z",
+   "link": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
+   "title": "Gemini 4 Argon for Robotics"
+  },
+  {
+   "date": "2026-10-13T16:01:52Z",
+   "link": "https://deepmind.google/blog/introducing-gemini-4-argon/",
+   "title": "Gemini 4 Argon: Built to solve your hardest problems"
+  },
+  {
+   "date": "2026-10-06T19:57:04Z",
+   "link": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
+   "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model"
+  },
+  {
+   "date": "2026-09-30T20:01:45Z",
+   "link": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
+   "title": "Gemini 4 Argon: our next era of frontier intelligence"
+  },
+  {
+   "date": "2026-09-24T16:20:39Z",
+   "link": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
+   "title": "Introducing Gemini 3.8 Live with Live Avatar"
+  },
+  {
+   "date": "2026-09-23T15:25:14Z",
+   "link": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
+   "title": "Gemini 3.8 text-to-speech says hello"
+  },
+  {
+   "date": "2026-09-15T17:05:57Z",
+   "link": "https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking/",
+   "title": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking"
+  },
+  {
+   "date": "2026-09-03T15:02:08Z",
+   "link": "https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model/",
+   "title": "Introducing WeatherNext 3, our most advanced and accurate global weather AI model"
+  },
+  {
+   "date": "2026-09-02T16:18:31Z",
+   "link": "https://deepmind.google/blog/introducing-gemini-3-8-flash-and-38-flash-cyber/",
+   "title": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber"
+  },
+  {
+   "date": "2026-09-01T17:08:51Z",
+   "link": "https://deepmind.google/blog/introducing-agentic-video-in-gemini/",
+   "title": "Introducing agentic video understanding with Gemini"
+  },
+  {
+   "date": "2026-08-27T16:11:32Z",
+   "link": "https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control/",
+   "title": "Gemini Omni 1.1 Flash lets you build with more control"
+  },
+  {
+   "date": "2026-08-26T17:01:00Z",
+   "link": "https://deepmind.google/blog/intelligent-transcription-with-gemini-3-5-transcribe/",
+   "title": "Intelligent transcription with Gemini 3.5 Transcribe"
+  },
+  {
+   "date": "2026-08-13T17:04:18Z",
+   "link": "https://deepmind.google/blog/introducing-gemini-3-7-flash/",
+   "title": "Introducing Gemini 3.7 Flash"
+  },
+  {
+   "date": "2026-08-06T15:06:15Z",
+   "link": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+   "title": "WeatherNext: AI model achieves breakthrough in forecasting cyclones"
+  },
+  {
+   "date": "2026-07-30T15:00:59Z",
+   "link": "https://deepmind.google/blog/gemini-robotics-er-2-powering-robotics-with-video-understanding-task-orchestration-and-multi-robot-collaboration/",
+   "title": "Gemini Robotics ER 2: powering robotics with video understanding, task orchestration, and multi-robot collaboration"
+  },
+  {
+   "date": "2026-07-28T13:21:37Z",
+   "link": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+   "title": "Gemini Robotics 2 brings whole body intelligence to robots"
+  },
+  {
+   "date": "2026-07-21T15:16:30Z",
+   "link": "https://deepmind.google/blog/introducing-gemini-3-6-flash-3-5-flash-lite-and-3-5-flash-cyber/",
+   "title": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber"
+  },
+  {
+   "date": "2026-07-17T15:00:11Z",
+   "link": "https://deepmind.google/blog/introducing-gemini-3-5-flash-cyber/",
+   "title": "Introducing Gemini 3.5 Flash Cyber"
+  },
+  {
+   "date": "2026-06-30T16:02:40Z",
+   "link": "https://deepmind.google/blog/start-building-with-nano-banana-2-lite-and-gemini-omni-flash/",
+   "title": "Start building with Nano Banana 2 Lite and Gemini Omni Flash"
+  },
+  {
+   "date": "2026-06-24T16:30:01Z",
+   "link": "https://deepmind.google/blog/introducing-computer-use-in-gemini-3-5-flash/",
+   "title": "Introducing computer use in Gemini 3.5 Flash"
+  },
+  {
+   "date": "2026-06-16T15:46:31Z",
+   "link": "https://deepmind.google/blog/securing-the-future-of-ai-agents/",
+   "title": "Securing the future of AI agents"
+  },
+  {
+   "date": "2026-06-10T10:21:19Z",
+   "link": "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research/",
+   "title": "Investing in multi-agent AI safety research"
+  }
+ ],
+ "google-ads": [
+  {
+   "date": "2026-12-16T20:00:00Z",
+   "link": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+   "title": "Balance lead volume and lead quality in your Google Ads campaigns."
+  },
+  {
+   "date": "2026-12-10T17:00:00Z",
+   "link": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+   "title": "UCP checkout expands across Google and more platforms"
+  },
+  {
+   "date": "2026-12-10T17:00:00Z",
+   "link": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/",
+   "title": "Spark new demand in 2027 with December’s Demand Gen Drop."
+  },
+  {
+   "date": "2026-12-08T17:00:00Z",
+   "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics."
+  },
+  {
+   "date": "2026-12-03T09:26:00Z",
+   "link": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
+   "title": "Stay ahead of culture with YouTube Insights."
+  },
+  {
+   "date": "2026-12-02T16:00:00Z",
+   "link": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
+   "title": "6 tips to stay safe online and spot modern advertising scams"
+  },
+  {
+   "date": "2026-11-19T17:00:00Z",
+   "link": "https://blog.google/products/ads-commerce/ads-decoded-ab-testing/",
+   "title": "Build strategic A/B tests to grow your ad performance."
+  },
+  {
+   "date": "2026-11-18T17:00:00Z",
+   "link": "https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/",
+   "title": "Win the holiday shopping season with November’s Demand Gen Drop."
+  },
+  {
+   "date": "2026-11-12T13:00:00Z",
+   "link": "https://blog.google/products/ads-commerce/invalid-traffic-overview-google-ads/",
+   "title": "We’re introducing a new transparency tool for invalid traffic in Google Ads."
+  },
+  {
+   "date": "2026-10-28T21:30:00Z",
+   "link": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/",
+   "title": "Ads in AI Mode expand to new markets."
+  },
+  {
+   "date": "2026-10-28T19:00:00Z",
+   "link": "https://blog.google/products/ads-commerce/ads-decoded-podcast-search-data/",
+   "title": "Adapt your ad strategy to meet the way people search today."
+  },
+  {
+   "date": "2026-10-21T13:00:00Z",
+   "link": "https://blog.google/products/ads-commerce/holiday-shopping-bidding-budgeting/",
+   "title": "New bidding and budgeting tools can transform your upcoming holiday ad strategy."
+  },
+  {
+   "date": "2026-10-20T15:00:00Z",
+   "link": "https://blog.google/products/ads-commerce/financial-services-verification-united-states-canada/",
+   "title": "Expanding our defenses against financial scam ads"
+  },
+  {
+   "date": "2026-10-14T15:00:00Z",
+   "link": "https://blog.google/products/ads-commerce/channel-prioritization-budget-allocation/",
+   "title": "Guide your campaign spending with new priority and allocation features"
+  }
+ ],
+ "google-gemini": [
+  {
+   "date": "2026-12-29T15:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "title": "60 of our biggest announcements in 2026"
+  },
+  {
+   "date": "2026-12-29T15:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "title": "The latest AI news we announced in December 2026"
+  },
+  {
+   "date": "2026-12-22T19:20:00Z",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "title": "How we got Gemini back to the frontier"
+  },
+  {
+   "date": "2026-12-21T16:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "title": "70 of our most helpful tips and prompts of 2026"
+  },
+  {
+   "date": "2026-12-18T16:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "title": "Introducing Gemini Helium"
+  },
+  {
+   "date": "2026-12-17T17:00:00Z",
+   "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+   "title": "A new fund to help scientists validate AI-generated ideas"
+  },
+  {
+   "date": "2026-12-17T14:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "title": "What artists taught us about creative tools in 2026"
+  },
+  {
+   "date": "2026-12-16T20:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+  },
+  {
+   "date": "2026-12-16T16:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "title": "Advancing frontier cyber defense with Gemini Titanium"
+  },
+  {
+   "date": "2026-12-15T21:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "title": "Gemini Decision 2: A frontier decision model"
+  },
+  {
+   "date": "2026-12-15T18:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "title": "A more helpful creative agent in Google Flow"
+  },
+  {
+   "date": "2026-12-15T17:30:00Z",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "title": "How Gemini 4 is helping scientists accelerate their research"
+  },
+  {
+   "date": "2026-12-15T15:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "title": "How scientists really use AI, according to new data"
+  },
+  {
+   "date": "2026-12-14T17:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "title": "Meet the new Gemini agent, built to stay steps ahead"
+  },
+  {
+   "date": "2026-12-14T17:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+   "title": "The biggest upgrade to Gemini Live yet"
+  },
+  {
+   "date": "2026-12-11T17:00:00Z",
+   "link": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+   "title": "14 of the top Nano Banana trends of 2026"
+  },
+  {
+   "date": "2026-12-10T18:00:00Z",
+   "link": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+   "title": "Get more done in Chrome with 3 updates to skills"
+  },
+  {
+   "date": "2026-12-10T17:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "title": "Accurate, robust transcription for real-world audio"
+  },
+  {
+   "date": "2026-12-10T17:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+   "title": "Hand off more to-dos with new connected apps in Gemini."
+  },
+  {
+   "date": "2026-12-09T22:30:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "title": "Try your Google AI Ultra plan in eligible coding agents"
+  }
+ ],
+ "google-japan": [
+  {
+   "date": "2026-12-23T11:00:00Z",
+   "link": "https://blog.google/intl/ja-jp/company-news/outreach-initiatives/ai-responsible-2026/",
+   "title": "日本のクリエイティブコミュニティとともに、責任あるAIをつくる取り組み"
+  },
+  {
+   "date": "2026-12-18T16:00:00Z",
+   "link": "https://blog.google/intl/ja-jp/company-news/technology/introducing-gemini-helium/",
+   "title": "Gemini Helium を発表"
+  },
+  {
+   "date": "2026-12-18T16:00:00Z",
+   "link": "https://blog.google/intl/ja-jp/company-news/inside-google/kids-youth-safety-ai-era-2026/",
+   "title": "AI 時代における子どもと青少年の安全なデジタル活用を支援する 3 つの新たな取り組み"
+  },
+  {
+   "date": "2026-12-18T10:42:00Z",
+   "link": "https://blog.google/intl/ja-jp/company-news/outreach-initiatives/adventures-in-interrealm/",
+   "title": "Be Internet Awesome の新ゲーム「インターレルムの冒険」と AI リテラシー ガイドを公開"
+  },
+  {
+   "date": "2026-12-16T20:00:00Z",
+   "link": "https://blog.google/intl/ja-jp/company-news/technology/gemini-live-duplex-1/",
+   "title": "Gemini Live 1 と Gemini Live Duplex 1 で、自然な会話の最先端を切り拓く"
+  },
+  {
+   "date": "2026-12-15T08:27:00Z",
+   "link": "https://blog.google/intl/ja-jp/company-news/technology/gemini-live-task/",
+   "title": "Gemini Live: これまでで最大のアップデート"
+  },
+  {
+   "date": "2026-12-09T17:00:00Z",
+   "link": "https://blog.google/intl/ja-jp/products/explore-get-answers/year-in-search-2026-47prefectures/",
+   "title": "2026 年 47 都道府県別 Google 検索ランキングを発表"
+  },
+  {
+   "date": "2026-12-09T17:00:00Z",
+   "link": "https://blog.google/intl/ja-jp/products/explore-get-answers/year-in-search-2026/",
+   "title": "2026 年 Google 検索ランキングを発表"
+  },
+  {
+   "date": "2026-12-08T17:00:00Z",
+   "link": "https://blog.google/intl/ja-jp/company-news/technology/nano-banana-3-gemini-app/",
+   "title": "Nano Banana 3 を発表：Gemini の画像作成・編集体験を一新"
+  },
+  {
+   "date": "2026-12-02T17:00:00Z",
+   "link": "https://blog.google/intl/ja-jp/company-news/technology/gemini-4-live-gemini-4-live-translate/",
+   "title": "Gemini 4 Live と Gemini 4 Live Translate を発表"
+  },
+  {
+   "date": "2026-11-18T21:00:00Z",
+   "link": "https://blog.google/intl/ja-jp/company-news/technology/introducing-gemini-4-neon/",
+   "title": "Gemini 4 Neon を発表"
+  },
+  {
+   "date": "2026-11-12T18:00:00Z",
+   "link": "https://blog.google/intl/ja-jp/company-news/technology/gemini-4/introducing-gemini-4-hydrogen/",
+   "title": "Gemini 4 Hydrogen を、本日よりすべての人に提供開始"
+  },
+  {
+   "date": "2026-11-11T07:06:00Z",
+   "link": "https://blog.google/intl/ja-jp/products/devices-services/november-2026-pixel-drop/",
+   "title": "11 月の Pixel Drop：Gemini で毎日のタスクをもっとスマートに。Google Pixel Tag も新発売"
+  },
+  {
+   "date": "2026-11-11T05:20:00Z",
+   "link": "https://blog.google/intl/ja-jp/company-news/technology/gemini-4-carbon/",
+   "title": "Gemini 4 Carbon の提供を開始"
+  },
+  {
+   "date": "2026-11-06T09:40:00Z",
+   "link": "https://blog.google/intl/ja-jp/products/explore-get-answers/search_aim_restaurant_booking/",
+   "title": "Google 検索 の AI モードの新機能で、あらゆるタスクをよりスムーズに"
+  }
+ ],
+ "google-search": [
+  {
+   "date": "2026-12-02T17:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate"
+  },
+  {
+   "date": "2026-11-17T17:00:00Z",
+   "link": "https://blog.google/products-and-platforms/products/search/temporary-threads-ai-mode/",
+   "title": "Temporary threads are now available in AI Mode in Search."
+  }
+ ],
+ "google-shopping": [
+  {
+   "date": "2026-12-10T17:00:00Z",
+   "link": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+   "title": "UCP checkout expands across Google and more platforms"
+  },
+  {
+   "date": "2026-11-30T19:00:00Z",
+   "link": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+   "title": "What this year’s Black Friday trends say about how people shop"
+  },
+  {
+   "date": "2026-09-16T14:00:00Z",
+   "link": "https://blog.google/products-and-platforms/products/shopping/google-shopping-updates-holiday-shopping/",
+   "title": "Boost your holiday sales with these agentic commerce updates"
+  },
+  {
+   "date": "2026-06-05T14:45:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-may-2026/",
+   "title": "The latest AI news we announced in May 2026"
+  },
+  {
+   "date": "2026-05-28T15:00:00Z",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/io-2026-keynote-moment-videos/",
+   "title": "Catch up on 12 major I/O 2026 moments"
+  },
+  {
+   "date": "2026-05-20T16:00:00Z",
+   "link": "https://blog.google/products-and-platforms/products/shopping/shopping-updates-google-marketing-live/",
+   "title": "How we’re helping retailers thrive with new Universal Commerce Protocol features and AI tools on Google"
+  }
+ ],
+ "microsoft-ads": [
+  {
+   "date": "2026-12-10T00:00:00Z",
+   "link": "https://about.ads.microsoft.com/en/blog/post/december-2026/monetize-and-curate-2026-year-end-highlights",
+   "title": "Monetize and Curate 2026 Year-End Highlights"
+  },
+  {
+   "date": "2026-12-09T00:00:00Z",
+   "link": "https://about.ads.microsoft.com/en/blog/post/december-2026/geo-in-2026-whats-changed-what-still-works",
+   "title": "GEO in 2026: What's changed, what still works"
+  }
+ ],
+ "openai": [
+  {
+   "date": "2026-12-23T00:00:00Z",
+   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "title": "A Sonnet for Another Machine"
+  },
+  {
+   "date": "2026-12-22T19:00:00Z",
+   "link": "https://openai.com/index/chatgpt-financial-services-updates",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+  },
+  {
+   "date": "2026-12-21T06:00:00Z",
+   "link": "https://openai.com/index/gpt-ada-physics",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems"
+  },
+  {
+   "date": "2026-12-21T00:00:00Z",
+   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
+  },
+  {
+   "date": "2026-12-18T11:30:00Z",
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+  },
+  {
+   "date": "2026-12-18T08:00:00Z",
+   "link": "https://openai.com/index/how-we-built-intelligent-ui",
+   "title": "How we built Intelligent UI in ChatGPT"
+  },
+  {
+   "date": "2026-12-18T08:00:00Z",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video"
+  },
+  {
+   "date": "2026-12-18T00:00:00Z",
+   "link": "https://openai.com/index/faster-inference-with-etched",
+   "title": "From better models to faster inference with Etched"
+  },
+  {
+   "date": "2026-12-11T19:00:00Z",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "title": "Introducing GPT‑6.3 Astra"
+  },
+  {
+   "date": "2026-12-10T00:00:00Z",
+   "link": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+   "title": "Firmware Vulnerability Research With Codex"
+  },
+  {
+   "date": "2026-12-09T18:00:00Z",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
+  },
+  {
+   "date": "2026-12-08T05:00:00Z",
+   "link": "https://openai.com/index/millennium-expands-openai-access",
+   "title": "Millennium expands access to OpenAI models and expertise"
+  },
+  {
+   "date": "2026-12-02T01:05:00Z",
+   "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
+  },
+  {
+   "date": "2026-12-02T00:00:00Z",
+   "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "title": "Bringing dots to more people in ChatGPT"
+  },
+  {
+   "date": "2026-11-24T13:00:00Z",
+   "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities"
+  },
+  {
+   "date": "2026-11-19T08:00:00Z",
+   "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+   "title": "How OpenAI’s Performance Factory keeps ChatGPT fast"
+  },
+  {
+   "date": "2026-11-19T00:00:00Z",
+   "link": "https://openai.com/business/learn/codex-security-plugin-demo",
+   "title": "Explore the Codex Security Plugin"
+  },
+  {
+   "date": "2026-11-18T08:00:00Z",
+   "link": "https://openai.com/index/inside-the-codex-sandbox",
+   "title": "Inside the Codex sandbox"
+  },
+  {
+   "date": "2026-11-18T00:00:00Z",
+   "link": "https://openai.com/index/advancing-chip-design-with-our-models",
+   "title": "Advancing chip design with OpenAI models"
+  },
+  {
+   "date": "2026-11-18T00:00:00Z",
+   "link": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+   "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT"
+  },
+  {
+   "date": "2026-11-17T17:45:00Z",
+   "link": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+   "title": "Introducing GPT-6.2 Astra and Sol"
+  },
+  {
+   "date": "2026-11-17T08:00:00Z",
+   "link": "https://openai.com/index/introducing-chatgpt-for-sales",
+   "title": "Introducing ChatGPT for Sales"
+  },
+  {
+   "date": "2026-11-16T17:00:00Z",
+   "link": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+   "title": "Broadening access to AI for scientists"
+  },
+  {
+   "date": "2026-11-16T12:00:00Z",
+   "link": "https://openai.com/index/science-at-the-frontier",
+   "title": "Science at the Frontier: How scientists use ChatGPT"
+  },
+  {
+   "date": "2026-11-16T06:00:00Z",
+   "link": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+   "title": "Advancing computer-use agents for healthcare teams"
+  },
+  {
+   "date": "2026-11-16T06:00:00Z",
+   "link": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+   "title": "More ways to move care forward with ChatGPT for Healthcare"
+  },
+  {
+   "date": "2026-11-15T22:00:01Z",
+   "link": "https://openai.com/index/step-toward-defining-the-standard-model",
+   "title": "A step toward defining the Standard Model on a lattice"
+  },
+  {
+   "date": "2026-11-13T15:00:00Z",
+   "link": "https://openai.com/index/introducing-chatgpt-wallet",
+   "title": "Introducing ChatGPT Wallet"
+  },
+  {
+   "date": "2026-11-12T00:00:00Z",
+   "link": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
+   "title": "ChatGPT Ads increases its market presence in 44 countries"
+  },
+  {
+   "date": "2026-11-11T08:00:00Z",
+   "link": "https://openai.com/index/chatgpt-plus-for-veterans",
+   "title": "ChatGPT Plus for veterans and servicemembers"
+  },
+  {
+   "date": "2026-11-10T10:00:00Z",
+   "link": "https://openai.com/index/introducing-businesses-chatgpt",
+   "title": "Introducing Businesses in ChatGPT"
+  },
+  {
+   "date": "2026-11-09T19:00:00Z",
+   "link": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
+   "title": "ChatGPT Enterprise now available in AWS Marketplace"
+  },
+  {
+   "date": "2026-11-09T13:00:00Z",
+   "link": "https://openai.com/index/control-room",
+   "title": "Control Room: A central system to track and stop model workloads across our research infrastructure"
+  },
+  {
+   "date": "2026-11-09T08:00:00Z",
+   "link": "https://openai.com/index/coderabbit-codex-daybreak",
+   "title": "CodeRabbit scales agentic software development and ships 20x more"
+  },
+  {
+   "date": "2026-11-06T00:00:00Z",
+   "link": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
+   "title": "Measuring how AI agents handle everyday wet-lab science"
+  },
+  {
+   "date": "2026-11-05T20:00:00Z",
+   "link": "https://openai.com/index/cultfit-builds-with-codex",
+   "title": "Cult.fit builds operational muscle with Codex"
+  },
+  {
+   "date": "2026-11-05T09:00:00Z",
+   "link": "https://openai.com/index/introducing-gpt-6-cyber",
+   "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents"
+  },
+  {
+   "date": "2026-11-04T00:00:00Z",
+   "link": "https://openai.com/index/introducing-images-2-6",
+   "title": "Introducing Images 2.6"
+  },
+  {
+   "date": "2026-11-04T00:00:00Z",
+   "link": "https://openai.com/index/devrev-enterprise-self-service",
+   "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol"
+  },
+  {
+   "date": "2026-11-02T00:00:00Z",
+   "link": "https://openai.com/index/qodo-codex-plugin",
+   "title": "Qodo builds context into AI code review with Codex"
+  }
+ ],
+ "search-central": [
+  {
+   "date": "2026-12-29T00:00:00Z",
+   "link": "https://developers.google.com/search/blog/2026/12/thank-you-2026",
+   "title": "Thank you, 2026! (With extra confetti and rubber chickens!)"
+  },
+  {
+   "date": "2026-12-09T00:00:00Z",
+   "link": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+   "title": "Generative AI performance data and platform properties in the Search Console API"
+  },
+  {
+   "date": "2026-12-01T00:00:00Z",
+   "link": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation",
+   "title": "How to be heard within the AI search conversation"
+  },
+  {
+   "date": "2026-12-01T00:00:00Z",
+   "link": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+   "title": "Deeper insights into your Search generative AI and property group performance in Search Console"
+  },
+  {
+   "date": "2026-11-16T00:00:00Z",
+   "link": "https://developers.google.com/search/blog/2026/11/search-analytics-api-update",
+   "title": "New filtering and reporting capabilities in the Search Analytics API"
+  },
+  {
+   "date": "2026-11-11T00:00:00Z",
+   "link": "https://developers.google.com/search/blog/2026/11/crawling-cdn",
+   "title": "Moving to a CDN without overwhelming your origin (or blocking Googlebot)"
+  },
+  {
+   "date": "2026-11-04T00:00:00Z",
+   "link": "https://developers.google.com/search/blog/2026/11/search-central-live-zurich-2026",
+   "title": "Search Central Live in Zurich is back!"
+  },
+  {
+   "date": "2026-10-30T00:00:00Z",
+   "link": "https://developers.google.com/search/blog/2026/10/ai-training-control",
+   "title": "Supporting a shared AI training control for websites"
+  },
+  {
+   "date": "2026-10-06T00:00:00Z",
+   "link": "https://developers.google.com/search/blog/2026/10/seo-learning-paths",
+   "title": "New learning paths: curated YouTube playlists for Search fundamentals and Technical SEO"
+  },
+  {
+   "date": "2026-09-24T00:00:00Z",
+   "link": "https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc",
+   "title": "Announcing web multimodal Search performance reporting in Search Console"
+  }
+ ],
+ "search-status": [
+  {
+   "date": "2026-12-18T10:10:19Z",
+   "link": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
+   "title": "RESOLVED: December 2026 core update"
+  }
+ ]
+}
