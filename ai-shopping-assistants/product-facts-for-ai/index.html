@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product facts as text for AI shopping assistants | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Which product facts to write as text for AI shopping assistants in Japan: specs, units, tax-inclusive prices, PSE marks and consistent feeds.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/ai-shopping-assistants/product-facts-for-ai/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Product facts as text for AI shopping assistants | shashikant.jp">
+<meta property="og:description" content="Which product facts to write as text for AI shopping assistants in Japan: specs, units, tax-inclusive prices, PSE marks and consistent feeds.">
+<meta property="og:url" content="https://shashikant.jp/ai-shopping-assistants/product-facts-for-ai/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2027-01-01">
+<meta property="og:image" content="https://shashikant.jp/ai-shopping-assistants/og-ai-shopping-assistants.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI shopping assistants in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/ai-shopping-assistants/og-ai-shopping-assistants.png">
+<meta name="twitter:title" content="Product facts as text for AI shopping assistants | shashikant.jp">
+<meta name="twitter:description" content="Which product facts to write as text for AI shopping assistants in Japan: specs, units, tax-inclusive prices, PSE marks and consistent feeds.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+pre{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0;overflow-x:auto;max-width:100%;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+pre code{font:inherit}
+:not(pre)>code{overflow-wrap:anywhere}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/ai-shopping-assistants/product-facts-for-ai/#webpage",
+   "url": "https://shashikant.jp/ai-shopping-assistants/product-facts-for-ai/",
+   "name": "Product facts as text for AI shopping assistants | shashikant.jp",
+   "description": "Which product facts to write as text for AI shopping assistants in Japan: specs, units, tax-inclusive prices, PSE marks and consistent feeds.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/ai-shopping-assistants/product-facts-for-ai/#breadcrumb"
+   },
+   "dateModified": "2027-01-01"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/ai-shopping-assistants/product-facts-for-ai/#article",
+   "headline": "Product facts as text: specs, attributes and tables an AI can read",
+   "description": "Which product facts to write as text for AI shopping assistants in Japan: specs, units, tax-inclusive prices, PSE marks and consistent feeds.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/ai-shopping-assistants/og-ai-shopping-assistants.png",
+   "datePublished": "2027-01-01",
+   "dateModified": "2027-01-01",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/ai-shopping-assistants/product-facts-for-ai/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/ai-shopping-assistants/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Product information"
+    },
+    {
+     "@type": "Thing",
+     "name": "Product attributes"
+    },
+    {
+     "@type": "Thing",
+     "name": "AI shopping assistant"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "product attributes for AI, 商品情報 テキスト化, 商品スペック 表記, product data Japan marketplace, Merchant Center product_detail",
+   "citation": [
+    "https://webtan.impress.co.jp/n/2024/11/08/48097",
+    "https://netshop.impress.co.jp/n/2026/01/07/15383",
+    "https://netshop.impress.co.jp/e/2026/08/05/16435",
+    "https://www.itmedia.co.jp/mobile/articles/2608/05/news099.html",
+    "https://www.lycorp.co.jp/ja/news/release/020144/",
+    "https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant",
+    "https://developers.google.com/search/docs/appearance/google-images",
+    "https://support.google.com/merchants/answer/7052112?hl=en",
+    "https://support.google.com/merchants/answer/13889434?hl=en-AU",
+    "https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google",
+    "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing",
+    "https://sell.amazon.co.jp/learn/listing",
+    "https://sell.amazon.co.jp/learn/seo",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm",
+    "https://www.meti.go.jp/policy/consumer/seian/denan/procedure_08.html",
+    "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/",
+    "https://w3.org/TR/jlreq/"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/ai-shopping-assistants/product-facts-for-ai/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "AI shopping assistants",
+     "item": "https://shashikant.jp/ai-shopping-assistants/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Product facts as text",
+     "item": "https://shashikant.jp/ai-shopping-assistants/product-facts-for-ai/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/ai-shopping-assistants/product-facts-for-ai/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why should product facts be written as text?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because AI shopping assistants match a shopper's request to product information they can read, and text is the form every system reads reliably. Amazon, Rakuten and LY Corporation all describe their assistants as working from product information, and none publishes that it reads text inside images."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can AI assistants read text inside product images?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sometimes, but no platform promises it. Google says it uses alt text along with computer vision and the page's content to understand an image, and Merchant Center forbids promotional text and watermarks on product images. Our advice is to repeat every fact shown in an image as text."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which facts matter most for Japanese shoppers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Size, capacity, weight and material with units, plus target user and use scene. A Rakuten executive asked shops to add ターゲット, 利用シーン, 顧客の声 and わかりやすいメリット on top of colour, material, size and model number, and Amazon's bullet examples include size, target age, capacity and country of origin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I use full-width or half-width numbers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use one form consistently. Full-width １．０Ｌ and half-width 1.0L are different characters to a computer, and no platform promises that every system normalises them. Half-width digits and unit symbols are the usual choice in specification tables, and that is our recommendation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do prices in Japan have to include tax?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, when a business displays prices to consumers in advance. The 総額表示 rule requires the price including consumption tax, with examples such as 11,000円（税込）. Merchant Center's specification also says to include VAT or GST in countries other than the US and Canada."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many product details can a Merchant Center feed carry?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Merchant Center's product_detail attribute accepts up to 100 details. Each has a section name and attribute name of up to 140 characters and a value of up to 1,000 characters. Product highlights accept 2 to 100 entries of up to 150 characters each."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long can Amazon.co.jp bullet points be?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Amazon's seller guide for Amazon.co.jp allows up to 5 bullet points per product and recommends keeping the five under 1,000 characters combined. It also recommends a title of about 60 characters and under 80, and search terms under 500 bytes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the PSE mark and should I mention it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is the marking under Japan's Electrical Appliances and Materials Safety Act. METI says 特定電気用品 carry a ◇-shaped mark and other electrical products a ○-shaped mark, and only a notified business may apply it. Mention it only if the product carries it, with the correct mark type."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why must facts match across Amazon, Rakuten, my site and Merchant Center?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Conflicting figures confuse shoppers and give an assistant comparing sources a conflict to resolve. Google recommends both structured data and a Merchant Center feed, and says structured data helps Merchant Center verify feeds against your site. Keep one master record and update every channel together."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/ai-shopping-assistants/product-facts-for-ai/#howto",
+   "name": "Write product facts as text for AI shopping assistants in Japan",
+   "description": "Turn a product's specifications into consistent, readable text for marketplaces, your own site and Merchant Center.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Collect the questions",
+     "text": "Read customer questions and reviews and list every fact shoppers ask about.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/product-facts-for-ai/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Build one master record",
+     "text": "Record each fact once, with units, in a single source that every channel copies from.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/product-facts-for-ai/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Fix formats",
+     "text": "Use metric units, one form of digits, the stated dimension order and tax-inclusive prices.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/product-facts-for-ai/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Move facts out of images",
+     "text": "Repeat every figure shown in an infographic as text in the listing and the feed.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/product-facts-for-ai/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Add legal and identity facts",
+     "text": "State PSE or quality labelling only where it applies, plus model number, JAN code and country of origin.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/product-facts-for-ai/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Publish everywhere at once",
+     "text": "Update marketplace fields, your site's table and structured data, and the Merchant Center feed on the same day.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/product-facts-for-ai/#step-6"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item"><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li><li><a href="/ai-shopping-assistants/">AI shopping assistants</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/seo-japan/seo-traffic-drop/">Recover a traffic drop</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item" data-current=""><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/japan-ecommerce/retail-media-japan/">Amazon and Rakuten ads</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-shopping-assistants/">AI shopping assistants</a></p><p class="sk-desc">How marketplace AI and chatbots pick products</p><ul><li><a href="/ai-shopping-assistants/amazon-alexa-for-shopping-japan/">Amazon Alexa for Shopping</a></li><li><a href="/ai-shopping-assistants/rakuten-ai-concierge/">Rakuten AI</a></li><li><a href="/ai-shopping-assistants/yahoo-shopping-ai-agent/">Yahoo!ショッピング AI agent</a></li><li><a href="/ai-shopping-assistants/branded-vs-non-branded/">Branded vs non-branded</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/ai-shopping-assistants/">AI shopping assistants</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/">Start here</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/how-ai-picks-products/">How AI picks</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/branded-vs-non-branded/">Branded or not</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/amazon-alexa-for-shopping-japan/">Amazon</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/rakuten-ai-concierge/">Rakuten</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/yahoo-shopping-ai-agent/">Yahoo! Shopping</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/product-facts-for-ai/" aria-current="page">Product facts</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/ai-review-summaries/">Review summaries</a><a class="sk-hubbar__link" href="/japan-ecommerce/">Japan e-commerce</a><a class="sk-hubbar__link" href="/ai-search/">AI search library</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/ai-shopping-assistants/">AI shopping assistants</a></li><li aria-current="page">Product facts as text</li></ol></nav>
+<article>
+<h1>Product facts as text: specs, attributes and tables an AI can read</h1>
+<p class="standfirst">An AI shopping assistant can only match a shopper's request to facts it can read. This page covers which facts to write as text, how to write units and prices for Japan, and how to keep the same facts on every channel.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2027-01-01">1 January 2027</time> · <a href="/japan-ecommerce/sources-and-method/">How these guides are sourced and checked</a> · about 16 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">Write every fact a shopper might ask about as plain text, not only inside images: size, capacity, weight, material, compatibility, use scene, target user, care, what is in the box and certifications such as PSE. Use one consistent format for numbers and units, show tax-inclusive prices, and keep the same facts in your marketplace listings, your own site and your Merchant Center feed.</p>
+<ul><li>Google says it uses <strong>alt text along with computer vision and the page's content</strong> to understand an image; Merchant Center product images must carry <strong>no promotional text or watermarks</strong>.</li><li>Merchant Center's <strong>product_detail</strong> attribute takes up to <strong>100</strong> details, each with a value of up to 1,000 characters; Amazon.co.jp allows up to <strong>5</strong> bullet points under 1,000 characters combined.</li><li>Prices shown to consumers in Japan must include consumption tax (<strong>総額表示</strong>), for example <strong>11,000円（税込）</strong>.</li><li>Electrical products carry a <strong>PSE</strong> mark: a ◇ shape for 特定電気用品 and a ○ shape for other electrical products, according to METI.</li></ul>
+</section>
+
+<h2>Why do product facts need to be written as text?</h2>
+<p>Because an AI shopping assistant works by matching what a shopper says to what it can read about each product, and text is the form every system can read reliably. A shopper who asks for "a kettle that boils enough for four cups and fits under a low cupboard" is asking about capacity and height. If the capacity appears only in a banner image and the height appears nowhere, the assistant has little to match, however good the product is.</p>
+<p>The platforms describe their assistants in terms of product information. A news report of Amazon's 2024 Japan beta said the assistant answered on a product page from product details, customer reviews and customer Q&amp;A. A news report of Rakuten's January 2026 announcement said Rakuten AI uses Rakuten Ichiba product information and price comparison information. LY Corporation's release for the Yahoo!ショッピング AI agent describes product summaries, review comparisons and delivery checks. None of them publishes how products are chosen, but all of them start from the facts on the product page. The mechanics are explained in more depth on the pages for <a href="/ai-shopping-assistants/amazon-alexa-for-shopping-japan/">Amazon</a>, <a href="/ai-shopping-assistants/rakuten-ai-concierge/">Rakuten</a> and <a href="/ai-shopping-assistants/yahoo-shopping-ai-agent/">Yahoo!ショッピング</a>.</p>
+<p>This page is about facts: numbers, attributes and plain statements that are either true or false. Titles, image planning and persuasive copy belong to <a href="/japan-ecommerce/product-listing-optimization-japan/">product page optimisation for Japanese marketplaces</a>. The two work together, but they are different jobs. Copy persuades a person who is already looking; facts decide whether the product can be matched to a question at all.</p>
+
+<h2>Which facts should every product page state?</h2>
+<p>State every fact that a shopper could use to include or exclude the product. A useful test is to read the questions customers send you and the questions in reviews: each question that the page could have answered is a missing fact. The table lists the common groups and how to write them.</p>
+<div class="tablewrap"><table>
+<caption>Product facts to write as text, with Japanese labels</caption>
+<thead><tr><th scope="col">Fact</th><th scope="col">Japanese label</th><th scope="col">How to write it</th></tr></thead>
+<tbody>
+<tr><td>Dimensions</td><td>サイズ, 寸法 (幅×奥行×高さ)</td><td>Numbers with units, and the order stated, for example 幅22×奥行15×高さ24cm. Give packed or folded size too if it matters.</td></tr>
+<tr><td>Capacity or volume</td><td>容量</td><td>One unit throughout, for example 1.0L or 1,000mL, not both mixed across pages.</td></tr>
+<tr><td>Weight</td><td>重量, 質量</td><td>With unit and what is included, for example 本体約1.1kg (電源プレート含まず).</td></tr>
+<tr><td>Material</td><td>材質, 素材</td><td>Part by part: body, lid, handle, coating. "Stainless" alone does not say which part.</td></tr>
+<tr><td>Power and electrical data</td><td>定格電圧, 消費電力</td><td>For example AC100V, 1,200W, cord length.</td></tr>
+<tr><td>Compatibility</td><td>対応機種, 適合</td><td>Model numbers or standards it fits, and what it does not fit.</td></tr>
+<tr><td>Target user</td><td>対象, こんな方に</td><td>Who it suits, in plain words, and who it may not suit.</td></tr>
+<tr><td>Use scene</td><td>利用シーン</td><td>Concrete situations, each tied to a fact (a small kitchen, an office, a dormitory).</td></tr>
+<tr><td>Care and use</td><td>お手入れ, 使用上の注意</td><td>Washing method, dishwasher use, what to avoid.</td></tr>
+<tr><td>In the box</td><td>セット内容, 付属品</td><td>Every item supplied, and anything sold separately.</td></tr>
+<tr><td>Certifications and legal marks</td><td>PSEマーク, 品質表示</td><td>Only what the product actually carries, with the exact mark type.</td></tr>
+<tr><td>Identifiers and origin</td><td>型番, JANコード, 原産国</td><td>Model number, JAN code and country of origin.</td></tr>
+<tr><td>Warranty and support</td><td>保証期間</td><td>Length of warranty and who provides it.</td></tr>
+</tbody></table></div>
+<p>Two of these groups deserve special attention because they are the ones most often missing. The first is the target user and use scene. A Rakuten executive, in a news interview published on 5 August 2026, asked shops to add 「ターゲット」「利用シーン」「顧客の声」「わかりやすいメリット」 on top of colour, material, size and model number. Amazon's seller guidance for Amazon.co.jp bullet points lists examples such as size, target age, recommended environment, skill level, capacity and country of origin. Both point in the same direction: say who the product is for and where it is used, as a fact, not as a slogan.</p>
+<p>The second is negative facts: what the product does not do. "Not compatible with induction hobs" or "not suitable for children under three" looks like lost sales, but it prevents a poor match, a return and an unhappy review that an assistant may later summarise. See <a href="/ai-shopping-assistants/ai-review-summaries/">AI review summaries</a> for how repeated complaints travel.</p>
+
+<h2>How should units and numbers be written for Japan?</h2>
+<p>Use metric units, one format per fact, and write the unit next to every number. Japan uses millimetres, centimetres, litres, millilitres, grams, kilograms and watts in everyday product information, so a foreign brand moving from inches and ounces should convert once, carefully, and then reuse the converted figures everywhere.</p>
+<h3>Full-width and half-width characters</h3>
+<p>Japanese text mixes characters of different widths. W3C's Requirements for Japanese Text Layout describes kanji, hiragana and katakana as designed in a square box, notes that Latin letters and European numerals may be used in Japanese text, and describes both proportional and full-width designs for Latin alphanumerics. In practice this means the same number can be typed as half-width "1.0L" or full-width "１．０Ｌ". To a computer these are different characters. Search systems often normalise them, but no platform promises that every system in the chain will, so the safe rule is consistency: choose one form and use it everywhere. Half-width digits and unit symbols are the usual choice in specification tables, and that is our recommendation.</p>
+<p>Japanese is also written without spaces between words, and kanji, hiragana and katakana are set solid, without intervening spacing, as the W3C note puts it. That is one more reason to keep each fact in its own labelled line or table cell. "容量1.0L" on its own line is unambiguous; the same figure buried in a long sentence of unbroken Japanese is harder for any parser to attach to the right attribute.</p>
+<h3>Practical formatting rules</h3>
+<ul>
+<li><strong>Units stay with numbers.</strong> Write 1.0L, 24cm, 1,200W. Do not rely on a column header alone when the same text may be copied into a feed.</li>
+<li><strong>One unit per fact.</strong> If capacity is 1.0L on Amazon, do not write 1,000mL on Rakuten and 1リットル on your own site. Equivalent values look like different products to a matching system and to a careful shopper.</li>
+<li><strong>State the dimension order.</strong> 幅×奥行×高さ (width × depth × height) is a common order in Japanese catalogues, but say which order you use.</li>
+<li><strong>Mark approximations.</strong> Use 約 (about) where a figure is approximate, and keep the exact figure where you have one.</li>
+<li><strong>Thousands separators.</strong> Write 1,200W or 1200W consistently; mixing the two is a common source of mismatches between a listing and a feed.</li>
+<li><strong>Byte limits differ from character limits.</strong> Amazon.co.jp's seller guide says its search term field must stay under 500 bytes, or under 250 bytes in some fashion, jewellery and watch categories, and that one full-width Japanese character is on average 3 bytes. Count carefully when a field is measured in bytes.</li>
+</ul>
+
+<h2>How should prices be written?</h2>
+<p>Show the tax-inclusive total. Japan's 総額表示 rule requires a business that displays a price to consumers in advance to show the price including consumption tax. The National Tax Agency's page gives acceptable examples such as 11,000円, 11,000円（税込） and 11,000円（うち消費税額等1,000円）, and says the medium of the display does not matter. An AI assistant answering "under ¥10,000" can only answer fairly if the price it reads is the total the shopper will pay.</p>
+<p>Google Merchant Center's product data specification says to include VAT or GST in the price in countries other than the US and Canada. Shipping is a separate fact: the free listings page says delivery settings or delivery costs must be set up for Japan. Keep shipping cost and delivery time as clear text on the product page as well, because the Yahoo!ショッピング AI agent, for example, answers questions about delivery dates and shipping costs according to LY Corporation's release.</p>
+<p class="note">Comparison prices such as "regular price" claims have their own rules under 景品表示法. See <a href="/japan-ecommerce/ecommerce-law-japan/">e-commerce compliance in Japan</a>.</p>
+
+<h2>Why are facts shown only in images hard for systems to read?</h2>
+<p>Because the systems that read product data are built around text fields, and the platforms themselves treat images as pictures of the product, not as carriers of specifications. What the platforms say is specific:</p>
+<ul>
+<li><strong>Google</strong> says it uses alt text along with computer vision algorithms and the contents of the page to understand the subject matter of an image, and that a filename gives only very light clues. Google reads images, but it reads them together with the page text, not instead of it.</li>
+<li><strong>Google Merchant Center</strong> says product images must not include promotional text, watermarks or borders. A specification panel laid over the main product image is not acceptable there, so the facts must travel in the feed's text attributes. The specification also says that from 31 January 2027 product images must be at least 500 × 500 pixels.</li>
+<li><strong>Amazon.co.jp</strong> requires a main image on a pure white background (RGB 255, 255, 255) with the product filling at least 85% of the frame, according to its seller guide. The main image shows the product; facts go in the title, bullets, description and attribute fields.</li>
+<li><strong>Rakuten</strong>, according to a news report of its August 2026 announcement, said the answer quality of its planned AI store manager depends on how complete the product pages are.</li>
+</ul>
+<p>Our inference, clearly marked as such: modern vision models can often read text inside an image, so a fact in an infographic is not necessarily invisible. But no platform promises that its assistant reads text inside your images, reads it correctly, or gives it the same weight as a text field. Small type on a busy background, vertical Japanese text and stylised numbers are all easy to misread. A fact in text is unambiguous and costs nothing to add, so the rational choice is to keep infographics for people and repeat every fact they show as text.</p>
+<p>When an image carries information that matters, give it alt text that says what the image shows. On your own site that follows Google's image guidance. On marketplaces, use whatever text fields the platform offers for images, if any, and the description for the rest.</p>
+
+<h2>How do you keep facts the same on every channel?</h2>
+<p>Keep one master record of each product's facts and copy from it into every channel, rather than editing each listing by hand. A brand selling in Japan may have the same kettle on Amazon.co.jp, Rakuten Ichiba, Yahoo!ショッピング, its own shop and a Google Merchant Center feed. If the weight is 1.1kg in one place and 1.2kg in another, a careful shopper loses trust and an assistant comparing sources has a conflict to resolve.</p>
+<p>Google's own guidance on sharing product data recommends both structured data on product pages and a Merchant Center feed, and says structured data can help the accuracy of Merchant Center's verification of feeds against the site. It also notes that feeds can be updated weekly, daily or even hourly, and that Google does not guarantee how long crawled changes take to be processed. A stale feed is therefore a real risk: change the master record, then push the change everywhere on the same day.</p>
+<div class="tablewrap"><table>
+<caption>Where product facts live on each channel (limits as published by each platform)</caption>
+<thead><tr><th scope="col">Channel</th><th scope="col">Main places for facts</th><th scope="col">Published limits worth knowing</th></tr></thead>
+<tbody>
+<tr><td>Amazon.co.jp</td><td>Title, bullet points (商品仕様), description, attribute fields, 商品紹介コンテンツ for brand-registered sellers</td><td>Up to 5 bullets, under 1,000 characters combined; title about 60 characters and under 80 recommended; search terms under 500 bytes</td></tr>
+<tr><td>Rakuten Ichiba</td><td>Product name, catch copy, description, genre attributes in the shop tools</td><td>Rakuten said in September 2026 it will make product data more structured; field rules are in the shop manuals</td></tr>
+<tr><td>Yahoo!ショッピング</td><td>Product name, description and specification fields in ストアクリエイターPro</td><td>Field rules are in the store manuals</td></tr>
+<tr><td>Google Merchant Center</td><td>title, description, product_detail, product_highlight, material, color, size, product dimensions and weight</td><td>title up to 150 characters; description up to 5,000; up to 100 product details; 2 to 100 highlights of up to 150 characters each; material up to 200 characters</td></tr>
+<tr><td>Your own site</td><td>Visible specification table plus Product structured data</td><td>Google lists color, material, pattern, size, gtin, audience and hasCertification among recommended merchant listing properties</td></tr>
+</tbody></table></div>
+<p>Merchant Center's product_detail attribute is especially useful for the kind of facts discussed here. Each detail has a section name and an attribute name of up to 140 characters and a value of up to 1,000 characters, and the specification gives the pattern "General:Product Type:Digital player". Material takes a primary material first and up to two secondary materials separated by "/". Dimensions are accepted in cm or in, weight in lb, oz, g or kg, and GTINs include 8- or 13-digit JAN codes. For feeds and Shopping campaigns in Japan, see <a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads and Merchant Center in Japan</a>; for structured data on your own product pages, see <a href="/seo-japan/ecommerce-seo-japan/">e-commerce SEO in Japan</a>.</p>
+
+<h2>Which Japanese labelling rules affect product facts?</h2>
+<p>Several Japanese laws decide which facts must appear on the product itself, and those legal facts are exactly the ones worth repeating accurately as text.</p>
+<dl class="defs">
+<dt>電気用品安全法 (Electrical Appliances and Materials Safety Act)</dt>
+<dd>METI's page on marking says 特定電気用品 (specified electrical products) carry a ◇-shaped PSE mark and other electrical products a ○-shaped mark. The marking has four elements: the symbol, the name of the notified business, the registered inspection body's name (for 特定電気用品 only) and the rated values such as voltage. Only a notified business may apply the mark. Write "PSEマーク（○）表示あり" only if that is true, and state rated voltage and power as text.</dd>
+<dt>家庭用品品質表示法 (Household Goods Quality Labeling Act)</dt>
+<dd>The Consumer Affairs Agency publishes labelling guides in four groups: textiles, synthetic resin products, electrical machinery and miscellaneous manufactured goods. Kitchen items in the lists include 鍋, 魔法瓶, 電気ポット and ジャー炊飯器. If your product is listed, the guide for that item says what the label must state, and those same facts belong in your text.</dd>
+<dt>景品表示法 (misleading representations)</dt>
+<dd>A specification is a representation. The Consumer Affairs Agency's overview covers claims that make quality look better than it is and the power to demand evidence for performance claims. "Boils in 3 minutes" must be something you have measured, under stated conditions.</dd>
+</dl>
+<p class="note">This is a short orientation, not legal advice. Check the current official pages for your product category before you list it.</p>
+
+<h2>Worked example: writing the facts for an electric kettle</h2>
+<p>The product, figures and wording below are invented for illustration. They describe no real product and are not a claim about any brand.</p>
+<div class="card"><h3>Before: facts hidden in images and slogans (illustrative)</h3>
+<p>Title: おしゃれ 電気ケトル 人気. Description: 毎日のティータイムを快適に! Five images, one of them an infographic with capacity, power and size in small white type on a photo. No text about materials, cord length, what is in the box, or the PSE mark.</p>
+<p>A shopper asks an assistant for "a 1-litre kettle with a stainless inside that fits under a 25 cm cupboard". Nothing in the text says 1 litre, stainless interior or height. The product may be a perfect match and still have no readable fact to match on.</p></div>
+<div class="card"><h3>After: the same facts as text (illustrative)</h3>
+<div class="tablewrap"><table>
+<caption>Specification table for an illustrative 1.0L electric kettle (example figures)</caption>
+<thead><tr><th scope="col">項目 (item)</th><th scope="col">内容 (value)</th></tr></thead>
+<tbody>
+<tr><td>容量</td><td>1.0L</td></tr>
+<tr><td>サイズ</td><td>幅22×奥行15×高さ24cm（ふた閉時）</td></tr>
+<tr><td>重量</td><td>本体約1.1kg（電源プレート含まず）</td></tr>
+<tr><td>材質</td><td>内側: ステンレス / 外側: ポリプロピレン / 取っ手: ポリプロピレン</td></tr>
+<tr><td>電源・消費電力</td><td>AC100V・1,200W、コード長1.2m</td></tr>
+<tr><td>安全機能</td><td>空だき防止、自動電源オフ</td></tr>
+<tr><td>対象・利用シーン</td><td>一人暮らし・二人暮らし、オフィスの給湯スペース</td></tr>
+<tr><td>お手入れ</td><td>内側はスポンジで手洗い。本体・電源プレートは水洗い不可</td></tr>
+<tr><td>セット内容</td><td>本体、電源プレート、取扱説明書（保証書付き）</td></tr>
+<tr><td>法定表示</td><td>PSEマーク表示あり（例）</td></tr>
+<tr><td>価格</td><td>4,980円（税込）（例）</td></tr>
+</tbody></table></div>
+<p>Each row answers a question a shopper could ask. The same figures go into the marketplace attribute fields, the bullets, the Merchant Center feed and the structured data on the brand's own site. The infographic can stay, because people like it, but it now repeats facts that already exist as text.</p></div>
+<p>In a Merchant Center feed, a few of these facts could be sent as product details using the section:attribute:value pattern the specification shows. An illustrative excerpt:</p>
+<pre><code>product_detail: 基本仕様:容量:1.0L
+product_detail: 基本仕様:消費電力:1,200W
+product_detail: 基本仕様:コード長:1.2m
+material: ステンレス/ポリプロピレン
+product_weight: 1.1 kg</code></pre>
+<p>On the brand's own product page, the visible table can be matched by Product structured data. A minimal, illustrative fragment with recommended merchant listing properties:</p>
+<pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "電気ケトル 1.0L（例）",
+  "material": "ステンレス",
+  "size": "幅22×奥行15×高さ24cm",
+  "offers": { "@type": "Offer", "price": "4980", "priceCurrency": "JPY" }
+}
+&lt;/script&gt;</code></pre>
+<p class="note">Code samples are shortened illustrations, not complete or validated markup. Check Google's merchant listing documentation and Merchant Center's specification for required properties before you publish.</p>
+
+<h2>How is this different in Japan and outside?</h2>
+<p>The principle, facts as text, is the same everywhere. The details differ in ways that catch foreign brands out.</p>
+<div class="tablewrap"><table>
+<caption>Product facts in Japan compared with the US and Europe</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">Japan</th><th scope="col">Elsewhere</th></tr></thead>
+<tbody>
+<tr><td>Price display</td><td>Tax-inclusive total required when prices are shown to consumers (総額表示)</td><td>Merchant Center says to exclude tax in the US and Canada and include VAT or GST elsewhere</td></tr>
+<tr><td>Units</td><td>Metric in everyday product information</td><td>The US often uses inches, pounds and fluid ounces; Merchant Center accepts cm or in for dimensions</td></tr>
+<tr><td>Characters</td><td>Kanji, hiragana, katakana, Latin letters; full-width and half-width forms; no spaces between words</td><td>One script, spaces between words</td></tr>
+<tr><td>Product codes</td><td>JAN codes (8 or 13 digits)</td><td>EAN and UPC; Merchant Center accepts all as GTINs</td></tr>
+<tr><td>Legal marks</td><td>PSE for electrical products; household goods quality labels</td><td>Different national and regional schemes</td></tr>
+<tr><td>Marketplace assistants</td><td>Amazon.co.jp, Rakuten Ichiba and Yahoo!ショッピング each have one</td><td>Amazon says its assistant is fully available in 13 countries including Japan</td></tr>
+</tbody></table></div>
+<p>A translated specification sheet is a common failure point. Translation software may turn "stainless steel interior" into a phrase that is correct but unusual in Japanese catalogues, or convert 34 fl oz into 1.005L where the Japanese market would expect 1.0L. Have someone who knows how Japanese shoppers describe the category check the converted facts, not only the grammar.</p>
+
+<h2>What should a product fact check cover?</h2>
+<ul class="check">
+<li>Every specification shown in an image also appears as text.</li>
+<li>Size, capacity, weight and material are stated with units, part by part where relevant.</li>
+<li>Target user, use scenes and limitations are written as plain facts.</li>
+<li>Numbers and units use one format, half-width or full-width, across all channels.</li>
+<li>The displayed price includes consumption tax, and shipping cost and delivery time are stated.</li>
+<li>Legal marks such as PSE are stated only if the product carries them, with the correct mark type.</li>
+<li>The marketplace listings, own site and Merchant Center feed show the same facts from one master record.</li>
+<li>Every performance claim has evidence you could show if asked.</li>
+<li>Questions from customers and reviews have been read, and any fact they asked about has been added.</li>
+</ul>
+<p>None of this guarantees that an assistant will recommend a product; the platforms do not publish how their assistants choose. What it does guarantee is that, when a shopper's request matches your product, the facts that prove the match are there to be read.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>Why should product facts be written as text?</summary><p>Because AI shopping assistants match a shopper's request to product information they can read, and text is the form every system reads reliably. Amazon, Rakuten and LY Corporation all describe their assistants as working from product information, and none publishes that it reads text inside images.</p></details><details><summary>Can AI assistants read text inside product images?</summary><p>Sometimes, but no platform promises it. Google says it uses alt text along with computer vision and the page's content to understand an image, and Merchant Center forbids promotional text and watermarks on product images. Our advice is to repeat every fact shown in an image as text.</p></details><details><summary>Which facts matter most for Japanese shoppers?</summary><p>Size, capacity, weight and material with units, plus target user and use scene. A Rakuten executive asked shops to add ターゲット, 利用シーン, 顧客の声 and わかりやすいメリット on top of colour, material, size and model number, and Amazon's bullet examples include size, target age, capacity and country of origin.</p></details><details><summary>Should I use full-width or half-width numbers?</summary><p>Use one form consistently. Full-width １．０Ｌ and half-width 1.0L are different characters to a computer, and no platform promises that every system normalises them. Half-width digits and unit symbols are the usual choice in specification tables, and that is our recommendation.</p></details><details><summary>Do prices in Japan have to include tax?</summary><p>Yes, when a business displays prices to consumers in advance. The 総額表示 rule requires the price including consumption tax, with examples such as 11,000円（税込）. Merchant Center's specification also says to include VAT or GST in countries other than the US and Canada.</p></details><details><summary>How many product details can a Merchant Center feed carry?</summary><p>Merchant Center's product_detail attribute accepts up to 100 details. Each has a section name and attribute name of up to 140 characters and a value of up to 1,000 characters. Product highlights accept 2 to 100 entries of up to 150 characters each.</p></details><details><summary>How long can Amazon.co.jp bullet points be?</summary><p>Amazon's seller guide for Amazon.co.jp allows up to 5 bullet points per product and recommends keeping the five under 1,000 characters combined. It also recommends a title of about 60 characters and under 80, and search terms under 500 bytes.</p></details><details><summary>What is the PSE mark and should I mention it?</summary><p>It is the marking under Japan's Electrical Appliances and Materials Safety Act. METI says 特定電気用品 carry a ◇-shaped mark and other electrical products a ○-shaped mark, and only a notified business may apply it. Mention it only if the product carries it, with the correct mark type.</p></details><details><summary>Why must facts match across Amazon, Rakuten, my site and Merchant Center?</summary><p>Conflicting figures confuse shoppers and give an assistant comparing sources a conflict to resolve. Google recommends both structured data and a Merchant Center feed, and says structured data helps Merchant Center verify feeds against your site. Keep one master record and update every channel together.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>Amazon、対話型ショッピングアシスタント「Rufus」ベータ版を日本で導入 (8 November 2024; third-party news report: answers from product details, customer reviews and customer Q&amp;A), Web担当者Forum (Impress). <a href="https://webtan.impress.co.jp/n/2024/11/08/48097" rel="noopener">https://webtan.impress.co.jp/n/2024/11/08/48097</a> (checked 1 January 2027)</li><li>「楽天市場」のスマホアプリにエージェント型AIツール「Rakuten AI」を搭載 (7 January 2026; third-party report of Rakuten&#x27;s 5 January 2026 announcement: all app users, about 500 million items), ネットショップ担当者フォーラム (Impress). <a href="https://netshop.impress.co.jp/n/2026/01/07/15383" rel="noopener">https://netshop.impress.co.jp/n/2026/01/07/15383</a> (checked 1 January 2027)</li><li>楽天、会話型の「AIコンシェルジュ」で注文額17%増 (5 August 2026; interview with a Rakuten executive; survey of 1 to 25 May 2026 comparing purchases via search and via the AI concierge; item data advice), ネットショップ担当者フォーラム (Impress). <a href="https://netshop.impress.co.jp/e/2026/08/05/16435" rel="noopener">https://netshop.impress.co.jp/e/2026/08/05/16435</a> (checked 1 January 2027)</li><li>楽天市場に「AI店長」起用へ (5 August 2026; third-party report: tests at some shops planned by the end of 2026), ITmedia Mobile. <a href="https://www.itmedia.co.jp/mobile/articles/2608/05/news099.html" rel="noopener">https://www.itmedia.co.jp/mobile/articles/2608/05/news099.html</a> (checked 1 January 2027)</li><li>「Yahoo!ショッピング AIエージェント」提供開始 (25 February 2026), LY Corporation. <a href="https://www.lycorp.co.jp/ja/news/release/020144/" rel="noopener">https://www.lycorp.co.jp/ja/news/release/020144/</a> (checked 1 January 2027)</li><li>Alexa for Shopping: Amazon&#x27;s AI shopping assistant (published 13 May 2026, updated 13 November 2026: full availability in 13 countries including Japan; brings together Rufus and Alexa+), About Amazon. <a href="https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant" rel="noopener">https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant</a> (checked 1 January 2027)</li><li>Google image SEO best practices (alt text used along with computer vision and page content; last updated 2 March 2026), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/google-images" rel="noopener">https://developers.google.com/search/docs/appearance/google-images</a> (checked 1 January 2027)</li><li>Product data specification (required attributes, character limits), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/7052112?hl=en" rel="noopener">https://support.google.com/merchants/answer/7052112?hl=en</a> (checked 31 December 2026)</li><li>Free listings for products (surfaces where products can appear), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/13889434?hl=en-AU" rel="noopener">https://support.google.com/merchants/answer/13889434?hl=en-AU</a> (checked 31 December 2026)</li><li>Share your product data with Google (last updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google" rel="noopener">https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google</a> (checked 31 December 2026)</li><li>Merchant listing (Product, Offer) structured data: required and recommended properties, Google Search Central. <a href="https://developers.google.com/search/docs/appearance/structured-data/merchant-listing" rel="noopener">https://developers.google.com/search/docs/appearance/structured-data/merchant-listing</a> (checked 31 December 2026)</li><li>Amazon 商品登録マニュアル (title called the most important field; one main and up to eight sub-images), Amazon, sell.amazon.co.jp. <a href="https://sell.amazon.co.jp/learn/listing" rel="noopener">https://sell.amazon.co.jp/learn/listing</a> (checked 31 December 2026)</li><li>Amazon SEO とは (search terms under 500 bytes, 250 bytes in some categories; titles about 60 and under 80 characters; up to 5 bullets under 1,000 characters), Amazon, sell.amazon.co.jp. <a href="https://sell.amazon.co.jp/learn/seo" rel="noopener">https://sell.amazon.co.jp/learn/seo</a> (checked 31 December 2026)</li><li>No.6902 「総額表示」の義務付け (消費税法 Article 63), National Tax Agency (国税庁). <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm</a> (checked 31 December 2026)</li><li>電気用品安全法 届出・手続き: 表示 (◇ mark for 特定電気用品, ○ for others; four display items; last updated 26 June 2026), Ministry of Economy, Trade and Industry (経済産業省). <a href="https://www.meti.go.jp/policy/consumer/seian/denan/procedure_08.html" rel="noopener">https://www.meti.go.jp/policy/consumer/seian/denan/procedure_08.html</a> (checked 1 January 2027)</li><li>家庭用品品質表示法 製品別品質表示の手引き (繊維製品, 合成樹脂加工品, 電気機械器具, 雑貨工業品), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/household_goods/guide/" rel="noopener">https://www.caa.go.jp/policies/policy/representation/household_goods/guide/</a> (checked 1 January 2027)</li><li>表示規制の概要 (優良誤認表示, 有利誤認表示, 不実証広告規制), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/</a> (checked 31 December 2026)</li><li>Requirements for Japanese Text Layout (W3C Working Group Note, 11 August 2020), W3C. <a href="https://w3.org/TR/jlreq/" rel="noopener">https://w3.org/TR/jlreq/</a> (checked 1 January 2027)</li></ol>
+<p class="note">Official sources are Google Search Central and Merchant Center Help, Amazon's seller pages for Amazon.co.jp and About Amazon, LY Corporation's release, the National Tax Agency, METI, the Consumer Affairs Agency and W3C. The reports from Web担当者Forum, ネットショップ担当者フォーラム and ITmedia Mobile are third-party news reports of what Amazon and Rakuten announced. The kettle and all its figures are illustrative. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/japan-ecommerce/product-listing-optimization-japan/"><b>Product page optimisation for Japanese marketplaces</b><span>Titles, images, descriptions and reviews that help a listing sell on Amazon, Rakuten and Yahoo! Shopping.</span></a><a href="/paid-search-japan/google-shopping-ads-japan/"><b>Google Shopping ads and Merchant Center in Japan</b><span>Product feeds, tax-inclusive prices, store details and Shopping campaigns.</span></a><a href="/ai-shopping-assistants/rakuten-ai-concierge/"><b>Rakuten AI on Rakuten Ichiba</b><span>The AI concierge, the planned AI store manager and the item data Rakuten asks shops to add.</span></a><a href="/ai-shopping-assistants/ai-review-summaries/"><b>AI review summaries</b><span>How assistants summarise a product&#x27;s pros and cons, and what a brand can and cannot do.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/ai-shopping-assistants/">AI shopping assistants</a></li><li><a href="/ai-shopping-assistants/how-ai-picks-products/">How AI picks products</a></li><li><a href="/ai-shopping-assistants/branded-vs-non-branded/">Branded or not</a></li><li><a href="/ai-shopping-assistants/amazon-alexa-for-shopping-japan/">Amazon Alexa for Shopping</a></li><li><a href="/ai-shopping-assistants/rakuten-ai-concierge/">Rakuten AI</a></li><li><a href="/ai-shopping-assistants/yahoo-shopping-ai-agent/">Yahoo! Shopping AI agent</a></li><li><a href="/ai-shopping-assistants/ai-review-summaries/">AI review summaries</a></li><li><a href="/japan-ecommerce/product-listing-optimization-japan/">Product page optimisation for Japanese marketplaces</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Marketplace search ranking: Amazon and Rakuten</a></li><li><a href="/ai-search/how-ai-recommends-brands/">How AI recommends brands</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Japan&#x27;s stealth marketing rule</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li><li><a href="/ai-shopping-assistants/">AI shopping assistants</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>

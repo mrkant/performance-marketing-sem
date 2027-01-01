@@ -7,7 +7,7 @@ GROUPS = [
    {"title":"Paid search in Japan","href":"/paid-search-japan/","desc":"Google Ads and LINEヤフー広告 検索広告",
     "links":[("Click costs and budgets","/paid-search-japan/cpc-japan/"),("Google Ads in Japan","/paid-search-japan/google-ads-japan/"),("LINEヤフー広告 search ads","/paid-search-japan/yahoo-japan-search-ads/"),("Japanese keyword research","/paid-search-japan/japanese-keyword-research-ppc/"),("Account audit checklist","/paid-search-japan/google-ads-audit-checklist/"),("Wasted ad spend","/paid-search-japan/wasted-ad-spend/")]},
    {"title":"AI search and GEO","href":"/ai-search/","desc":"How AI answers choose and cite sources",
-    "links":[("How AI search engines work","/ai-search/how-ai-search-engines-work/"),("SEO vs GEO vs AEO","/ai-search/seo-vs-geo-aeo-llmo/"),("AI citations explained","/ai-search/citations/"),("Measure AI search visibility","/ai-search/measure-ai-search-visibility/")]},
+    "links":[("How AI search engines work","/ai-search/how-ai-search-engines-work/"),("SEO vs GEO vs AEO","/ai-search/seo-vs-geo-aeo-llmo/"),("AI citations explained","/ai-search/citations/"),("Measure AI search visibility","/ai-search/measure-ai-search-visibility/"),("AI shopping assistants","/ai-shopping-assistants/")]},
    {"title":"SEO in Japan","href":"/seo-japan/","desc":"Organic search: keywords, technical SEO, audits",
     "links":[("The complete guide","/marketing-intelligence/pages/seo-in-japan.html"),("Japanese keyword research","/seo-japan/japanese-keyword-research-seo/"),("Technical SEO","/seo-japan/technical-seo-japan/"),("hreflang for Japan","/seo-japan/hreflang-japan/"),("E-commerce SEO","/seo-japan/ecommerce-seo-japan/"),("SEO audit checklist","/seo-japan/seo-audit-checklist/"),("Recover a traffic drop","/seo-japan/seo-traffic-drop/"),("SEO costs in Japan","/marketing-costs-japan/seo-cost-japan/")]},
   ]},
@@ -26,6 +26,8 @@ GROUPS = [
     "links":[("Amazon Japan","/japan-ecommerce/amazon-japan/"),("Rakuten Ichiba","/japan-ecommerce/rakuten-ichiba/"),("Yahoo! Shopping","/japan-ecommerce/yahoo-shopping/"),("Resale marketplaces","/japan-ecommerce/resale-marketplaces/"),("Temu, SHEIN and others","/japan-ecommerce/chinese-ecommerce-platforms-japan/")]},
    {"title":"Selling and ranking","href":"/japan-ecommerce/amazon-seo-japan/","desc":"Search, ads and rules for shops",
     "links":[("Amazon and Rakuten search ranking","/japan-ecommerce/amazon-seo-japan/"),("Amazon and Rakuten ads","/japan-ecommerce/retail-media-japan/"),("Google Shopping ads","/paid-search-japan/google-shopping-ads-japan/"),("E-commerce law and compliance","/japan-ecommerce/ecommerce-law-japan/"),("Market size and growth","/japan-ecommerce/ecommerce-market-japan/"),("Marketplace costs","/marketing-costs-japan/ecommerce-marketplace-cost-japan/")]},
+   {"title":"AI shopping assistants","href":"/ai-shopping-assistants/","desc":"How marketplace AI and chatbots pick products",
+    "links":[("Amazon Alexa for Shopping","/ai-shopping-assistants/amazon-alexa-for-shopping-japan/"),("Rakuten AI","/ai-shopping-assistants/rakuten-ai-concierge/"),("Yahoo!ショッピング AI agent","/ai-shopping-assistants/yahoo-shopping-ai-agent/"),("Branded vs non-branded","/ai-shopping-assistants/branded-vs-non-branded/")]},
   ]},
  {"id":"budget","label":"Budget & measure","blurb":"Costs, agencies, results and the rules.",
   "cols":[

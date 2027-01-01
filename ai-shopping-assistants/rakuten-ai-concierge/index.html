@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rakuten AI concierge and AI店長 on Rakuten Ichiba | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="How the Rakuten AI concierge on Rakuten Ichiba works, what it draws on, the item data Rakuten asks shops to add, and the planned AI store manager (AI店長).">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/ai-shopping-assistants/rakuten-ai-concierge/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Rakuten AI concierge and AI店長 on Rakuten Ichiba | shashikant.jp">
+<meta property="og:description" content="How the Rakuten AI concierge on Rakuten Ichiba works, what it draws on, the item data Rakuten asks shops to add, and the planned AI store manager (AI店長).">
+<meta property="og:url" content="https://shashikant.jp/ai-shopping-assistants/rakuten-ai-concierge/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2027-01-01">
+<meta property="og:image" content="https://shashikant.jp/ai-shopping-assistants/og-ai-shopping-assistants.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI shopping assistants in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/ai-shopping-assistants/og-ai-shopping-assistants.png">
+<meta name="twitter:title" content="Rakuten AI concierge and AI店長 on Rakuten Ichiba | shashikant.jp">
+<meta name="twitter:description" content="How the Rakuten AI concierge on Rakuten Ichiba works, what it draws on, the item data Rakuten asks shops to add, and the planned AI store manager (AI店長).">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+pre{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0;overflow-x:auto;max-width:100%;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+pre code{font:inherit}
+:not(pre)>code{overflow-wrap:anywhere}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/ai-shopping-assistants/rakuten-ai-concierge/#webpage",
+   "url": "https://shashikant.jp/ai-shopping-assistants/rakuten-ai-concierge/",
+   "name": "Rakuten AI concierge and AI店長 on Rakuten Ichiba | shashikant.jp",
+   "description": "How the Rakuten AI concierge on Rakuten Ichiba works, what it draws on, the item data Rakuten asks shops to add, and the planned AI store manager (AI店長).",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/ai-shopping-assistants/rakuten-ai-concierge/#breadcrumb"
+   },
+   "dateModified": "2027-01-01"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/ai-shopping-assistants/rakuten-ai-concierge/#article",
+   "headline": "Rakuten AI on Rakuten Ichiba: the AI concierge and the AI store manager",
+   "description": "How the Rakuten AI concierge on Rakuten Ichiba works, what it draws on, the item data Rakuten asks shops to add, and the planned AI store manager (AI店長).",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/ai-shopping-assistants/og-ai-shopping-assistants.png",
+   "datePublished": "2027-01-01",
+   "dateModified": "2027-01-01",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/ai-shopping-assistants/rakuten-ai-concierge/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/ai-shopping-assistants/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Rakuten AI"
+    },
+    {
+     "@type": "Organization",
+     "name": "Rakuten Group"
+    },
+    {
+     "@type": "Thing",
+     "name": "AI shopping assistant"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "Rakuten AI concierge, 楽天市場 AIコンシェルジュ, Rakuten AI 楽天市場, AI店長 楽天, Rakuten Ichiba item data",
+   "citation": [
+    "https://www.lycorp.co.jp/ja/news/release/020929/",
+    "https://netshop.impress.co.jp/n/2026/01/07/15383",
+    "https://corp.rakuten.co.jp/news/press/2026/0602_01.html",
+    "https://netshop.impress.co.jp/e/2026/08/05/16435",
+    "https://www.itmedia.co.jp/mobile/articles/2608/05/news099.html",
+    "https://www.rakuten.co.jp/ec/ichiba_notice_202608/",
+    "https://www.rakuten.co.jp/ec/digitalplatform/",
+    "https://webservice.rakuten.co.jp/documentation/ichiba-item-search",
+    "https://corp.rakuten.co.jp/event/anniversary25th/history/",
+    "https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant",
+    "https://www.lycorp.co.jp/ja/news/release/020144/",
+    "https://www.lycorp.co.jp/ja/news/release/020421/",
+    "https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/ai-shopping-assistants/rakuten-ai-concierge/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "AI shopping assistants",
+     "item": "https://shashikant.jp/ai-shopping-assistants/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Rakuten AI",
+     "item": "https://shashikant.jp/ai-shopping-assistants/rakuten-ai-concierge/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/ai-shopping-assistants/rakuten-ai-concierge/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the Rakuten AI concierge?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is the conversational shopping assistant inside Rakuten Ichiba, built on Rakuten AI. A shopper describes a budget, purpose and use by text, voice or image, answers the concierge's follow-up questions and receives product suggestions from Rakuten Ichiba. Rakuten's June 2026 release describes it taking needs and budget by text or voice."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When did Rakuten AI become available on Rakuten Ichiba?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "According to a news report of Rakuten's announcement, it was added to the Rakuten Ichiba smartphone app for all users on 5 January 2026. It had been soft-launched inside the app from September 2024, when not every user could access it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What data does the concierge use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A news report of Rakuten's January 2026 announcement says it uses Rakuten Ichiba product information and price comparison information, and reflects trends from web search results. Use of Rakuten Group marketing data, behaviour and browsing history is described as a plan. Rakuten has not published how products are ranked inside answers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What item data does Rakuten ask shops to add?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In a news interview published on 5 August 2026, a Rakuten executive asked shops to fill in product information fully: colour, material, size and model number, plus the target user (ターゲット), use scenes (利用シーン), customer voice (顧客の声) and easy-to-understand benefits (わかりやすいメリット)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the concierge really increase order value?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A Rakuten executive reported that in a survey of 1 to 25 May 2026, concierge purchases had about 41% shorter decision time and about 17% higher average order value than purchases via ordinary search. These are Rakuten's own figures from comparing two groups, not a controlled test, so they do not show cause."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is AI店長 on Rakuten Ichiba?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "AI店長 is a planned AI store manager for each shop, announced on 5 August 2026 according to news reports. It would appear as an avatar, answer inquiries around the clock and support purchases. Tests at some shops were planned by the end of 2026, and no launch date has been set."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can advertising make the concierge recommend my product?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We found no Rakuten statement on whether RPP or other advertising affects concierge answers. Rakuten's transparency page says advertising does not affect ordinary search ranking, but that page is about marketplace search, not the concierge. Treat the concierge's selection logic as unpublished."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does Rakuten want more structured product data?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Rakuten's notice to shops of 17 September 2026 says it will improve AI recommendations and search accuracy by making product data more structured. In practice that means filling defined fields such as size and material, and keeping the same facts in the description as plain text."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I offer a reward for five-star reviews on Rakuten?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The Consumer Affairs Agency's Q&A says that if a business makes a five-star rating or particular comments a condition of a reward, the review becomes the business's own representation and must be labelled. Hiding that breaches 景品表示法's stealth marketing rule, in force since 1 October 2023."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/ai-shopping-assistants/rakuten-ai-concierge/#howto",
+   "name": "Prepare Rakuten Ichiba item data for the AI concierge",
+   "description": "Make the facts a conversational assistant needs readable on each item page, without claims you cannot support.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "List the situations buyers describe",
+     "text": "Write down the purposes, users and scenes your buyers mention in reviews and questions, in their own Japanese words.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/rakuten-ai-concierge/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Fill the structured fields",
+     "text": "Complete colour, material, size, model number and the genre attributes that Rakuten's shop tools offer.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/rakuten-ai-concierge/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Write the four extra elements",
+     "text": "State the target user, use scenes, an honest summary of customer feedback and clear benefits that follow from facts.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/rakuten-ai-concierge/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Move facts out of images",
+     "text": "Repeat every specification shown in a banner or image as plain text in the description.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/rakuten-ai-concierge/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Check price, tax and delivery",
+     "text": "Show the tax-inclusive price, shipping cost and stock status clearly so budget questions are answered fairly.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/rakuten-ai-concierge/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Review claims against the law",
+     "text": "Confirm every claim can be supported under 景品表示法 and that no review was obtained on conditions that make it your advertising.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/rakuten-ai-concierge/#step-6"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item"><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li><li><a href="/ai-shopping-assistants/">AI shopping assistants</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/seo-japan/seo-traffic-drop/">Recover a traffic drop</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item" data-current=""><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/japan-ecommerce/retail-media-japan/">Amazon and Rakuten ads</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-shopping-assistants/">AI shopping assistants</a></p><p class="sk-desc">How marketplace AI and chatbots pick products</p><ul><li><a href="/ai-shopping-assistants/amazon-alexa-for-shopping-japan/">Amazon Alexa for Shopping</a></li><li><a href="/ai-shopping-assistants/rakuten-ai-concierge/">Rakuten AI</a></li><li><a href="/ai-shopping-assistants/yahoo-shopping-ai-agent/">Yahoo!ショッピング AI agent</a></li><li><a href="/ai-shopping-assistants/branded-vs-non-branded/">Branded vs non-branded</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/ai-shopping-assistants/">AI shopping assistants</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/">Start here</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/how-ai-picks-products/">How AI picks</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/branded-vs-non-branded/">Branded or not</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/amazon-alexa-for-shopping-japan/">Amazon</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/rakuten-ai-concierge/" aria-current="page">Rakuten</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/yahoo-shopping-ai-agent/">Yahoo! Shopping</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/product-facts-for-ai/">Product facts</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/ai-review-summaries/">Review summaries</a><a class="sk-hubbar__link" href="/japan-ecommerce/">Japan e-commerce</a><a class="sk-hubbar__link" href="/ai-search/">AI search library</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/ai-shopping-assistants/">AI shopping assistants</a></li><li aria-current="page">Rakuten AI</li></ol></nav>
+<article>
+<h1>Rakuten AI on Rakuten Ichiba: the AI concierge and the AI store manager</h1>
+<p class="standfirst">Rakuten Ichiba now lets shoppers describe what they need in their own words and get suggestions from an AI concierge. This page sets out what Rakuten has said about it, what it has not said, and what a shop can sensibly prepare.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2027-01-01">1 January 2027</time> · <a href="/japan-ecommerce/sources-and-method/">How these guides are sourced and checked</a> · about 18 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">Rakuten AI is the conversational assistant built into Rakuten Ichiba. Shoppers describe a budget, purpose and use by text, voice or image, answer its follow-up questions and get product suggestions. According to news reports of Rakuten's announcements, it draws on Rakuten Ichiba product and price comparison data, and Rakuten has asked shops to fill in item details such as target user, use scene and clear benefits.</p>
+<ul><li>Rakuten AI was added to the Rakuten Ichiba app for <strong>all users</strong>, announced on <strong>5 January 2026</strong>, after a soft launch that began in <strong>September 2024</strong> (news report).</li><li>Rakuten's own release of <strong>2 June 2026</strong> describes an <strong>AI concierge</strong> that takes needs and budget by text or voice, with a summer camping gear example.</li><li>A Rakuten executive asked shops to add <strong>「ターゲット」「利用シーン」「顧客の声」「わかりやすいメリット」</strong> on top of colour, material, size and model number (news interview, 5 August 2026).</li><li>A per-shop <strong>AI店長</strong> (AI store manager) was announced on 5 August 2026 with tests at some shops planned by the end of 2026 and <strong>no launch date</strong> (news report).</li></ul>
+</section>
+
+<h2>What is Rakuten AI on Rakuten Ichiba?</h2>
+<p>Rakuten AI is Rakuten Group's AI assistant, and on Rakuten Ichiba (楽天市場) it works as a shopping concierge: a chat window where a shopper says what they are trying to do and the assistant suggests products from the marketplace. Instead of typing a short keyword such as テント and scrolling through results, the shopper can describe the situation, the budget and who the item is for, then answer a few questions until the suggestions fit.</p>
+<p>Rakuten calls the shopping feature an AIコンシェルジュ (AI concierge). A news report of Rakuten's January 2026 announcement describes Rakuten AI as an エージェント型AIツール, an "agent-type" AI tool, meaning it does more than answer a single question: it asks back, narrows the need and then proposes products. Rakuten has also announced a second, separate idea for shops, the AI店長 or AI store manager, which is covered further down this page.</p>
+<p>For a seller the practical point is simple. A growing share of shoppers can now reach products through a conversation rather than through a keyword search, and the assistant has to find a match between what the shopper said and what each item page says. The general mechanics shared by all marketplace assistants are explained on this hub's page about how AI shopping assistants choose products; this page stays with Rakuten Ichiba.</p>
+
+<h2>How did Rakuten AI arrive on Rakuten Ichiba?</h2>
+<p>Rakuten Ichiba itself opened in May 1997 with 13 shops, according to Rakuten Group's own company history. The AI concierge is a much more recent layer on top of that marketplace. The dates below come from Rakuten's own release where one exists, and otherwise from news reports of what Rakuten announced.</p>
+<div class="tablewrap"><table>
+<caption>Rakuten AI on Rakuten Ichiba: timeline of announcements</caption>
+<thead><tr><th scope="col">Date</th><th scope="col">What happened</th><th scope="col">Source type</th></tr></thead>
+<tbody>
+<tr><td>September 2024</td><td>Rakuten AI soft-launched inside the Rakuten Ichiba app, not yet available to every user.</td><td>News report of Rakuten's announcement</td></tr>
+<tr><td>July 2025</td><td>Rakuten Group and Rakuten Mobile began full provision of Rakuten AI, including in the Rakuten Link app for Rakuten Mobile subscribers.</td><td>News report</td></tr>
+<tr><td>5 January 2026</td><td>Rakuten announced that Rakuten AI was available to all users of the Rakuten Ichiba smartphone app, reached from an icon at the bottom right of the home screen.</td><td>News report of Rakuten's announcement</td></tr>
+<tr><td>2 June 2026</td><td>For Rakuten Super SALE, Rakuten added a Rakuten AI icon on the sale page so shoppers could ask the AI concierge for sale items by text or voice, and introduced a Discovery Recommendation feed in the app's 「探す」 tab.</td><td>Rakuten Group press release</td></tr>
+<tr><td>5 August 2026</td><td>At the Rakuten AI Optimism event, Rakuten announced the AI店長 plan, and a Rakuten executive gave survey figures and advice to shops on item data.</td><td>News reports</td></tr>
+<tr><td>17 September 2026</td><td>Rakuten published a notice to shops about new initiatives, including more structured product data to improve AI recommendations and search accuracy, together with a revision of the basic shop fee.</td><td>Rakuten notice to shops</td></tr>
+</tbody></table></div>
+<p class="note">The 2026 sale dates and fee details are outside the scope of this page. See <a href="/japan-ecommerce/rakuten-ichiba/">selling on Rakuten Ichiba</a> for the shop side of the marketplace.</p>
+
+<h2>How do shoppers use the AI concierge?</h2>
+<p>A shopper opens the concierge, describes what they want, and then answers the concierge's questions. The January 2026 report says users can enter a budget, a purpose and a use scene, and that input can be text, voice or an image. The concierge then asks questions back, and Rakuten's stated reason is that a dialogue makes a shopper's unstated needs easier to surface, which should make the suggestions more accurate.</p>
+<p>Rakuten's June 2026 release gives two sample requests for the sale: 「夏のキャンプ用品を予算3万円以内で揃えたい」 (put together summer camping gear within a ¥30,000 budget) and 「子ども向けに人気の水遊びグッズを探したい」 (find popular water toys for children). Neither names a product or brand. Both describe a situation, a person and, in the first case, a limit. That is the typical shape of a concierge request, and it is quite different from a keyword search.</p>
+<p>A news interview with the Rakuten executive responsible for marketplace merchandising, published on 5 August 2026, describes how this plays out. Asked about tasty sweets, the concierge first asked which kind of sweets the user meant and offered five categories. Asked about sleep with a ¥10,000 budget, it proposed three categories and then narrowed the results as the user gave more detail. According to the same report, the concierge is used most for gifts and other purchases where the shopper has no clear picture of the product yet, while a normal keyword search remains more convenient when the shopper already knows the exact product name or model number.</p>
+<div class="card"><h3>Keyword search and concierge request side by side (illustrative)</h3>
+<p><strong>Keyword search:</strong> テント 2人用 軽量. The shopper already knows the category and two attributes, and the search engine ranks items that match those words.</p>
+<p><strong>Concierge request:</strong> "My partner and I are going camping for the first time in May, we travel by train, and we want to spend under ¥30,000 on a tent and something to sleep on." The concierge has to infer that weight and packed size matter, that the buyers are beginners, that the season calls for a certain warmth, and that the budget covers more than one item. It may then ask whether they need a ground sheet or how cold the nights will be.</p>
+<p>The example is ours, written to show the difference. It is not output from Rakuten AI.</p></div>
+<p>The same interview notes that the executive described the assistant as combining general knowledge about product attributes with the product information itself, giving the example that for an office bag it tends to favour A4 size and a leather-like material. In plain words: the assistant brings its own idea of what matters for a category, then looks for items whose pages show those qualities.</p>
+
+<h2>What information does the concierge draw on?</h2>
+<p>According to the January 2026 report of Rakuten's announcement, Rakuten AI uses Rakuten Ichiba's product information and price comparison information, and reflects trends such as climate, fashions and social conditions from ordinary web search results. It suggests products from a range the report puts at about 500 million items on Rakuten Ichiba. The same report says Rakuten plans to use Rakuten Group marketing data so that suggestions fit each user's needs more closely, and that Rakuten aims for a personalised shopping experience for each person.</p>
+<p>The August 2026 interview adds that Rakuten ID links data from more than 70 services, and that future updates are meant to teach the AI each shop's expertise and customer service know-how, together with user behaviour and browsing history. Those are plans as described in a news report, not a published specification.</p>
+<div class="tablewrap"><table>
+<caption>What Rakuten has said the concierge uses, and what it has not published</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">Status</th></tr></thead>
+<tbody>
+<tr><td>Rakuten Ichiba product information</td><td>Stated (news report of Rakuten's January 2026 announcement)</td></tr>
+<tr><td>Price comparison information</td><td>Stated (same report)</td></tr>
+<tr><td>Trends taken from web search results</td><td>Stated (same report)</td></tr>
+<tr><td>The conversation itself, including follow-up answers</td><td>Stated (same report and Rakuten's June 2026 release)</td></tr>
+<tr><td>Rakuten Group marketing data, behaviour and browsing history</td><td>Described as plans (news reports)</td></tr>
+<tr><td>How products are ranked or chosen inside the answer</td><td>Not published</td></tr>
+<tr><td>Whether advertising such as RPP affects concierge answers</td><td>We found no Rakuten statement either way</td></tr>
+<tr><td>How often the model or its data is refreshed</td><td>Not published</td></tr>
+</tbody></table></div>
+<p>It is worth being precise about the gap. Rakuten publishes a page on the transparency and fairness of its platform that covers how ordinary search works and says advertising does not affect search ranking. That page is about the marketplace search, not the concierge. Until Rakuten says otherwise, treat the concierge's selection logic as unpublished and avoid any claim, from an agency or a tool, that a particular trick "makes Rakuten AI pick you". How marketplace search ordering works is covered separately in <a href="/japan-ecommerce/amazon-seo-japan/">marketplace search ranking on Amazon and Rakuten</a>, and Rakuten's ad products in <a href="/japan-ecommerce/rakuten-rpp/">Rakuten advertising (RPP and more)</a>.</p>
+
+<h2>What results has Rakuten reported for the concierge?</h2>
+<p>In the August 2026 interview, the Rakuten executive gave two figures from a survey covering 1 to 25 May 2026 that compared purchases made through ordinary search with purchases made through the AI concierge. Purchase decision time was about 41% shorter for concierge purchases, and the average order value was about 17% higher. Her explanation was that choosing products through a conversation shortened the selection process.</p>
+<p>Read these as Rakuten's own figures from a comparison of two groups, not as the result of a controlled test. The report gives no further method. People who choose to open a concierge may already differ from people who type a keyword: they may be buying gifts, buying several items at once, or shopping for something unfamiliar, and any of those could change both decision time and basket size on its own. The figures say the two groups behaved differently in that period. They do not show how much of the difference the concierge caused, and they say nothing about any single shop.</p>
+<p class="note">Figures are quoted as the news report states them. shashikant.jp has not tested them.</p>
+
+<h2>What item data does Rakuten ask shops to add?</h2>
+<p>Rakuten's advice, as reported from the August 2026 interview, is to fill in product information fully so that the concierge can select your items. The executive listed the familiar specification fields, colour, material, size and model number, and then four further elements: 「ターゲット」 (who the product is for), 「利用シーン」 (the situations in which it is used), 「顧客の声」 (what customers say) and 「わかりやすいメリット」 (benefits that are easy to understand).</p>
+<p>The four extra elements map neatly onto the way concierge requests are phrased. A shopper rarely says "polyester 210D, 2.1 kg". They say "for two beginners, travelling by train, in May". If an item page never says who it is for or where it is used, the assistant has to guess from the specifications, and a guess is a weaker match than a plain statement.</p>
+<dl class="defs">
+<dt>ターゲット (target user)</dt>
+<dd>Write who the item suits in ordinary words: beginners, families with small children, people living alone, older users who find small buttons hard. Be honest about who it does not suit as well. A statement such as "not designed for winter camping" helps a shopper and an assistant avoid a poor match.</dd>
+<dt>利用シーン (use scene)</dt>
+<dd>Describe concrete situations: a weekend trip by train, a balcony, a small kitchen, a school event. Tie each scene to a fact, for example "packs to 40 × 15 cm, fits in a large backpack" rather than "easy to carry".</dd>
+<dt>顧客の声 (customer voice)</dt>
+<dd>Reflect what real buyers say, from genuine reviews and questions. Summarise patterns honestly and never invent quotes. The rules on reviews are covered in the section on rules below.</dd>
+<dt>わかりやすいメリット (clear benefits)</dt>
+<dd>Turn each specification into the benefit it gives, in one short sentence. "Aluminium poles" becomes "aluminium poles keep the packed weight low". The benefit should follow from a fact on the page, not from a superlative.</dd>
+</dl>
+<div class="card"><h3>Worked example: thin and complete item data for a compact tent (illustrative)</h3>
+<p>The product, figures and wording below are invented to show the idea. They are not from a real listing.</p>
+<div class="tablewrap"><table>
+<caption>The same two-person tent described two ways (example figures)</caption>
+<thead><tr><th scope="col">Element</th><th scope="col">Thin version</th><th scope="col">Complete version</th></tr></thead>
+<tbody>
+<tr><td>Specifications</td><td>Shown only inside images</td><td>As text: 2 persons, floor 210 × 130 cm, packed 40 × 15 cm, 2.1 kg, polyester fly, aluminium poles, model number</td></tr>
+<tr><td>Target user</td><td>Not stated</td><td>First-time campers and solo or pair travellers; not designed for snow</td></tr>
+<tr><td>Use scene</td><td>"For outdoor fun"</td><td>Spring to autumn campsites, trips by train or bicycle, pitching alone in about 10 minutes after one practice (example claim that the shop would need to have tested)</td></tr>
+<tr><td>Customer voice</td><td>None</td><td>An honest summary of recurring review points, for example that the inner tent is snug for two adults with large bags</td></tr>
+<tr><td>Clear benefits</td><td>"Highest quality!"</td><td>Light enough to carry on foot; colour-coded poles make pitching easier; the ¥ price shown includes consumption tax</td></tr>
+</tbody></table></div>
+<p>A request like "a light tent for two beginners going by train in May, under ¥30,000" can be matched against the complete version on several points. Against the thin version there is almost nothing to match except the category. Whether the concierge will actually recommend the complete version is not something anyone outside Rakuten can promise; what the shop can control is whether the facts are there to be read.</p></div>
+<p>Two cautions follow from the example. First, every statement becomes a claim under Japanese advertising law, so "pitches in 10 minutes" must be something the shop has actually checked. Second, writing for the concierge is not a reason to stuff keywords into the page: a clear statement of who, where and why serves a human reader and an assistant in the same way. Titles, images and copy in general are covered in <a href="/japan-ecommerce/product-listing-optimization-japan/">product page optimisation for Japanese marketplaces</a>, and how to write specifications as readable text is covered in <a href="/ai-shopping-assistants/product-facts-for-ai/">product facts as text</a>.</p>
+
+<h2>What is the AI store manager (AI店長)?</h2>
+<p>The AI店長 is a planned AI "store manager" for each shop on Rakuten Ichiba. According to a news report of Rakuten chairman and president Hiroshi Mikitani's presentation at the Rakuten AI Optimism event on 5 August 2026, each shop's manager would appear as an avatar, handle inquiries 24 hours a day, 365 days a year, support purchases and reflect the character of the individual shop. The report says Rakuten plans test operation at some shops before the end of 2026 and that no launch date has been set.</p>
+<p>Two points in the report matter most for shops. It says the quality of the AI店長's answers depends on how complete the product pages are (「商品ページの充実度に左右される」), and that the write-ups shops already place on their pages, such as background knowledge about the product (うんちく) and the shop's stated philosophy, would shape each manager's personality. In other words, the same item data that helps the concierge would also be the raw material for a shop's own AI manager.</p>
+<p>As of 1 January 2027 we have not seen an official Rakuten announcement of a launch date. Treat the AI店長 as a plan, not a feature, until Rakuten publishes terms for shops. If it arrives, the practical questions will be which shops can use it, what it may say about prices and stock, how it handles questions it cannot answer, and who is responsible for a wrong answer.</p>
+
+<h2>What did Rakuten's September 2026 notice say about structured product data?</h2>
+<p>On 17 September 2026 Rakuten published a notice to shops titled 「楽天市場の新たな取り組みと基本出店料改定について」 about new initiatives and a revision of the basic shop fee. Among the initiatives, Rakuten said it would improve AI recommendations and search accuracy by making product data more structured. The merchant pages where such notices sit cannot be read from outside the shop area, so this page reports only that headline point; shops should read the notice and any follow-up manuals in their own account.</p>
+<p>Structured product data means facts held in defined fields, such as a size field, a material field or a capacity field, rather than only in free text or images. Rakuten already exposes some item data as separate fields in its public Item Search API for developers: the documentation lists fields such as itemName (商品名), catchcopy (キャッチコピー), itemCaption (商品説明文), itemPrice, taxFlag (税込・税別の区分), postageFlag, reviewCount, reviewAverage, genreId and attributeIds (商品の属性ID). That is an API for outside developers, not a description of the concierge, but it shows that Rakuten thinks of an item as a set of fields, including genre-specific attributes.</p>
+<p>The practical reading for a shop is straightforward. Where Rakuten's shop tools offer a structured field for a fact, fill the field, and keep the same fact in the description in plain Japanese. A fact held in both places is easier for search filters, the concierge and a human reader to use than a fact held only in a banner image.</p>
+
+<h2>What else has Rakuten announced around the concierge?</h2>
+<p>Discovery Recommendation (ディスカバリーレコメンデーション) is a feed in the app's 「探す」 tab. Rakuten's June 2026 release says it shows product images, videos and product page information matched to each user's interests, to help users meet products they have not seen. The August 2026 interview adds that it shows content made by shops, that video content had higher click-through than static images, and that the executive asked shops to prepare more video and more reading content such as first-hand experience and product stories.</p>
+<p>On the shop side, the same interview lists tools grouped as Rakuten AI for RMS, Rakuten's shop management system: R-Storefront for product management, R-Messe for inquiries, R-Karte for data analysis, a review check tool and a store support chat. Availability and terms are for each shop to confirm in RMS; this page does not describe them further because their manuals are not public.</p>
+
+<h2>What does a shop control, and what does it not?</h2>
+<div class="tablewrap"><table>
+<caption>Shop controls and platform decisions for Rakuten AI</caption>
+<thead><tr><th scope="col">The shop controls</th><th scope="col">Rakuten decides</th></tr></thead>
+<tbody>
+<tr><td>Product names, catch copy and descriptions as text</td><td>Which items the concierge considers and in what order</td></tr>
+<tr><td>Structured fields: colour, material, size, model number and genre attributes</td><td>How general product knowledge is weighed against item data</td></tr>
+<tr><td>Target user, use scenes and clear benefits written on the page</td><td>How personal data and browsing history are used</td></tr>
+<tr><td>Price, tax-inclusive display, shipping cost and stock</td><td>How price comparison information is used</td></tr>
+<tr><td>Product quality, instructions and customer service, which shape genuine reviews</td><td>How reviews are summarised, if at all, in an answer</td></tr>
+<tr><td>Video and reading content for discovery feeds</td><td>Which content appears in Discovery Recommendation</td></tr>
+</tbody></table></div>
+<p>The left column is ordinary good shop management. None of it is a secret technique, and none of it guarantees a mention. That is the honest position for every marketplace assistant in Japan today.</p>
+
+<h2>How does Rakuten AI compare with Amazon and Yahoo! Shopping?</h2>
+<p>All three large Japanese marketplaces now have a conversational assistant, and the differences are mostly in what each company has published. Amazon says its Alexa for Shopping assistant, which brings together the earlier Rufus assistant and Alexa+, is fully available in 13 countries including Japan; see <a href="/ai-shopping-assistants/amazon-alexa-for-shopping-japan/">Amazon.co.jp Alexa for Shopping</a>. LY Corporation launched the Yahoo!ショッピング AI agent on 25 February 2026 and added AIおまかせ比較, which compared about 15 to 20 products on criteria the shopper chose; LY renewed it as AIベスト提案 on 28 October 2026; see <a href="/ai-shopping-assistants/yahoo-shopping-ai-agent/">Yahoo!ショッピング AI agent</a>. Rakuten's distinctive points are the reported emphasis on the Rakuten ID and group data, the Discovery Recommendation feed and the planned per-shop AI店長.</p>
+<p>Outside Japan the same pattern is visible: Amazon's assistant works across several countries, and general-purpose AI search such as Google's AI Mode, available in Japanese since 9 September 2025, also answers shopping questions. Rakuten Ichiba is a Japanese marketplace, so for a foreign brand the Rakuten concierge is a Japan-only channel. Korea's marketplaces are covered on later pages of this site.</p>
+
+<h2>How can a shop check whether its changes help?</h2>
+<p>There is no official report that tells a shop how often the concierge suggests its items, so any check is indirect. The general principles are the same as for other AI answers, covered in <a href="/ai-search/share-of-voice/">share of voice in AI answers</a>.</p>
+<ul>
+<li><strong>Answers vary.</strong> The same request can produce different suggestions on different days or for different signed-in users. One screenshot is an anecdote, not a measurement.</li>
+<li><strong>Look at patterns, not a rank.</strong> Ask the kinds of situation questions your buyers would ask, across several phrasings, and note whether your item appears at all and how it is described.</li>
+<li><strong>Compare before and after.</strong> Record what you see before changing item data, change one thing, and look again after a reasonable interval, remembering that Rakuten has not published how quickly changes are reflected.</li>
+<li><strong>Watch the described facts.</strong> If the concierge describes your product wrongly, the first place to look is your own page: a missing or ambiguous fact is the most likely cause you can fix.</li>
+<li><strong>Keep sales data as the final test.</strong> Orders, conversion and returns in RMS tell you more than any single AI answer.</li>
+</ul>
+
+<h2>What rules apply to item data and reviews?</h2>
+<p>Everything a shop writes for the concierge is a representation to consumers and falls under the same Japanese rules as any product page.</p>
+<ul>
+<li><strong>Misleading claims.</strong> 景品表示法 (the Act against Unjustifiable Premiums and Misleading Representations) prohibits representations that make quality or terms look better than they are. A benefit written for an AI must be as true as one written for a person.</li>
+<li><strong>Stealth marketing.</strong> Since 1 October 2023, advertising that hides the fact that it is advertising breaches 景品表示法, and the advertiser is the party regulated. The Consumer Affairs Agency's Q&A says that if a business makes a five-star rating, or particular comments, a condition of a reward, the resulting review is treated as the business's own representation and must be labelled as such. Asking a customer to turn an honest opinion into a more favourable one has the same effect. See <a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Japan's stealth marketing rule</a>.</li>
+<li><strong>Tax-inclusive prices.</strong> Prices shown to consumers in advance must include consumption tax under the 総額表示 rule. A budget question such as "under ¥30,000" is only answered fairly if the displayed price is the total.</li>
+<li><strong>Rakuten's own rules.</strong> Rakuten has its own guidelines for shops and reviews. Check them in RMS before running any review campaign.</li>
+</ul>
+<p>How assistants summarise reviews, and what a brand can and cannot do about a repeated complaint, is covered in <a href="/ai-shopping-assistants/ai-review-summaries/">AI review summaries</a>.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>What is the Rakuten AI concierge?</summary><p>It is the conversational shopping assistant inside Rakuten Ichiba, built on Rakuten AI. A shopper describes a budget, purpose and use by text, voice or image, answers the concierge's follow-up questions and receives product suggestions from Rakuten Ichiba. Rakuten's June 2026 release describes it taking needs and budget by text or voice.</p></details><details><summary>When did Rakuten AI become available on Rakuten Ichiba?</summary><p>According to a news report of Rakuten's announcement, it was added to the Rakuten Ichiba smartphone app for all users on 5 January 2026. It had been soft-launched inside the app from September 2024, when not every user could access it.</p></details><details><summary>What data does the concierge use?</summary><p>A news report of Rakuten's January 2026 announcement says it uses Rakuten Ichiba product information and price comparison information, and reflects trends from web search results. Use of Rakuten Group marketing data, behaviour and browsing history is described as a plan. Rakuten has not published how products are ranked inside answers.</p></details><details><summary>What item data does Rakuten ask shops to add?</summary><p>In a news interview published on 5 August 2026, a Rakuten executive asked shops to fill in product information fully: colour, material, size and model number, plus the target user (ターゲット), use scenes (利用シーン), customer voice (顧客の声) and easy-to-understand benefits (わかりやすいメリット).</p></details><details><summary>Does the concierge really increase order value?</summary><p>A Rakuten executive reported that in a survey of 1 to 25 May 2026, concierge purchases had about 41% shorter decision time and about 17% higher average order value than purchases via ordinary search. These are Rakuten's own figures from comparing two groups, not a controlled test, so they do not show cause.</p></details><details><summary>What is AI店長 on Rakuten Ichiba?</summary><p>AI店長 is a planned AI store manager for each shop, announced on 5 August 2026 according to news reports. It would appear as an avatar, answer inquiries around the clock and support purchases. Tests at some shops were planned by the end of 2026, and no launch date has been set.</p></details><details><summary>Can advertising make the concierge recommend my product?</summary><p>We found no Rakuten statement on whether RPP or other advertising affects concierge answers. Rakuten's transparency page says advertising does not affect ordinary search ranking, but that page is about marketplace search, not the concierge. Treat the concierge's selection logic as unpublished.</p></details><details><summary>Why does Rakuten want more structured product data?</summary><p>Rakuten's notice to shops of 17 September 2026 says it will improve AI recommendations and search accuracy by making product data more structured. In practice that means filling defined fields such as size and material, and keeping the same facts in the description as plain text.</p></details><details><summary>Can I offer a reward for five-star reviews on Rakuten?</summary><p>No. The Consumer Affairs Agency's Q&A says that if a business makes a five-star rating or particular comments a condition of a reward, the review becomes the business's own representation and must be labelled. Hiding that breaches 景品表示法's stealth marketing rule, in force since 1 October 2023.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>「お得」を重視するAI利用傾向を踏まえ、「AIベスト提案」を提供開始 (28 October 2026: AIおまかせ比較 renewed as AIベスト提案; price, delivery, rating and best tabs), LY Corporation. <a href="https://www.lycorp.co.jp/ja/news/release/020929/" rel="noopener">https://www.lycorp.co.jp/ja/news/release/020929/</a> (checked 1 January 2027)</li><li>「楽天市場」のスマホアプリにエージェント型AIツール「Rakuten AI」を搭載 (7 January 2026; third-party report of Rakuten&#x27;s 5 January 2026 announcement: all app users, about 500 million items), ネットショップ担当者フォーラム (Impress). <a href="https://netshop.impress.co.jp/n/2026/01/07/15383" rel="noopener">https://netshop.impress.co.jp/n/2026/01/07/15383</a> (checked 1 January 2027)</li><li>「楽天市場」、AI活用による「楽天スーパーSALE」のお買い物体験を強化 (2 June 2026: AI concierge by text or voice; Discovery Recommendation), Rakuten Group. <a href="https://corp.rakuten.co.jp/news/press/2026/0602_01.html" rel="noopener">https://corp.rakuten.co.jp/news/press/2026/0602_01.html</a> (checked 31 December 2026)</li><li>楽天、会話型の「AIコンシェルジュ」で注文額17%増 (5 August 2026; interview with a Rakuten executive; survey of 1 to 25 May 2026 comparing purchases via search and via the AI concierge; item data advice), ネットショップ担当者フォーラム (Impress). <a href="https://netshop.impress.co.jp/e/2026/08/05/16435" rel="noopener">https://netshop.impress.co.jp/e/2026/08/05/16435</a> (checked 1 January 2027)</li><li>楽天市場に「AI店長」起用へ (5 August 2026; third-party report: tests at some shops planned by the end of 2026), ITmedia Mobile. <a href="https://www.itmedia.co.jp/mobile/articles/2608/05/news099.html" rel="noopener">https://www.itmedia.co.jp/mobile/articles/2608/05/news099.html</a> (checked 1 January 2027)</li><li>楽天市場の新たな取り組みと基本出店料改定について (structured product data and search accuracy; 17 September 2026), Rakuten Group. <a href="https://www.rakuten.co.jp/ec/ichiba_notice_202608/" rel="noopener">https://www.rakuten.co.jp/ec/ichiba_notice_202608/</a> (checked 31 December 2026)</li><li>プラットフォームの透明性及び公平性の向上に関する取り組みについて (search logic; advertising does not affect search ranking), Rakuten Group, 楽天市場出店案内. <a href="https://www.rakuten.co.jp/ec/digitalplatform/" rel="noopener">https://www.rakuten.co.jp/ec/digitalplatform/</a> (checked 31 December 2026)</li><li>Rakuten Ichiba Item Search API (item fields such as itemName, catchcopy, itemCaption, taxFlag, reviewAverage, genreId, attributeIds), Rakuten Developers. <a href="https://webservice.rakuten.co.jp/documentation/ichiba-item-search" rel="noopener">https://webservice.rakuten.co.jp/documentation/ichiba-item-search</a> (checked 1 January 2027)</li><li>楽天グループ25年のあゆみ (楽天市場 opened May 1997 with 13 shops), Rakuten Group. <a href="https://corp.rakuten.co.jp/event/anniversary25th/history/" rel="noopener">https://corp.rakuten.co.jp/event/anniversary25th/history/</a> (checked 31 December 2026)</li><li>Alexa for Shopping: Amazon&#x27;s AI shopping assistant (published 13 May 2026, updated 13 November 2026: full availability in 13 countries including Japan; brings together Rufus and Alexa+), About Amazon. <a href="https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant" rel="noopener">https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant</a> (checked 1 January 2027)</li><li>「Yahoo!ショッピング AIエージェント」提供開始 (25 February 2026), LY Corporation. <a href="https://www.lycorp.co.jp/ja/news/release/020144/" rel="noopener">https://www.lycorp.co.jp/ja/news/release/020144/</a> (checked 1 January 2027)</li><li>「AIおまかせ比較」提供開始 (20 May 2026: about 15 to 20 products compared; agent transaction value above 15%; purchase rate 1.5x non-users, company figures), LY Corporation. <a href="https://www.lycorp.co.jp/ja/news/release/020421/" rel="noopener">https://www.lycorp.co.jp/ja/news/release/020421/</a> (checked 1 January 2027)</li><li>AI モードの日本語での提供開始 (9 September 2025), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/" rel="noopener">https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/</a> (checked 31 December 2026)</li><li>ステルスマーケティング: a breach of 景品表示法 from 1 October 2023; the advertiser is regulated, Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing</a> (checked 31 December 2026)</li><li>Q&amp;A on stealth marketing (ステルスマーケティングに関するQ&amp;A), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/stealth_marketing/</a> (checked 31 December 2026)</li><li>表示規制の概要 (優良誤認表示, 有利誤認表示, 不実証広告規制), Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/</a> (checked 31 December 2026)</li><li>No.6902 「総額表示」の義務付け (消費税法 Article 63), National Tax Agency (国税庁). <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm</a> (checked 31 December 2026)</li></ol>
+<p class="note">Official sources are Rakuten Group's press release, notice to shops, transparency page, company history and developer documentation; Amazon's and LY Corporation's own pages; Google's Japan blog; and the Consumer Affairs Agency and National Tax Agency pages. The reports from ネットショップ担当者フォーラム and ITmedia Mobile are third-party news reports of what Rakuten announced, and figures from them are Rakuten's own claims. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/ai-shopping-assistants/product-facts-for-ai/"><b>Product facts as text for AI assistants</b><span>Which specs and attributes to write as text so an assistant can match them to a question.</span></a><a href="/ai-shopping-assistants/how-ai-picks-products/"><b>How AI shopping assistants choose products</b><span>Search, chatbots and marketplace assistants: what each reads before it names a product.</span></a><a href="/japan-ecommerce/rakuten-ichiba/"><b>Selling on Rakuten Ichiba</b><span>Plans, campaigns and running a Rakuten shop.</span></a><a href="/japan-ecommerce/product-listing-optimization-japan/"><b>Product page optimisation for Japanese marketplaces</b><span>Titles, images, descriptions and reviews that help a listing sell on Amazon, Rakuten and Yahoo! Shopping.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/ai-shopping-assistants/">AI shopping assistants</a></li><li><a href="/ai-shopping-assistants/how-ai-picks-products/">How AI picks products</a></li><li><a href="/ai-shopping-assistants/branded-vs-non-branded/">Branded or not</a></li><li><a href="/ai-shopping-assistants/amazon-alexa-for-shopping-japan/">Amazon Alexa for Shopping</a></li><li><a href="/ai-shopping-assistants/yahoo-shopping-ai-agent/">Yahoo! Shopping AI agent</a></li><li><a href="/ai-shopping-assistants/product-facts-for-ai/">Product facts as text</a></li><li><a href="/ai-shopping-assistants/ai-review-summaries/">AI review summaries</a></li><li><a href="/japan-ecommerce/product-listing-optimization-japan/">Product page optimisation for Japanese marketplaces</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Marketplace search ranking: Amazon and Rakuten</a></li><li><a href="/ai-search/how-ai-recommends-brands/">How AI recommends brands</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Japan&#x27;s stealth marketing rule</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li><li><a href="/ai-shopping-assistants/">AI shopping assistants</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>
