@@ -47,7 +47,7 @@ GROUPS = [
   ]},
 ]
 TOOLS = ("Free tools","/free-tools/")
-ABOUT = [("About","/about.html"),("What I do","/search-media-ecommerce.html"),("Career journey","/journey.html"),("Selected work","/selected-work.html"),("Japan and APAC","/japan-apac.html"),("Services","/services.html"),("Contact","/contact.html")]
+ABOUT = [("About","/about.html"),("What I do","/search-media-ecommerce.html"),("Career journey","/journey.html"),("Selected work","/selected-work.html"),("Japan and APAC","/japan-apac.html"),("Contact","/contact.html")]
 ALL_GUIDES = ("Browse all guides","/insights.html")
 LANGS = [("English","/","en"),("日本語","/ja/","ja"),("한국어","/ko/","ko"),("हिंदी","/hi/","hi")]
 FOOTER_SITE = [("How the guides are made","/marketing-costs-japan/how-this-hub-is-made/"),("Sources and corrections","/japan-ecommerce/sources-and-method/"),("Professional note","/professional-boundaries.html"),("Privacy","/privacy.html"),("Site search","/search.html")]

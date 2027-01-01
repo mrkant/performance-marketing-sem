@@ -1,4 +1,4 @@
-# Shashi Kant Website
+# Shashikant Website
 
 A fresh GitHub Pages-ready website with a premium dark Bento Grid homepage, animated journey preview, service matcher, selected work pages and ecommerce-style internal search.
 

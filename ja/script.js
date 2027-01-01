@@ -40,14 +40,12 @@ document.addEventListener("DOMContentLoaded", () => {
   if (searchInput && resultsBox) {
     const items = [
       { title: "ホーム", desc: "検索・メディア・eコマース成長", url: "index.html", keywords: "ホーム 成長 SEO SEM" },
-      { title: "プロフィール", desc: "Shashi Kantの経歴とスキル", url: "about.html", keywords: "プロフィール 経歴 スキル About" },
+      { title: "プロフィール", desc: "Shashikantの経歴とスキル", url: "about.html", keywords: "プロフィール 経歴 スキル About" },
       { title: "検索・メディア・eコマース", desc: "SEO / SEM / eコマース / エージェンシー連携", url: "search-media-ecommerce.html", keywords: "SEO SEM eコマース エージェンシー" },
       { title: "キャリアの旅", desc: "POSCO・Samsung・IBM・Google Play・H&M・Estee Lauder", url: "journey.html", keywords: "キャリア 旅 POSCO Samsung IBM Google H&M Estee" },
-      { title: "サービス", desc: "SEOレビュー・SEMレビュー・eコマース発見・エージェンシー連携", url: "services.html", keywords: "サービス SEO SEM eコマース レビュー" },
       { title: "対応エリア", desc: "東京・日本全国・APAC", url: "area.html", keywords: "対応エリア 東京 日本 APAC 地域" },
       { title: "よくある質問", desc: "サービス・進め方・対応範囲について", url: "faq.html", keywords: "FAQ 質問 よくある" },
       { title: "お問い合わせ", desc: "ビジネス課題から始めましょう", url: "contact.html", keywords: "連絡 問い合わせ 相談" },
-      { title: "日本・APAC実行", desc: "現地市場の理解と実行", url: "services.html", keywords: "日本 APAC 市場 実行" },
       { title: "プロダクトリードSEO", desc: "検索意図とUX・開発の連携", url: "journey.html", keywords: "プロダクト SEO UX" },
       { title: "マーケットプレイス", desc: "Google Play マーチャンダイジング", url: "journey.html", keywords: "マーケットプレイス Google Play メタデータ" }
     ];
