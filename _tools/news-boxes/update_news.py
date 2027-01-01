@@ -303,6 +303,9 @@ def main(argv):
         print(f"\nBox '{key}' ({topic['page']}): {len(items)} posts")
         for it in items:
             print(f"  {it['date'][:10]}  {it['source']}: {it['title']}")
+        if check and os.environ.get("GITHUB_ACTIONS"):
+            lines = "%0A".join(f"{it['date'][:10]} {it['source']}: {it['title']}".replace("%", "%25").replace("\r", " ").replace("\n", " ") for it in items)
+            print(f"::notice title=Box {key} ({len(items)} posts)::{lines or 'no posts'}")
         if not check:
             if update_page(os.path.join(root, topic["page"]), key, topic, items, today):
                 changed_pages.append(topic["page"])
