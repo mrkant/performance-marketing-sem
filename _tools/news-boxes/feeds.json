@@ -6,7 +6,7 @@
     "days": 180,
     "fallback_days": 365,
     "min_items": 3,
-    "cache_per_feed": 25
+    "cache_per_feed": 40
   },
   "feeds": {
     "google-ads": {

@@ -167,25 +167,25 @@ def normalise(items, hosts):
 
 # ---------- choosing items for a box ----------
 
+def matches(src, it):
+    """True if a post fits a topic source's keywords (title plus the words in the link's path)."""
+    hay = it["title"] + " " + urllib.parse.urlsplit(it["link"]).path.replace("-", " ").replace("/", " ")
+    if src.get("include") and not re.search(src["include"], hay, re.I):
+        return False
+    if src.get("exclude") and re.search(src["exclude"], hay, re.I):
+        return False
+    return True
+
+
 def pick(topic, pool, feeds, settings, now):
     """pool: feed id -> list of normalised items. Returns the items for one box, newest first."""
     chosen, seen_links, seen_titles, limit = [], set(), set(), {}
     for src in topic["sources"]:
         fid = src["feed"]
         limit[feeds[fid]["name"]] = min(src.get("max", settings["max_per_source"]), settings["max_per_source"])
-        inc = re.compile(src["include"], re.I) if src.get("include") else None
-        exc = re.compile(src["exclude"], re.I) if src.get("exclude") else None
-        n = 0
-        for it in sorted(pool.get(fid, []), key=lambda x: x["date"], reverse=True):
-            hay = it["title"] + " " + urllib.parse.urlsplit(it["link"]).path.replace("-", " ")
-            if inc and not inc.search(hay):
-                continue
-            if exc and exc.search(hay):
-                continue
-            chosen.append(dict(it, source=feeds[fid]["name"]))
-            n += 1
-            if n >= settings["cache_per_feed"]:
-                break
+        for it in pool.get(fid, []):
+            if matches(src, it):
+                chosen.append(dict(it, source=feeds[fid]["name"]))
     chosen.sort(key=lambda x: x["date"], reverse=True)
 
     def window(days):
@@ -302,7 +302,13 @@ def main(argv):
             report.append(f"{fid}: FAILED ({type(e).__name__}: {str(e)[:120]}) - using {len(cache.get(fid, []))} cached posts")
         merged = {i["link"]: i for i in cache.get(fid, [])}
         merged.update({i["link"]: i for i in fresh})
-        pool[fid] = sorted(merged.values(), key=lambda x: x["date"], reverse=True)[:settings["cache_per_feed"]]
+        pool[fid] = sorted(merged.values(), key=lambda x: x["date"], reverse=True)
+
+    # Keep in the cache only recent posts that some box could use, so it stays small.
+    cut = (now - dt.timedelta(days=settings["fallback_days"])).strftime("%Y-%m-%dT%H:%M:%SZ")
+    srcs = [src for t in topics.values() for src in t["sources"]]
+    new_cache = {fid: [i for i in items if i["date"] >= cut and any(s["feed"] == fid and matches(s, i) for s in srcs)][:settings["cache_per_feed"]]
+                 for fid, items in pool.items()}
 
     print("Feeds:\n  " + "\n  ".join(report))
     changed_pages = []
@@ -324,9 +330,9 @@ def main(argv):
         print(f"::{level} title=News feeds ({len(feeds) - len(failed)} of {len(feeds)} OK)::{summary}")
 
     if not check:
-        if pool != cache:
+        if new_cache != cache:
             with open(cache_path, "w", encoding="utf-8") as fh:
-                json.dump(pool, fh, ensure_ascii=False, indent=1, sort_keys=True)
+                json.dump(new_cache, fh, ensure_ascii=False, indent=1, sort_keys=True)
                 fh.write("\n")
         print("\nPages changed: " + (", ".join(changed_pages) or "none"))
     if len(failed) == len(feeds):
