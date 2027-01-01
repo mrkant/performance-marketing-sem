@@ -123,3 +123,6 @@ html{scroll-padding-top:120px}
 .sk-news__src{grid-column:2;font-size:13px;color:var(--sk-muted)}
 .sk-news__note{margin:12px 0 0;padding-top:10px;border-top:1px solid var(--sk-line);font-size:13px;line-height:1.5;color:var(--sk-muted)}
 @media (max-width:560px){.sk-news{padding:16px 16px 12px}.sk-news__list li{grid-template-columns:1fr}.sk-news__src{grid-column:1}}
+
+/* light byline added to older guide pages */
+.sk-byline-lite a{color:inherit;text-decoration:underline;text-underline-offset:2px}

@@ -5,11 +5,11 @@
     "url": "/",
     "type": "Page",
     "status": "Live",
-    "description": "Main landing page for Shashi Kant profile.",
+    "description": "Main landing page for Shashikant profile.",
     "excerpt": "Most marketing activity looks measurable but is not truly incremental. A clear look at marketing intelligence, decision quality, search, and growth systems — with practical frameworks for Japan and beyond.",
     "keywords": [
       "home",
-      "Shashi Kant",
+      "Shashikant",
       "growth marketing",
       "SEO",
       "SEM",
@@ -29,24 +29,24 @@
     "relatedCompanies": [],
     "relatedSkills": [],
     "priority": 10,
-    "contentSummary": "Main landing page for Shashi Kant profile. Search, media and ecommerce growth across Japan and APAC. · Most marketing activity looks measurable but is not truly incremental. A clear look at marketing intelligence, decision quality, search, and growth systems — with practical frameworks for Japan and beyond. · Most marketing looks measurable. Much of it is not incremental. · Six questions before serious spend · Measurement creates false confidence · Cost structures shape behaviour · Built to improve judgement, not just activity. · Different problems, same underlying need for clearer judgement. · For hiring and evaluation · Marketing intelligence first. Search is one of the tools. · Where the thinking becomes practical. · Activity vs incrementality · Search inside a system · Japan cost & incentive reality · Readiness before reach · Dashboards can show healthy numbers while the underlying business effect stays weak. The gap between activity and real commercial progress is where money and attention are quietly lost. · This site is built around that problem — how market understanding, consumer insight, commercial logic and system design determine whether search, media and ecommerce actually create value.",
+    "contentSummary": "Main landing page for Shashikant profile. Search, media and ecommerce growth across Japan and APAC. · Most marketing activity looks measurable but is not truly incremental. A clear look at marketing intelligence, decision quality, search, and growth systems — with practical frameworks for Japan and beyond. · Most marketing looks measurable. Much of it is not incremental. · Six questions before serious spend · Measurement creates false confidence · Cost structures shape behaviour · Built to improve judgement, not just activity. · Different problems, same underlying need for clearer judgement. · For hiring and evaluation · Marketing intelligence first. Search is one of the tools. · Where the thinking becomes practical. · Activity vs incrementality · Search inside a system · Japan cost & incentive reality · Readiness before reach · Dashboards can show healthy numbers while the underlying business effect stays weak. The gap between activity and real commercial progress is where money and attention are quietly lost. · This site is built around that problem — how market understanding, consumer insight, commercial logic and system design determine whether search, media and ecommerce actually create value.",
     "language": "en"
   },
   {
     "id": "about",
-    "title": "About Shashi Kant",
+    "title": "About Shashikant",
     "url": "/about.html",
     "type": "Page",
     "status": "Live",
-    "description": "Professional profile across growth, search, ecommerce and cross-border execution.",
-    "excerpt": "A practical growth profile built across markets and business environments.",
+    "description": "Who writes shashikant.jp, how the guides are researched and checked, and what the site does not publish.",
+    "excerpt": "About Shashikant and these guides.",
     "keywords": [
       "about",
-      "resume",
-      "experience",
-      "growth",
+      "author",
+      "editorial policy",
+      "corrections",
       "Japan",
-      "APAC"
+      "marketing"
     ],
     "tags": [
       "About",
@@ -55,7 +55,7 @@
     "relatedCompanies": [],
     "relatedSkills": [],
     "priority": 9,
-    "contentSummary": "Professional profile across growth, search, ecommerce and cross-border execution. A practical growth profile built across markets and business environments. · About Shashi Kant: growth, search, ecommerce and Japan/APAC execution professional. · A practical growth profile built across markets and business environments. · Professional focus · Where I create value · I am a cross-border growth, search, performance marketing and ecommerce professional based in Tokyo, with experience across Japan, India, Korea and APAC. · My work connects search, paid media, ecommerce, analytics, agency coordination and market execution. I have worked across B2B and B2C environments, from industrial business and enterprise campaigns to marketplace merchandising, ecommerce, retail and beauty.",
+    "contentSummary": "About Shashikant and these guides. Who I am · Why this site exists · How I write the guides · What you will not find here · My current work · Corrections and questions",
     "language": "en"
   },
   {
@@ -147,32 +147,6 @@
     "language": "en"
   },
   {
-    "id": "services",
-    "title": "Services",
-    "url": "/services.html",
-    "type": "Page",
-    "status": "Live",
-    "description": "Selected support for SEO, SEM, ecommerce discovery, agency coordination, Japan/APAC execution and training.",
-    "excerpt": "Support for selected growth, search and execution problems.",
-    "keywords": [
-      "services",
-      "SEO review",
-      "SEM review",
-      "ecommerce review",
-      "Japan",
-      "APAC",
-      "training"
-    ],
-    "tags": [
-      "Services"
-    ],
-    "relatedCompanies": [],
-    "relatedSkills": [],
-    "priority": 9,
-    "contentSummary": "Selected support for SEO, SEM, ecommerce discovery, agency coordination, Japan/APAC execution and training. Support for selected growth, search and execution problems. · Selected support for SEO, SEM, ecommerce discovery, agency coordination, Japan/APAC execution and training. · Support for selected growth, search and execution problems. · Choose the problem closest to your situation. · SEO & Search Growth Review · SEM & Paid Search Review · eCommerce Discovery Review · Agency Coordination Review · Japan & APAC Execution Review · Training & Working Sessions · These services are written as public-safe options for relevant conversations where there is no conflict with professional obligations. · Useful when organic visibility, technical SEO, content structure or search intent needs clearer priorities.",
-    "language": "en"
-  },
-  {
     "id": "japan-apac",
     "title": "Japan and APAC Market Execution",
     "url": "/japan-apac.html",
@@ -249,238 +223,7 @@
     "relatedCompanies": [],
     "relatedSkills": [],
     "priority": 6,
-    "contentSummary": "Contact page for relevant growth, search, ecommerce, Japan/APAC or professional conversations. Start with the business problem. · Contact Shashi Kant for relevant growth, search, ecommerce, Japan/APAC or professional conversations. · Start with the business problem. · Tell me the business problem first. · Use this page for relevant professional conversations where the topic is clear and public-safe. · For relevant conversations about growth, search, paid media, ecommerce, agency coordination, Japan/APAC execution, selected advisory discussions, training or roles.",
-    "language": "en"
-  },
-  {
-    "id": "seo-review",
-    "title": "SEO & Search Growth Review",
-    "url": "/services.html#seo-review",
-    "type": "Service",
-    "status": "Live",
-    "description": "For businesses whose websites need stronger qualified organic visibility.",
-    "excerpt": "A clear action roadmap showing what to fix first, why it matters and how it supports growth.",
-    "keywords": [
-      "SEO",
-      "Search Console",
-      "Googlebot",
-      "organic visibility",
-      "technical SEO",
-      "content",
-      "SEO & Search Growth Review",
-      "services"
-    ],
-    "tags": [
-      "SEO",
-      "Search Console",
-      "Googlebot",
-      "organic visibility",
-      "technical SEO",
-      "content"
-    ],
-    "relatedCompanies": [],
-    "relatedSkills": [
-      "SEO",
-      "Search Console",
-      "Googlebot",
-      "organic visibility",
-      "technical SEO",
-      "content"
-    ],
-    "priority": 8,
-    "contentSummary": "For businesses whose websites need stronger qualified organic visibility. A clear action roadmap showing what to fix first, why it matters and how it supports growth.",
-    "language": "en"
-  },
-  {
-    "id": "sem-review",
-    "title": "SEM & Paid Search Review",
-    "url": "/services.html#sem-review",
-    "type": "Service",
-    "status": "Live",
-    "description": "For teams that need better clarity from paid search, PMax and performance media.",
-    "excerpt": "A practical improvement plan for clearer decisions and stronger media discipline.",
-    "keywords": [
-      "SEM",
-      "paid search",
-      "PMax",
-      "Google Ads",
-      "Yahoo Japan",
-      "Bing",
-      "performance marketing",
-      "SEM & Paid Search Review",
-      "services"
-    ],
-    "tags": [
-      "SEM",
-      "paid search",
-      "PMax",
-      "Google Ads",
-      "Yahoo Japan",
-      "Bing",
-      "performance marketing"
-    ],
-    "relatedCompanies": [],
-    "relatedSkills": [
-      "SEM",
-      "paid search",
-      "PMax",
-      "Google Ads",
-      "Yahoo Japan",
-      "Bing",
-      "performance marketing"
-    ],
-    "priority": 8,
-    "contentSummary": "For teams that need better clarity from paid search, PMax and performance media. A practical improvement plan for clearer decisions and stronger media discipline.",
-    "language": "en"
-  },
-  {
-    "id": "ecommerce-review",
-    "title": "eCommerce Discovery Review",
-    "url": "/services.html#ecommerce-review",
-    "type": "Service",
-    "status": "Live",
-    "description": "For brands or marketplaces where products are not easy enough to find, understand or buy.",
-    "excerpt": "A prioritized discovery plan connecting search demand, product information and user experience.",
-    "keywords": [
-      "ecommerce",
-      "marketplace",
-      "metadata",
-      "catalogue",
-      "merchandising",
-      "UX",
-      "eCommerce Discovery Review",
-      "services"
-    ],
-    "tags": [
-      "ecommerce",
-      "marketplace",
-      "metadata",
-      "catalogue",
-      "merchandising",
-      "UX"
-    ],
-    "relatedCompanies": [],
-    "relatedSkills": [
-      "ecommerce",
-      "marketplace",
-      "metadata",
-      "catalogue",
-      "merchandising",
-      "UX"
-    ],
-    "priority": 8,
-    "contentSummary": "For brands or marketplaces where products are not easy enough to find, understand or buy. A prioritized discovery plan connecting search demand, product information and user experience.",
-    "language": "en"
-  },
-  {
-    "id": "agency-review",
-    "title": "Agency Coordination Review",
-    "url": "/services.html#agency-review",
-    "type": "Service",
-    "status": "Live",
-    "description": "For businesses working with multiple agencies or vendors where accountability is unclear.",
-    "excerpt": "A cleaner operating rhythm between business teams and agency partners.",
-    "keywords": [
-      "agency coordination",
-      "reporting",
-      "quality checks",
-      "performance media",
-      "Agency Coordination Review",
-      "services"
-    ],
-    "tags": [
-      "agency coordination",
-      "reporting",
-      "quality checks",
-      "performance media"
-    ],
-    "relatedCompanies": [],
-    "relatedSkills": [
-      "agency coordination",
-      "reporting",
-      "quality checks",
-      "performance media"
-    ],
-    "priority": 8,
-    "contentSummary": "For businesses working with multiple agencies or vendors where accountability is unclear. A cleaner operating rhythm between business teams and agency partners.",
-    "language": "en"
-  },
-  {
-    "id": "apac-review",
-    "title": "Japan & APAC Execution Review",
-    "url": "/services.html#apac-review",
-    "type": "Service",
-    "status": "Live",
-    "description": "For teams trying to make digital growth work in Japan and APAC markets.",
-    "excerpt": "A practical market execution view that connects global goals with local realities.",
-    "keywords": [
-      "Japan",
-      "APAC",
-      "Korea",
-      "India",
-      "local execution",
-      "market strategy",
-      "Japan & APAC Execution Review",
-      "services"
-    ],
-    "tags": [
-      "Japan",
-      "APAC",
-      "Korea",
-      "India",
-      "local execution",
-      "market strategy"
-    ],
-    "relatedCompanies": [],
-    "relatedSkills": [
-      "Japan",
-      "APAC",
-      "Korea",
-      "India",
-      "local execution",
-      "market strategy"
-    ],
-    "priority": 8,
-    "contentSummary": "For teams trying to make digital growth work in Japan and APAC markets. A practical market execution view that connects global goals with local realities.",
-    "language": "en"
-  },
-  {
-    "id": "training",
-    "title": "Training & Working Sessions",
-    "url": "/services.html#training",
-    "type": "Service",
-    "status": "Live",
-    "description": "For teams that need clearer understanding of SEO, SEM, ecommerce discovery or agency coordination.",
-    "excerpt": "A focused learning session with examples, checklists and action points.",
-    "keywords": [
-      "training",
-      "workshop",
-      "SEO",
-      "SEM",
-      "ecommerce",
-      "agency coordination",
-      "Training & Working Sessions",
-      "services"
-    ],
-    "tags": [
-      "training",
-      "workshop",
-      "SEO",
-      "SEM",
-      "ecommerce",
-      "agency coordination"
-    ],
-    "relatedCompanies": [],
-    "relatedSkills": [
-      "training",
-      "workshop",
-      "SEO",
-      "SEM",
-      "ecommerce",
-      "agency coordination"
-    ],
-    "priority": 8,
-    "contentSummary": "For teams that need clearer understanding of SEO, SEM, ecommerce discovery or agency coordination. A focused learning session with examples, checklists and action points.",
+    "contentSummary": "Contact page for relevant growth, search, ecommerce, Japan/APAC or professional conversations. Start with the business problem. · Contact Shashikant for relevant growth, search, ecommerce, Japan/APAC or professional conversations. · Start with the business problem. · Tell me the business problem first. · Use this page for relevant professional conversations where the topic is clear and public-safe. · For relevant conversations about growth, search, paid media, ecommerce, agency coordination, Japan/APAC execution, selected advisory discussions, training or roles.",
     "language": "en"
   },
   {
@@ -1141,7 +884,7 @@
   },
   {
     "id": "page-hi",
-    "title": "Shashi Kant | सर्च · मीडिया · ईकॉमर्स ग्रोथ | जापान·APAC",
+    "title": "Shashikant | सर्च · मीडिया · ईकॉमर्स ग्रोथ | जापान·APAC",
     "url": "/hi/",
     "type": "Page",
     "status": "Live",
@@ -1221,8 +964,8 @@
     "url": "/hi/privacy.html",
     "type": "Page",
     "status": "Live",
-    "description": "यह नीति बताती है कि Shashi Kant (इसके बाद “मैं”) द्वारा संचालित वेबसाइट (shashikant.jp और संबंधित पेज) पर व्यक्तिगत जानकारी कैसे एकत्र, उपयोग, संग्रहीत और सुरक्षित की जाती है। संपर्क फ़ॉर्म या अन्य माध्यम से जानकारी भेजने पर यह नीति लागू होती है।",
-    "excerpt": "यह नीति बताती है कि Shashi Kant (इसके बाद “मैं”) द्वारा संचालित वेबसाइट (shashikant.jp और संबंधित पेज) पर व्यक्तिगत जानकारी कैसे एकत्र, उपयोग, संग्रहीत और सुरक्षित की जाती है। संपर्क फ़ॉर्म या अन्य माध्यम से जानकारी भेजने पर यह…",
+    "description": "यह नीति बताती है कि Shashikant (इसके बाद “मैं”) द्वारा संचालित वेबसाइट (shashikant.jp और संबंधित पेज) पर व्यक्तिगत जानकारी कैसे एकत्र, उपयोग, संग्रहीत और सुरक्षित की जाती है। संपर्क फ़ॉर्म या अन्य माध्यम से जानकारी भेजने पर यह नीति लागू होती है।",
+    "excerpt": "यह नीति बताती है कि Shashikant (इसके बाद “मैं”) द्वारा संचालित वेबसाइट (shashikant.jp और संबंधित पेज) पर व्यक्तिगत जानकारी कैसे एकत्र, उपयोग, संग्रहीत और सुरक्षित की जाती है। संपर्क फ़ॉर्म या अन्य माध्यम से जानकारी भेजने पर यह…",
     "keywords": [],
     "tags": [
       "हिन्दी"
@@ -1230,7 +973,7 @@
     "relatedCompanies": [],
     "relatedSkills": [],
     "priority": 5,
-    "contentSummary": "यह नीति बताती है कि Shashi Kant (इसके बाद “मैं”) द्वारा संचालित वेबसाइट (shashikant.jp और संबंधित पेज) पर व्यक्तिगत जानकारी कैसे एकत्र, उपयोग, संग्रहीत और सुरक्षित की जाती है। संपर्क फ़ॉर्म या अन्य माध्यम से जानकारी भेजने पर यह नीति लागू होती है। · गोपनीयता नीति · 1. एकत्र की जाने वाली जानकारी · 2. उपयोग का उद्देश्य · 3. संग्रहण अवधि · 4. तीसरे पक्ष को प्रदान और विदेश स्थानांतरण · 5. सुरक्षा · 6. आपके अधिकार · 7. बच्चे · 8. नीति में बदलाव · 9. संपर्क · जब आप संपर्क फ़ॉर्म या ईमेल से संपर्क करते हैं, तो निम्नलिखित जानकारी एकत्र की जा सकती है:",
+    "contentSummary": "यह नीति बताती है कि Shashikant (इसके बाद “मैं”) द्वारा संचालित वेबसाइट (shashikant.jp और संबंधित पेज) पर व्यक्तिगत जानकारी कैसे एकत्र, उपयोग, संग्रहीत और सुरक्षित की जाती है। संपर्क फ़ॉर्म या अन्य माध्यम से जानकारी भेजने पर यह नीति लागू होती है। · गोपनीयता नीति · 1. एकत्र की जाने वाली जानकारी · 2. उपयोग का उद्देश्य · 3. संग्रहण अवधि · 4. तीसरे पक्ष को प्रदान और विदेश स्थानांतरण · 5. सुरक्षा · 6. आपके अधिकार · 7. बच्चे · 8. नीति में बदलाव · 9. संपर्क · जब आप संपर्क फ़ॉर्म या ईमेल से संपर्क करते हैं, तो निम्नलिखित जानकारी एकत्र की जा सकती है:",
     "language": "hi",
     "topics": []
   },
@@ -1269,25 +1012,6 @@
     "relatedSkills": [],
     "priority": 5,
     "contentSummary": "यह पेज बिना गोपनीय नियोक्ता जानकारी या असमर्थित आंकड़ों के उन बिज़नेस समस्याओं के प्रकार दिखाता है जिन पर काम किया गया है। · सुरक्षित और स्पष्ट रूप से लिखी गई अनुभव थीम्स · सर्च और पेड मीडिया ऑप्टिमाइज़ेशन · प्रोडक्ट-लेड ईकॉमर्स SEO · मार्केटप्लेस मर्चेंडाइजिंग · B2B डिमांड जनरेशन · क्रॉस-कल्चरल एक्ज़ीक्यूशन · इंडस्ट्रियल प्रोजेक्ट समन्वय · SEO, SEM, पेड सर्च और परफ़ॉर्मेंस एनालिसिस को जोड़कर निर्णय स्पष्टता बढ़ाते हैं।",
-    "language": "hi",
-    "topics": []
-  },
-  {
-    "id": "page-hi-services",
-    "title": "सेवाएँ",
-    "url": "/hi/services.html",
-    "type": "Page",
-    "status": "Live",
-    "description": "ये सेवाएँ पेशेवर दायित्वों से टकराव के बिना, सार्वजनिक-सुरक्षित विकल्पों के रूप में लिखी गई हैं। प्रासंगिक बातचीत के लिए उपयुक्त।",
-    "excerpt": "ये सेवाएँ पेशेवर दायित्वों से टकराव के बिना, सार्वजनिक-सुरक्षित विकल्पों के रूप में लिखी गई हैं। प्रासंगिक बातचीत के लिए उपयुक्त।",
-    "keywords": [],
-    "tags": [
-      "हिन्दी"
-    ],
-    "relatedCompanies": [],
-    "relatedSkills": [],
-    "priority": 5,
-    "contentSummary": "ये सेवाएँ पेशेवर दायित्वों से टकराव के बिना, सार्वजनिक-सुरक्षित विकल्पों के रूप में लिखी गई हैं। प्रासंगिक बातचीत के लिए उपयुक्त। · चयनित ग्रोथ, सर्च और एक्ज़ीक्यूशन समस्याओं के लिए सपोर्ट · SEO & सर्च ग्रोथ रिव्यू · SEM & पेड सर्च रिव्यू · ईकॉमर्स डिस्कवरी रिव्यू · एजेंसी समन्वय रिव्यू · जापान & APAC एक्ज़ीक्यूशन रिव्यू · ट्रेनिंग & वर्किंग सेशन · जिन वेबसाइटों को मज़बूत, उच्च-गुणवत्ता ऑर्गेनिक विज़िबिलिटी चाहिए।",
     "language": "hi",
     "topics": []
   },
@@ -1331,12 +1055,12 @@
   },
   {
     "id": "page-ja-area",
-    "title": "対応エリア｜東京・日本全国・APAC｜Shashi Kant",
+    "title": "対応エリア｜東京・日本全国・APAC｜Shashikant",
     "url": "/ja/area.html",
     "type": "Page",
     "status": "Live",
-    "description": "Shashi Kantの対応エリア。東京・日本全国・APAC（アジア太平洋）でのSEO、SEM、eコマース成長支援に対応しています。",
-    "excerpt": "Shashi Kantの対応エリア。東京・日本全国・APAC（アジア太平洋）でのSEO、SEM、eコマース成長支援に対応しています。",
+    "description": "Shashikantの対応エリア。東京・日本全国・APAC（アジア太平洋）でのSEO、SEM、eコマース成長支援に対応しています。",
+    "excerpt": "Shashikantの対応エリア。東京・日本全国・APAC（アジア太平洋）でのSEO、SEM、eコマース成長支援に対応しています。",
     "keywords": [],
     "tags": [
       "日本語"
@@ -1344,7 +1068,7 @@
     "relatedCompanies": [],
     "relatedSkills": [],
     "priority": 5,
-    "contentSummary": "Shashi Kantの対応エリア。東京・日本全国・APAC（アジア太平洋）でのSEO、SEM、eコマース成長支援に対応しています。 · 対応エリア 東京 · 日本全国 · APAC",
+    "contentSummary": "Shashikantの対応エリア。東京・日本全国・APAC（アジア太平洋）でのSEO、SEM、eコマース成長支援に対応しています。 · 対応エリア 東京 · 日本全国 · APAC",
     "language": "ja",
     "topics": []
   },
@@ -1373,8 +1097,8 @@
     "url": "/ja/faq.html",
     "type": "Page",
     "status": "Live",
-    "description": "Shashi Kantへのよくある質問。サービス内容、対応エリア、進め方、日本・APACでの支援についてお答えします。",
-    "excerpt": "Shashi Kantへのよくある質問。サービス内容、対応エリア、進め方、日本・APACでの支援についてお答えします。",
+    "description": "Shashikantへのよくある質問。サービス内容、対応エリア、進め方、日本・APACでの支援についてお答えします。",
+    "excerpt": "Shashikantへのよくある質問。サービス内容、対応エリア、進め方、日本・APACでの支援についてお答えします。",
     "keywords": [],
     "tags": [
       "日本語"
@@ -1382,18 +1106,18 @@
     "relatedCompanies": [],
     "relatedSkills": [],
     "priority": 5,
-    "contentSummary": "Shashi Kantへのよくある質問。サービス内容、対応エリア、進め方、日本・APACでの支援についてお答えします。 · よくある質問",
+    "contentSummary": "Shashikantへのよくある質問。サービス内容、対応エリア、進め方、日本・APACでの支援についてお答えします。 · よくある質問",
     "language": "ja",
     "topics": []
   },
   {
     "id": "page-ja-journey",
-    "title": "キャリアの旅｜POSCO・Samsung・IBM・Google Play・H&M・Estee Lauder｜Shashi Kant",
+    "title": "キャリアの旅｜POSCO・Samsung・IBM・Google Play・H&M・Estee Lauder｜Shashikant",
     "url": "/ja/journey.html",
     "type": "Page",
     "status": "Live",
-    "description": "Shashi Kantのキャリアストーリー。POSCO、Samsung、IBM、Google Play、Thirdwave、H&M、Estee Lauderで培ったSEO・SEM・eコマース・異文化調整の経験。",
-    "excerpt": "Shashi Kantのキャリアストーリー。POSCO、Samsung、IBM、Google Play、Thirdwave、H&M、Estee Lauderで培ったSEO・SEM・eコマース・異文化調整の経験。",
+    "description": "Shashikantのキャリアストーリー。POSCO、Samsung、IBM、Google Play、Thirdwave、H&M、Estee Lauderで培ったSEO・SEM・eコマース・異文化調整の経験。",
+    "excerpt": "Shashikantのキャリアストーリー。POSCO、Samsung、IBM、Google Play、Thirdwave、H&M、Estee Lauderで培ったSEO・SEM・eコマース・異文化調整の経験。",
     "keywords": [],
     "tags": [
       "日本語"
@@ -1401,7 +1125,7 @@
     "relatedCompanies": [],
     "relatedSkills": [],
     "priority": 5,
-    "contentSummary": "Shashi Kantのキャリアストーリー。POSCO、Samsung、IBM、Google Play、Thirdwave、H&M、Estee Lauderで培ったSEO・SEM・eコマース・異文化調整の経験。 · ビジネス課題を通じて語る キャリアストーリー",
+    "contentSummary": "Shashikantのキャリアストーリー。POSCO、Samsung、IBM、Google Play、Thirdwave、H&M、Estee Lauderで培ったSEO・SEM・eコマース・異文化調整の経験。 · ビジネス課題を通じて語る キャリアストーリー",
     "language": "ja",
     "topics": []
   },
@@ -1434,8 +1158,8 @@
     "url": "/ja/privacy.html",
     "type": "Page",
     "status": "Live",
-    "description": "本ポリシーは、Shashi Kant（以下「当方」）が運営するウェブサイト（shashikant.jpおよび関連ページ）において、個人情報をどのように収集・利用・保管・保護するかを説明するものです。お問い合わせフォーム、メール等でご連絡いただいた場合に適用されます。",
-    "excerpt": "本ポリシーは、Shashi Kant（以下「当方」）が運営するウェブサイト（shashikant.jpおよび関連ページ）において、個人情報をどのように収集・利用・保管・保護するかを説明するものです。お問い合わせフォーム、メール等でご連絡いただいた場合に適用されます。",
+    "description": "本ポリシーは、Shashikant（以下「当方」）が運営するウェブサイト（shashikant.jpおよび関連ページ）において、個人情報をどのように収集・利用・保管・保護するかを説明するものです。お問い合わせフォーム、メール等でご連絡いただいた場合に適用されます。",
+    "excerpt": "本ポリシーは、Shashikant（以下「当方」）が運営するウェブサイト（shashikant.jpおよび関連ページ）において、個人情報をどのように収集・利用・保管・保護するかを説明するものです。お問い合わせフォーム、メール等でご連絡いただいた場合に適用されます。",
     "keywords": [],
     "tags": [
       "日本語"
@@ -1443,13 +1167,13 @@
     "relatedCompanies": [],
     "relatedSkills": [],
     "priority": 5,
-    "contentSummary": "本ポリシーは、Shashi Kant（以下「当方」）が運営するウェブサイト（shashikant.jpおよび関連ページ）において、個人情報をどのように収集・利用・保管・保護するかを説明するものです。お問い合わせフォーム、メール等でご連絡いただいた場合に適用されます。 · プライバシーポリシー · 1. 収集する情報 · 2. 利用目的 · 3. 保管期間 · 4. 第三者提供および国外への移転 · 5. 安全管理 · 6. ご本人の権利 · 7. 子どもについて · 8. ポリシーの変更 · 9. お問い合わせ · お問い合わせフォームやメールでご連絡いただく際、次の情報を収集することがあります。",
+    "contentSummary": "本ポリシーは、Shashikant（以下「当方」）が運営するウェブサイト（shashikant.jpおよび関連ページ）において、個人情報をどのように収集・利用・保管・保護するかを説明するものです。お問い合わせフォーム、メール等でご連絡いただいた場合に適用されます。 · プライバシーポリシー · 1. 収集する情報 · 2. 利用目的 · 3. 保管期間 · 4. 第三者提供および国外への移転 · 5. 安全管理 · 6. ご本人の権利 · 7. 子どもについて · 8. ポリシーの変更 · 9. お問い合わせ · お問い合わせフォームやメールでご連絡いただく際、次の情報を収集することがあります。",
     "language": "ja",
     "topics": []
   },
   {
     "id": "page-ja-search-media-ecommerce",
-    "title": "検索・メディア・eコマース成長｜SEO SEM エージェンシー｜Shashi Kant",
+    "title": "検索・メディア・eコマース成長｜SEO SEM エージェンシー｜Shashikant",
     "url": "/ja/search-media-ecommerce.html",
     "type": "Page",
     "status": "Live",
@@ -1463,25 +1187,6 @@
     "relatedSkills": [],
     "priority": 5,
     "contentSummary": "SEO、SEM、eコマース、エージェンシー連携、アナリティクス、日本・APAC現地実行を繋げ、成長を加速させる方法を解説。 · 検索・メディア・プロダクト発見が 一緒に動くとき 、成長は加速する",
-    "language": "ja",
-    "topics": []
-  },
-  {
-    "id": "page-ja-services",
-    "title": "サービス｜SEOレビュー・SEMレビュー・eコマース発見｜Shashi Kant",
-    "url": "/ja/services.html",
-    "type": "Page",
-    "status": "Live",
-    "description": "SEO & 検索成長レビュー、SEM & 有料検索レビュー、eコマース発見レビュー、エージェンシー連携、日本・APAC実行支援。東京・日本全国対応。",
-    "excerpt": "SEO & 検索成長レビュー、SEM & 有料検索レビュー、eコマース発見レビュー、エージェンシー連携、日本・APAC実行支援。東京・日本全国対応。",
-    "keywords": [],
-    "tags": [
-      "日本語"
-    ],
-    "relatedCompanies": [],
-    "relatedSkills": [],
-    "priority": 5,
-    "contentSummary": "SEO & 検索成長レビュー、SEM & 有料検索レビュー、eコマース発見レビュー、エージェンシー連携、日本・APAC実行支援。東京・日本全国対応。 · 選ばれた成長・検索・実行課題への 支援",
     "language": "ja",
     "topics": []
   },
@@ -1567,8 +1272,8 @@
     "url": "/ko/privacy.html",
     "type": "Page",
     "status": "Live",
-    "description": "본 방침은 Shashi Kant(이하 “본인”)이 운영하는 웹사이트(shashikant.jp 및 관련 페이지)에서 개인정보를 어떻게 수집·이용·보관·보호하는지 설명합니다. 문의 양식 등 연락 수단을 통해 정보를 보내실 경우 본 방침이 적용됩니다.",
-    "excerpt": "본 방침은 Shashi Kant(이하 “본인”)이 운영하는 웹사이트(shashikant.jp 및 관련 페이지)에서 개인정보를 어떻게 수집·이용·보관·보호하는지 설명합니다. 문의 양식 등 연락 수단을 통해 정보를 보내실 경우 본 방침이 적용됩니다.",
+    "description": "본 방침은 Shashikant(이하 “본인”)이 운영하는 웹사이트(shashikant.jp 및 관련 페이지)에서 개인정보를 어떻게 수집·이용·보관·보호하는지 설명합니다. 문의 양식 등 연락 수단을 통해 정보를 보내실 경우 본 방침이 적용됩니다.",
+    "excerpt": "본 방침은 Shashikant(이하 “본인”)이 운영하는 웹사이트(shashikant.jp 및 관련 페이지)에서 개인정보를 어떻게 수집·이용·보관·보호하는지 설명합니다. 문의 양식 등 연락 수단을 통해 정보를 보내실 경우 본 방침이 적용됩니다.",
     "keywords": [],
     "tags": [
       "한국어"
@@ -1576,7 +1281,7 @@
     "relatedCompanies": [],
     "relatedSkills": [],
     "priority": 5,
-    "contentSummary": "본 방침은 Shashi Kant(이하 “본인”)이 운영하는 웹사이트(shashikant.jp 및 관련 페이지)에서 개인정보를 어떻게 수집·이용·보관·보호하는지 설명합니다. 문의 양식 등 연락 수단을 통해 정보를 보내실 경우 본 방침이 적용됩니다. · 개인정보 처리방침 · 1. 수집하는 정보 · 2. 이용 목적 · 3. 보관 기간 · 4. 제3자 제공 및 국외 이전 · 5. 보안 · 6. 귀하의 권리 · 7. 아동 · 8. 방침 변경 · 9. 문의 · 문의 양식 또는 이메일로 연락하실 때 다음과 같은 정보를 수집할 수 있습니다.",
+    "contentSummary": "본 방침은 Shashikant(이하 “본인”)이 운영하는 웹사이트(shashikant.jp 및 관련 페이지)에서 개인정보를 어떻게 수집·이용·보관·보호하는지 설명합니다. 문의 양식 등 연락 수단을 통해 정보를 보내실 경우 본 방침이 적용됩니다. · 개인정보 처리방침 · 1. 수집하는 정보 · 2. 이용 목적 · 3. 보관 기간 · 4. 제3자 제공 및 국외 이전 · 5. 보안 · 6. 귀하의 권리 · 7. 아동 · 8. 방침 변경 · 9. 문의 · 문의 양식 또는 이메일로 연락하실 때 다음과 같은 정보를 수집할 수 있습니다.",
     "language": "ko",
     "topics": []
   },
@@ -1615,25 +1320,6 @@
     "relatedSkills": [],
     "priority": 5,
     "contentSummary": "이 페이지는 기밀 고용주 정보나 지원되지 않는 수치 없이, 다뤄 온 비즈니스 문제의 종류를 보여 줍니다. · 안전하고 명확하게 쓴 경험 테마 · 검색 및 유료 미디어 최적화 · 제품 주도 이커머스 SEO · 마켓플레이스 머천다이징 · B2B 수요 창출 · 이문화 실행 · 산업 프로젝트 조율 · SEO, SEM, 유료 검색, 성과 분석을 연결해 의사결정의 명확성을 높입니다.",
-    "language": "ko",
-    "topics": []
-  },
-  {
-    "id": "page-ko-services",
-    "title": "서비스",
-    "url": "/ko/services.html",
-    "type": "Page",
-    "status": "Live",
-    "description": "전문적 의무와 충돌하지 않는, 공개 가능한 옵션으로 작성된 서비스입니다. 관련 대화에 적합합니다.",
-    "excerpt": "전문적 의무와 충돌하지 않는, 공개 가능한 옵션으로 작성된 서비스입니다. 관련 대화에 적합합니다.",
-    "keywords": [],
-    "tags": [
-      "한국어"
-    ],
-    "relatedCompanies": [],
-    "relatedSkills": [],
-    "priority": 5,
-    "contentSummary": "전문적 의무와 충돌하지 않는, 공개 가능한 옵션으로 작성된 서비스입니다. 관련 대화에 적합합니다. · 선별된 성장·검색·실행 과제 지원 · SEO & 검색 성장 리뷰 · SEM & 유료 검색 리뷰 · 이커머스 발견성 리뷰 · 에이전시 조율 리뷰 · 일본 & APAC 실행 리뷰 · 교육 & 워킹 세션 · 유기적 가시성을 더 강하고 질 높게 만들고 싶은 웹사이트.",
     "language": "ko",
     "topics": []
   },
@@ -2781,14 +2467,14 @@
     "url": "/privacy.html",
     "type": "Page",
     "status": "Live",
-    "description": "This policy explains how Shashi Kant (“I”, “me”) collects, uses, stores and protects personal information on the website shashikant.jp and related pages. It applies when you contact me through the contact form, email or similar means.",
-    "excerpt": "This policy explains how Shashi Kant (“I”, “me”) collects, uses, stores and protects personal information on the website shashikant.jp and related pages. It applies when you contact me through the contact form, email or similar…",
+    "description": "This policy explains how Shashikant (“I”, “me”) collects, uses, stores and protects personal information on the website shashikant.jp and related pages. It applies when you contact me through the contact form, email or similar means.",
+    "excerpt": "This policy explains how Shashikant (“I”, “me”) collects, uses, stores and protects personal information on the website shashikant.jp and related pages. It applies when you contact me through the contact form, email or similar…",
     "keywords": [],
     "tags": [],
     "relatedCompanies": [],
     "relatedSkills": [],
     "priority": 5,
-    "contentSummary": "This policy explains how Shashi Kant (“I”, “me”) collects, uses, stores and protects personal information on the website shashikant.jp and related pages. It applies when you contact me through the contact form, email or similar means. · Privacy Policy · 1. Information collected · 2. Purpose of use · 3. Retention · 4. Third parties and cross-border processing · 5. Security · 6. Your rights · 7. Children · 8. Changes · 9. Contact · When you use the contact form or email me, I may collect:",
+    "contentSummary": "This policy explains how Shashikant (“I”, “me”) collects, uses, stores and protects personal information on the website shashikant.jp and related pages. It applies when you contact me through the contact form, email or similar means. · Privacy Policy · 1. Information collected · 2. Purpose of use · 3. Retention · 4. Third parties and cross-border processing · 5. Security · 6. Your rights · 7. Children · 8. Changes · 9. Contact · When you use the contact form or email me, I may collect:",
     "language": "en",
     "topics": []
   },
@@ -2798,14 +2484,14 @@
     "url": "/professional-boundaries.html",
     "type": "Page",
     "status": "Live",
-    "description": "Professional boundaries and public-safe communication notes for Shashi Kant website.",
-    "excerpt": "Professional boundaries and public-safe communication notes for Shashi Kant website.",
+    "description": "Professional boundaries and public-safe communication notes for Shashikant website.",
+    "excerpt": "Professional boundaries and public-safe communication notes for Shashikant website.",
     "keywords": [],
     "tags": [],
     "relatedCompanies": [],
     "relatedSkills": [],
     "priority": 5,
-    "contentSummary": "Professional boundaries and public-safe communication notes for Shashi Kant website. · Public-safe, conflict-aware and evidence-based. · How this site should be read · This website describes professional experience without publishing confidential employer information or implying endorsement from any past or current employer.",
+    "contentSummary": "Professional boundaries and public-safe communication notes for Shashikant website. · Public-safe, conflict-aware and evidence-based. · How this site should be read · This website describes professional experience without publishing confidential employer information or implying endorsement from any past or current employer.",
     "language": "en",
     "topics": []
   },
