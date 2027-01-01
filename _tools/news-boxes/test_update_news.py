@@ -55,6 +55,20 @@ class T(unittest.TestCase):
             d = U.parse_date(s)
             self.assertEqual(d.strftime("%Y-%m-%d") if d else None, want, s)
 
+    def test_gzip(self):
+        import gzip, unittest.mock as m
+        class R:
+            headers = {"Content-Type": "application/xml"}
+            def __init__(s, b): s.b = b
+            def read(s, n): return s.b
+            def geturl(s): return "https://x/"
+            def __enter__(s): return s
+            def __exit__(s, *a): return False
+        with m.patch.object(U.urllib.request, "urlopen", lambda req, timeout: R(gzip.compress(ATOMF))):
+            self.assertEqual(len(U.parse_feed(U.fetch("https://x/"))), 1)
+        with m.patch.object(U.urllib.request, "urlopen", lambda req, timeout: R(b"<!DOCTYPE html><html>")):
+            self.assertRaises(ValueError, U.fetch, "https://x/")
+
     def test_links(self):
         h = ["openai.com"]
         self.assertEqual(U.clean_link("https://openai.com/index/x", h), "https://openai.com/index/x")

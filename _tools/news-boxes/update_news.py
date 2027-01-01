@@ -16,6 +16,8 @@ Each box sits between two comments on its page:
 Only that part of the page is ever rewritten. A page is written only when its list of posts changes.
 """
 import datetime as dt
+import gzip
+import io
 import html
 import json
 import os
@@ -48,6 +50,11 @@ def fetch(url, timeout=25):
         final = r.geturl()
     if len(data) > MAX_BYTES:
         raise ValueError("feed larger than 5 MB")
+    if data[:2] == b"\x1f\x8b":  # some servers send gzip even when not asked
+        with gzip.GzipFile(fileobj=io.BytesIO(data)) as gz:
+            data = gz.read(MAX_BYTES + 1)
+        if len(data) > MAX_BYTES:
+            raise ValueError("feed larger than 5 MB")
     data = data.lstrip(b"\xef\xbb\xbf \t\r\n")
     if not data.startswith(b"<"):
         start = data[:40].decode("utf-8", "replace").encode("unicode_escape").decode()
@@ -162,9 +169,10 @@ def normalise(items, hosts):
 
 def pick(topic, pool, feeds, settings, now):
     """pool: feed id -> list of normalised items. Returns the items for one box, newest first."""
-    chosen, seen_links, seen_titles = [], set(), set()
+    chosen, seen_links, seen_titles, limit = [], set(), set(), {}
     for src in topic["sources"]:
         fid = src["feed"]
+        limit[feeds[fid]["name"]] = min(src.get("max", settings["max_per_source"]), settings["max_per_source"])
         inc = re.compile(src["include"], re.I) if src.get("include") else None
         exc = re.compile(src["exclude"], re.I) if src.get("exclude") else None
         n = 0
@@ -190,7 +198,7 @@ def pick(topic, pool, feeds, settings, now):
             key_t = it["title"].casefold()
             if it["link"] in seen_links or key_t in seen_titles:
                 continue
-            if per.get(it["source"], 0) >= settings["max_per_source"]:
+            if per.get(it["source"], 0) >= limit.get(it["source"], settings["max_per_source"]):
                 continue
             seen_links.add(it["link"]); seen_titles.add(key_t)
             per[it["source"]] = per.get(it["source"], 0) + 1
