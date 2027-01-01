@@ -111,3 +111,15 @@ html{scroll-padding-top:120px}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 .sk-footer>button{display:block;margin:0 auto 26px;font-size:13px}
 @media print{.sk-skip,.sk-topstrip,.sk-header,.sk-hubbar,.sk-footer{display:none!important}}
+/* ---------- news box on hub pages (filled daily by _tools/news-boxes/update_news.py) ---------- */
+.sk-news{box-sizing:border-box;margin:40px 0 8px;padding:20px 22px 16px;background:var(--sk-card);border:1px solid var(--sk-line);border-top:4px solid var(--sk-accent);border-radius:var(--sk-radius);font-family:var(--sk-sans);color:var(--sk-ink)}
+.sk-news h2{margin-top:0}
+.sk-news__intro{margin:0 0 12px;font-size:15px;line-height:1.55;color:var(--sk-muted)}
+.sk-news__list{list-style:none;margin:0;padding:0}
+.sk-news__list li{display:grid;grid-template-columns:7.5em 1fr;gap:2px 16px;margin:0;padding:11px 0;border-top:1px solid var(--sk-line);line-height:1.45}
+.sk-news__list time{font-size:14px;color:var(--sk-muted);font-variant-numeric:tabular-nums;white-space:nowrap;padding-top:1px}
+.sk-news__list a{font-weight:600;color:var(--sk-accent);text-decoration:none}
+.sk-news__list a:hover,.sk-news__list a:focus{text-decoration:underline}
+.sk-news__src{grid-column:2;font-size:13px;color:var(--sk-muted)}
+.sk-news__note{margin:12px 0 0;padding-top:10px;border-top:1px solid var(--sk-line);font-size:13px;line-height:1.5;color:var(--sk-muted)}
+@media (max-width:560px){.sk-news{padding:16px 16px 12px}.sk-news__list li{grid-template-columns:1fr}.sk-news__src{grid-column:1}}

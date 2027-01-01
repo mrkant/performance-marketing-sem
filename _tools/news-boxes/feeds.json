@@ -1,0 +1,193 @@
+{
+  "_about": "Official news feeds and the hub-page news boxes they fill. Read by update_news.py. Only titles, dates and links are shown. Keywords (include/exclude, regular expressions, case-insensitive) are matched against the post title and the words in its link. Add a source only if it has a real RSS or Atom feed and is run by the company itself.",
+  "settings": {
+    "max_items": 6,
+    "max_per_source": 3,
+    "days": 180,
+    "fallback_days": 365,
+    "min_items": 3,
+    "cache_per_feed": 25
+  },
+  "feeds": {
+    "google-ads": {
+      "name": "Google Ads & Commerce Blog",
+      "url": "https://blog.google/products/ads-commerce/rss/",
+      "hosts": [
+        "blog.google"
+      ]
+    },
+    "google-shopping": {
+      "name": "Google Shopping blog",
+      "url": "https://blog.google/products/shopping/rss/",
+      "hosts": [
+        "blog.google"
+      ]
+    },
+    "google-search": {
+      "name": "Google Search blog",
+      "url": "https://blog.google/products/search/rss/",
+      "hosts": [
+        "blog.google"
+      ]
+    },
+    "google-gemini": {
+      "name": "Google blog: Gemini and AI",
+      "url": "https://blog.google/products/gemini/rss/",
+      "hosts": [
+        "blog.google"
+      ]
+    },
+    "google-japan": {
+      "name": "Google Japan Blog",
+      "url": "https://blog.google/intl/ja-jp/rss/",
+      "hosts": [
+        "blog.google"
+      ]
+    },
+    "search-central": {
+      "name": "Google Search Central Blog",
+      "url": "https://developers.google.com/search/blog/feed.xml",
+      "hosts": [
+        "developers.google.com"
+      ]
+    },
+    "search-status": {
+      "name": "Google Search Status Dashboard",
+      "url": "https://status.search.google.com/en/feed.atom",
+      "hosts": [
+        "status.search.google.com"
+      ]
+    },
+    "deepmind": {
+      "name": "Google DeepMind blog",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "hosts": [
+        "deepmind.google"
+      ]
+    },
+    "openai": {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "hosts": [
+        "openai.com"
+      ]
+    },
+    "bing-webmaster": {
+      "name": "Bing Webmaster Blog",
+      "url": "https://blogs.bing.com/webmaster/feed",
+      "hosts": [
+        "blogs.bing.com"
+      ]
+    },
+    "microsoft-ads": {
+      "name": "Microsoft Advertising Blog",
+      "url": "https://about.ads.microsoft.com/en/blog/rss",
+      "hosts": [
+        "about.ads.microsoft.com"
+      ]
+    }
+  },
+  "topics": {
+    "paid-search": {
+      "page": "paid-search-japan/index.html",
+      "intro": "New posts about search and shopping ads from the official Google Ads, Microsoft Advertising and OpenAI blogs, with Google Japan posts on 広告.",
+      "sources": [
+        {
+          "feed": "google-ads",
+          "include": "\\b(ads?|advertis\\w*|campaigns?|bidding|bids?|Performance Max|Demand Gen|AI Max|Merchant Center|conversions?|Analytics|measurement|keywords?)\\b"
+        },
+        {
+          "feed": "microsoft-ads"
+        },
+        {
+          "feed": "openai",
+          "include": "ChatGPT Ads|\\badvertis\\w*|\\bads\\b",
+          "exclude": "\\bcustomers?\\b"
+        },
+        {
+          "feed": "google-japan",
+          "include": "広告|Google Ads"
+        }
+      ]
+    },
+    "seo": {
+      "page": "seo-japan/index.html",
+      "intro": "New posts from Google Search Central, the Google Search Status Dashboard (core and spam updates) and the Bing Webmaster Blog, plus Google posts about Search features.",
+      "sources": [
+        {
+          "feed": "search-central"
+        },
+        {
+          "feed": "search-status"
+        },
+        {
+          "feed": "bing-webmaster"
+        },
+        {
+          "feed": "google-search",
+          "include": "AI Mode|AI Overviews?|Search Console|ranking|crawl\\w*|index\\w*|Discover|search results|spam|structured data"
+        },
+        {
+          "feed": "google-japan",
+          "include": "検索|Search Console|AI モード|AI Overview"
+        }
+      ]
+    },
+    "ai-search": {
+      "page": "ai-search/index.html",
+      "intro": "New posts from OpenAI, Google (Gemini, DeepMind, Search Central) and the Bing Webmaster Blog about AI assistants, models and AI search.",
+      "sources": [
+        {
+          "feed": "openai",
+          "include": "ChatGPT|\\bGPT|Sora|\\bsearch\\b|\\bagents?\\b|Atlas|Codex|\\bmodels?\\b|\\bimages?\\b|\\bvoice\\b|shopping|memory",
+          "exclude": "\\bcustomers?\\b"
+        },
+        {
+          "feed": "google-gemini",
+          "include": "Gemini|AI Mode|\\bAI\\b|\\bmodels?\\b|Veo|Imagen|\\bagents?\\b"
+        },
+        {
+          "feed": "deepmind",
+          "include": "Gemini|Veo|Imagen|\\bmodels?\\b|\\bagents?\\b"
+        },
+        {
+          "feed": "search-central",
+          "include": "\\bAI\\b|generative|Gemini|AI Mode|AI Overviews?"
+        },
+        {
+          "feed": "bing-webmaster",
+          "include": "\\bAI\\b|Copilot|generative"
+        },
+        {
+          "feed": "google-japan",
+          "include": "Gemini|\\bAI\\b|生成 ?AI"
+        }
+      ]
+    },
+    "ai-shopping": {
+      "page": "ai-shopping-assistants/index.html",
+      "intro": "New posts about AI shopping, agent checkout and product data from the official Google Shopping, Google Ads & Commerce, OpenAI and Microsoft Advertising blogs.",
+      "sources": [
+        {
+          "feed": "google-shopping"
+        },
+        {
+          "feed": "google-ads",
+          "include": "Shopping|Merchant Center|checkout|agentic|retail\\w*|UCP"
+        },
+        {
+          "feed": "openai",
+          "include": "shopping|checkout|commerce|merchants?|product feeds?"
+        },
+        {
+          "feed": "microsoft-ads",
+          "include": "shopping|Copilot|commerce|retail\\w*|checkout"
+        },
+        {
+          "feed": "search-central",
+          "include": "merchant|product|shopping"
+        }
+      ]
+    }
+  }
+}
