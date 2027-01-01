@@ -1,0 +1,72 @@
+name: Update news boxes
+
+# Once a day, read the official feeds in _tools/news-boxes/feeds.json and rewrite the
+# "Latest official updates" boxes on the hub pages. A commit is made only when a list changes.
+on:
+  schedule:
+    - cron: "15 21 * * *"   # 06:15 in Japan every day
+  workflow_dispatch: {}
+  push:                    # first fill, and again whenever the feed list or script changes
+    branches: [main]
+    paths:
+      - "_tools/news-boxes/feeds.json"
+      - "_tools/news-boxes/update_news.py"
+      - ".github/workflows/news-boxes.yml"
+  pull_request:            # check the feeds and run the tests; changes nothing
+    paths:
+      - "_tools/news-boxes/**"
+      - ".github/workflows/news-boxes.yml"
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: news-boxes
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Run tests
+        run: python3 -I _tools/news-boxes/test_update_news.py
+
+      - name: Check feeds (pull requests)
+        if: github.event_name == 'pull_request'
+        run: python3 -I _tools/news-boxes/update_news.py . --check
+
+      - name: Update boxes
+        if: github.event_name != 'pull_request'
+        run: python3 -I _tools/news-boxes/update_news.py .
+
+      - name: Commit changes
+        id: commit
+        if: github.event_name != 'pull_request'
+        run: |
+          if git diff --quiet; then
+            echo "No list changed today."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -u
+          git add _tools/news-boxes/cache.json
+          git commit -m "Update news boxes"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Ask GitHub Pages to publish
+        if: steps.commit.outputs.changed == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
