@@ -4358,5 +4358,205 @@
       "SEO Japan",
       "Japan"
     ]
+  },
+  {
+    "id": "page-ai-shopping-assistants",
+    "title": "AI shopping assistants in Japan: how AI picks products",
+    "url": "/ai-shopping-assistants/",
+    "type": "Knowledge Hub",
+    "status": "Live",
+    "description": "Where AI assistants recommend products to shoppers in Japan: Amazon, Rakuten and Yahoo! Shopping assistants, Google AI answers and chatbots, and what brands control.",
+    "excerpt": "Where AI assistants recommend products to shoppers in Japan: Amazon, Rakuten and Yahoo! Shopping assistants, Google AI answers and chatbots, and what brands control.",
+    "keywords": [
+      "AI shopping assistants",
+      "Japan"
+    ],
+    "tags": [
+      "AI shopping assistants"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 8,
+    "contentSummary": "Where AI assistants recommend products to shoppers in Japan: Amazon, Rakuten and Yahoo! Shopping assistants, Google AI answers and chatbots, and what brands control. · What is an AI shopping assistant? · Where do Japanese shoppers meet these assistants? · What changed between 2024 and 2026? · How big is this? What the platforms have said · Branded and non-branded: the two questions this hub keeps asking · What does each assistant read? · What can a brand or seller change? · What is not known, and why \"AI rank\" is the wrong idea · Which guide should you read first? · How is this different from AI search optimisation (GEO, LLMO)? · What rules apply? · What about Korea? · How this hub is written · Frequently asked questions",
+    "language": "en",
+    "topics": [
+      "AI shopping assistants",
+      "Japan"
+    ]
+  },
+  {
+    "id": "page-ai-shopping-assistants-ai-review-summaries",
+    "title": "AI review summaries: how assistants describe a product's pros and cons",
+    "url": "/ai-shopping-assistants/ai-review-summaries/",
+    "type": "Article",
+    "status": "Live",
+    "description": "Where AI shopping assistants in Japan summarise customer reviews, why one weakness keeps being repeated, and what a brand can and cannot do within the rules.",
+    "excerpt": "Where AI shopping assistants in Japan summarise customer reviews, why one weakness keeps being repeated, and what a brand can and cannot do within the rules.",
+    "keywords": [
+      "AI shopping assistants",
+      "Japan"
+    ],
+    "tags": [
+      "AI shopping assistants"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 5,
+    "contentSummary": "Where AI shopping assistants in Japan summarise customer reviews, why one weakness keeps being repeated, and what a brand can and cannot do within the rules. · What is an AI review summary? · Which assistants in Japan show review summaries or highlights? · How is a review summary made? · Why does one weakness keep being repeated? · What can a brand do about a negative point in a summary? · What must a brand not do? · What does Japan's stealth marketing rule say about reviews? · How should you read an AI review summary calmly? · A worked example: the compact tent that was \"hard to pack\" · How is this different outside Japan? · What about reviews on Google and your own site? · Frequently asked questions · Sources · Keep exploring",
+    "language": "en",
+    "topics": [
+      "AI shopping assistants",
+      "Japan"
+    ]
+  },
+  {
+    "id": "page-ai-shopping-assistants-amazon-alexa-for-shopping-japan",
+    "title": "Amazon.co.jp Alexa for Shopping (formerly Rufus): what it is and how it picks products",
+    "url": "/ai-shopping-assistants/amazon-alexa-for-shopping-japan/",
+    "type": "Article",
+    "status": "Live",
+    "description": "What Amazon Japan's AI shopping assistant does, how Rufus became Alexa for Shopping, what it reads before it answers, and what a seller can and cannot change.",
+    "excerpt": "What Amazon Japan's AI shopping assistant does, how Rufus became Alexa for Shopping, what it reads before it answers, and what a seller can and cannot change.",
+    "keywords": [
+      "AI shopping assistants",
+      "Japan"
+    ],
+    "tags": [
+      "AI shopping assistants"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 5,
+    "contentSummary": "What Amazon Japan's AI shopping assistant does, how Rufus became Alexa for Shopping, what it reads before it answers, and what a seller can and cannot change. · What is Alexa for Shopping on Amazon.co.jp? · How did Rufus become Alexa for Shopping in Japan? · What can shoppers in Japan do with it? · What information does it read before it answers? · How does a conversational question differ from a keyword search on Amazon? · What can a seller control? · What has Amazon not published? · Are there ads inside Alexa for Shopping in Japan? · How is Japan different from other countries? · A worked example: one listing, before and after · How can a seller check how the assistant describes a product? · What should a seller avoid? · A quick checklist for an Amazon.co.jp listing · Frequently asked questions",
+    "language": "en",
+    "topics": [
+      "AI shopping assistants",
+      "Japan"
+    ]
+  },
+  {
+    "id": "page-ai-shopping-assistants-branded-vs-non-branded",
+    "title": "Branded and non-branded AI shopping questions",
+    "url": "/ai-shopping-assistants/branded-vs-non-branded/",
+    "type": "Article",
+    "status": "Live",
+    "description": "Why AI shopping questions that name your brand and those that only describe a need tell you different things in Japan, and which to check first.",
+    "excerpt": "Why AI shopping questions that name your brand and those that only describe a need tell you different things in Japan, and which to check first.",
+    "keywords": [
+      "AI shopping assistants",
+      "Japan"
+    ],
+    "tags": [
+      "AI shopping assistants"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 5,
+    "contentSummary": "Why AI shopping questions that name your brand and those that only describe a need tell you different things in Japan, and which to check first. · What are branded and non-branded AI shopping questions? · What does each type of question tell a brand? · How do Japanese shoppers phrase each type? · Why are brand names tricky in Japanese questions? · How does each place handle each type of question? · Which type should a brand look at first? · How does this compare with branded and non-branded keywords in paid search? · What can a brand change for each type? · What is off limits when you want better branded answers? · A worked example: a bicycle parts maker entering Japan · How should you record what you find? · How does the branded question look in Japan compared with elsewhere? · Frequently asked questions · Sources",
+    "language": "en",
+    "topics": [
+      "AI shopping assistants",
+      "Japan"
+    ]
+  },
+  {
+    "id": "page-ai-shopping-assistants-how-ai-picks-products",
+    "title": "How AI shopping assistants choose products: search, chatbots and marketplaces",
+    "url": "/ai-shopping-assistants/how-ai-picks-products/",
+    "type": "Article",
+    "status": "Live",
+    "description": "What marketplace assistants, Google's AI answers and chatbots read before naming a product in Japan, why answers change, and what is not published.",
+    "excerpt": "What marketplace assistants, Google's AI answers and chatbots read before naming a product in Japan, why answers change, and what is not published.",
+    "keywords": [
+      "AI shopping assistants",
+      "Japan"
+    ],
+    "tags": [
+      "AI shopping assistants"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 5,
+    "contentSummary": "What marketplace assistants, Google's AI answers and chatbots read before naming a product in Japan, why answers change, and what is not published. · What does an AI shopping assistant do when someone asks for a product? · Where do shoppers in Japan meet AI shopping assistants? · How is a conversational request different from a keyword search? · What happens between the question and the answer? · What does each kind of assistant read? · How does personalisation change what an assistant recommends? · Why do answers change from one question to the next? · What have the platforms published, and what have they not? · What is it reasonable to expect a brand can influence? · A worked example: one kettle, three places · How can you check how assistants treat your own products? · How does this work in Japan compared with other countries? · How did product search in Japan get here? · Frequently asked questions",
+    "language": "en",
+    "topics": [
+      "AI shopping assistants",
+      "Japan"
+    ]
+  },
+  {
+    "id": "page-ai-shopping-assistants-product-facts-for-ai",
+    "title": "Product facts as text: specs, attributes and tables an AI can read",
+    "url": "/ai-shopping-assistants/product-facts-for-ai/",
+    "type": "Article",
+    "status": "Live",
+    "description": "Which product facts to write as text for AI shopping assistants in Japan: specs, units, tax-inclusive prices, PSE marks and consistent feeds.",
+    "excerpt": "Which product facts to write as text for AI shopping assistants in Japan: specs, units, tax-inclusive prices, PSE marks and consistent feeds.",
+    "keywords": [
+      "AI shopping assistants",
+      "Japan"
+    ],
+    "tags": [
+      "AI shopping assistants"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 5,
+    "contentSummary": "Which product facts to write as text for AI shopping assistants in Japan: specs, units, tax-inclusive prices, PSE marks and consistent feeds. · Why do product facts need to be written as text? · Which facts should every product page state? · How should units and numbers be written for Japan? · How should prices be written? · Why are facts shown only in images hard for systems to read? · How do you keep facts the same on every channel? · Which Japanese labelling rules affect product facts? · Worked example: writing the facts for an electric kettle · How is this different in Japan and outside? · What should a product fact check cover? · Frequently asked questions · Sources · Keep exploring · More in this hub",
+    "language": "en",
+    "topics": [
+      "AI shopping assistants",
+      "Japan"
+    ]
+  },
+  {
+    "id": "page-ai-shopping-assistants-rakuten-ai-concierge",
+    "title": "Rakuten AI on Rakuten Ichiba: the AI concierge and the AI store manager",
+    "url": "/ai-shopping-assistants/rakuten-ai-concierge/",
+    "type": "Article",
+    "status": "Live",
+    "description": "How the Rakuten AI concierge on Rakuten Ichiba works, what it draws on, the item data Rakuten asks shops to add, and the planned AI store manager (AI店長).",
+    "excerpt": "How the Rakuten AI concierge on Rakuten Ichiba works, what it draws on, the item data Rakuten asks shops to add, and the planned AI store manager (AI店長).",
+    "keywords": [
+      "AI shopping assistants",
+      "Japan"
+    ],
+    "tags": [
+      "AI shopping assistants"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 5,
+    "contentSummary": "How the Rakuten AI concierge on Rakuten Ichiba works, what it draws on, the item data Rakuten asks shops to add, and the planned AI store manager (AI店長). · What is Rakuten AI on Rakuten Ichiba? · How did Rakuten AI arrive on Rakuten Ichiba? · How do shoppers use the AI concierge? · What information does the concierge draw on? · What results has Rakuten reported for the concierge? · What item data does Rakuten ask shops to add? · What is the AI store manager (AI店長)? · What did Rakuten's September 2026 notice say about structured product data? · What else has Rakuten announced around the concierge? · What does a shop control, and what does it not? · How does Rakuten AI compare with Amazon and Yahoo! Shopping? · How can a shop check whether its changes help? · What rules apply to item data and reviews? · Frequently asked questions",
+    "language": "en",
+    "topics": [
+      "AI shopping assistants",
+      "Japan"
+    ]
+  },
+  {
+    "id": "page-ai-shopping-assistants-yahoo-shopping-ai-agent",
+    "title": "Yahoo!ショッピング AI agent, AIおまかせ比較 and AIベスト提案: how products are compared",
+    "url": "/ai-shopping-assistants/yahoo-shopping-ai-agent/",
+    "type": "Article",
+    "status": "Live",
+    "description": "How the Yahoo!ショッピング AI agent works, how AIおまかせ比較 and its 2026 successor AIベスト提案 compare products, what decides the result and what a store controls.",
+    "excerpt": "How the Yahoo!ショッピング AI agent works, how AIおまかせ比較 and its 2026 successor AIベスト提案 compare products, what decides the result and what a store controls.",
+    "keywords": [
+      "AI shopping assistants",
+      "Japan"
+    ],
+    "tags": [
+      "AI shopping assistants"
+    ],
+    "relatedCompanies": [],
+    "relatedSkills": [],
+    "priority": 5,
+    "contentSummary": "How the Yahoo!ショッピング AI agent works, how AIおまかせ比較 and its 2026 successor AIベスト提案 compare products, what decides the result and what a store controls. · What is the Yahoo!ショッピング AI agent? · How did the agent develop? A timeline from 2025 to 2026 · How did AIおまかせ比較 work? · What changed with AIベスト提案? · How does the price ranking work? A worked example · What decides whether a product is in the comparison and wins it? · Is the agent's choice the same as Yahoo!ショッピング search ranking? · What other agent features matter to sellers? · What is Yahoo! EC Pilot? · What can a store control? · What must a store not do? · How does Yahoo!ショッピング's approach compare with other marketplaces? · How large is the agent's role? LY's own figures · How can a store check how it appears?",
+    "language": "en",
+    "topics": [
+      "AI shopping assistants",
+      "Japan"
+    ]
   }
 ]

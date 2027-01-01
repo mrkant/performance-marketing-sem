@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How AI shopping assistants choose products | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="What marketplace assistants, Google&#x27;s AI answers and chatbots read before naming a product in Japan, why answers change, and what is not published.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/ai-shopping-assistants/how-ai-picks-products/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="How AI shopping assistants choose products | shashikant.jp">
+<meta property="og:description" content="What marketplace assistants, Google&#x27;s AI answers and chatbots read before naming a product in Japan, why answers change, and what is not published.">
+<meta property="og:url" content="https://shashikant.jp/ai-shopping-assistants/how-ai-picks-products/">
+<meta property="og:locale" content="en_US">
+<meta property="article:modified_time" content="2027-01-01">
+<meta property="og:image" content="https://shashikant.jp/ai-shopping-assistants/og-ai-shopping-assistants.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI shopping assistants in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/ai-shopping-assistants/og-ai-shopping-assistants.png">
+<meta name="twitter:title" content="How AI shopping assistants choose products | shashikant.jp">
+<meta name="twitter:description" content="What marketplace assistants, Google&#x27;s AI answers and chatbots read before naming a product in Japan, why answers change, and what is not published.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+pre{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0;overflow-x:auto;max-width:100%;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+pre code{font:inherit}
+:not(pre)>code{overflow-wrap:anywhere}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/ai-shopping-assistants/how-ai-picks-products/#webpage",
+   "url": "https://shashikant.jp/ai-shopping-assistants/how-ai-picks-products/",
+   "name": "How AI shopping assistants choose products | shashikant.jp",
+   "description": "What marketplace assistants, Google's AI answers and chatbots read before naming a product in Japan, why answers change, and what is not published.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/ai-shopping-assistants/how-ai-picks-products/#breadcrumb"
+   },
+   "dateModified": "2027-01-01"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/ai-shopping-assistants/how-ai-picks-products/#article",
+   "headline": "How AI shopping assistants choose products: search, chatbots and marketplaces",
+   "description": "What marketplace assistants, Google's AI answers and chatbots read before naming a product in Japan, why answers change, and what is not published.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/ai-shopping-assistants/og-ai-shopping-assistants.png",
+   "datePublished": "2027-01-01",
+   "dateModified": "2027-01-01",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/ai-shopping-assistants/how-ai-picks-products/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/ai-shopping-assistants/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "AI shopping assistant"
+    },
+    {
+     "@type": "Thing",
+     "name": "Retrieval-augmented generation"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "how AI shopping assistants choose products, AIショッピングアシスタント 仕組み, AI product recommendations Japan, 生成AI 商品 おすすめ, retrieval augmented generation shopping",
+   "citation": [
+    "https://www.lycorp.co.jp/ja/news/release/020929/",
+    "https://webtan.impress.co.jp/n/2024/11/08/48097",
+    "https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant",
+    "https://watch.impress.co.jp/docs/news/2155885.html",
+    "https://advertising.amazon.com/ja-jp/library/news/agentic-shopping-advertising",
+    "https://netshop.impress.co.jp/n/2026/01/07/15383",
+    "https://netshop.impress.co.jp/e/2026/08/05/16435",
+    "https://corp.rakuten.co.jp/news/press/2026/0602_01.html",
+    "https://www.rakuten.co.jp/ec/ichiba_notice_202608/",
+    "https://www.rakuten.co.jp/ec/digitalplatform/",
+    "https://www.lycorp.co.jp/ja/news/release/020144/",
+    "https://www.lycorp.co.jp/ja/news/release/020421/",
+    "https://www.lycorp.co.jp/ja/story/20260820/yjshopping_ai.html",
+    "https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/",
+    "https://developers.google.com/search/docs/appearance/ai-features",
+    "https://support.google.com/merchants/answer/13889434?hl=en-AU",
+    "https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google",
+    "https://help.openai.com/en/articles/11128490",
+    "https://arxiv.org/abs/2005.11401",
+    "https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/",
+    "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm",
+    "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing",
+    "https://trustworthyshopping.aboutamazon.com/how-amazon-maintains-a-trusted-review-experience",
+    "https://www.lycorp.co.jp/ja/company/history/yahoo/",
+    "https://corp.rakuten.co.jp/event/anniversary25th/history/",
+    "https://press.aboutamazon.com/news-releases/news-release-details/amazoncom-launches-amazoncojp-comprehensive-catalog-japanese-and"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/ai-shopping-assistants/how-ai-picks-products/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "AI shopping assistants",
+     "item": "https://shashikant.jp/ai-shopping-assistants/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How AI picks products",
+     "item": "https://shashikant.jp/ai-shopping-assistants/how-ai-picks-products/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/ai-shopping-assistants/how-ai-picks-products/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How does an AI shopping assistant choose which products to show?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It works out the need, sometimes asks a follow-up question, retrieves candidate products from a catalogue, index or feeds, filters out those that break a condition, selects a few and writes an answer from the retrieved material. The platforms describe their inputs but have not published how those inputs are weighed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What information do marketplace assistants in Japan read?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "They read the marketplace's own product data, reviews, Q&A, price and delivery information and, when the shopper is signed in, their history. Amazon's 2024 Rufus beta in Japan was reported to use product details, customer reviews and customer Q&A. LY says its agent uses Yahoo! JAPAN ID attributes and purchase history."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is query fan-out?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google describes query fan-out as a set of concurrent, related queries generated by the model to request more information. Its Japanese blog post on AI Mode describes splitting a question into subtopics and searching for each on the user's behalf. AI Mode has been available in Japanese since 9 September 2025."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are product results in ChatGPT ads?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "OpenAI's help page says product results are not ads. It says they use structured metadata from first-party and third-party providers, that review summaries come from public review websites and are not verified by OpenAI, and that not all products will necessarily be shown. The page lists no countries."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does the same question give different products?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Language models choose among likely wordings, retrieval can find different candidates when a question is phrased differently, and prices, stock and reviews change daily. Personalisation and unannounced system updates add more variation. That is why a single answer is not a ranking."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there an AI rank I can track for my product?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. There is no fixed position in an AI answer. A more honest picture comes from asking many realistic questions, noting how often the product appears and how it is described, and comparing that picture before and after a change."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need special markup or an AI text file for Google's AI features?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google's documentation says there is no special schema.org markup or AI text file needed. A page must be indexed and eligible to be shown with a snippet, and Google says Merchant Center and Business Profiles can help products be visible in AI responses."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a brand make an AI assistant recommend its product?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No tactic guarantees a recommendation, and the platforms do not publish ranking signals for their assistants. It is reasonable to expect that clear facts as text, consistent prices and data, honest reviews and reliable stock give an assistant more to work with, but that is an inference, not a platform promise."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does personalisation mean every shopper sees something different?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Often, yes. Alexa for Shopping lets shoppers view, update and delete what it knows about them, LY uses Yahoo! JAPAN ID attributes and purchase history, and ChatGPT considers Memory and Custom instructions. A fair check records whether the test account was signed in and had history."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/ai-shopping-assistants/how-ai-picks-products/#howto",
+   "name": "Check how AI shopping assistants treat your products in Japan",
+   "description": "A before-and-after check of how marketplace assistants, AI answers in search and chatbots describe a product.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "List the places that matter",
+     "text": "Note which marketplaces sell the product and whether your site and feed are in Google Merchant Center.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/how-ai-picks-products/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Write down real buying situations",
+     "text": "Use your customers' own Japanese words, and keep branded and non-branded questions apart.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/how-ai-picks-products/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Ask and record the answers",
+     "text": "Note the date, the account state and whether and how the product appears.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/how-ai-picks-products/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Compare answers with your listing",
+     "text": "Look for wrong facts, missing facts and repeated review themes.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/how-ai-picks-products/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Fix the inputs",
+     "text": "Correct listing facts, align site and feed, answer questions and fix real product problems.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/how-ai-picks-products/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Check again later",
+     "text": "Repeat the same situations after the change and compare the overall picture.",
+     "url": "https://shashikant.jp/ai-shopping-assistants/how-ai-picks-products/#step-6"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item"><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li><li><a href="/ai-shopping-assistants/">AI shopping assistants</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/seo-japan/seo-traffic-drop/">Recover a traffic drop</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item" data-current=""><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/japan-ecommerce/retail-media-japan/">Amazon and Rakuten ads</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-shopping-assistants/">AI shopping assistants</a></p><p class="sk-desc">How marketplace AI and chatbots pick products</p><ul><li><a href="/ai-shopping-assistants/amazon-alexa-for-shopping-japan/">Amazon Alexa for Shopping</a></li><li><a href="/ai-shopping-assistants/rakuten-ai-concierge/">Rakuten AI</a></li><li><a href="/ai-shopping-assistants/yahoo-shopping-ai-agent/">Yahoo!ショッピング AI agent</a></li><li><a href="/ai-shopping-assistants/branded-vs-non-branded/">Branded vs non-branded</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/services.html">Services</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/ai-shopping-assistants/">AI shopping assistants</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/">Start here</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/how-ai-picks-products/" aria-current="page">How AI picks</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/branded-vs-non-branded/">Branded or not</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/amazon-alexa-for-shopping-japan/">Amazon</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/rakuten-ai-concierge/">Rakuten</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/yahoo-shopping-ai-agent/">Yahoo! Shopping</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/product-facts-for-ai/">Product facts</a><a class="sk-hubbar__link" href="/ai-shopping-assistants/ai-review-summaries/">Review summaries</a><a class="sk-hubbar__link" href="/japan-ecommerce/">Japan e-commerce</a><a class="sk-hubbar__link" href="/ai-search/">AI search library</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/ai-shopping-assistants/">AI shopping assistants</a></li><li aria-current="page">How AI picks products</li></ol></nav>
+<article>
+<h1>How AI shopping assistants choose products: search, chatbots and marketplaces</h1>
+<p class="standfirst">A shopper in Japan can now describe a situation instead of typing a product name. This guide explains, in plain words, what happens between that question and the products an assistant puts on the screen.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2027-01-01">1 January 2027</time> · <a href="/japan-ecommerce/sources-and-method/">How these guides are sourced and checked</a> · about 19 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">An AI shopping assistant first works out what the shopper needs, sometimes by asking a follow-up question. It then retrieves candidate products from a catalogue, a search index or product feeds, filters them, and writes an answer from what it retrieved: product data, reviews, Q&A, price, delivery and, when signed in, the shopper's own history. None of the platforms publishes how those inputs are weighed.</p>
+<ul><li>In Japan the three big marketplaces each have their own assistant: <strong>Alexa for Shopping</strong> on Amazon.co.jp, <strong>Rakuten AI</strong> on Rakuten Ichiba and the <strong>Yahoo!ショッピング AIエージェント</strong>.</li><li>Google describes <strong>query fan-out</strong>: the model sends several related searches at once to gather more information for one question. AI Mode has been available in Japanese since <strong>9 September 2025</strong>.</li><li>OpenAI's help page says ChatGPT's product results <strong>are not ads</strong> and draw on structured metadata from first- and third-party providers. The page lists no countries.</li><li>Answers change with the wording, the shopper's history, stock and price, so a single screenshot is not a ranking. Look at how often a product appears across many questions.</li></ul>
+</section>
+
+<h2>What does an AI shopping assistant do when someone asks for a product?</h2>
+<p>It turns a question into a short list of products and a written explanation, in four broad stages: understand the request, find candidate products, narrow them down, and write the answer. The details differ by platform, and most of them are not published, but every assistant covered in this hub describes some version of those stages.</p>
+<p>A traditional marketplace search box does only the middle part. It matches the words typed against product titles and other fields, then orders the matches with a ranking system. The shopper does the understanding and the explaining: they choose the words, open several product pages, read reviews and decide. An assistant takes over part of that work. It reads the pages and reviews for the shopper and hands back a summary, a comparison or a recommendation. That is why the quality of what the assistant can read matters so much more than it did when a person read every page.</p>
+<p>The rest of this page explains what each kind of assistant reads, how a spoken or typed situation differs from a keyword, what "retrieval then generation" means, why two shoppers can get different answers, and where the public information stops. For the ordering of plain search results on Amazon.co.jp and Rakuten Ichiba, see <a href="/japan-ecommerce/amazon-seo-japan/">marketplace search ranking</a>; this page is about the conversational layer on top.</p>
+
+<h2>Where do shoppers in Japan meet AI shopping assistants?</h2>
+<p>In three places, and each reads a different mix of information. Marketplace assistants live inside a shop and see that shop's catalogue. AI answers in search, such as Google's AI Overviews and AI Mode, sit on top of a web search index and product feeds. General chatbots, such as ChatGPT, Gemini, Claude or Perplexity, combine what the model learned in training with live searches and, for some of them, product data from partners.</p>
+<div class="tablewrap"><table>
+<caption>The three places and what each is described as reading (from the platforms' own pages and reports of their announcements)</caption>
+<thead><tr><th scope="col">Place</th><th scope="col">Examples in Japan</th><th scope="col">Described inputs</th><th scope="col">What the shopper can buy from</th></tr></thead>
+<tbody>
+<tr><td>Marketplace assistant</td><td>Alexa for Shopping (Amazon.co.jp), Rakuten AI and its AI concierge (Rakuten Ichiba), Yahoo!ショッピング AIエージェント</td><td>The marketplace's own product data, reviews and Q&A, price and delivery information, the signed-in shopper's history, plus some web information</td><td>Only that marketplace's listings</td></tr>
+<tr><td>AI answers in search</td><td>Google AI Overviews and AI Mode</td><td>Pages in Google's index, found through several related searches; product data that merchants share with Google</td><td>Any site or shop that the answer links to</td></tr>
+<tr><td>General chatbot</td><td>ChatGPT, Gemini, Claude, Perplexity</td><td>Training data, live web searches, and for some, structured product data from providers and merchants</td><td>Links to shops; purchase features vary by product and country</td></tr>
+</tbody></table></div>
+<p>The hub's platform guides go deeper on each marketplace: <a href="/ai-shopping-assistants/amazon-alexa-for-shopping-japan/">Amazon.co.jp Alexa for Shopping</a>, <a href="/ai-shopping-assistants/rakuten-ai-concierge/">Rakuten AI on Rakuten Ichiba</a> and the <a href="/ai-shopping-assistants/yahoo-shopping-ai-agent/">Yahoo!ショッピング AI agent</a>. For how AI answers choose web sources in general, see <a href="/ai-search/how-ai-search-engines-work/">how AI search engines work</a>.</p>
+
+<h2>How is a conversational request different from a keyword search?</h2>
+<p>A keyword search names the product; a conversational request describes the need. Someone searching Rakuten Ichiba the old way might type 「電気ケトル 1L」 (electric kettle, 1 litre). Someone asking an assistant might say 「一人暮らしで、朝にコーヒー一杯分だけお湯を沸かしたい。予算は5千円くらい」 (I live alone and want to boil just enough water for one coffee in the morning, budget about ¥5,000). The second request contains no product name at all. The assistant has to turn "live alone", "one cup" and "morning" into product attributes such as a small capacity, quick boiling and a low price.</p>
+<p>A Rakuten executive made the same point in a 2026 interview, according to a news report: shoppers can ask the AI concierge loosely, without fixed conditions such as colour, shape or model number, and the example given was a request for something to ease sleepless hot nights for under ¥10,000. The same interview noted that when a shopper already knows the product name or model number, ordinary search is more convenient. Both ways of shopping continue side by side.</p>
+<p>Three practical differences follow for anyone selling in Japan:</p>
+<ul>
+<li><strong>Situations replace keywords.</strong> Words such as 一人暮らし (living alone), 初心者 (beginner), キャンプ (camping) or ギフト (gift) describe who will use the product and where. If a listing never states who it suits or where it is used, the assistant has to guess from other clues.</li>
+<li><strong>Several conditions arrive at once.</strong> A single request can combine a budget, a size limit, a delivery date and a preference. The assistant has to check every condition against facts it can read, not against a photograph.</li>
+<li><strong>The assistant may ask back.</strong> Rakuten's AI concierge asks questions during the conversation to clarify what the shopper needs, according to a report of its January 2026 announcement. The Yahoo!ショッピング agent, in LY Corporation's own release, narrows down vague requests such as gift shopping through conversation before it suggests products.</li>
+</ul>
+<p>Japanese adds its own layer. The same idea can be written in kanji, hiragana, katakana or romaji, with no spaces between words, and numbers can appear in full-width (１Ｌ) or half-width (1L) characters. A shopper may say 電気ポット or 湯沸かし器 when the listing says 電気ケトル. Matching across those forms is the system's job, but a listing that states its capacity clearly as text, in a standard unit, leaves less room for error. The <a href="/ai-shopping-assistants/product-facts-for-ai/">product facts guide</a> covers units and formats in detail.</p>
+
+<h2>What happens between the question and the answer?</h2>
+<p>In plain words: the system retrieves information first, then generates text from it. Researchers call this pattern retrieval-augmented generation. A 2020 research paper by Patrick Lewis and colleagues, accepted at the NeurIPS 2020 conference, described combining a language model with a searchable index of documents so that answers could draw on retrieved text instead of only on what the model had memorised. Shopping assistants are far more complex than that research system, and the platforms do not publish their designs, but the basic idea helps explain their behaviour.</p>
+<ol class="steps">
+<li><strong>Understanding the request.</strong> The system reads the question, the earlier turns of the conversation and, where the platform says so, what it knows about the signed-in shopper. It works out the product type, the conditions and the purpose.</li>
+<li><strong>Clarifying if needed.</strong> If the request is too vague, some assistants ask a follow-up question instead of guessing.</li>
+<li><strong>Retrieving candidates.</strong> The system searches its sources for products that might fit. Google describes a technique it calls query fan-out: "a set of concurrent, related queries generated by the model to request more information". Its Japanese blog post on AI Mode describes splitting a question into subtopics and searching for each on the user's behalf.</li>
+<li><strong>Filtering.</strong> Candidates that break a hard condition, such as being over budget, out of stock or excluded from the feature, drop out. LY Corporation says some products are not covered by its agent, and OpenAI says not every available product will necessarily be shown.</li>
+<li><strong>Ordering and selecting.</strong> The remaining products are compared and a few are chosen. How this is done is the least published part. OpenAI names some factors for ordering merchants; the marketplaces describe features, not weights.</li>
+<li><strong>Writing the answer.</strong> A language model writes the reply from the retrieved material: a recommendation, a comparison table, a summary of review themes or a buying guide, with links or buttons to the products.</li>
+</ol>
+<p>Two consequences matter for a brand. First, a product that is never retrieved cannot be recommended, however good it is, so the facts the retrieval step needs must exist somewhere the system reads. Second, the written answer can only be as accurate as the material retrieved. If the listing is vague and the reviews mention a weakness, the summary will reflect the reviews.</p>
+
+<h2>What does each kind of assistant read?</h2>
+<h3>Marketplace assistants</h3>
+<p>Amazon's shopping assistant came to Japan as a beta of Rufus. According to a report of Amazon's announcement on 7 November 2024, the beta answered from product information on Amazon.co.jp and information on the web, and on a product page it used the product details, customer reviews and customer Q&A. Amazon now calls the assistant Alexa for Shopping, which it says brings together Rufus and Alexa+; its page, updated 13 November 2026, lists Japan among 13 countries with full availability and says the assistant is free for signed-in customers. Impress Watch reported the Japanese features on 12 November 2026: an AI overview in search results, comparisons of features, prices and review highlights, 30-day and 90-day price history, shopping guides, help with the cart, and personal information that the shopper can view, change and delete through conversation.</p>
+<p>Rakuten added Rakuten AI to the Rakuten Ichiba app for all users, announced on 5 January 2026 after a soft launch in September 2024, according to a news report. The report says shoppers can describe a budget, purpose and use by text, voice or image, and that recommendations draw on Rakuten Ichiba product information and price comparison data from about 500 million items, together with trends taken from web search results. Rakuten's own release of 2 June 2026 describes the AI concierge taking requests by text or voice. On 17 September 2026 Rakuten said it would improve AI recommendations and search accuracy through more structured product data.</p>
+<p>LY Corporation launched the Yahoo!ショッピング AIエージェント on 25 February 2026 on the web and in the iOS and Android apps. Its release says the agent suggests products from the conversation and from data that Yahoo!ショッピング holds, such as the attributes and purchase history linked to the signed-in Yahoo! JAPAN ID. It compares products, summarises reviews, checks delivery dates and fees, and gives advice on deals and timing. The release says the feature uses OpenAI's API, that some products are excluded, and that LY does not guarantee the accuracy or completeness of the generated results.</p>
+<h3>AI answers in Google Search</h3>
+<p>Google's documentation on AI features, last updated 2 December 2026, says a page must be indexed and eligible to be shown in Google Search with a snippet to be used, that there is no special schema.org markup or AI text file needed, and that using Merchant Center and Google Business Profiles can help products and services be visible in both AI responses and other Search results. Google's Merchant Center page on free listings names Google Search, Google Maps, Gemini, YouTube, the Shopping tab, Google Images and Google Lens as places where products can appear. Google's guidance on sharing product data recommends both product structured data on the page and a Merchant Center feed, and notes that the two can fall out of step when a feed lags behind the site.</p>
+<p>In Japan this matters twice over, because Yahoo! JAPAN's search results have been powered by Google's search technology since the agreement announced on 27 July 2010. The organic index is shared, although Yahoo! JAPAN's own AI features are separate products.</p>
+<h3>General chatbots</h3>
+<p>OpenAI's help page on shopping in ChatGPT says product results are not ads. It says products are shown when ChatGPT perceives them as relevant to the shopper's intent, using structured metadata from first-party and third-party providers, such as price and product description. Review summaries are generated from public review websites and are not verified by OpenAI. Merchants for a product are ordered by factors such as availability, price, quality and whether the merchant is the maker or main seller. Shopify merchants' products come in through Shopify Catalog, and other merchants can apply to send a product feed directly. The page does not list the countries where these features work, so this guide makes no claim about their availability in Japan.</p>
+<p>Other chatbots publish less about shopping specifically. What can be said safely is that a chatbot that searches the web can only use pages it can find and read, and one that answers from training data alone may describe a product as it was when the data was collected.</p>
+
+<h2>How does personalisation change what an assistant recommends?</h2>
+<p>A signed-in shopper can get a different answer from a signed-out one, and two signed-in shoppers can get different answers to the same words. The platforms say so openly. Impress Watch reported that Alexa for Shopping lets shoppers view, update and delete what it knows about them, such as family, pets, interests and food preferences. LY Corporation says its agent uses Yahoo! JAPAN ID attributes and purchase history. OpenAI says ChatGPT considers context such as Memory or Custom instructions.</p>
+<p>For a brand, personalisation means there is no single "view" of how an assistant treats its product. A shopper who has bought from a brand before may see it suggested again; a new shopper with the same question may not. A fair check therefore uses several situations and notes whether the test account was signed in, had history, or was fresh. Personalisation also means a brand cannot see most of what shoppers are shown. The assistant's answer happens inside the platform, and the platform pages checked for this guide describe no report that shows a brand the conversations in which its products were, or were not, suggested.</p>
+
+<h2>Why do answers change from one question to the next?</h2>
+<p>Because several moving parts sit between the question and the answer. Language models write text by choosing among likely continuations, so the same question can produce different wording and sometimes a different selection. Retrieval can pick up different candidates when the question is phrased differently or when query fan-out generates different sub-searches. Catalogues change every day: prices, stock, delivery dates and new reviews all move. Personalisation adds another layer. And the platforms update their systems without announcing each change.</p>
+<p>The useful response is to stop thinking in terms of a fixed position. There is no "AI rank" in the way there is a position on a search results page. A more honest picture comes from asking many realistic questions and looking at how often a product appears, how it is described and which sources seem to feed the answer, then comparing the same picture before and after a change. The idea is explained in <a href="/ai-search/share-of-voice/">share of voice in AI answers</a>; this hub does not prescribe a particular number of questions or runs, because the right scale depends on the category and the resources available.</p>
+
+<h2>What have the platforms published, and what have they not?</h2>
+<p>They have published what their assistants do and, in broad terms, what they read. None has published how the inputs are weighed when products are chosen.</p>
+<div class="tablewrap"><table>
+<caption>Published and unpublished information, as of 1 January 2027 (from the sources listed on this page)</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">What has been published</th><th scope="col">What has not been published</th></tr></thead>
+<tbody>
+<tr><td>Inputs</td><td>Product data, reviews, Q&A, price, delivery, web information, shopper history (wording varies by platform)</td><td>The relative weight of each input</td></tr>
+<tr><td>Features</td><td>Comparisons, review summaries, price history, guides, cart help</td><td>How candidates are retrieved and cut down to a short list</td></tr>
+<tr><td>Exclusions</td><td>LY says some products are excluded; OpenAI says not all products are shown</td><td>Which products, and why</td></tr>
+<tr><td>Ads</td><td>OpenAI says product results are not ads. Amazon Ads has described sponsored ads in Alexa for Shopping in an article that names no country. Rakuten says advertising does not affect its search ranking</td><td>Whether or how ads appear in each assistant in Japan</td></tr>
+<tr><td>Accuracy</td><td>LY does not guarantee the accuracy of generated results; OpenAI does not verify review summaries</td><td>Error rates</td></tr>
+</tbody></table></div>
+<p class="note">Rakuten's statement on advertising concerns its search ranking. This guide found no Rakuten statement applying it to the AI concierge, so it is not extended here.</p>
+
+<h2>What is it reasonable to expect a brand can influence?</h2>
+<p>Only the inputs, not the decision. Because the platforms describe what their assistants read, it is reasonable to expect that clearer, more complete and more consistent inputs give an assistant more to work with. That is an inference from how retrieval and generation work, not a promise from any platform, and no tactic guarantees a recommendation.</p>
+<ul class="check">
+<li><strong>Facts as text.</strong> Capacity, size, weight, material, compatibility and what is in the box, written in the listing, not only in images. Rakuten's executive advised shops to add, beyond colour, material, size and model number, the target user (ターゲット), the use scene (利用シーン), customer voices (顧客の声) and clear benefits (わかりやすいメリット), according to the interview report.</li>
+<li><strong>Consistency.</strong> The same facts and the same tax-inclusive price (総額表示, required for prices shown to consumers under the Consumption Tax Act) on the marketplace listing, the brand's own site and any product feed.</li>
+<li><strong>Honest reviews and answers.</strong> Reviews and Q&A are named inputs. Fixing a real product weakness, improving instructions and answering questions clearly all change what there is to summarise. Paying for undisclosed praise is not an option: stealth marketing has breached 景品表示法 (the Act against Unjustifiable Premiums and Misleading Representations) since 1 October 2023, and Amazon does not allow compensation for reviews outside its Vine programme.</li>
+<li><strong>Availability.</strong> An assistant that checks delivery dates and stock cannot recommend what it cannot deliver in time.</li>
+</ul>
+<p>The hub's <a href="/ai-shopping-assistants/ai-review-summaries/">guide to AI review summaries</a> covers reviews, and <a href="/japan-ecommerce/product-listing-optimization-japan/">product page optimisation for Japanese marketplaces</a> covers titles, images and copy.</p>
+
+<h2>A worked example: one kettle, three places</h2>
+<div class="card"><h3>Illustrative example (invented product, no real data)</h3>
+<p>A kitchenware brand sells a 0.8-litre electric kettle on Amazon.co.jp, Rakuten Ichiba and its own website. The listing title gives the brand, the product type and the colour. Capacity appears only in a product photo; the bullet points praise the design; the reviews mention that the lid is stiff.</p>
+<p><strong>Marketplace assistant.</strong> A shopper asks for a kettle for one person living alone. The assistant can only confirm the small capacity if it can read it. With the capacity only in a photo, the product is harder to match to "one person", and any summary of reviews is likely to mention the stiff lid, because that is what the reviews say.</p>
+<p><strong>AI answer in search.</strong> The brand's own product page has the same gap, and its Merchant Center feed gives a different price from the page because the feed updates once a day. An answer drawing on both sources has conflicting facts to reconcile.</p>
+<p><strong>Chatbot.</strong> A chatbot that searches the web finds the brand's page and a comparison article. The article describes an older model, so the chatbot's description may be out of date.</p>
+<p><strong>What the brand changes.</strong> It writes the capacity in text (0.8L, about four cups of 200 mL, as an example of a clear statement), adds a line saying the kettle suits one or two people, redesigns the lid hinge for the next production run, adds a clear instruction in the Q&A, and sets the feed to update from the site. Nothing here guarantees a recommendation; it removes reasons for the product to be missed or misdescribed.</p></div>
+
+<h2>How can you check how assistants treat your own products?</h2>
+<p>Start from your buyers' situations, not from your product names, and record what you see before you change anything.</p>
+<ol class="steps">
+<li id="step-1"><strong>List the places that matter.</strong> Note which marketplaces sell the product and whether your own site and feed are in Google Merchant Center.</li>
+<li id="step-2"><strong>Write down real buying situations.</strong> Use the words your customers use in Japanese: who they are, where they use the product, what worries them. Keep questions that name your brand separate from those that do not (see <a href="/ai-shopping-assistants/branded-vs-non-branded/">branded and non-branded questions</a>).</li>
+<li id="step-3"><strong>Ask in natural Japanese and record the answers.</strong> Note the date, the account state (signed in, history or fresh) and whether your product appears and how it is described.</li>
+<li id="step-4"><strong>Compare the answers with your listing.</strong> Look for facts the assistant got wrong, facts it never mentioned and review themes it repeated.</li>
+<li id="step-5"><strong>Fix the inputs.</strong> Correct listing facts, align the site and feed, answer open questions, and fix the product if the reviews point to a real problem.</li>
+<li id="step-6"><strong>Check again later.</strong> Repeat the same situations after the change has had time to be picked up, and compare the overall picture rather than a single answer.</li>
+</ol>
+
+<h2>How does this work in Japan compared with other countries?</h2>
+<p>The biggest difference is that Japan's shopping assistants are built into its three large marketplaces, each with its own catalogue, its own membership data and its own features. A brand selling on Amazon.co.jp, Rakuten Ichiba and Yahoo!ショッピング meets three different assistants, and Yahoo!ショッピング's is built on OpenAI's API. In the United States, much of the public discussion centres on Amazon's assistant and on general chatbots. Amazon's own announcement pages describe features for US customers, and some of those features have not been described for Japan in the sources checked here. Korea, where Naver and Coupang run their own shopping services, will be covered on separate pages.</p>
+<p>Language is the second difference. Japanese requests mix scripts and carry no spaces, product categories have several everyday names, and prices shown to consumers must include consumption tax. Search is the third. Google's AI Mode has been available in Japanese since 9 September 2025, and because Yahoo! JAPAN's organic results use Google's technology, a product page that Google cannot read well is also weak in the largest Japanese portal's results. Law is the fourth: Japan's stealth marketing rule treats undisclosed advertising dressed as independent opinion as a breach, and the advertiser is the party regulated.</p>
+
+<h2>How did product search in Japan get here?</h2>
+<p>For most of the history of Japanese e-commerce, finding a product meant typing words into a box. The assistants arrived quickly, within about two years.</p>
+<div class="tablewrap"><table>
+<caption>Key dates (from the sources listed; news reports are marked)</caption>
+<thead><tr><th scope="col">Date</th><th scope="col">Event</th></tr></thead>
+<tbody>
+<tr><td>1 April 1996</td><td>Yahoo! JAPAN service launched</td></tr>
+<tr><td>May 1997</td><td>Rakuten Ichiba opened with 13 shops</td></tr>
+<tr><td>31 October 2000</td><td>Amazon announced the launch of Amazon.co.jp (press release date)</td></tr>
+<tr><td>27 July 2010</td><td>Yahoo! JAPAN announced it would use Google's search technology</td></tr>
+<tr><td>September 2024</td><td>Rakuten AI soft launch in the Rakuten Ichiba app (news report)</td></tr>
+<tr><td>7 November 2024</td><td>Rufus beta announced for some customers in Japan (news report)</td></tr>
+<tr><td>9 September 2025</td><td>Google AI Mode available in Japanese</td></tr>
+<tr><td>5 January 2026</td><td>Rakuten AI in the Rakuten Ichiba app for all users (news report)</td></tr>
+<tr><td>25 February 2026</td><td>Yahoo!ショッピング AIエージェント launched</td></tr>
+<tr><td>20 May 2026</td><td>AIおまかせ比較 added to the Yahoo!ショッピング agent</td></tr>
+<tr><td>28 October 2026</td><td>AIおまかせ比較 renewed as AIベスト提案 (price, delivery, rating and best tabs)</td></tr>
+<tr><td>12 November 2026</td><td>Alexa for Shopping in Japan reported; Amazon's page, updated 13 November 2026, lists Japan among 13 countries</td></tr>
+</tbody></table></div>
+<p>The companies report early results of their own. LY Corporation said in May 2026 that transaction value through its agent had grown to over 15% of the total, and in August 2026 that the share had reached about 20% as of July 2026. These are company figures without published methods, and they describe one marketplace, not the market.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>How does an AI shopping assistant choose which products to show?</summary><p>It works out the need, sometimes asks a follow-up question, retrieves candidate products from a catalogue, index or feeds, filters out those that break a condition, selects a few and writes an answer from the retrieved material. The platforms describe their inputs but have not published how those inputs are weighed.</p></details><details><summary>What information do marketplace assistants in Japan read?</summary><p>They read the marketplace's own product data, reviews, Q&A, price and delivery information and, when the shopper is signed in, their history. Amazon's 2024 Rufus beta in Japan was reported to use product details, customer reviews and customer Q&A. LY says its agent uses Yahoo! JAPAN ID attributes and purchase history.</p></details><details><summary>What is query fan-out?</summary><p>Google describes query fan-out as a set of concurrent, related queries generated by the model to request more information. Its Japanese blog post on AI Mode describes splitting a question into subtopics and searching for each on the user's behalf. AI Mode has been available in Japanese since 9 September 2025.</p></details><details><summary>Are product results in ChatGPT ads?</summary><p>OpenAI's help page says product results are not ads. It says they use structured metadata from first-party and third-party providers, that review summaries come from public review websites and are not verified by OpenAI, and that not all products will necessarily be shown. The page lists no countries.</p></details><details><summary>Why does the same question give different products?</summary><p>Language models choose among likely wordings, retrieval can find different candidates when a question is phrased differently, and prices, stock and reviews change daily. Personalisation and unannounced system updates add more variation. That is why a single answer is not a ranking.</p></details><details><summary>Is there an AI rank I can track for my product?</summary><p>No. There is no fixed position in an AI answer. A more honest picture comes from asking many realistic questions, noting how often the product appears and how it is described, and comparing that picture before and after a change.</p></details><details><summary>Do I need special markup or an AI text file for Google&#x27;s AI features?</summary><p>No. Google's documentation says there is no special schema.org markup or AI text file needed. A page must be indexed and eligible to be shown with a snippet, and Google says Merchant Center and Business Profiles can help products be visible in AI responses.</p></details><details><summary>Can a brand make an AI assistant recommend its product?</summary><p>No tactic guarantees a recommendation, and the platforms do not publish ranking signals for their assistants. It is reasonable to expect that clear facts as text, consistent prices and data, honest reviews and reliable stock give an assistant more to work with, but that is an inference, not a platform promise.</p></details><details><summary>Does personalisation mean every shopper sees something different?</summary><p>Often, yes. Alexa for Shopping lets shoppers view, update and delete what it knows about them, LY uses Yahoo! JAPAN ID attributes and purchase history, and ChatGPT considers Memory and Custom instructions. A fair check records whether the test account was signed in and had history.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>「お得」を重視するAI利用傾向を踏まえ、「AIベスト提案」を提供開始 (28 October 2026: AIおまかせ比較 renewed as AIベスト提案; price, delivery, rating and best tabs), LY Corporation. <a href="https://www.lycorp.co.jp/ja/news/release/020929/" rel="noopener">https://www.lycorp.co.jp/ja/news/release/020929/</a> (checked 1 January 2027)</li><li>Amazon、対話型ショッピングアシスタント「Rufus」ベータ版を日本で導入 (8 November 2024; third-party news report: answers from product details, customer reviews and customer Q&amp;A), Web担当者Forum (Impress). <a href="https://webtan.impress.co.jp/n/2024/11/08/48097" rel="noopener">https://webtan.impress.co.jp/n/2024/11/08/48097</a> (checked 1 January 2027)</li><li>Alexa for Shopping: Amazon&#x27;s AI shopping assistant (published 13 May 2026, updated 13 November 2026: full availability in 13 countries including Japan; brings together Rufus and Alexa+), About Amazon. <a href="https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant" rel="noopener">https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant</a> (checked 1 January 2027)</li><li>Amazon、AIショッピングアシスタント「Alexa for Shopping」 (12 November 2026; third-party news report on the Japan launch), Impress Watch. <a href="https://watch.impress.co.jp/docs/news/2155885.html" rel="noopener">https://watch.impress.co.jp/docs/news/2155885.html</a> (checked 1 January 2027)</li><li>エージェント型ショッピングが登場。広告主様にとって何を意味するのか？ (11 June 2026; sponsored ads in Alexa for Shopping and prompts; the article names no country), Amazon Ads (Japan site). <a href="https://advertising.amazon.com/ja-jp/library/news/agentic-shopping-advertising" rel="noopener">https://advertising.amazon.com/ja-jp/library/news/agentic-shopping-advertising</a> (checked 1 January 2027)</li><li>「楽天市場」のスマホアプリにエージェント型AIツール「Rakuten AI」を搭載 (7 January 2026; third-party report of Rakuten&#x27;s 5 January 2026 announcement: all app users, about 500 million items), ネットショップ担当者フォーラム (Impress). <a href="https://netshop.impress.co.jp/n/2026/01/07/15383" rel="noopener">https://netshop.impress.co.jp/n/2026/01/07/15383</a> (checked 1 January 2027)</li><li>楽天、会話型の「AIコンシェルジュ」で注文額17%増 (5 August 2026; interview with a Rakuten executive; survey of 1 to 25 May 2026 comparing purchases via search and via the AI concierge; item data advice), ネットショップ担当者フォーラム (Impress). <a href="https://netshop.impress.co.jp/e/2026/08/05/16435" rel="noopener">https://netshop.impress.co.jp/e/2026/08/05/16435</a> (checked 1 January 2027)</li><li>「楽天市場」、AI活用による「楽天スーパーSALE」のお買い物体験を強化 (2 June 2026: AI concierge by text or voice; Discovery Recommendation), Rakuten Group. <a href="https://corp.rakuten.co.jp/news/press/2026/0602_01.html" rel="noopener">https://corp.rakuten.co.jp/news/press/2026/0602_01.html</a> (checked 31 December 2026)</li><li>楽天市場の新たな取り組みと基本出店料改定について (structured product data and search accuracy; 17 September 2026), Rakuten Group. <a href="https://www.rakuten.co.jp/ec/ichiba_notice_202608/" rel="noopener">https://www.rakuten.co.jp/ec/ichiba_notice_202608/</a> (checked 31 December 2026)</li><li>プラットフォームの透明性及び公平性の向上に関する取り組みについて (search logic; advertising does not affect search ranking), Rakuten Group, 楽天市場出店案内. <a href="https://www.rakuten.co.jp/ec/digitalplatform/" rel="noopener">https://www.rakuten.co.jp/ec/digitalplatform/</a> (checked 31 December 2026)</li><li>「Yahoo!ショッピング AIエージェント」提供開始 (25 February 2026), LY Corporation. <a href="https://www.lycorp.co.jp/ja/news/release/020144/" rel="noopener">https://www.lycorp.co.jp/ja/news/release/020144/</a> (checked 1 January 2027)</li><li>「AIおまかせ比較」提供開始 (20 May 2026: about 15 to 20 products compared; agent transaction value above 15%; purchase rate 1.5x non-users, company figures), LY Corporation. <a href="https://www.lycorp.co.jp/ja/news/release/020421/" rel="noopener">https://www.lycorp.co.jp/ja/news/release/020421/</a> (checked 1 January 2027)</li><li>AIエージェントで「買う」と「売る」はどう変わる? (20 August 2026: about 20% of transaction value via the agent as of July 2026; Yahoo! EC Pilot, company figures), LY Corporation. <a href="https://www.lycorp.co.jp/ja/story/20260820/yjshopping_ai.html" rel="noopener">https://www.lycorp.co.jp/ja/story/20260820/yjshopping_ai.html</a> (checked 1 January 2027)</li><li>AI モードの日本語での提供開始 (9 September 2025), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/" rel="noopener">https://blog.google/intl/ja-jp/products/explore-get-answers/ai-mode-search/</a> (checked 31 December 2026)</li><li>AI features and your website (AI Overviews and AI Mode; query fan-out; no special markup needed; last updated 2 December 2026), Google Search Central. <a href="https://developers.google.com/search/docs/appearance/ai-features" rel="noopener">https://developers.google.com/search/docs/appearance/ai-features</a> (checked 1 January 2027)</li><li>Free listings for products (surfaces where products can appear), Google Merchant Center Help. <a href="https://support.google.com/merchants/answer/13889434?hl=en-AU" rel="noopener">https://support.google.com/merchants/answer/13889434?hl=en-AU</a> (checked 31 December 2026)</li><li>Share your product data with Google (last updated 10 December 2025), Google Search Central. <a href="https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google" rel="noopener">https://developers.google.com/search/docs/specialty/ecommerce/share-your-product-data-with-google</a> (checked 31 December 2026)</li><li>Shopping with ChatGPT Search (product results are not ads; structured metadata from first- and third-party providers; no calendar date shown), OpenAI Help Center. <a href="https://help.openai.com/en/articles/11128490" rel="noopener">https://help.openai.com/en/articles/11128490</a> (checked 1 January 2027)</li><li>Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (Lewis et al., accepted at NeurIPS 2020; submitted 22 May 2020), arXiv. <a href="https://arxiv.org/abs/2005.11401" rel="noopener">https://arxiv.org/abs/2005.11401</a> (checked 1 January 2027)</li><li>Yahoo! JAPAN への検索技術と検索連動型広告配信システムの提供について (27 July 2010), Google Japan Blog. <a href="https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/" rel="noopener">https://blog.google/intl/ja-jp/company-news/inside-google/2010_07_yahoo-japan/</a> (checked 31 December 2026)</li><li>No.6902 「総額表示」の義務付け (消費税法 Article 63), National Tax Agency (国税庁). <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6902.htm</a> (checked 31 December 2026)</li><li>ステルスマーケティング: a breach of 景品表示法 from 1 October 2023; the advertiser is regulated, Consumer Affairs Agency (消費者庁). <a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing" rel="noopener">https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing</a> (checked 31 December 2026)</li><li>How Amazon maintains a trusted review experience (no compensation for reviews; Vine exception), Amazon. <a href="https://trustworthyshopping.aboutamazon.com/how-amazon-maintains-a-trusted-review-experience" rel="noopener">https://trustworthyshopping.aboutamazon.com/how-amazon-maintains-a-trusted-review-experience</a> (checked 31 December 2026)</li><li>沿革 ヤフー株式会社 (Yahoo! JAPAN service launched 1 April 1996), LY Corporation. <a href="https://www.lycorp.co.jp/ja/company/history/yahoo/" rel="noopener">https://www.lycorp.co.jp/ja/company/history/yahoo/</a> (checked 31 December 2026)</li><li>楽天グループ25年のあゆみ (楽天市場 opened May 1997 with 13 shops), Rakuten Group. <a href="https://corp.rakuten.co.jp/event/anniversary25th/history/" rel="noopener">https://corp.rakuten.co.jp/event/anniversary25th/history/</a> (checked 31 December 2026)</li><li>Amazon.com launches Amazon.co.jp (press release datelined Seattle, 31 October 2000), Amazon. <a href="https://press.aboutamazon.com/news-releases/news-release-details/amazoncom-launches-amazoncojp-comprehensive-catalog-japanese-and" rel="noopener">https://press.aboutamazon.com/news-releases/news-release-details/amazoncom-launches-amazoncojp-comprehensive-catalog-japanese-and</a> (checked 31 December 2026)</li></ol>
+<p class="note">Official sources are the pages of Amazon, Rakuten Group, LY Corporation, Google, OpenAI, the National Tax Agency and the Consumer Affairs Agency, plus the Lewis et al. research paper. Impress Watch, Web担当者Forum and ネットショップ担当者フォーラム are third-party news reports, used only to report what the companies announced or said. Company figures are the companies' own and state no method. This is an educational resource, not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/ai-shopping-assistants/amazon-alexa-for-shopping-japan/"><b>Amazon.co.jp Alexa for Shopping</b><span>Amazon Japan&#x27;s shopping assistant (formerly Rufus): what it does and what a seller can change.</span></a><a href="/ai-shopping-assistants/rakuten-ai-concierge/"><b>Rakuten AI on Rakuten Ichiba</b><span>The AI concierge, the planned AI store manager and the item data Rakuten asks shops to add.</span></a><a href="/ai-shopping-assistants/yahoo-shopping-ai-agent/"><b>Yahoo!ショッピング AI agent</b><span>The AI agent, AIおまかせ比較 and its 2026 successor AIベスト提案: how products are compared.</span></a><a href="/ai-shopping-assistants/product-facts-for-ai/"><b>Product facts as text for AI assistants</b><span>Which specs and attributes to write as text so an assistant can match them to a question.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/ai-shopping-assistants/">AI shopping assistants</a></li><li><a href="/ai-shopping-assistants/branded-vs-non-branded/">Branded or not</a></li><li><a href="/ai-shopping-assistants/amazon-alexa-for-shopping-japan/">Amazon Alexa for Shopping</a></li><li><a href="/ai-shopping-assistants/rakuten-ai-concierge/">Rakuten AI</a></li><li><a href="/ai-shopping-assistants/yahoo-shopping-ai-agent/">Yahoo! Shopping AI agent</a></li><li><a href="/ai-shopping-assistants/product-facts-for-ai/">Product facts as text</a></li><li><a href="/ai-shopping-assistants/ai-review-summaries/">AI review summaries</a></li><li><a href="/japan-ecommerce/product-listing-optimization-japan/">Product page optimisation for Japanese marketplaces</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Marketplace search ranking: Amazon and Rakuten</a></li><li><a href="/ai-search/how-ai-recommends-brands/">How AI recommends brands</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Japan&#x27;s stealth marketing rule</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li><li><a href="/ai-shopping-assistants/">AI shopping assistants</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>

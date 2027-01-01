@@ -39,6 +39,12 @@ HUBS = {
    ("Recommendations", "/ai-search/how-ai-recommends-brands/"), ("Entity SEO", "/ai-search/entity-seo-brand-authority/"),
    ("Content", "/ai-search/content-for-ai-search/"), ("Measure", "/ai-search/measure-ai-search-visibility/"),
    ("Share of voice", "/ai-search/share-of-voice/"), ("Strategy", "/ai-search/visibility-strategy/")]},
+ "/ai-shopping-assistants/": {"name": "AI shopping assistants", "group": "ecommerce", "links": [
+   ("Start here", "/ai-shopping-assistants/"), ("How AI picks", "/ai-shopping-assistants/how-ai-picks-products/"),
+   ("Branded or not", "/ai-shopping-assistants/branded-vs-non-branded/"), ("Amazon", "/ai-shopping-assistants/amazon-alexa-for-shopping-japan/"),
+   ("Rakuten", "/ai-shopping-assistants/rakuten-ai-concierge/"), ("Yahoo! Shopping", "/ai-shopping-assistants/yahoo-shopping-ai-agent/"),
+   ("Product facts", "/ai-shopping-assistants/product-facts-for-ai/"), ("Review summaries", "/ai-shopping-assistants/ai-review-summaries/"),
+   ("Japan e-commerce", "/japan-ecommerce/"), ("AI search library", "/ai-search/")]},
  "/japan-ecommerce/": {"name": "Japan e-commerce", "group": "ecommerce", "links": [
    ("Start here", "/japan-ecommerce/"), ("Amazon", "/japan-ecommerce/amazon-japan/"),
    ("Rakuten", "/japan-ecommerce/rakuten-ichiba/"), ("Yahoo! Shopping", "/japan-ecommerce/yahoo-shopping/"),
