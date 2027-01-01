@@ -44,8 +44,16 @@ def fetch(url, timeout=25):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.5"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         data = r.read(MAX_BYTES + 1)
+        ctype = r.headers.get("Content-Type", "")
+        final = r.geturl()
     if len(data) > MAX_BYTES:
         raise ValueError("feed larger than 5 MB")
+    data = data.lstrip(b"\xef\xbb\xbf \t\r\n")
+    if not data.startswith(b"<"):
+        start = data[:40].decode("utf-8", "replace").encode("unicode_escape").decode()
+        raise ValueError(f"not XML (type {ctype!r}, from {final}, starts {start!r})")
+    if data[:200].lower().lstrip().startswith((b"<!doctype html", b"<html")):
+        raise ValueError(f"got a web page, not a feed (type {ctype!r}, from {final})")
     return data
 
 
