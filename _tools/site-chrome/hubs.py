@@ -58,9 +58,16 @@ HUBS = {
    ("Law", "/japan-ecommerce/ecommerce-law-japan/"), ("Agencies", "/japan-ecommerce/ecommerce-agency-japan/"),
    ("Sources", "/japan-ecommerce/sources-and-method/")]},
  "/agency-governance-japan/": {"name": "Agency governance", "group": "budget", "links": [
-   ("Five stages", "#stages"), ("Agency types", "#types"), ("Scorecard", "#scorecard"), ("Quote model", "#quote"),
-   ("Questions", "#questions"), ("Documents", "#documents"), ("Contract", "#contract"),
-   ("Disclosure", "#disclosure"), ("Legal notes", "#legal"), ("Related", "#related")]},
+   ("Start here", "/agency-governance-japan/"), ("Hidden margin", "/agency-governance-japan/hidden-agency-margin/"),
+   ("Leaving a contract", "/agency-governance-japan/exit-agency-contract/"), ("No cooling-off", "/agency-governance-japan/ad-contract-no-cooling-off/"),
+   ("Unknown ad charges", "/agency-governance-japan/unknown-ad-account-charges/"), ("Choosing an agency", "/marketing-costs-japan/choosing-an-agency-japan/"),
+   ("Agency fees", "/marketing-costs-japan/how-agencies-charge-japan/"), ("Agency types", "/marketing-costs-japan/agency-types-japan/"),
+   ("Agency report", "/paid-search-japan/ppc-agency-report/")]},
+ "/japan-market-entry/": {"name": "Entering Japan", "group": "japan", "links": [
+   ("Start here", "/japan-market-entry/"), ("When distributors say no", "/japan-market-entry/distributors-wont-work-with-you/"),
+   ("Finding a distributor", "/japan-market-entry/find-a-distributor-japan/"), ("Checking a distributor", "/japan-market-entry/check-a-distributor-japan/"),
+   ("Price and margin", "/japan-market-entry/distributor-price-too-high/"), ("Importer of record", "/japan-ecommerce/importer-of-record-japan/"),
+   ("Cross-border e-commerce", "/japan-ecommerce/cross-border-ecommerce-japan/"), ("Entry routes guide", "/marketing-intelligence/pages/how-to-enter-japanese-market.html")]},
  "/marketing-costs-japan/": {"name": "Marketing costs in Japan", "group": "budget", "links": [
    ("Start here", "/marketing-costs-japan/"), ("Rate card", "/marketing-costs-japan/advertising-rate-card-japan/"),
    ("Sample budgets", "/marketing-costs-japan/sample-marketing-budgets-japan/"), ("Agency fees", "/marketing-costs-japan/how-agencies-charge-japan/"),

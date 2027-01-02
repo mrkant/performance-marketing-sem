@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Competitor and bot clicks on search ads (不正クリック) | shashikant.jp</title>
+<!-- Analytics only after the visitor's consent, same as the home page -->
+<script src="/assets/js/analytics-consent.js"></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Competitor and bot clicks on Google Ads and LINEヤフー広告: what is filtered and credited, how to check your data, the 60-day window and IP exclusion limits.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Shashikant">
+<link rel="canonical" href="https://shashikant.jp/paid-search-japan/invalid-clicks-competitors/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="shashikant.jp">
+<meta property="og:title" content="Competitor and bot clicks on search ads (不正クリック) | shashikant.jp">
+<meta property="og:description" content="Competitor and bot clicks on Google Ads and LINEヤフー広告: what is filtered and credited, how to check your data, the 60-day window and IP exclusion limits.">
+<meta property="og:url" content="https://shashikant.jp/paid-search-japan/invalid-clicks-competitors/">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2027-01-02">
+<meta property="article:modified_time" content="2027-01-02">
+<meta property="og:image" content="https://shashikant.jp/paid-search-japan/og-paid-search-japan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Paid search in Japan, a guide on shashikant.jp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shashikant.jp/paid-search-japan/og-paid-search-japan.png">
+<meta name="twitter:title" content="Competitor and bot clicks on search ads (不正クリック) | shashikant.jp">
+<meta name="twitter:description" content="Competitor and bot clicks on Google Ads and LINEヤフー広告: what is filtered and credited, how to check your data, the 60-day window and IP exclusion limits.">
+<style>
+:root{--ink:#1c2433;--muted:#4b5565;--line:#dfe5ea;--bg:#f5f7f9;--card:#fff;--teal:#0f6b6b;--teal-d:#0b5454;--teal-l:#e7f2f1;--amber:#b7791f;--cream:#fbf4e6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Arial,sans-serif}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{border-top:6px solid var(--teal);background:#fff;border-bottom:1px solid var(--line)}
+.topbar-in{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.brand{font:700 19px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:600;font-size:15px}
+.topnav a{color:var(--ink);text-decoration:none}.topnav a[aria-current]{color:var(--teal);text-decoration:underline}
+.tools{background:var(--teal);color:#fff!important;border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:22px 18px 40px}
+.crumbs{font-size:15px;margin:6px 0 14px}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.crumbs li+li:before{content:"›";margin:0 6px 0 2px;color:var(--muted)}
+h1{font:700 clamp(30px,5vw,42px)/1.15 Georgia,"Times New Roman","Noto Serif JP",serif;margin:6px 0 12px}
+.standfirst{font-size:19px;color:var(--muted);margin:0 0 12px}
+.byline{display:inline-block;font-size:14px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:18px;padding:6px 14px;margin-bottom:18px}
+.minute{background:linear-gradient(120deg,var(--teal-l),var(--cream));border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.minute .label{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.minute .answer{margin:0 0 8px;font-size:18px}
+.minute ul{margin:6px 0 0;padding-left:20px}
+h2{font:700 25px/1.3 Georgia,"Times New Roman","Noto Serif JP",serif;margin:34px 0 10px;padding-left:12px;border-left:5px solid var(--teal)}
+h3{font-size:19px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0}
+caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--teal-l)}
+.tablewrap{overflow-x:auto}
+dl.defs dt{font-weight:700;margin-top:10px}dl.defs dd{margin:2px 0 0 0}
+.note{font-size:15px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;background:var(--teal);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:2px}
+.tag.warn{background:var(--amber)}
+.kit{background:#fff;border:2px dashed #9fb3b3;border-radius:14px;padding:16px 18px;margin:16px 0}
+.kit h3{margin-top:0}.kit .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kit .cell{background:var(--bg);border-radius:10px;padding:8px 10px}.kit .cell b{display:block;font-size:20px}
+.pin{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--amber);color:#fff;font-size:13px;font-weight:800;margin-right:4px}
+.formula{font:600 18px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:block;margin:12px 0}
+pre{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:14px 0;overflow-x:auto;max-width:100%;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+pre code{font:inherit}
+:not(pre)>code{overflow-wrap:anywhere}
+ol.steps>li{margin-bottom:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{padding-left:30px;position:relative;margin:8px 0}
+ul.check li:before{content:"☐";position:absolute;left:4px;top:-1px;font-size:20px;color:var(--teal)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:8px 0 2px}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.explore a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.explore a b{display:block;color:var(--teal);margin-bottom:4px}.explore a span{font-size:14.5px;color:var(--muted)}
+.sources li{margin:6px 0;font-size:15px;overflow-wrap:anywhere}
+.more ul{columns:2;column-gap:28px;padding-left:18px}.more li{break-inside:avoid;margin:4px 0}
+footer.site{border-top:1px solid var(--line);background:#fff;font-size:14px;color:var(--muted)}
+footer.site div{max-width:780px;margin:0 auto;padding:18px}
+@media (max-width:600px){body{font-size:16.5px}.more ul{columns:1}}
+@media print{.topbar,.crumbs,.explore,.more,footer.site,.tools,.skip{display:none}body{background:#fff;font-size:12pt}main{max-width:none;padding:0}.card,.minute,table{break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://shashikant.jp/paid-search-japan/invalid-clicks-competitors/#webpage",
+   "url": "https://shashikant.jp/paid-search-japan/invalid-clicks-competitors/",
+   "name": "Competitor and bot clicks on search ads (不正クリック) | shashikant.jp",
+   "description": "Competitor and bot clicks on Google Ads and LINEヤフー広告: what is filtered and credited, how to check your data, the 60-day window and IP exclusion limits.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://shashikant.jp/#website",
+    "name": "shashikant.jp",
+    "url": "https://shashikant.jp/"
+   },
+   "breadcrumb": {
+    "@id": "https://shashikant.jp/paid-search-japan/invalid-clicks-competitors/#breadcrumb"
+   },
+   "datePublished": "2027-01-02",
+   "dateModified": "2027-01-02"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://shashikant.jp/paid-search-japan/invalid-clicks-competitors/#article",
+   "headline": "Are competitors or bots clicking our search ads, and can we get the money back?",
+   "description": "Competitor and bot clicks on Google Ads and LINEヤフー広告: what is filtered and credited, how to check your data, the 60-day window and IP exclusion limits.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "publisher": {
+    "@type": "Person",
+    "@id": "https://shashikant.jp/#person",
+    "name": "Shashikant",
+    "url": "https://shashikant.jp/"
+   },
+   "image": "https://shashikant.jp/paid-search-japan/og-paid-search-japan.png",
+   "datePublished": "2027-01-02",
+   "dateModified": "2027-01-02",
+   "mainEntityOfPage": {
+    "@id": "https://shashikant.jp/paid-search-japan/invalid-clicks-competitors/#webpage"
+   },
+   "isPartOf": {
+    "@id": "https://shashikant.jp/paid-search-japan/#webpage"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Invalid clicks"
+    },
+    {
+     "@type": "Thing",
+     "name": "Click fraud"
+    },
+    {
+     "@type": "Thing",
+     "name": "Google Ads"
+    },
+    {
+     "@type": "Thing",
+     "name": "LINEヤフー広告"
+    },
+    {
+     "@type": "Country",
+     "name": "Japan"
+    }
+   ],
+   "keywords": "invalid clicks competitors, Google Ads invalid clicks refund, 不正クリック 返金, 無効なクリック, 競合 クリック 嫌がらせ, LINEヤフー広告 無効トラフィック",
+   "citation": [
+    "https://support.google.com/google-ads/answer/11182074?hl=en",
+    "https://support.google.com/google-ads/answer/11182074?hl=ja",
+    "https://support.google.com/google-ads/answer/42995?hl=en",
+    "https://support.google.com/google-ads/answer/16826168?hl=en",
+    "https://support.google.com/google-ads/answer/2375444",
+    "https://support.google.com/google-ads/answer/2456098?hl=en",
+    "https://support.google.com/google-ads/answer/2456098?hl=ja",
+    "https://support.google.com/google-ads/answer/2454072?hl=en",
+    "https://support.google.com/google-ads/answer/2472708?hl=en",
+    "https://support.google.com/google-ads/answer/2579754?hl=en",
+    "https://support.google.com/google-ads/answer/3095550?hl=en",
+    "https://developers.google.com/google-ads/api/fields/v26/click_view",
+    "https://support.google.com/analytics/answer/14452452",
+    "https://developers.google.com/recaptcha/intro/",
+    "https://www.lycbiz.com/jp/column/ly-ads/guideline/invalidtraffic/",
+    "https://www.lycorp.co.jp/ja/news/release/020509/",
+    "https://www.lycbiz.com/jp/news/20260218/",
+    "https://adwords.googleblog.com/2007/02/invalid-clicks-googles-overall-numbers.html"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://shashikant.jp/paid-search-japan/invalid-clicks-competitors/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://shashikant.jp/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Paid search in Japan",
+     "item": "https://shashikant.jp/paid-search-japan/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Invalid and competitor clicks",
+     "item": "https://shashikant.jp/paid-search-japan/invalid-clicks-competitors/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://shashikant.jp/paid-search-japan/invalid-clicks-competitors/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Are competitors clicking my Google ads on purpose?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It can happen. Google lists competitors clicking your ads to raise your spend as one type of invalid traffic. Its filters remove much of it before billing, and the Invalid clicks column shows what was filtered. Google Ads data cannot tell you who clicked, so suspicion needs support from your own logs before an investigation request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "不正クリック 返金: can I get a refund for fraudulent clicks?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not as cash. Google does not charge for invalid clicks it detects before billing. If it finds invalid activity after billing, it issues a credit, shown as Invalid activity in the Adjustments list under Billing, usually on the next invoice. LY Corporation says clicks it judges invalid are not charged, including after a re-investigation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Google Ads invalid clicks refund: how long do I have to ask?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google's Click Quality Form covers activity from the last 60 days only. Send your 10-digit customer ID, the exact dates, campaign and ad group names, keywords, server logs with IP addresses, devices and GCLIDs, and why the traffic looks suspicious. Google says reviews typically take several business days."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "無効なクリック: where can I see them in Google Ads?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Add the Invalid clicks column (無効なクリック) to the campaigns table to see clicks filtered before billing. The Invalid traffic card on the Overview page shows estimated savings and credited cost, though it is rolling out gradually. For credits after billing, use the Invalid Activity Credit Report in Report Editor, available for Search and Performance Max."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "競合 クリック 嫌がらせ: can I block a competitor's IP address?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On Google Ads you can exclude up to 500 IP addresses per campaign and use an asterisk for the last three digits. It only works if the person clicks from a fixed address. Shared addresses can hide your ads from real customers, and campaign-level exclusion is not available for Performance Max, App, video, hotel or Smart Display campaigns."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is repeated clicking from one IP address proof of fraud?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Google warns that one IP address is not always one device. Offices, universities and mobile carriers use network address translation, so hundreds or thousands of devices can share one public address. Repetition matters when it comes with other signs, such as no page activity, one keyword and a narrow time window."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does LINEヤフー広告 handle invalid clicks?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "LY Corporation says impressions and clicks it judges invalid are not charged and are not reflected in the ad management tool's figures. If an advertiser's own measurement finds suspicious traffic, LY investigates again and treats anything it then judges invalid as not chargeable. We found no public form or time window, so ask advertiser support or your agency."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much invalid traffic is there on Japanese search ads?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No platform publishes a normal rate for an account. LY Corporation's FY2025 transparency report, announced on 16 June 2026, says about ¥29 billion of search ad activity and about ¥131 billion of display ad activity were treated as not chargeable. These are platform-wide totals, not a share of your clicks."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do click-fraud protection tools get my money back?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "They can help keep logs, score suspicious visits and fill exclusion lists, but they cannot see Google's own decisions on individual clicks. Google says such tools may flag duplicate IP addresses as invalid even when Google already filtered that traffic. Exclusion lists are also capped at 500 addresses per campaign."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why are my Google Ads clicks higher than my analytics sessions?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Some gap is normal. Two clicks within 30 minutes can be one session, people can leave before the tracking code loads, redirects can drop the GCLID, and Google Ads filters invalid clicks from its reports while analytics records every visit. Watch for a sudden change in the usual gap rather than expecting the numbers to match."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://shashikant.jp/paid-search-japan/invalid-clicks-competitors/#howto",
+   "name": "Check for competitor or bot clicks and request a credit",
+   "description": "A step-by-step check of a Google Ads or LINEヤフー広告 account when you suspect invalid clicks.",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Check the Invalid clicks column",
+     "text": "Add the Invalid clicks column for the suspicious period to see what Google filtered and did not charge.",
+     "url": "https://shashikant.jp/paid-search-japan/invalid-clicks-competitors/#step-1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Find the window",
+     "text": "Segment by hour of day, day of the week, network and device to find exactly when and where the extra clicks came from.",
+     "url": "https://shashikant.jp/paid-search-japan/invalid-clicks-competitors/#step-2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Rule out targeting",
+     "text": "Read the search terms and location reports to see whether the clicks came from irrelevant searches or areas.",
+     "url": "https://shashikant.jp/paid-search-japan/invalid-clicks-competitors/#step-3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Compare clicks with sessions",
+     "text": "Compare ad clicks with analytics sessions and look for a sudden change in the usual gap.",
+     "url": "https://shashikant.jp/paid-search-japan/invalid-clicks-competitors/#step-4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Match logs to GCLIDs",
+     "text": "Use server or hosting logs to list IP addresses, devices and times for the GCLID-tagged visits in the window.",
+     "url": "https://shashikant.jp/paid-search-japan/invalid-clicks-competitors/#step-5"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 6,
+     "name": "Request an investigation",
+     "text": "On Google Ads, send the Click Quality Form with your evidence for activity in the last 60 days; on LINEヤフー広告, ask advertiser support for a re-investigation.",
+     "url": "https://shashikant.jp/paid-search-japan/invalid-clicks-competitors/#step-6"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- sk-head:start --><link rel="stylesheet" href="/assets/css/site-chrome.css"><script>document.documentElement.classList.add("sk-js")</script><script src="/assets/js/site-chrome.js" defer></script><!-- sk-head:end -->
+</head>
+<body>
+<!-- sk-header:start (generated: do not edit by hand) -->
+<a class="sk-skip" href="#main-content">Skip to content</a>
+<div class="sk-topstrip"></div>
+<header class="sk-header"><div class="sk-wrap sk-header__row"><a class="sk-brand" href="/" aria-label="shashikant.jp home"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><nav class="sk-nav" id="sk-nav" aria-label="Main"><ul class="sk-nav__list"><li class="sk-nav__item" data-current=""><details><summary>Search &amp; AI</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Search &amp; AI</p><p>Get found on Google, Yahoo! JAPAN and in AI answers.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/paid-search-japan/">Paid search in Japan</a></p><p class="sk-desc">Google Ads and LINEヤフー広告 検索広告</p><ul><li><a href="/paid-search-japan/cpc-japan/">Click costs and budgets</a></li><li><a href="/paid-search-japan/google-ads-japan/">Google Ads in Japan</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-search/">AI search and GEO</a></p><p class="sk-desc">How AI answers choose and cite sources</p><ul><li><a href="/ai-search/how-ai-search-engines-work/">How AI search engines work</a></li><li><a href="/ai-search/seo-vs-geo-aeo-llmo/">SEO vs GEO vs AEO</a></li><li><a href="/ai-search/citations/">AI citations explained</a></li><li><a href="/ai-search/measure-ai-search-visibility/">Measure AI search visibility</a></li><li><a href="/ai-shopping-assistants/">AI shopping assistants</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/seo-japan/">SEO in Japan</a></p><p class="sk-desc">Organic search: keywords, technical SEO, audits</p><ul><li><a href="/marketing-intelligence/pages/seo-in-japan.html">The complete guide</a></li><li><a href="/seo-japan/japanese-keyword-research-seo/">Japanese keyword research</a></li><li><a href="/seo-japan/technical-seo-japan/">Technical SEO</a></li><li><a href="/seo-japan/hreflang-japan/">hreflang for Japan</a></li><li><a href="/seo-japan/ecommerce-seo-japan/">E-commerce SEO</a></li><li><a href="/seo-japan/seo-audit-checklist/">SEO audit checklist</a></li><li><a href="/seo-japan/seo-traffic-drop/">Recover a traffic drop</a></li><li><a href="/marketing-costs-japan/seo-cost-japan/">SEO costs in Japan</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Social &amp; media</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Social &amp; media</p><p>Social, creators and traditional media in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/social-media-marketing-japan/">Social media marketing</a></p><p class="sk-desc">Platforms, goals, paid social, rules</p><ul><li><a href="/social-media-marketing-japan/social-media-platforms-japan/">Platforms in Japan by age</a></li><li><a href="/social-media-marketing-japan/instagram-japan/">Instagram in Japan</a></li><li><a href="/social-media-marketing-japan/x-twitter-japan/">X (Twitter) in Japan</a></li><li><a href="/social-media-marketing-japan/what-is-paid-social/">Paid social ads</a></li><li><a href="/social-media-marketing-japan/prize-limits-campaigns/">Giveaway prize limits</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/influencer-marketing-japan/">Influencer marketing</a></p><p class="sk-desc">Media kits, costs, ステマ rule</p><ul><li><a href="/influencer-marketing-japan/how-to-read-a-media-kit/">How to read a media kit</a></li><li><a href="/influencer-marketing-japan/cost-per-1000-views/">Cost per 1,000 views</a></li><li><a href="/influencer-marketing-japan/fake-followers/">Spot fake followers</a></li><li><a href="/influencer-marketing-japan/stealth-marketing-rule-japan/">Stealth marketing rule</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></p><p class="sk-desc">TV, trains, print and how to combine them</p><ul><li><a href="/marketing-costs-japan/tv-advertising-japan/">Television</a></li><li><a href="/marketing-costs-japan/train-station-advertising-japan/">Train and station ads</a></li><li><a href="/marketing-costs-japan/newspaper-magazine-radio-advertising-japan/">Newspapers, magazines, radio</a></li><li><a href="/marketing-costs-japan/combining-advertising-media-japan/">Combining media</a></li><li><a href="/marketing-costs-japan/line-official-account-cost-japan/">LINE official accounts</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>E-commerce</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">E-commerce</p><p>Marketplaces and online shops in Japan.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/">Japan e-commerce</a></p><p class="sk-desc">Choose a channel and plan the launch</p><ul><li><a href="/japan-ecommerce/amazon-japan/">Amazon Japan</a></li><li><a href="/japan-ecommerce/rakuten-ichiba/">Rakuten Ichiba</a></li><li><a href="/japan-ecommerce/yahoo-shopping/">Yahoo! Shopping</a></li><li><a href="/japan-ecommerce/resale-marketplaces/">Resale marketplaces</a></li><li><a href="/japan-ecommerce/chinese-ecommerce-platforms-japan/">Temu, SHEIN and others</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></p><p class="sk-desc">Search, ads and rules for shops</p><ul><li><a href="/japan-ecommerce/amazon-seo-japan/">Amazon and Rakuten search ranking</a></li><li><a href="/japan-ecommerce/retail-media-japan/">Amazon and Rakuten ads</a></li><li><a href="/paid-search-japan/google-shopping-ads-japan/">Google Shopping ads</a></li><li><a href="/japan-ecommerce/ecommerce-law-japan/">E-commerce law and compliance</a></li><li><a href="/japan-ecommerce/ecommerce-market-japan/">Market size and growth</a></li><li><a href="/marketing-costs-japan/ecommerce-marketplace-cost-japan/">Marketplace costs</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/ai-shopping-assistants/">AI shopping assistants</a></p><p class="sk-desc">How marketplace AI and chatbots pick products</p><ul><li><a href="/ai-shopping-assistants/amazon-alexa-for-shopping-japan/">Amazon Alexa for Shopping</a></li><li><a href="/ai-shopping-assistants/rakuten-ai-concierge/">Rakuten AI</a></li><li><a href="/ai-shopping-assistants/yahoo-shopping-ai-agent/">Yahoo!ショッピング AI agent</a></li><li><a href="/ai-shopping-assistants/branded-vs-non-branded/">Branded vs non-branded</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Budget &amp; measure</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Budget &amp; measure</p><p>Costs, agencies, results and the rules.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/">Marketing costs in Japan</a></p><p class="sk-desc">Published price ranges by medium</p><ul><li><a href="/marketing-costs-japan/advertising-rate-card-japan/">Sourced rate card</a></li><li><a href="/marketing-costs-japan/sample-marketing-budgets-japan/">Sample budgets</a></li><li><a href="/marketing-costs-japan/how-agencies-charge-japan/">How agencies charge</a></li><li><a href="/marketing-costs-japan/marketing-cost-faq-japan/">Cost FAQ</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/agency-governance-japan/">Agencies and teams</a></p><p class="sk-desc">Hire, brief and govern a partner</p><ul><li><a href="/marketing-costs-japan/agency-types-japan/">Types of agencies</a></li><li><a href="/marketing-costs-japan/choosing-an-agency-japan/">Choosing a partner</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/social-media-marketing-japan/in-house-vs-agency/">Social: in-house or agency</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></p><p class="sk-desc">What results mean, what the law says</p><ul><li><a href="/marketing-costs-japan/marketing-decision-frame/">Decision frame before spend</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measuring results: ROI, ROAS, CPA</a></li><li><a href="/marketing-costs-japan/marketing-rules-japan/">Marketing rules and compliance</a></li><li><a href="/free-tools/marketing-incrementality/">Incrementality calculator</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><details><summary>Japan market</summary><div class="sk-mega"><div class="sk-mega__inner"><div class="sk-mega__intro"><p class="sk-mega__title">Japan market</p><p>Entering Japan and the thinking behind the guides.</p><a class="sk-mega__all" href="/insights.html">Browse all guides →</a></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></p><p class="sk-desc">For international businesses</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">How to enter the Japanese market</a></li><li><a href="/marketing-intelligence/pages/customer-acquisition-japan.html">Customer acquisition in Japan</a></li><li><a href="/marketing-intelligence/pages/building-credibility-foreign-company-japan.html">Building credibility in Japan</a></li></ul></div><div class="sk-mega__col"><p class="sk-mega__coltitle"><a href="/marketing-intelligence/">Marketing Intelligence</a></p><p class="sk-desc">Brand, consumer, pricing, retail</p><ul><li><a href="/marketing-intelligence/pages/fundamentals.html">Marketing fundamentals</a></li><li><a href="/marketing-intelligence/pages/consumer-psychology.html">Consumer psychology</a></li><li><a href="/marketing-intelligence/pages/pricing-strategy.html">Pricing and commercial strategy</a></li><li><a href="/marketing-intelligence/pages/retail-distribution.html">Retail and distribution</a></li><li><a href="/marketing-intelligence/pages/case-studies.html">Case studies</a></li></ul></div></div></div></details></li><li class="sk-nav__item"><a class="sk-nav__link" href="/free-tools/">Free tools</a></li><li class="sk-nav__item sk-nav__item--about"><details><summary>About</summary><ul class="sk-small"><li><a href="/about.html">About</a></li><li><a href="/search-media-ecommerce.html">What I do</a></li><li><a href="/journey.html">Career journey</a></li><li><a href="/selected-work.html">Selected work</a></li><li><a href="/japan-apac.html">Japan and APAC</a></li><li><a href="/contact.html">Contact</a></li></ul></details></li></ul></nav><div class="sk-tools"><a class="sk-iconbtn" href="/search.html" aria-label="Search the site"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><details class="sk-lang"><summary aria-label="Language"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="sk-hide-sm">EN</span></summary><ul class="sk-small"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></li><li class="sk-note">日本語, 한국어 and हिंदी cover the profile pages. The guides are in English for now.</li></ul></details><button class="sk-burger" type="button" aria-expanded="false" aria-controls="sk-nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button></div></div></header>
+<nav class="sk-hubbar" aria-label="In this hub"><div class="sk-wrap sk-hubbar__row"><a class="sk-hubbar__name" href="/paid-search-japan/">Paid search in Japan</a><a class="sk-hubbar__link" href="/paid-search-japan/">Start here</a><a class="sk-hubbar__link" href="/paid-search-japan/cpc-japan/">Click costs</a><a class="sk-hubbar__link" href="/paid-search-japan/google-ads-japan/">Google Ads</a><a class="sk-hubbar__link" href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告</a><a class="sk-hubbar__link" href="/paid-search-japan/japanese-keyword-research-ppc/">Keywords</a><a class="sk-hubbar__link" href="/paid-search-japan/google-shopping-ads-japan/">Shopping ads</a><a class="sk-hubbar__link" href="/paid-search-japan/brand-keyword-bidding/">Brand keywords</a><a class="sk-hubbar__link" href="/paid-search-japan/google-ads-audit-checklist/">Audit</a><a class="sk-hubbar__link" href="/paid-search-japan/wasted-ad-spend/">Wasted spend</a><a class="sk-hubbar__link" href="/paid-search-japan/ppc-agency-report/">Agency report</a><a class="sk-hubbar__link" href="/paid-search-japan/google-ads-account-structure-japan/">Structure</a><a class="sk-hubbar__link" href="/paid-search-japan/b2b-search-ads-japan/">B2B</a><a class="sk-hubbar__link" href="/paid-search-japan/ecommerce-search-ads-japan/">E-commerce</a><a class="sk-hubbar__link" href="/paid-search-japan/listing-ads-not-working/">Not working?</a></div></nav>
+<!-- sk-header:end -->
+<main id="main-content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li aria-current="page">Invalid and competitor clicks</li></ol></nav>
+<article>
+<h1>Are competitors or bots clicking our search ads, and can we get the money back?</h1>
+<p class="standfirst">A sudden run of expensive clicks with no enquiries makes most advertisers suspect a rival or a bot. This page explains what Google and LY Corporation already filter, what they credit back, how to test the suspicion with your own data, and what is worth doing next.</p>
+<p class="byline">By Shashikant · Updated <time datetime="2027-01-02">2 January 2027</time> · <a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made and checked</a> · about 25 min read</p>
+<section class="minute" id="short-answer" aria-labelledby="minute-label">
+<p class="label" id="minute-label">⚡ In one minute</p>
+<p class="answer">Competitor and bot clicks do happen, and both Google Ads and LINEヤフー広告 treat them as invalid. Clicks the platforms catch are not charged; clicks found after billing are credited back, not refunded in cash. If you still suspect a problem, check your own data for spikes, then ask for an investigation: Google accepts requests for activity in the last 60 days. IP exclusion helps only against a fixed address.</p>
+<ul><li>Google names <strong>competitors clicking to raise your spend</strong> as one type of invalid traffic, and says you are not charged for invalid traffic it detects before billing.</li><li>Google's Click Quality Form (クリックの品質フォーム) covers activity from the <strong>last 60 days</strong>; credits appear as <strong>Invalid activity</strong> (無効なアクティビティ) adjustments in Billing.</li><li>A Google Ads campaign can exclude <strong>up to 500 IP addresses</strong>, but shared addresses (NAT) mean one address can be hundreds or thousands of devices.</li><li>LY Corporation reported about <strong>¥29 billion</strong> (約290億円) of search ad activity treated as not chargeable in FY2025 (transparency report, 16 June 2026).</li></ul>
+</section>
+
+<h2>Are competitors or bots really clicking our ads?</h2>
+<p>Sometimes, yes, but most of that activity never reaches your bill. Both big search ad platforms in Japan run filters that look for clicks with no genuine interest behind them, and they remove what they catch from your charges. Google's own help page lists "competitors clicking your ads to raise your spend" among its examples of invalid traffic, next to bots and automated software. So the suspicion is not paranoid. The useful question is narrower: did something get past the filters, and can you show it?</p>
+<p>In Japanese, advertisers search for this as 不正クリック (fraudulent clicks), 無効なクリック (invalid clicks, Google's own Japanese term) and, when they suspect a rival, 競合 クリック 嫌がらせ (competitor clicks as harassment). The worry behind all three is the same: money is leaving the account for clicks that will never become customers. The honest answer has three parts. First, a lot is already filtered. Second, what slips through can be credited, not refunded in cash. Third, many "fraud" patterns turn out to be targeting or tracking problems that the platforms will not credit because nothing invalid happened.</p>
+<p>This page deals only with invalid and suspicious clicks. If your clicks look real but produce no enquiries, the page on <a href="/paid-search-japan/clicks-but-no-enquiries/">clicks but no enquiries</a> walks through the funnel. For the wider list of leaks in an account, see <a href="/paid-search-japan/wasted-ad-spend/">wasted spend in Japanese search accounts</a>.</p>
+<p class="note">This is an educational resource, not legal advice. Where a dispute with a named person or company is involved, a 弁護士 (lawyer) is the right next step.</p>
+
+<h2>Is this your situation?</h2>
+<p>The page is written for three kinds of reader: a foreign brand running its first Japanese search campaigns, a Japanese small or mid-sized business managing its own account, and an in-house team that wants to check what an agency reports. You are in the right place if one or more of these is true:</p>
+<ul class="check">
+<li>Clicks jumped on one day or in one block of hours, and enquiries, sales or time on site did not move.</li>
+<li>Your budget runs out early in the day, and you suspect the same person keeps clicking.</li>
+<li>You work in a small local category where a handful of rivals bid on the same keywords, and a competitor's behaviour makes you suspicious.</li>
+<li>Your contact form receives submissions with nonsense names, copied text or addresses that bounce, all arriving from ad clicks.</li>
+<li>A vendor has told you that a large share of your clicks are fraudulent and that a tool or refund service will recover the money.</li>
+</ul>
+<p>If none of those fit and you simply feel the account spends too much, start with the <a href="/paid-search-japan/listing-ads-not-working/">general diagnosis for search ads that are not working</a>, which checks the causes in order.</p>
+
+<h2>What counts as an invalid click on Google Ads and LINEヤフー広告?</h2>
+<p>An invalid click is a click that does not come from genuine interest in what you sell. Google's definition page says invalid clicks are clicks "that don't represent a genuine interest in your business", and the Japanese help page describes invalid traffic as clicks and impressions by users who are not actually interested in the advertiser's business. Intent is not required: an accidental click counts as invalid just as a deliberate one does.</p>
+<p>Google's invalid traffic page groups the causes into four families, and says plainly that the list is not exhaustive. The table below restates them in the terms a search advertiser meets.</p>
+<div class="tablewrap"><table>
+<caption>Kinds of invalid traffic Google describes, and how they show up for a search advertiser</caption>
+<thead><tr><th scope="col">Kind</th><th scope="col">What it is</th><th scope="col">What a search advertiser might notice</th></tr></thead>
+<tbody>
+<tr><td>Non-human traffic</td><td>Bots and automated software that imitate browsing</td><td>Clicks with no page activity, odd hours, no scrolling or form use</td></tr>
+<tr><td>Accidental clicks</td><td>Clicks caused by ads placed where people tap by mistake</td><td>Mostly a display or partner-site issue; very short visits</td></tr>
+<tr><td>Fraudulent placements</td><td>Hidden ads (clickjacking) or ads stacked on top of each other</td><td>A placement or partner problem, rarely seen on Google Search itself</td></tr>
+<tr><td>Other invalid user activity</td><td>Real people with no real interest, such as a competitor clicking to raise your spend</td><td>Repeat clicks on expensive keywords, often at times the rival is working</td></tr>
+</tbody></table></div>
+<p>LY Corporation's column on its anti-invalid-traffic work uses a similar split. It describes invalid traffic as including アドフラウド (ad fraud that takes advertising money dishonestly) and traffic that is not human but not malicious either, such as automatic clicks and views by search engine crawlers. Both kinds inflate cost without producing any advertising effect, which is why both are removed.</p>
+<p>One practical consequence: a click does not become invalid because it failed to convert. A real shopper who compares three shops and buys from a rival made a valid click. Platforms judge the behaviour around the click, not its commercial result, so "no sale" on its own never supports a credit request.</p>
+
+<h2>What happens to the money: filtered, credited or paid?</h2>
+<p>Every click on your account ends in one of three states, and knowing which one you are looking at removes most of the confusion around 不正クリック 返金 (refunds for fraudulent clicks).</p>
+<ol class="steps">
+<li><strong>Filtered before billing.</strong> The platform's filters judged the click invalid before the month's charges were finalised. You are never charged, so there is nothing to refund.</li>
+<li><strong>Credited after billing.</strong> The click was charged, then later found to be invalid. The platform gives a credit against your account, not a bank transfer.</li>
+<li><strong>Judged valid and paid.</strong> Nothing in the platform's data showed the click was invalid. Unless an investigation changes that view, the charge stands.</li>
+</ol>
+
+<h3>Google Ads: filters, then credits</h3>
+<p>Google says its automated filters scan traffic continuously for interactions that do not match normal human behaviour, and that a specialised Ad Traffic Quality team carries out manual investigations as well. Its help page states: "You aren't charged for invalid traffic detected before billing". When invalid traffic is found after billing, Google issues a credit "when appropriate and possible", usually on the next invoice.</p>
+<p>You can see each state in the account. Filtered clicks are counted in the <strong>Invalid clicks</strong> column (無効なクリック), which you add to the campaigns table through the columns menu. Google's Japanese page also mentions an 無効なインタラクション (invalid interactions) column. On the Overview page, an <strong>Invalid traffic</strong> card shows estimated savings from automatic protection and credited cost, though Google says the card is rolling out gradually and may not appear in every account yet. Credits themselves appear under Billing, Summary, in the Adjustments list of the month card, labelled <strong>Invalid activity</strong> (無効なアクティビティ).</p>
+<p>Two details trip people up. Campaign statistics are not rewritten after a credit, so a campaign report keeps showing the original cost. For adjusted numbers, Google points to the <strong>Invalid Activity Credit Report</strong> in Report Editor, which is available for Search and Performance Max campaigns and adds credited clicks, credited amount and adjusted cost, clicks, CPC and conversion rate. And a click near the end of a month stays in its own month while "the corresponding credit is applied to the subsequent month", so a credit can look as if it belongs to the wrong period.</p>
+<p>A third, rarer oddity: Google notes that conversions can sometimes exceed clicks. A click can lead to a conversion, then be judged invalid and removed, while the conversion stays in reports. If you see that pattern, it is a sign that filtering worked, not a tracking bug.</p>
+
+<h3>LINEヤフー広告: not charged, and a re-check on request</h3>
+<p>LY Corporation's column, published on 12 February 2025 and written when the product was still called Yahoo!広告 (renamed LINEヤフー広告 on 1 April 2026), says that after ads are shown, traffic is examined with the company's own logic and that no cost arises for impressions and clicks judged invalid. It adds that these are not reflected in the figures in the ad management tool and do not affect the system's learning.</p>
+<p>The same column says that if an advertiser's own measurement turns up suspicious traffic, LY investigates again internally and treats anything it then judges invalid as not chargeable (非課金化). The column does not set out a form, a time window or a list of required evidence, and it does not say which parts apply to search ads and which to display ads, except that the pre-display blocking it describes is for display ads. For search ads, treat the right route as a query through LY's advertiser support or your agency, and prepare the same evidence pack described further down. The <a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 検索広告 guide</a> covers the platform itself.</p>
+
+<div class="tablewrap"><table>
+<caption>Invalid clicks on the two platforms: what each has published</caption>
+<thead><tr><th scope="col">Question</th><th scope="col">Google Ads</th><th scope="col">LINEヤフー広告</th></tr></thead>
+<tbody>
+<tr><td>Are invalid clicks charged?</td><td>No, if detected before billing</td><td>No, for clicks judged invalid</td></tr>
+<tr><td>Where do you see filtered clicks?</td><td>Invalid clicks column; Invalid traffic card</td><td>Not shown in the ad management tool's figures</td></tr>
+<tr><td>What if invalid activity is found later?</td><td>Credit, shown as Invalid activity in Billing</td><td>Treated as not chargeable after re-investigation</td></tr>
+<tr><td>How do you ask for a check?</td><td>Click Quality Form, activity in the last 60 days</td><td>Re-investigation after the advertiser's own measurement; no public form or window found</td></tr>
+<tr><td>Published scale in Japan</td><td>No Japan figure found</td><td>About ¥29 billion in search ads, FY2025</td></tr>
+</tbody></table></div>
+
+<h2>How much invalid traffic is there in Japan?</h2>
+<p>No platform publishes a normal invalid-click rate for Japanese search ads, so be wary of anyone who quotes one. The nearest official figure is LY Corporation's transparency report for FY2025, announced on 16 June 2026. It says that in search ads about ¥29 billion (約290億円) worth of activity was treated as not chargeable, and that in Yahoo!広告 display ads invalid-click detection led to about ¥131 billion (約1,310億円) being treated as not chargeable, both expressed as their equivalent in advertising cost. Those are platform-wide totals, not a share of any one account, and the report gives them for the period before the April 2026 merger.</p>
+<p>The gap between the two figures fits what you would expect from how the products work: a search ad appears only after a person types a query, while display ads run across many apps and sites where automated traffic is easier to generate. That is a reason to segment display and partner traffic separately when you look for problems, not a reason to assume search traffic is clean.</p>
+<p>For history, invalid clicks have been argued about since search ads began. In a March 2007 post on its advertiser blog, Google said its proactive filters removed less than 10% of all clicks, and that clicks credited afterwards in response to reports were less than 0.02% of all clicks. Those are global figures from nearly twenty years ago and say nothing about a Japanese account today. They do illustrate the shape that still holds: almost everything the platform catches is caught before billing, and the after-the-fact credit is small by comparison.</p>
+
+<h2>How do you check your own data for competitor or bot clicks?</h2>
+<p>Run the check in this order, because each step either explains the spike innocently or narrows it down. You need access to Google Ads (or LINEヤフー広告), your analytics, and ideally your web server or hosting logs.</p>
+<ol class="steps">
+<li><strong>Look at the Invalid clicks column first.</strong> Add it to the campaigns table for the suspicious period. A rise there means the filters noticed something and you were not charged for it. Many "attacks" end here.</li>
+<li><strong>Find the exact window.</strong> Use the Hour of day and Day of the week segments to see when the extra clicks arrived. A block of clicks at 02:00 to 04:00 on a Tuesday, when your customers sleep, is different from a busy Monday lunchtime.</li>
+<li><strong>Split by network and device.</strong> The Network (with search partners) segment separates Google Search from search partners, and the Device segment separates mobile, computer and tablet. A spike that sits entirely on one network or one device type is a strong lead.</li>
+<li><strong>Read the search terms.</strong> The search terms report shows what people typed. If the spike came from one expensive term, or from irrelevant searches your match types let in, the issue may be targeting rather than fraud. Japanese accounts often pick up unexpected spellings; the <a href="/paid-search-japan/japanese-keyword-research-ppc/">Japanese keyword research guide</a> explains why.</li>
+<li><strong>Check where the clicks came from.</strong> Google separates the area a person showed interest in from their physical location; the Google Ads API's click view holds both for each click. Clicks from a town where a rival has an office are worth noting; clicks from outside your target area point to a location setting, which the wasted spend page covers.</li>
+<li><strong>Compare clicks with analytics sessions.</strong> Google's analytics help lists normal reasons for a gap: two clicks within 30 minutes can be one session, a person may leave before the tracking code loads, redirects can drop the GCLID, and Google Ads filters invalid clicks from its own reports while analytics still records every visit. Look for a change in the gap, not for a perfect match.</li>
+<li><strong>Match server logs to GCLIDs.</strong> With auto-tagging on, every ad click arrives with a GCLID (Google click identifier) in the URL. Your server or hosting logs hold the IP address, user agent and time of each visit with that parameter. Google Ads itself does not show you the IP address of a click, so this is the only place it exists.</li>
+<li><strong>Review the leads, not just the clicks.</strong> If the symptom is junk enquiries, list each suspicious lead with its GCLID and your judgement of why it is not genuine. Google asks for exactly that kind of spreadsheet for lead problems.</li>
+</ol>
+<p>Steps 1 to 6 take an hour in most accounts. Steps 7 and 8 depend on whether anyone kept the logs, which is why the measurement section below matters even if you have no problem today.</p>
+
+<h3>Which signals point to invalid traffic, and which usually have an innocent cause?</h3>
+<div class="tablewrap"><table>
+<caption>Reading the signals in your own data</caption>
+<thead><tr><th scope="col">Signal</th><th scope="col">Points towards invalid traffic when</th><th scope="col">Often innocent because</th></tr></thead>
+<tbody>
+<tr><td>Many clicks from one IP address</td><td>Same address, same keyword, minutes apart, no page activity</td><td>Offices, universities and mobile carriers share one public address among many devices</td></tr>
+<tr><td>Clicks with no session</td><td>The gap between clicks and sessions suddenly widens</td><td>Slow pages, redirects, blocked scripts and consent choices all drop sessions</td></tr>
+<tr><td>Night-time clicks</td><td>A narrow block at the same hour on several nights</td><td>Shift workers and late shoppers are real; check conversions at night before judging</td></tr>
+<tr><td>One expensive keyword</td><td>Clicks rise while impressions stay flat</td><td>A competitor left the auction, raising your position and click-through rate</td></tr>
+<tr><td>Junk form entries</td><td>Identical text, impossible names, arriving seconds after the click</td><td>Sales calls and job seekers use contact forms too; they are real people</td></tr>
+</tbody></table></div>
+<p>The shared-address row deserves emphasis. Google warns that duplicate IP addresses are not automatically invalid, because network address translation (NAT, ネットワーク アドレス変換) lets hundreds or thousands of devices use one public IP address. Mobile carriers are among the networks Google names, so a run of "repeat" clicks from one carrier address can be different customers using the same network.</p>
+
+<h2>A worked example with example figures</h2>
+<p>The figures here are invented for teaching, in round numbers. A bicycle parts maker in Osaka runs a Google Search campaign for repair parts, with an average cost per click of ¥150 in the example.</p>
+<p>In a normal week the campaign gets about 200 clicks and 6 enquiries. One Tuesday the campaign report shows 140 charged clicks in a single day, 55 of them between 01:00 and 04:00, and no enquiries. The owner suspects a competitor.</p>
+<ol class="steps">
+<li><strong>Invalid clicks column:</strong> it shows a further 35 clicks filtered that Tuesday. Those are not in the 140 and were never charged.</li>
+<li><strong>Hour and device segments:</strong> the 55 charged night clicks were all on computers, on one keyword, on Google Search rather than partners.</li>
+<li><strong>Analytics:</strong> those 55 clicks produced 9 sessions, against a normal ratio of roughly 8 sessions for every 10 clicks in this account.</li>
+<li><strong>Server logs:</strong> 48 of the GCLID-tagged visits in that window came from three IP addresses in one range, each lasting under two seconds.</li>
+</ol>
+<p>The charged exposure is 55 clicks × ¥150 = ¥8,250 in the example. The owner files a Click Quality Form within the 60-day window with the customer ID, the date and hours, the campaign, ad group and keyword, and a log extract showing the three addresses and their GCLIDs. Whatever the outcome, the owner also excludes the address range with an asterisk, as described below, and sets the campaign not to show between 01:00 and 05:00, because the account has never had a night-time enquiry.</p>
+<p>Notice what the example does not claim. It cannot prove who clicked, and Google says its investigators cannot confirm whether specific clicks were marked valid or invalid. The evidence shows a pattern that is hard to explain as human interest, which is what an investigation needs. It also shows that the largest single protection was a setting the owner controlled: the schedule.</p>
+
+<h2>How do you ask Google or LY to investigate, and what comes back?</h2>
+<p>On Google Ads, use the Click Quality Form (クリックの品質フォーム) linked from the invalid traffic help page. Only activity from the last 60 days can be investigated, so act promptly. Google asks for:</p>
+<ul class="check">
+<li>Your 10-digit customer ID.</li>
+<li>The exact date range of the suspicious activity.</li>
+<li>The campaign and ad group names, and the keywords involved.</li>
+<li>Web server logs with IP addresses, platforms or devices, and GCLIDs.</li>
+<li>For lead problems, a spreadsheet of GCLIDs with your assessment of each lead.</li>
+<li>The trends that make the traffic look suspicious to you.</li>
+</ul>
+<p>Google says investigations typically take several business days because specialists review the data by hand, and that you receive an email with the findings. If extra invalid traffic is found, you are told about any credit. Expect a finding about your traffic in general, not a click-by-click verdict and not the identity of the person behind it.</p>
+<p>On LINEヤフー広告, LY's column describes re-investigation after the advertiser's own measurement but publishes no form or deadline that we could find. Ask through the advertiser support channel or your agency, give the same evidence in Japanese where you can, and ask in writing how the result will be reported. Do not assume Google's 60-day window applies; ask.</p>
+<p>A credit request is worth filing when the charged exposure matters to you and the evidence shows a pattern. It is rarely worth filing for a handful of clicks with no log data, because there is nothing for an investigator to examine beyond what the filters already saw.</p>
+
+<h2>Does excluding IP addresses stop a competitor?</h2>
+<p>It stops one that clicks from a fixed address, and little else. Google Ads lets you exclude IP addresses so that ads are not shown to computers and networks linked to them. The Japanese help page states 「キャンペーンごとに最大 500 個の IP アドレスを除外できます」: up to 500 IP addresses per campaign. You can exclude a block by replacing the last three digits with an asterisk. Google also describes an account-level exclusion list, managed in account settings, which is merged with campaign lists where both exist.</p>
+<p>The limits matter more than the feature:</p>
+<ul class="check">
+<li><strong>Campaign types.</strong> Campaign-level IP exclusion is not available for video, hotel, App, Performance Max or Smart Display campaigns.</li>
+<li><strong>Versions of an address.</strong> Google notes that addresses can appear in different versions and asks you to enter every version you want to exclude.</li>
+<li><strong>Shared addresses.</strong> Excluding an office or carrier address can hide your ads from real customers who share it.</li>
+<li><strong>Moving addresses.</strong> A person on mobile data, or a bot that rotates addresses, will not stay on your list.</li>
+<li><strong>Not a location tool.</strong> Google recommends geographic exclusions, not IP exclusions, when the goal is to keep ads out of an area.</li>
+</ul>
+<p>For LINEヤフー広告 検索広告 we could not confirm an IP exclusion setting on LY's public pages, so this page does not describe one. Check the current help inside the tool before you plan around it.</p>
+<p>A sensible rule for a small account: exclude an address only when your own logs show it clicking repeatedly with no human behaviour, and it is not an address your customers are likely to share. Keep a dated note of each exclusion and why, so a later team can undo it.</p>
+
+<h2>What do click-fraud protection tools actually do?</h2>
+<p>Third-party click-fraud tools, sold in Japan under names such as 不正クリック 対策ツール, generally do three things: they record visits to your site from ad clicks, they score those visits against rules about repetition, speed and behaviour, and they push suspicious addresses into the exclusion lists in your ad accounts. Some also prepare reports to attach to a credit request.</p>
+<p>Judge any tool against what the platforms have published. Google says third-party tools may flag duplicate IP addresses as invalid even when Google has already filtered that traffic, which means a tool's "fraud" count can include clicks you were never charged for. The 500-address limit per campaign caps how far automatic exclusion can go, and it does not apply at campaign level to Performance Max. A tool cannot see Google's own filtering decisions for individual clicks, so it cannot tell you what you actually paid for invalid traffic.</p>
+<p>A tool can still be useful as a log-keeper and an early-warning system, especially if your site setup makes server logs hard to get. Before paying for one, ask the vendor how its figures compare with your Invalid clicks column, whether it separates already-filtered clicks from charged ones, and what it does when the exclusion limit is reached. This page does not recommend any tool.</p>
+
+<h2>Measurement and tracking: keep the evidence before you need it</h2>
+<p>Investigations depend on data that most accounts discard. A short set-up list, done once, makes any future request far stronger:</p>
+<ul class="check">
+<li><strong>Keep auto-tagging on.</strong> Google says auto-tagging is on by default for new accounts and adds the GCLID to the landing page URL. Check that no redirect or URL rewrite strips it.</li>
+<li><strong>Store the GCLID with every lead.</strong> A hidden field in the enquiry form that captures the GCLID lets you link a bad lead to a specific click.</li>
+<li><strong>Keep server or hosting logs for at least the investigation window.</strong> If your hosting deletes logs weekly, you will not have them when a 60-day request needs them.</li>
+<li><strong>Know what the API can give you.</strong> The Google Ads API's click view covers both valid and invalid clicks, one day per query, for dates up to 90 days back. It includes the GCLID and location fields but no IP address, so it complements your logs rather than replacing them.</li>
+<li><strong>Record normal ratios.</strong> Write down your usual clicks-to-sessions ratio and enquiry rate by hour. A spike is only visible against a baseline.</li>
+</ul>
+<p>The same discipline improves everyday reporting. The guide to <a href="/marketing-costs-japan/advertising-results-measurement-japan/">measuring advertising results in Japan</a> explains how cost per enquiry and return on ad spend should be read when some clicks are filtered or credited after the month closes.</p>
+
+<h2>Landing pages and forms: stop bots turning clicks into fake leads</h2>
+<p>For many advertisers the real damage is not the click but what follows. Bots that fill in forms create fake conversions, and automated bidding then learns from them. If your campaigns bid towards form submissions, a run of junk entries tells the bidding system that the wrong traffic is valuable, and it may seek more of it. Treat junk leads as a measurement problem first.</p>
+<p>Practical options, from lightest to heaviest:</p>
+<ol class="steps">
+<li><strong>Validate fields.</strong> Check that a Japanese phone number, postcode and email address have a possible format before the form submits. Real customers barely notice.</li>
+<li><strong>Add a hidden field that humans never see.</strong> Many bots fill every field, so a filled hidden field marks a submission as automated.</li>
+<li><strong>Use a bot check.</strong> Google describes reCAPTCHA as a way to help protect a website from spam, abuse and fraudulent activity, with v3, v2 and Enterprise options. An invisible check adds less friction than a puzzle.</li>
+<li><strong>Count only qualified leads as conversions.</strong> Import or mark conversions after a person has checked the lead, so the bidding system learns from real enquiries. The guide on <a href="/paid-search-japan/b2b-search-ads-japan/">B2B search ads in Japan</a> covers offline conversions in more detail.</li>
+</ol>
+<p>Balance matters. Japanese enquiry forms often ask for separate fields such as 氏名 (name), ふりがな (reading of the name) and address, and each extra step can cost genuine enquiries. Add protection in proportion to the junk you actually see, and test the change, for example with the <a href="/free-tools/ab-testing-calculator/">A/B test calculator</a>.</p>
+
+<h2>Paid search settings that reduce your exposure</h2>
+<p>Several ordinary settings cut the room that bad traffic has to work in, whoever is behind it. Each is covered in depth elsewhere on this site, so here they are only named:</p>
+<ul>
+<li><strong>Ad schedule.</strong> If no customer has ever enquired at 03:00, there is little reason to show ads then.</li>
+<li><strong>Location options.</strong> Check whether a campaign reaches only people in your area or also people interested in it; the wasted spend page explains the options.</li>
+<li><strong>Search partners.</strong> Use the network segment to compare partners with Google Search before deciding whether to keep them.</li>
+<li><strong>Bid limits on expensive terms.</strong> A cap on the costliest keywords limits what any burst of clicks can cost.</li>
+<li><strong>Competitor context.</strong> Auction insights shows which other advertisers appear in the same auctions, with impression share, overlap rate, outranking share and position above rate. It does not show their clicks, and it cannot tell you who clicked your ads.</li>
+</ul>
+<p>The <a href="/paid-search-japan/wasted-ad-spend/">wasted spend page</a> shows how to size each of these leaks, and the <a href="/paid-search-japan/google-ads-audit-checklist/">paid search audit checklist</a> puts them into a full account review.</p>
+
+<h2>The other angles, briefly</h2>
+<p><strong>Go-to-market and offer.</strong> Competitor clicking is most tempting in small, local categories where a few firms chase the same high-value search terms. If your plan depends on a handful of very expensive keywords, it is fragile whatever the cause. Widening the offer, the terms you bid on and the channels you use lowers the stakes of any single keyword.</p>
+<p><strong>SEO.</strong> Organic results cannot be clicked for money, so a strong organic position on your brand and core terms reduces how much any paid click problem can hurt. The <a href="/seo-japan/">SEO in Japan hub</a> is the place to start, and the page on <a href="/paid-search-japan/brand-keyword-bidding/">brand keyword bidding</a> explains how to test whether paying for your own name adds sales.</p>
+<p><strong>E-commerce.</strong> Shopping ads and marketplace ads have their own traffic rules. For product ads on Google see the <a href="/paid-search-japan/google-shopping-ads-japan/">Shopping ads guide</a>; for Amazon.co.jp see <a href="/japan-ecommerce/amazon-ads-japan/">Amazon Ads in Japan</a>, and check each platform's own terms on invalid traffic rather than assuming Google's apply.</p>
+<p><strong>Law.</strong> Whether a rival's repeated clicking creates legal liability in Japan is a question for a 弁護士 with your evidence in hand. The platforms will not tell you who clicked, so a legal route depends entirely on what your own logs show. Keep the evidence, avoid public accusations, and take advice before contacting the other business.</p>
+<p><strong>Operations and agencies.</strong> If an agency runs the account, ask it to include the Invalid clicks column and any Invalid activity credits in the monthly report, and to say who files investigation requests. The guide to <a href="/paid-search-japan/ppc-agency-report/">reading a paid search agency report</a> lists the other numbers to ask for, and the <a href="/agency-governance-japan/">agency governance hub</a> covers access and ownership of the account itself.</p>
+
+<h2>How does Japan compare with other markets?</h2>
+<p>The mechanics are largely global. Google's filters, credits, Click Quality Form and IP exclusion work the same way in a Japanese account as in a British or American one, and the 60-day window and 500-address limit do not change by country. A team that has managed Google Ads at home will recognise every control.</p>
+<p>What differs is the second platform and the surroundings. Most home markets have one dominant search ad platform; in Japan most advertisers also run LINEヤフー広告 検索広告, which has its own invalid traffic process, publishes its own figures and, as far as we could find, no public self-service form. A spike may show on one platform and not the other, so compare them side by side. Reports, support and the platform's column are in Japanese, so the evidence pack goes further if someone can describe it in Japanese. And wherever many searchers use carrier networks and shared office connections, IP-based judgements are weaker than they look.</p>
+
+<h2>Mistakes and red flags</h2>
+<ul class="check">
+<li><strong>Calling every non-converting click fraud.</strong> A click is invalid because of its behaviour, not its outcome, and a credit request built on "no sales" will not succeed.</li>
+<li><strong>Ignoring the Invalid clicks column.</strong> Many suspected attacks were already filtered and never charged.</li>
+<li><strong>Excluding shared addresses.</strong> Blocking a carrier or office address can hide your ads from customers.</li>
+<li><strong>Waiting too long.</strong> Activity older than 60 days cannot be investigated by Google.</li>
+<li><strong>Letting fake leads train the bidding.</strong> Fix form spam before judging campaign performance.</li>
+<li><strong>Accusing a competitor publicly.</strong> You cannot prove identity from platform data, and a public claim creates its own risk.</li>
+</ul>
+<p>Be cautious when someone tells you any of the following: that a fixed share of all clicks is fraudulent "industry-wide" in Japan (no official source publishes such a rate for search); that they can get a cash refund from Google (Google gives credits); that they can identify the competitor from Google Ads data (the platform shows no click IP addresses); or that a tool will block "all" bad clicks (exclusion lists are capped and addresses move). An unsolicited email offering to recover click-fraud losses for a share of the credit deserves the same caution.</p>
+
+<h2>What to re-check before you act</h2>
+<p>Platform help pages change without notice. Before filing a request or relying on a limit, re-open Google's invalid traffic page for the current window and evidence list, the IP exclusion page for the current limit and campaign types, and LY Corporation's advertiser help for its current re-investigation route. The Invalid traffic card and Invalid Activity Credit Report are recent additions, so their names and availability may shift. Every figure on this page is dated in the sources below.</p>
+
+<section class="faq" id="faq"><h2>Frequently asked questions</h2><details><summary>Are competitors clicking my Google ads on purpose?</summary><p>It can happen. Google lists competitors clicking your ads to raise your spend as one type of invalid traffic. Its filters remove much of it before billing, and the Invalid clicks column shows what was filtered. Google Ads data cannot tell you who clicked, so suspicion needs support from your own logs before an investigation request.</p></details><details><summary>不正クリック 返金: can I get a refund for fraudulent clicks?</summary><p>Not as cash. Google does not charge for invalid clicks it detects before billing. If it finds invalid activity after billing, it issues a credit, shown as Invalid activity in the Adjustments list under Billing, usually on the next invoice. LY Corporation says clicks it judges invalid are not charged, including after a re-investigation.</p></details><details><summary>Google Ads invalid clicks refund: how long do I have to ask?</summary><p>Google's Click Quality Form covers activity from the last 60 days only. Send your 10-digit customer ID, the exact dates, campaign and ad group names, keywords, server logs with IP addresses, devices and GCLIDs, and why the traffic looks suspicious. Google says reviews typically take several business days.</p></details><details><summary>無効なクリック: where can I see them in Google Ads?</summary><p>Add the Invalid clicks column (無効なクリック) to the campaigns table to see clicks filtered before billing. The Invalid traffic card on the Overview page shows estimated savings and credited cost, though it is rolling out gradually. For credits after billing, use the Invalid Activity Credit Report in Report Editor, available for Search and Performance Max.</p></details><details><summary>競合 クリック 嫌がらせ: can I block a competitor&#x27;s IP address?</summary><p>On Google Ads you can exclude up to 500 IP addresses per campaign and use an asterisk for the last three digits. It only works if the person clicks from a fixed address. Shared addresses can hide your ads from real customers, and campaign-level exclusion is not available for Performance Max, App, video, hotel or Smart Display campaigns.</p></details><details><summary>Is repeated clicking from one IP address proof of fraud?</summary><p>No. Google warns that one IP address is not always one device. Offices, universities and mobile carriers use network address translation, so hundreds or thousands of devices can share one public address. Repetition matters when it comes with other signs, such as no page activity, one keyword and a narrow time window.</p></details><details><summary>How does LINEヤフー広告 handle invalid clicks?</summary><p>LY Corporation says impressions and clicks it judges invalid are not charged and are not reflected in the ad management tool's figures. If an advertiser's own measurement finds suspicious traffic, LY investigates again and treats anything it then judges invalid as not chargeable. We found no public form or time window, so ask advertiser support or your agency.</p></details><details><summary>How much invalid traffic is there on Japanese search ads?</summary><p>No platform publishes a normal rate for an account. LY Corporation's FY2025 transparency report, announced on 16 June 2026, says about ¥29 billion of search ad activity and about ¥131 billion of display ad activity were treated as not chargeable. These are platform-wide totals, not a share of your clicks.</p></details><details><summary>Do click-fraud protection tools get my money back?</summary><p>They can help keep logs, score suspicious visits and fill exclusion lists, but they cannot see Google's own decisions on individual clicks. Google says such tools may flag duplicate IP addresses as invalid even when Google already filtered that traffic. Exclusion lists are also capped at 500 addresses per campaign.</p></details><details><summary>Why are my Google Ads clicks higher than my analytics sessions?</summary><p>Some gap is normal. Two clicks within 30 minutes can be one session, people can leave before the tracking code loads, redirects can drop the GCLID, and Google Ads filters invalid clicks from its reports while analytics records every visit. Watch for a sudden change in the usual gap rather than expecting the numbers to match.</p></details></section>
+<section class="sources" id="sources"><h2>Sources</h2><ol><li>About invalid traffic (types incl. competitors clicking; automated filters and manual review; credits; Invalid clicks column; Invalid traffic card; Click Quality Form for the last 60 days; NAT and shared IP addresses), Google Ads Help. <a href="https://support.google.com/google-ads/answer/11182074?hl=en" rel="noopener">https://support.google.com/google-ads/answer/11182074?hl=en</a> (checked 2 January 2027)</li><li>無効なトラフィックについて (Japanese terms: 無効なクリック, 無効なアクティビティ, クレジット, クリックの品質フォーム, 過去 60 日間), Google 広告 ヘルプ. <a href="https://support.google.com/google-ads/answer/11182074?hl=ja" rel="noopener">https://support.google.com/google-ads/answer/11182074?hl=ja</a> (checked 2 January 2027)</li><li>Invalid clicks: definition (not charged; credits where appropriate and possible; conversions can exceed clicks), Google Ads Help. <a href="https://support.google.com/google-ads/answer/42995?hl=en" rel="noopener">https://support.google.com/google-ads/answer/42995?hl=en</a> (checked 2 January 2027)</li><li>About the Invalid Activity Credit Report (Search and Performance Max; credited clicks, credited amount, adjusted cost), Google Ads Help. <a href="https://support.google.com/google-ads/answer/16826168?hl=en" rel="noopener">https://support.google.com/google-ads/answer/16826168?hl=en</a> (checked 2 January 2027)</li><li>Issues with clicks and clickthrough rate (invalid clicks filtered; Invalid clicks column; IP exclusion; Click Quality Form), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2375444" rel="noopener">https://support.google.com/google-ads/answer/2375444</a> (checked 2 January 2027)</li><li>Exclude IP addresses (up to 500 per campaign; asterisk for the last 3 digits; campaign types without campaign-level exclusion; account-level list), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2456098?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2456098?hl=en</a> (checked 2 January 2027)</li><li>IP アドレスを除外する (キャンペーンごとに最大 500 個), Google 広告 ヘルプ. <a href="https://support.google.com/google-ads/answer/2456098?hl=ja" rel="noopener">https://support.google.com/google-ads/answer/2456098?hl=ja</a> (checked 2 January 2027)</li><li>Use segments in your tables (Hour of day, Day of the week, Network (with search partners), Device, Click type, Top vs. Other), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2454072?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2454072?hl=en</a> (checked 2 January 2027)</li><li>About the search terms report, Google Ads Help. <a href="https://support.google.com/google-ads/answer/2472708?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2472708?hl=en</a> (checked 31 December 2026)</li><li>Use auction insights to compare performance (impression share, overlap rate, outranking share, position above rate), Google Ads Help. <a href="https://support.google.com/google-ads/answer/2579754?hl=en" rel="noopener">https://support.google.com/google-ads/answer/2579754?hl=en</a> (checked 2 January 2027)</li><li>About auto-tagging (GCLID added to the landing page URL; on by default for new accounts), Google Ads Help. <a href="https://support.google.com/google-ads/answer/3095550?hl=en" rel="noopener">https://support.google.com/google-ads/answer/3095550?hl=en</a> (checked 2 January 2027)</li><li>click_view resource (valid and invalid clicks; one day per query; dates up to 90 days back; no IP address field), Google Ads API, Google for Developers. <a href="https://developers.google.com/google-ads/api/fields/v26/click_view" rel="noopener">https://developers.google.com/google-ads/api/fields/v26/click_view</a> (checked 2 January 2027)</li><li>Clicks and sessions discrepancy for Google Ads and Google Analytics: troubleshoot, Google Analytics Help. <a href="https://support.google.com/analytics/answer/14452452" rel="noopener">https://support.google.com/analytics/answer/14452452</a> (checked 2 January 2027)</li><li>reCAPTCHA Developer&#x27;s Guide (protection from spam, abuse and fraudulent activity; v3, v2 and Enterprise), Google for Developers. <a href="https://developers.google.com/recaptcha/intro/" rel="noopener">https://developers.google.com/recaptcha/intro/</a> (checked 2 January 2027)</li><li>Yahoo!広告の透明性確保｜無効トラフィック対策で広告主を守る (invalid impressions and clicks not charged, not shown in the ad management tool, re-investigation after advertiser measurement; published 12 February 2025), LINEヤフー for Business column. <a href="https://www.lycbiz.com/jp/column/ly-ads/guideline/invalidtraffic/" rel="noopener">https://www.lycbiz.com/jp/column/ly-ads/guideline/invalidtraffic/</a> (checked 2 January 2027)</li><li>LINEヤフー、広告サービス品質に関する透明性レポート(2025年度版)を公開 (16 June 2026: about ¥29 billion in search ads and about ¥131 billion in display ads treated as not chargeable for FY2025), LY Corporation. <a href="https://www.lycorp.co.jp/ja/news/release/020509/" rel="noopener">https://www.lycorp.co.jp/ja/news/release/020509/</a> (checked 2 January 2027)</li><li>LINEヤフー広告 統合のお知らせ (Yahoo!広告 検索広告 renamed LINEヤフー広告 検索広告, released 1 April 2026), LINEヤフー for Business. <a href="https://www.lycbiz.com/jp/news/20260218/" rel="noopener">https://www.lycbiz.com/jp/news/20260218/</a> (checked 31 December 2026)</li><li>Invalid clicks: Google&#x27;s overall numbers (1 March 2007: under 10% of clicks filtered proactively, under 0.02% credited reactively), Inside AdWords blog, Google. <a href="https://adwords.googleblog.com/2007/02/invalid-clicks-googles-overall-numbers.html" rel="noopener">https://adwords.googleblog.com/2007/02/invalid-clicks-googles-overall-numbers.html</a> (checked 2 January 2027)</li></ol>
+<p class="note">Official sources are Google Ads Help, Google Analytics Help and Google for Developers pages, Google's 2007 advertiser blog post, and LY Corporation's press release and LINEヤフー for Business column. LY's figures are the company's own platform-wide totals. The worked example uses invented figures. This is an educational resource, not legal advice and not an offer of services. Check the original source before you act.</p></section>
+</article>
+<aside aria-labelledby="keep-exploring"><h2 id="keep-exploring">Keep exploring</h2><div class="explore"><a href="/paid-search-japan/wasted-ad-spend/"><b>Wasted spend in Japanese search accounts</b><span>The common leaks, how to find them in your own data and what to fix first.</span></a><a href="/paid-search-japan/clicks-but-no-enquiries/"><b>Clicks but no enquiries from search ads</b><span>Find where the search ad funnel breaks.</span></a><a href="/paid-search-japan/listing-ads-not-working/"><b>Why is my listing advertising not working?</b><span>The common causes when search ads spend but do not sell, and how to check each.</span></a><a href="/paid-search-japan/ppc-agency-report/"><b>Reading a paid search agency report in Japan</b><span>Which numbers matter, what the terms mean and the questions to ask.</span></a></div></aside>
+<nav class="more" aria-labelledby="more-hub"><h2 id="more-hub">More in this hub</h2><ul><li><a href="/paid-search-japan/">Paid search in Japan: start here</a></li><li><a href="/paid-search-japan/listing-ads-not-working/">Search ads not working?</a></li><li><a href="/paid-search-japan/wasted-ad-spend/">Wasted ad spend</a></li><li><a href="/paid-search-japan/google-ads-audit-checklist/">Account audit checklist</a></li><li><a href="/paid-search-japan/yahoo-japan-search-ads/">LINEヤフー広告 search ads</a></li><li><a href="/paid-search-japan/ppc-agency-report/">Reading an agency report</a></li><li><a href="/paid-search-japan/clicks-but-no-enquiries/">Clicks but no enquiries</a></li><li><a href="/paid-search-japan/line-yahoo-ads-terms-reagreement/">LY Ads terms re-agreement</a></li><li><a href="/paid-search-japan/line-yahoo-ads-review-disapproved/">Ad review disapprovals</a></li></ul></nav>
+</main>
+<!-- sk-footer:start (generated: do not edit by hand) -->
+<footer class="sk-footer"><div class="sk-wrap sk-footer__top"><div class="sk-footer__brand"><a class="sk-brand" href="/"><span class="sk-mono" aria-hidden="true">SK</span><span class="sk-word">shashikant<span>.jp</span></span></a><p>Independent guides to marketing in Japan: costs, search, social, e-commerce and the rules. Educational material, not an offer of services.</p></div><div><p class="sk-footer__h">Search &amp; AI</p><ul><li><a href="/paid-search-japan/">Paid search in Japan</a></li><li><a href="/ai-search/">AI search and GEO</a></li><li><a href="/seo-japan/">SEO in Japan</a></li></ul></div><div><p class="sk-footer__h">Social &amp; media</p><ul><li><a href="/social-media-marketing-japan/">Social media marketing</a></li><li><a href="/influencer-marketing-japan/">Influencer marketing</a></li><li><a href="/marketing-costs-japan/paid-media-japan/">Advertising media</a></li></ul></div><div><p class="sk-footer__h">E-commerce</p><ul><li><a href="/japan-ecommerce/">Japan e-commerce</a></li><li><a href="/japan-ecommerce/amazon-seo-japan/">Selling and ranking</a></li><li><a href="/ai-shopping-assistants/">AI shopping assistants</a></li></ul></div><div><p class="sk-footer__h">Budget &amp; measure</p><ul><li><a href="/marketing-costs-japan/">Marketing costs in Japan</a></li><li><a href="/agency-governance-japan/">Agencies and teams</a></li><li><a href="/marketing-costs-japan/advertising-results-measurement-japan/">Measurement and rules</a></li></ul></div><div><p class="sk-footer__h">Japan market</p><ul><li><a href="/marketing-intelligence/pages/how-to-enter-japanese-market.html">Entering Japan</a></li><li><a href="/marketing-intelligence/">Marketing Intelligence</a></li></ul></div><div><p class="sk-footer__h">This site</p><ul><li><a href="/free-tools/">Free tools</a></li><li><a href="/insights.html">Browse all guides</a></li><li><a href="/about.html">About</a></li><li><a href="/marketing-costs-japan/how-this-hub-is-made/">How the guides are made</a></li><li><a href="/japan-ecommerce/sources-and-method/">Sources and corrections</a></li><li><a href="/professional-boundaries.html">Professional note</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/search.html">Site search</a></li></ul></div></div><div class="sk-wrap sk-footer__bottom"><span>© 2026 shashikant.jp</span><span class="sk-footer__langs"><a href="/" hreflang="en" lang="en">English</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/hi/" hreflang="hi" lang="hi">हिंदी</a></span></div></footer>
+<!-- sk-footer:end -->
+</body>
+</html>
