@@ -1,0 +1,91 @@
+name: IndexNow ping
+
+# After each push to main, wait until GitHub Pages has published it, then tell IndexNow
+# search engines (Bing, Naver, Yandex and others) which sitemap pages changed.
+# Only changed pages are sent, never the whole site. Google does not use IndexNow.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**.html"
+      - "sitemap.xml"
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Addresses to send, separated by spaces (https://shashikant.jp/... only)"
+        required: true
+  pull_request:            # run the tests and show what would be sent; sends nothing
+    paths:
+      - "_tools/indexnow/**"
+      - ".github/workflows/indexnow.yml"
+
+permissions:
+  contents: read
+  pages: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Run tests
+        run: python3 -I _tools/indexnow/test_submit.py
+
+      - name: Show what would be sent (pull requests)
+        if: github.event_name == 'pull_request'
+        run: >
+          python3 -I _tools/indexnow/submit.py .
+          --before "${{ github.event.pull_request.base.sha }}"
+          --after "${{ github.event.pull_request.head.sha }}" --dry-run
+
+      - name: Wait for GitHub Pages to publish this commit
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.sha }}
+        run: |
+          for i in $(seq 1 40); do
+            read -r commit status < <(gh api "repos/${{ github.repository }}/pages/builds/latest" --jq '.commit + " " + .status' 2>/dev/null || echo "unknown unknown")
+            echo "Pages build: $commit $status"
+            if [ "$status" = "built" ] && [ "$commit" = "$SHA" ]; then exit 0; fi
+            if [ "$status" = "errored" ] && [ "$commit" = "$SHA" ]; then echo "Pages build failed; nothing sent."; exit 1; fi
+            if [ "$commit" = "unknown" ] && [ "$i" -ge 4 ]; then echo "Pages status not readable; waiting 2 minutes instead."; sleep 120; exit 0; fi
+            sleep 15
+          done
+          echo "Pages build for this commit not seen after 10 minutes; sending anyway."
+
+      - name: Check the key file is live
+        if: github.event_name != 'pull_request'
+        run: |
+          key=$(python3 -I -c "import json;print(json.load(open('_tools/indexnow/config.json'))['key'])")
+          for i in 1 2 3 4 5 6; do
+            if [ "$(curl -fsS "https://shashikant.jp/${key}.txt" 2>/dev/null | tr -d '[:space:]')" = "$key" ]; then
+              echo "Key file is live."; exit 0
+            fi
+            sleep 20
+          done
+          echo "Key file not reachable at https://shashikant.jp/${key}.txt; nothing sent."; exit 1
+
+      - name: Send changed pages
+        if: github.event_name == 'push'
+        run: >
+          python3 -I _tools/indexnow/submit.py .
+          --before "${{ github.event.before }}" --after "${{ github.sha }}"
+
+      - name: Send chosen pages (manual run)
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          URLS: ${{ inputs.urls }}
+        run: python3 -I _tools/indexnow/submit.py . --urls "$URLS"
